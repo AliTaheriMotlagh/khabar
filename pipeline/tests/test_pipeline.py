@@ -509,6 +509,9 @@ def test_videos_titles_chapters_and_links():
     assert videos.parse_title("51. Beni: Camera Robot [Persian]") == {"n": 51, "name": "Beni: Camera Robot", "live": False}
     assert videos.parse_title("Live 1: News and Graph Engineering") == {"n": 1, "name": "News and Graph Engineering", "live": True}
     assert videos.parse_title("Some other video")["n"] is None
+    # YouTube's invisible direction marks (episode 53 was missed because of them).
+    assert videos.parse_title("\u200e53. \u2067کلاد کد چطور کار می\u200cکنه\u2069 | How Claude Code Works [Persian]") == {
+        "n": 53, "name": "کلاد کد چطور کار می\u200cکنه | How Claude Code Works", "live": False}
     desc = "Papers:\nhttps://arxiv.org/abs/2501.00001.\n\n00:00 Intro\n02:15 - The idea\n1:02:03 Results\nhttps://t.me/dlmehr"
     assert videos.chapters(desc) == [{"t": 0, "title": "Intro"}, {"t": 135, "title": "The idea"}, {"t": 3723, "title": "Results"}]
     assert videos.chapters("01:00 not from the start\n02:00 b\n03:00 c") == []

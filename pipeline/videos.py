@@ -36,9 +36,17 @@ EPISODE_RE = re.compile(r"^\s*(\d+)\s*[.\-–:]\s*(.+?)\s*(?:\[(?:Persian|فار
 LIVE_RE = re.compile(r"^\s*Live\s*(\d+)\s*[:\-–]\s*(.+?)\s*$", re.I)
 CHAPTER_RE = re.compile(r"^\s*(?:\(?)((?:\d{1,2}:)?\d{1,2}:\d{2})(?:\)?)\s*[-–—:]?\s*(.+?)\s*$")
 LINK_RE = re.compile(r"https?://[^\s)>\]]+")
+# Invisible direction marks YouTube now puts in titles («\u200e53. \u2067کلاد کد…\u2069 | …», 2026-11-28): without
+# stripping them «53.» isn't at the start and the episode isn't recognised (no number → not his series → never synced).
+BIDI = re.compile("[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]")
+
+
+def clean_title(title: str) -> str:
+    return BIDI.sub("", title or "").strip()
 
 
 def parse_title(title: str) -> dict:
+    title = clean_title(title)
     live = LIVE_RE.match(title or "")
     if live:
         return {"n": int(live.group(1)), "name": live.group(2), "live": True}
@@ -92,7 +100,7 @@ def from_posts() -> dict[str, dict]:
             continue
         titles = [l.get("title") for l in post.get("links") or [] if l.get("kind") == "youtube" or "youtu" in l.get("url", "")]
         titles.append((post.get("preview") or {}).get("title"))
-        title = next((t for t in titles if t and not shape.WALL_TITLE.search(t)), None)
+        title = next((clean_title(t) for t in titles if t and not shape.WALL_TITLE.search(t)), None)
         meta = parse_title(title or "")
         # Only his series («NN. … [Persian]», «Live N: …»): not every video the channel links to is his.
         if not title or meta["n"] is None:
@@ -178,6 +186,8 @@ def merge(old: dict, *sources: dict[str, dict]) -> list[dict]:
                     cur[k] = val
     out = []
     for v in by_id.values():
+        if v.get("title"):
+            v["title"] = clean_title(v["title"])
         meta = parse_title(v.get("title", ""))
         v["n"], v["name"] = meta["n"], meta["name"]
         v["live"] = bool(v.get("live") or meta["live"])

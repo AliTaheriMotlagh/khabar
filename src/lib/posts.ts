@@ -245,7 +245,8 @@ export function sharedVideo(raw: RawPost): { id: string; title: string; headline
   const id = urls.map((u) => u.match(YOUTUBE)?.[1]).find(Boolean);
   if (!id) return null;
   const titles = [...(raw.links ?? []).filter((l) => l.kind === 'youtube' || YOUTUBE.test(l.url)).map((l) => l.title), raw.preview?.title];
-  const title = titles.find((t): t is string => !!t && !WALL_TITLE.test(t))?.trim();
+  // YouTube's titles carry invisible direction marks («\u200e53. \u2067…\u2069»): gone before «53.» is looked for.
+  const title = titles.find((t): t is string => !!t && !WALL_TITLE.test(t))?.replace(/[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '').trim();
   if (!title) return null;
   // «51. Beni: Camera Robot [Persian]» is an episode of Mehrzad's series; «Live 1: …» one of his live streams.
   const ep = title.match(/^(\d+)\.\s*(.+?)\s*\[Persian\]\s*$/i);
