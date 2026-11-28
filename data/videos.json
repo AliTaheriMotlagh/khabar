@@ -3,8 +3,105 @@
   "url": "https://www.youtube.com/@mehrzad.samadi",
   "id": "UCprtwWNkaWcAxcBV44lPHzQ"
  },
- "checked": "2026-11-28T12:54:33+00:00",
+ "checked": "2026-11-28T21:40:14+00:00",
  "videos": [
+  {
+   "id": "CGhb-luAIIY",
+   "title": "53. کلاد کد چطور کار می‌کنه | How Claude Code Works [Persian]",
+   "duration": 1783,
+   "date": "2026-11-28",
+   "description": "💻 Code + slides (a ~60-line Claude Code): https://github.com/mehrzads/toy-harness\n📄 How Claude Code works (docs): https://code.claude.com/docs/en/how-c...\n🎬 Episode 35: OpenCode | Episode 35: OpenCode:    • 35. OpenCode: the Open-Source AI Coding Ag...  \n\nChapters\n0:00 Intro\n0:30 The harness: a wise sage with tools\n1:27 What's inside a harness\n2:17 Example: a shopping cart with one bug\n4:40 The model asks, the harness decides\n7:04 Claude Code is just a loop\n9:04 Every step is saved in a file Every step is saved to a file\n10:19 The model can't tell you from the harness\n11:18 The model only knows its context\n14:02 Prompt caching\n14:50 When the context fills up: compaction\n16:23 Ways to make room\n19:50 Skills load lazily\n21:31 Subagent: a separate context\n22:53 Safety and permissions\n24:00 Auto mode\n24:30 Sandboxing\n25:12 Rewind and checkpoints\n26:02 Code: A 60-line harness The code: a 60-line harness\n28:50 Wrap-up\n\n#ClaudeCode #Artificial_Intelligence #AIAgents #Anthropic #LLM",
+   "post": 6776,
+   "n": 53,
+   "name": "کلاد کد چطور کار می‌کنه | How Claude Code Works",
+   "live": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Intro"
+    },
+    {
+     "t": 30,
+     "title": "The harness: a wise sage with tools"
+    },
+    {
+     "t": 87,
+     "title": "What's inside a harness"
+    },
+    {
+     "t": 137,
+     "title": "Example: a shopping cart with one bug"
+    },
+    {
+     "t": 280,
+     "title": "The model asks, the harness decides"
+    },
+    {
+     "t": 424,
+     "title": "Claude Code is just a loop"
+    },
+    {
+     "t": 544,
+     "title": "Every step is saved in a file Every step is saved to a file"
+    },
+    {
+     "t": 619,
+     "title": "The model can't tell you from the harness"
+    },
+    {
+     "t": 678,
+     "title": "The model only knows its context"
+    },
+    {
+     "t": 842,
+     "title": "Prompt caching"
+    },
+    {
+     "t": 890,
+     "title": "When the context fills up: compaction"
+    },
+    {
+     "t": 983,
+     "title": "Ways to make room"
+    },
+    {
+     "t": 1190,
+     "title": "Skills load lazily"
+    },
+    {
+     "t": 1291,
+     "title": "Subagent: a separate context"
+    },
+    {
+     "t": 1373,
+     "title": "Safety and permissions"
+    },
+    {
+     "t": 1440,
+     "title": "Auto mode"
+    },
+    {
+     "t": 1470,
+     "title": "Sandboxing"
+    },
+    {
+     "t": 1512,
+     "title": "Rewind and checkpoints"
+    },
+    {
+     "t": 1562,
+     "title": "Code: A 60-line harness The code: a 60-line harness"
+    },
+    {
+     "t": 1730,
+     "title": "Wrap-up"
+    }
+   ],
+   "links": [
+    "https://github.com/mehrzads/toy-harness",
+    "https://code.claude.com/docs/en/how-c"
+   ]
+  },
   {
    "id": "GaS7o7UdXeg",
    "title": "52. Modeling Reality by Ashkan Mirzaei [Persian]",
