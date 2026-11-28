@@ -1345,7 +1345,6 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
       return made.show();
     }
   }
-  setup.dataset.state = '';
   // The story, as the film will open on it.
   const pic = $('[data-vs-hero-pic]', setup)!;
   pic.style.backgroundImage = card.cover ? `url("${card.cover}")` : '';
@@ -1434,6 +1433,9 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
     $('[data-vs-go-text]', d)!.textContent = film ? 'ساختن فیلم' : 'ساختن ویدیو';
   }
   refresh();
+  // Ready only once the picks are drawn: the voice check above can take seconds (a sheet with no kind picked, or e2e
+  // reading the buttons in that gap, 2026-11-28).
+  setup.dataset.state = '';
   $<HTMLButtonElement>('[data-vs-go]', d)!.onclick = () => {
     // Remembered from here only; the sound may start in this tap (iOS).
     store.set('video-pref', { shape: sel.shape, mode: sel.mode, off: sel.off, look: sel.look });
