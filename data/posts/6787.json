@@ -19,48 +19,6 @@
   "text": "رفیق، کاربر sweis اومده درباره پست قبلیش در مورد «گروه بررسی حوادث رمزنگاری» (CIRG) شفاف‌سازی کرده تا سوءتفاهمی پیش نیاد. ایشون توضیح داده که این یه گروه بررسی مستقل برای کارهای رمزنگاریه و ربطی به شرکت آنتروپیک (Anthropic) نداره؛ پستش هم نه اعلامیه بوده و نه قصد داشته عمداً مبهم بنویسه، فقط هدف گروه به دلش نشسته و یادش رفته بود این توضیح رو کنارش بذاره. \n\nتوی سایت خود CIRG هم اومده که ۲۱ نفر از پژوهشگران سرشناس رمزنگاری (از مراکزی مثل استنفورد، ام‌آی‌تی و جانز هاپکینز) به صورت شخصی و مستقل دور هم جمع شدن تا پیشرفت‌های تحلیل رمز رو بررسی کنن. کارشون اینه که مثل یه جمع ریش‌سفیدِ کاربلد مشورت بدن که اگه جایی رمزی شکسته شد، چطور اطلاع‌رسانی بشه، با اون‌هایی که درگیر و متأثر شدن چطور ارتباط برقرار کنن و چطور برای تاب‌آوری رمزنگاری برنامه‌ریزی بشه؛ یه بیانیه هم تو راه دارن که فعلاً فقط عنوانش توی سایت گذاشته شده. 🔐",
   "date": "2026-11-29T16:56:04+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/sweis/status/2127076530337747130",
-   "domain": "x.com",
-   "author": {
-    "name": "Steve Weis",
-    "handle": "sweis",
-    "avatar": "https://pbs.twimg.com/profile_images/2012219881605722113/ctYCgxtL_200x200.jpg"
-   },
-   "text": "To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post. \n\nI like the group’s goal and shared it. I should have added this context.",
-   "date": 1795969538,
-   "media": [],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Steve Weis",
-     "handle": "sweis",
-     "avatar": "https://pbs.twimg.com/profile_images/2012219881605722113/ctYCgxtL_200x200.jpg"
-    },
-    "text": "Cryptography Incident Review Group\n\nhttps://cirg.org/",
-    "date": 1795940958,
-    "media": [],
-    "links": [
-     "https://cirg.org/"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "کاربر sweis اومده درباره پست قبلیش در مورد «گروه بررسی حوادث رمزنگاری» (CIRG) شفاف‌سازی کرده تا سوءتفاهمی پیش نیاد",
-  "source_title": "To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of…",
-  "body": [
-   "کاربر sweis اومده درباره پست قبلیش در مورد «گروه بررسی حوادث رمزنگاری» (CIRG) شفاف‌سازی کرده تا سوءتفاهمی پیش نیاد. ایشون توضیح داده که این یه گروه بررسی مستقل برای کارهای رمزنگاریه و ربطی به شرکت آنتروپیک (Anthropic) نداره؛ پستش هم نه اعلامیه بوده و نه قصد داشته عمداً مبهم بنویسه، فقط هدف گروه به دلش نشسته و یادش رفته بود این توضیح رو کنارش بذاره.",
-   "توی سایت خود CIRG هم اومده که ۲۱ نفر از پژوهشگران سرشناس رمزنگاری (از مراکزی مثل استنفورد، ام‌آی‌تی و جانز هاپکینز) به صورت شخصی و مستقل دور هم جمع شدن تا پیشرفت‌های تحلیل رمز رو بررسی کنن. کارشون اینه که مثل یه جمع ریش‌سفیدِ کاربلد مشورت بدن که اگه جایی رمزی شکسته شد، چطور اطلاع‌رسانی بشه، با اون‌هایی که درگیر و متأثر شدن چطور ارتباط برقرار کنن و چطور برای تاب‌آوری رمزنگاری برنامه‌ریزی بشه؛ یه بیانیه هم تو راه دارن که فعلاً فقط عنوانش توی سایت گذاشته شده. 🔐"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-11-29T16:59:22+00:00",
  "ai": {
   "title": "گروه بررسی حوادث رمزنگاری CIRG مستقل از آنتروپیک است",
   "short": "CIRG مستقل از آنتروپیک",
@@ -130,5 +88,47 @@
    "src": "284b3b6526d0",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/sweis/status/2127076530337747130",
+   "domain": "x.com",
+   "author": {
+    "name": "Steve Weis",
+    "handle": "sweis",
+    "avatar": "https://pbs.twimg.com/profile_images/2012219881605722113/ctYCgxtL_200x200.jpg"
+   },
+   "text": "To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post. \n\nI like the group’s goal and shared it. I should have added this context.",
+   "date": 1795969538,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Steve Weis",
+     "handle": "sweis",
+     "avatar": "https://pbs.twimg.com/profile_images/2012219881605722113/ctYCgxtL_200x200.jpg"
+    },
+    "text": "Cryptography Incident Review Group\n\nhttps://cirg.org/",
+    "date": 1795940958,
+    "media": [],
+    "links": [
+     "https://cirg.org/"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "کاربر sweis اومده درباره پست قبلیش در مورد «گروه بررسی حوادث رمزنگاری» (CIRG) شفاف‌سازی کرده تا سوءتفاهمی پیش نیاد",
+  "source_title": "To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of…",
+  "body": [
+   "کاربر sweis اومده درباره پست قبلیش در مورد «گروه بررسی حوادث رمزنگاری» (CIRG) شفاف‌سازی کرده تا سوءتفاهمی پیش نیاد. ایشون توضیح داده که این یه گروه بررسی مستقل برای کارهای رمزنگاریه و ربطی به شرکت آنتروپیک (Anthropic) نداره؛ پستش هم نه اعلامیه بوده و نه قصد داشته عمداً مبهم بنویسه، فقط هدف گروه به دلش نشسته و یادش رفته بود این توضیح رو کنارش بذاره.",
+   "توی سایت خود CIRG هم اومده که ۲۱ نفر از پژوهشگران سرشناس رمزنگاری (از مراکزی مثل استنفورد، ام‌آی‌تی و جانز هاپکینز) به صورت شخصی و مستقل دور هم جمع شدن تا پیشرفت‌های تحلیل رمز رو بررسی کنن. کارشون اینه که مثل یه جمع ریش‌سفیدِ کاربلد مشورت بدن که اگه جایی رمزی شکسته شد، چطور اطلاع‌رسانی بشه، با اون‌هایی که درگیر و متأثر شدن چطور ارتباط برقرار کنن و چطور برای تاب‌آوری رمزنگاری برنامه‌ریزی بشه؛ یه بیانیه هم تو راه دارن که فعلاً فقط عنوانش توی سایت گذاشته شده. 🔐"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-11-29T17:13:25+00:00"
 }

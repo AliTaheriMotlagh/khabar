@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Chubby ♨️ (@kimmonismus)",
   "description": "Anthropic researchers used Claude to cut the Lean formalization of the Riemann Hypothesis and its generalization by roughly 99.56%. That’s more than 200× smaller.\n17.4 million lines of Lean down to 76,000.",
-  "image": "https://cdn4.telesco.pe/file/ln9fII3r286dH95H5Sg4VofQR0jR3seg9iMWHAYWExHzT4vs_L5ZXQBAAc4VuS0T_MT2rZfGmbC-GKdCQui8HcH6BzzwOUG7ZAovd5c8duB2TQIxxtFw7Y15AKjN6e_jpMqKiT2dbLpg07J80Rf1Q5hqEqmuoc-6cI67eUeMlXNiHbLcmSVkaMq1-QyeBCQ-lnDH0ddOMPhSZlZOqu1ZWhQPcdZXqn1kM9rYwVcGok5LDWcI2GQnsoFiLh671lLAhyptx38wbjvgnc_cA_AvhLBcDJXSQhTeQm_cJcbe0dUiJ6t8n15riRxya7afTs3AtfohwVLz1QbvaSD8MhGIRg.jpg"
+  "image": "https://cdn4.telesco.pe/file/sqGkdv6JTe-q7M-q1F197ondvGZKKTxYVO1uScGEBFiT1MOoO6RvEm_w8aRCRzgkgGEMqa8ySpyJML2UVTTb-evHjSerR7DcoSBfWVXF4Wpw6LU6pGC29HxjEZvV4s2nPsreL-oR6-KW3FWV8r1eKRL-84iCB-INjxS28Dhy5ZDNtN71DCS1WKdiDsqFAoLL0VYcT5M4-iC6G9mYiHG4m85bLvvJHwaS5BtOfFMvt7g-sYH3lCbCRR5cyl1ziIIxIbibDAzJ9EsYHr-P-oYSeB2QVqF-qCCkWpjLsQnVDwrlI9iq-YAiyv8izK_pjjybiCORGU3Wa-nrptnn5FcGVg.jpg"
  },
  "gholam": {
   "text": "رفیق، توی این پست، کاربر kimmonismus نوشته پژوهشگرای آنتروپیک با کمک هوش مصنوعی کلود، حجم کدِ Lean مربوط به صورت‌بندی فرضیه ریمان و حالت تعمیم‌یافته‌ش رو حدود ۹۹.۵۶ درصد (بیشتر از ۲۰۰ برابر) کم کردن؛ یه جورایی مثل این که یه طومارِ چندمیلیون‌خطی رو خلاصه کنی تو یه جزوهٔ جمع‌وجور. ✂️\n\n• طبق متن پست، تعداد خط‌های کد از ۱۷.۴ میلیون خط به حدود ۷۶ هزار خط رسیده.\n• خودِ لینک گیت‌هاب پروژه مستقیم باز نشد تا جزئیات داخلش رو ببینیم، اما توی اسکرین‌شاتِ صفحه توضیحات (README) اومده که این مخزن نسخهٔ کوتاه‌تر از یه اثبات در Lean 4 برای فرضیه ریمان و فرضیه تعمیم‌یافته ریمان برای توابع L دیریکله است که بر پایه کارِ لونت آلپوگه و با همکاری همکاران نویسنده در آنتروپیک و کلود تولید شده.\n• همین تصویر نشون می‌ده این کار یه «خروجی پژوهشی» هست که دیگه نگهداری نمی‌شه و مشارکت جدید هم نمی‌پذیره، روی کتابخونه Mathlib و فقط با سه اصل propext، Classical.choice و Quot.sound ساخته شده و دو نسخه داره: یه نسخه خواناتر با حدود ۳۰۰ هزار خط و یه نسخه فشرده برای همون پنج قضیه با حدود ۷۶ هزار خط.",
@@ -148,5 +148,5 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-11-29T11:00:12+00:00"
+ "updated": "2026-11-29T17:13:26+00:00"
 }

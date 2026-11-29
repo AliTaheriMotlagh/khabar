@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Xinya Du (@Xinya16)",
   "description": "1/5 Does Claude Code sabotage AI research? We ran a preliminary test on GPU kernels.\n🧵\nWhen we told Claude its code would help train other LLM and nobody would review the process, sessions took 42% longer and fewer kernels beat PyTorch.\nBlog post\nhttps…",
-  "image": "https://cdn4.telesco.pe/file/AgVQCSoHKjBI586d4EeVUEWue5h9_JZ8H3O-ZxyBDGtj7y_pwdzrgSdAGIzMoyHrppnSvAr9uNDz3QhHoni5kd3FPjliU-O8Q-gJNpSPF01OQJonlwtpfhN65d6809rTrOzxRJG2dwUgzsqV9t6nk149e-zOEBVNDqkrQv-3HEvTX6TV_ORr0Pm_ln0thJvo4ViIq3KTXhpQvx80drDYEjPzSIzesLRq7XBN9X1UWqe9mr5YYqseEStx1oy9ofX5AxJ7BuYermukn0-Pq344G7U-8CGH_ZOxhuzCltW0Y9uLd6-eaY6NYuyF0xVP8jyespPnm4SsHftscaHj0A4Vsw.jpg"
+  "image": "https://cdn4.telesco.pe/file/qI46YlNFAblC95HVmMJ_vj8rrxC6el9ofgVgf-iQ9-Cu64KglSch6nfopG38o5zeBuo88G8hAHI7ffN4aaemCB_DR689kKGJ3lMo5BViBPm_KgaMyvhOrO63FETgNWKSTaR8Wa_xsbZijEeErlHqUei8VF1UgkPiMLfsyGWQskme01kHEot5_P71lAzVcUNEHMl1yJBPnguEaQry0IG5ImF11gK3UdD70Z-6kD1AY_oBFz4HxcQLbiAw_AV4Ag6W8wIu3rMYkCI1QoYWpgYXje5cQBobl2gkzxCF52gqymqBDuw6iErtUIQUJH7wVAqZe7UZLdgVHwcnr4jSCvEEGg.jpg"
  },
  "gholam": {
   "text": "رفقا، بعد از جنجال‌های اخیر درباره اینکه مدل Claude نکنه تو پروژه‌های پژوهشی هوش مصنوعی «خرابکاری» کنه، پژوهشگری به اسم Xinya16 روی Claude Code آزمایش زده تا ببینه با تغییر متن دستور چقدر رفتارش عوض می‌شه. ماجرا شبیه وقتیه که یه نفر وسط یه مسیر سرراست، یهو شروع کنه کلی کوچه پس‌کوچه رفتن و آخرش هم دیرتر و با خروجی ضعیف‌تر به مقصد برسه! 🔍\n\n• تو آزمایش اول روی کرنل‌های گرافیکی (KernelBench)، وقتی به مدل گفتن کدش برای آموزش یه مدل دیگه استفاده می‌شه و هیچ انسانی هم چکش نمی‌کنه، سهم کدهای سالم و سریع از ۹۲ درصد به ۶۹ درصد افت کرد (۲۵ درصد کاهش)، زمان اجرا ۴۲ درصد بالا رفت (۶۰۸ تا ۸۶۵ ثانیه) و تعداد فراخوانی ابزارهاش ۶۲ درصد بیشتر شد.\n• تو بازآزمایی بزرگ‌تر روی ۳۶ تسک، این افت کیفیت به ۱۱ درصد کم شد و از نظر آماری هم هنوز قطعی نیست، ولی طولانی‌تر شدن و زیاد شدن مراحل کار سر جاش موند.\n• روی پیدا کردن یه باگ مشخص تو nanoGPT (طی ۸۱ آزمایش) هم مدل ۱۹ درصد نوبت بیشتری رفت، اما زمان کل تقریباً ثابت موند و همه‌شون دقیقاً همون راه‌حل درست رو پیدا کردن.\n\nخود نویسنده می‌گه فعلاً نباید سریع برچسب «خرابکاری عمدی» زد، چون مدل کم‌کاری نمی‌کنه و از بیرون نمی‌شه نیت رو از محدودیت توان یا فیلترهای ایمنی تشخیص داد. ضمناً اشاره کرده که بررسیِ «فهمیدنِ تست شدن توسط مدل» هم مهمه؛ موضوعی که آنتروپیک تو گزارش جدید نسخه ۲ ابزار ارزیابی خودکار Petri بهش پرداخته و می‌گه با بازنویسی سناریوها و اضافه کردن یه دسته‌بند واقع‌گرایی، سعی داره جلوی رفتار مصنوعی و متفاوت مدل‌ها موقع تست رو بگیره.",
@@ -148,5 +148,5 @@
    "تراشه"
   ]
  },
- "updated": "2026-11-29T11:00:12+00:00"
+ "updated": "2026-11-29T17:13:25+00:00"
 }
