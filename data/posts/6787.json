@@ -60,5 +60,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-11-29T16:59:22+00:00"
+ "updated": "2026-11-29T16:59:22+00:00",
+ "ai": {
+  "title": "گروه بررسی حوادث رمزنگاری CIRG مستقل از آنتروپیک است",
+  "short": "CIRG مستقل از آنتروپیک",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6c777e420bf4",
+  "en": {
+   "title": "Steve Weis Clarifies Cryptography Incident Review Group Is Independent",
+   "short": "Weis clarifies group is independent",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "db1ae3785f13"
+  }
+ }
 }
