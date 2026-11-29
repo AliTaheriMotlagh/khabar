@@ -52,5 +52,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-11-29T03:31:26+00:00"
+ "updated": "2026-11-29T03:31:26+00:00",
+ "ai": {
+  "title": "کاربر AdamHoltererer تیم استنتاج میسترال را تحسین کرد",
+  "short": "تیم استنتاج میسترال",
+  "topics": [],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8d89c5129a30",
+  "en": {
+   "title": "Mistral's inference team is cracked",
+   "short": "Mistral's inference team is cracked",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "52b994124b95"
+  }
+ }
 }

@@ -72,5 +72,25 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-11-29T03:31:26+00:00"
+ "updated": "2026-11-29T03:31:26+00:00",
+ "ai": {
+  "title": "swyx: مدل‌های متن‌باز حدود ۱۵ ماه عقب‌تر از Opus 4.1 و Gemini 2.5 هستند",
+  "short": "فاصله مدل‌های متن‌باز",
+  "topics": [
+   "متن‌باز",
+   "گوگل",
+   "آنتروپیک"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e04502907f16",
+  "en": {
+   "title": "Open models estimated to be 1.5 years behind closed frontier models",
+   "short": "Open models lag closed models by 1.5 years",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "bd64caa00466"
+  }
+ }
 }
