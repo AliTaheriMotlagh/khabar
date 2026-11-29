@@ -50,5 +50,23 @@
    "علم"
   ]
  },
- "updated": "2026-11-29T20:35:32+00:00"
+ "updated": "2026-11-29T20:35:32+00:00",
+ "ai": {
+  "title": "پروژه Axiom دو فرضیه ریاضی پیچیده را در Lean 4 اثبات کرد",
+  "short": "اثبات ریاضی با Axiom",
+  "topics": [
+   "علم"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d7085b9137c9",
+  "en": {
+   "title": "Axiom proves extended Riemann Hypothesis and Ramanujan conjecture in Lean",
+   "short": "Axiom proves RH and Ramanujan conjecture in Lean",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a8d4cdb4c859"
+  }
+ }
 }
