@@ -46,5 +46,23 @@
    "امنیت"
   ]
  },
- "updated": "2026-11-29T04:04:25+00:00"
+ "updated": "2026-11-29T04:04:25+00:00",
+ "ai": {
+  "title": "امیت پی: حتی اگر P=NP ثابت شود، کلیدهای رمزنگاری شما امن است",
+  "short": "P=NP و امنیت کلیدها",
+  "topics": [
+   "امنیت"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ffdab728db12",
+  "en": {
+   "title": "Even if P=NP is proven, your crypto keys remain secure",
+   "short": "P=NP proof won't break crypto keys",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "54f04e6b2fb0"
+  }
+ }
 }
