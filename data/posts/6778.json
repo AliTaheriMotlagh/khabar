@@ -58,5 +58,23 @@
    "رباتیک"
   ]
  },
- "updated": "2026-11-29T02:50:26+00:00"
+ "updated": "2026-11-29T02:50:26+00:00",
+ "ai": {
+  "title": "Claude برای اولین بار آنزیم طراحی کرد و ربات آزمایشگاه را کنترل نمود",
+  "short": "Claude آنزیم ساخت",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "730b690e9f35",
+  "en": {
+   "title": "Claude designs and tests de novo enzymes in lab",
+   "short": "Claude designed 14 active enzymes from 92 attempts",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d8ca96531d5e"
+  }
+ }
 }
