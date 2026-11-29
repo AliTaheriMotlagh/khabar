@@ -18,61 +18,6 @@
   "text": "رفیق، این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده. 📊 پایه این بحث، شاخصیه که کاربری به اسم anpaure معرفی کرده و مدعیه باهاش تونسته کیفیت مرحله پیش‌آموزش (log-perplexity) مدل‌های مطرح رو تخمین بزنه.\n\n• به گفته swyx، شنیده شده بعضی مدل‌های متن‌باز مطرح بیشتر برای نمره آوردن توی بنچمارک‌های عمومی کوک شدن و توی آزمون‌های خصوصی خیلی پایین‌تر می‌افتن؛ اون برآورد می‌کنه مدل‌های باز حدود ۱.۵ سال عقب‌ترن و بهترینشون فعلاً هم‌رده Opus 4.1 و Gemini 2.5 هست که به باور خودش برای استانداردهای ۲۰۲۷ دیگه کارایی نداره.\n• خود anpaure هم توی گزارشش ادعا کرده مدل‌های پایه چینی حدود ۸ تا ۱۲ ماه از مدل‌های آمریکایی عقب‌ترن و طبق نمودار بارگذاری‌شده‌اش، Claude Fable 5.2 (۰.۷۴۹) و Gemini 4 Carbon (۰.۷۵۶) کمترین و در واقع بهترین عدد log-perplexity رو بین مدل‌های پایه ثبت کردن.\n• البته swyx یادآوری می‌کنه که آموزش تکمیلی (post-training) رو هم نباید دست‌کم گرفت و مثلاً برای GLM خیلی روش سرمایه‌گذاری شده، اما معتقده اون «ذات باهوش مدل بزرگ» رو بیشتر از روی همین مرحله پیش‌آموزش می‌شه فهمید.\n\nخلاصه مثل ساختمونی که رنگ و لعابش مهمه ولی زور اصلیش از پی و فونداسیونشه، اینا می‌گن اصل قضیه همون پایه اولیه‌ست؛ البته فراموش نکنیم کل این اعداد فعلاً فقط تخمین و مدل‌سازی شخصی همون کاربره و یه آمار رسمی و قطعی حساب نمی‌شه.",
   "date": "2026-11-29T03:22:56+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/swyx/status/2126643285443919993",
-   "domain": "x.com",
-   "author": {
-    "name": "swyx",
-    "handle": "swyx",
-    "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg"
-   },
-   "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx",
-   "date": 1795866245,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYNXd_ya0AEJmlV.jpg?name=orig",
-     "ratio": 0.9318
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "anpaure",
-     "handle": "anpaure",
-     "avatar": "https://pbs.twimg.com/profile_images/1774465839409836032/y3lzi74u_200x200.jpg"
-    },
-    "text": "I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!",
-    "date": 1795813812,
-    "media": [
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HYKQJ9FbwAASkgJ.jpg?name=orig",
-      "ratio": 0.522
-     }
-    ],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده",
-  "source_title": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are…",
-  "body": [
-   "این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده. 📊 پایه این بحث، شاخصیه که کاربری به اسم anpaure معرفی کرده و مدعیه باهاش تونسته کیفیت مرحله پیش‌آموزش (log-perplexity) مدل‌های مطرح رو تخمین بزنه.",
-   "• به گفته swyx، شنیده شده بعضی مدل‌های متن‌باز مطرح بیشتر برای نمره آوردن توی بنچمارک‌های عمومی کوک شدن و توی آزمون‌های خصوصی خیلی پایین‌تر می‌افتن؛ اون برآورد می‌کنه مدل‌های باز حدود ۱.۵ سال عقب‌ترن و بهترینشون فعلاً هم‌رده Opus 4.1 و Gemini 2.5 هست که به باور خودش برای استانداردهای ۲۰۲۷ دیگه کارایی نداره.",
-   "• خود anpaure هم توی گزارشش ادعا کرده مدل‌های پایه چینی حدود ۸ تا ۱۲ ماه از مدل‌های آمریکایی عقب‌ترن و طبق نمودار بارگذاری‌شده‌اش، Claude Fable 5.2 (۰.۷۴۹) و Gemini 4 Carbon (۰.۷۵۶) کمترین و در واقع بهترین عدد log-perplexity رو بین مدل‌های پایه ثبت کردن.",
-   "• البته swyx یادآوری می‌کنه که آموزش تکمیلی (post-training) رو هم نباید دست‌کم گرفت و مثلاً برای GLM خیلی روش سرمایه‌گذاری شده، اما معتقده اون «ذات باهوش مدل بزرگ» رو بیشتر از روی همین مرحله پیش‌آموزش می‌شه فهمید."
-  ],
-  "why": "خلاصه مثل ساختمونی که رنگ و لعابش مهمه ولی زور اصلیش از پی و فونداسیونشه، اینا می‌گن اصل قضیه همون پایه اولیه‌ست؛ البته فراموش نکنیم کل این اعداد فعلاً فقط تخمین و مدل‌سازی شخصی همون کاربره و یه آمار رسمی و قطعی حساب نمی‌شه.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "متن‌باز"
-  ]
- },
- "updated": "2026-11-29T03:31:26+00:00",
  "ai": {
   "title": "swyx: مدل‌های متن‌باز حدود ۱۵ ماه عقب‌تر از Opus 4.1 و Gemini 2.5 هستند",
   "short": "فاصله مدل‌های متن‌باز",
@@ -183,5 +128,60 @@
    "src": "758365b9e941",
    "added": 3
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/swyx/status/2126643285443919993",
+   "domain": "x.com",
+   "author": {
+    "name": "swyx",
+    "handle": "swyx",
+    "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg"
+   },
+   "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx",
+   "date": 1795866245,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYNXd_ya0AEJmlV.jpg?name=orig",
+     "ratio": 0.9318
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "anpaure",
+     "handle": "anpaure",
+     "avatar": "https://pbs.twimg.com/profile_images/1774465839409836032/y3lzi74u_200x200.jpg"
+    },
+    "text": "I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!",
+    "date": 1795813812,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HYKQJ9FbwAASkgJ.jpg?name=orig",
+      "ratio": 0.522
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده",
+  "source_title": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are…",
+  "body": [
+   "این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده. 📊 پایه این بحث، شاخصیه که کاربری به اسم anpaure معرفی کرده و مدعیه باهاش تونسته کیفیت مرحله پیش‌آموزش (log-perplexity) مدل‌های مطرح رو تخمین بزنه.",
+   "• به گفته swyx، شنیده شده بعضی مدل‌های متن‌باز مطرح بیشتر برای نمره آوردن توی بنچمارک‌های عمومی کوک شدن و توی آزمون‌های خصوصی خیلی پایین‌تر می‌افتن؛ اون برآورد می‌کنه مدل‌های باز حدود ۱.۵ سال عقب‌ترن و بهترینشون فعلاً هم‌رده Opus 4.1 و Gemini 2.5 هست که به باور خودش برای استانداردهای ۲۰۲۷ دیگه کارایی نداره.",
+   "• خود anpaure هم توی گزارشش ادعا کرده مدل‌های پایه چینی حدود ۸ تا ۱۲ ماه از مدل‌های آمریکایی عقب‌ترن و طبق نمودار بارگذاری‌شده‌اش، Claude Fable 5.2 (۰.۷۴۹) و Gemini 4 Carbon (۰.۷۵۶) کمترین و در واقع بهترین عدد log-perplexity رو بین مدل‌های پایه ثبت کردن.",
+   "• البته swyx یادآوری می‌کنه که آموزش تکمیلی (post-training) رو هم نباید دست‌کم گرفت و مثلاً برای GLM خیلی روش سرمایه‌گذاری شده، اما معتقده اون «ذات باهوش مدل بزرگ» رو بیشتر از روی همین مرحله پیش‌آموزش می‌شه فهمید."
+  ],
+  "why": "خلاصه مثل ساختمونی که رنگ و لعابش مهمه ولی زور اصلیش از پی و فونداسیونشه، اینا می‌گن اصل قضیه همون پایه اولیه‌ست؛ البته فراموش نکنیم کل این اعداد فعلاً فقط تخمین و مدل‌سازی شخصی همون کاربره و یه آمار رسمی و قطعی حساب نمی‌شه.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-11-29T11:00:12+00:00"
 }
