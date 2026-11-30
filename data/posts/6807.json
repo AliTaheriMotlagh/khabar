@@ -18,55 +18,6 @@
   "text": "رفیق، مؤسسه Ai2 یه مجموعه مدل زبانی کوچیک و کاملاً باز به اسم Olmicro روانه میدون کرده تا پژوهشگرا بتونن با سخت‌افزار معمولی هم روی مدل‌های امروزی کار کنن. این تیم فقط محصول نهایی رو تحویل نداده، بلکه مثل آشپزی که کل دستور پخت و مراحل وسط کار رو هم رو می‌کنه، کل فرآیند آموزش رو برای بررسی و آزمایش دوباره باز گذاشته. 🔬\n\n• این مجموعه شامل ۵ مدل از ۲۷۵ میلیون تا ۲.۷ میلیارد پارامتر با ۱۷۰۷ چک‌پوینت میانی، داده‌ها و کدهای آموزشه؛ به گزارش Ai2، مدل ۲.۷ میلیاردی در آزمون OlmoBaseEval با کمتر از نصف توکن‌های آموزشی (۵.۲۷ تریلیون در برابر ۱۱.۲ تریلیون)، امتیازی هم‌سطح SmolLM3 3B گرفته (۵۶.۵٪ در برابر ۵۶.۷٪).\n• به خاطر معماری ترکیبی (۸۰٪ لایه‌های Gated DeltaNet و ۲۰٪ توجه کامل)، این مدل‌ها تا حدود ۶۴ هزار توکن متن رو پشتیبانی می‌کنن و به برآورد تیم سازنده، نسخه ۲.۷ میلیاردی در این طول متن حدود ۱.۵۵ GiB حافظه مصرف می‌کنه، در حالی که نسخه تمام‌توجهش ۷.۵۰ GiB نیاز داره.\n• توی آزمایش‌های خودشون، فقط ۴۰۰ مرحله یادگیری تقویتی (بدون آموزش نظارت‌شده قبلی) دقت MATH-500 رو در هر پنج مدل دو برابر کرده و امتیاز مدل ۲.۷ میلیاردی رو در آزمون AIME 2026 از ۱.۵٪ به ۱۴.۵٪ (و با تنظیم دقیق نظارت‌شده به ۳۵٪) رسونده.\n\nاین عرضه شروع سری هفتگی Beyond the Model از Ai2 هست که توی این هفته سه پروژه پژوهشی باز دیگه هم دنبالش میاد؛ البته صفحه گیت‌هابش در دسترس نبود و جزئیات بالا بر اساس رشته‌توییت و وبلاگ رسمی خودشونه.",
   "date": "2026-11-30T20:14:11+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/allen_ai/status/2127440274473292054",
-   "domain": "x.com",
-   "author": {
-    "name": "Ai2",
-    "handle": "allen_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1819065604370051072/UrIOp6zI_200x200.png"
-   },
-   "text": "Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make research into modern language models more accessible at modest compute budgets. 🧵\n\nhttps://github.com/allenai/olmicro",
-   "date": 1796056262,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYYvp99XAAE-2IF.jpg?name=orig",
-     "ratio": 0.7141
-    }
-   ],
-   "links": [
-    "https://github.com/allenai/olmicro"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://github.com/allenai/olmicro",
-   "domain": "github.com",
-   "title": "GitHub - allenai/olmicro",
-   "description": "Contribute to allenai/olmicro development by creating an account on GitHub.",
-   "image": "https://opengraph.githubassets.com/27fca15b4a9f7f2b1ce11ec91787fe44c4e3f6c67623b1bb7700b1c880d877e5/allenai/olmicro",
-   "site": "GitHub"
-  }
- ],
- "article": {
-  "title": "مؤسسه Ai2 یه مجموعه مدل زبانی کوچیک و کاملاً باز به اسم Olmicro روانه میدون کرده تا پژوهشگرا بتونن با سخت‌افزار معمولی هم روی مدل‌های امروزی کار کنن",
-  "source_title": "Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make…",
-  "body": [
-   "مؤسسه Ai2 یه مجموعه مدل زبانی کوچیک و کاملاً باز به اسم Olmicro روانه میدون کرده تا پژوهشگرا بتونن با سخت‌افزار معمولی هم روی مدل‌های امروزی کار کنن. این تیم فقط محصول نهایی رو تحویل نداده، بلکه مثل آشپزی که کل دستور پخت و مراحل وسط کار رو هم رو می‌کنه، کل فرآیند آموزش رو برای بررسی و آزمایش دوباره باز گذاشته. 🔬",
-   "• این مجموعه شامل ۵ مدل از ۲۷۵ میلیون تا ۲.۷ میلیارد پارامتر با ۱۷۰۷ چک‌پوینت میانی، داده‌ها و کدهای آموزشه؛ به گزارش Ai2، مدل ۲.۷ میلیاردی در آزمون OlmoBaseEval با کمتر از نصف توکن‌های آموزشی (۵.۲۷ تریلیون در برابر ۱۱.۲ تریلیون)، امتیازی هم‌سطح SmolLM3 3B گرفته (۵۶.۵٪ در برابر ۵۶.۷٪).",
-   "• به خاطر معماری ترکیبی (۸۰٪ لایه‌های Gated DeltaNet و ۲۰٪ توجه کامل)، این مدل‌ها تا حدود ۶۴ هزار توکن متن رو پشتیبانی می‌کنن و به برآورد تیم سازنده، نسخه ۲.۷ میلیاردی در این طول متن حدود ۱.۵۵ GiB حافظه مصرف می‌کنه، در حالی که نسخه تمام‌توجهش ۷.۵۰ GiB نیاز داره.",
-   "• توی آزمایش‌های خودشون، فقط ۴۰۰ مرحله یادگیری تقویتی (بدون آموزش نظارت‌شده قبلی) دقت MATH-500 رو در هر پنج مدل دو برابر کرده و امتیاز مدل ۲.۷ میلیاردی رو در آزمون AIME 2026 از ۱.۵٪ به ۱۴.۵٪ (و با تنظیم دقیق نظارت‌شده به ۳۵٪) رسونده."
-  ],
-  "why": "این عرضه شروع سری هفتگی Beyond the Model از Ai2 هست که توی این هفته سه پروژه پژوهشی باز دیگه هم دنبالش میاد؛ البته صفحه گیت‌هابش در دسترس نبود و جزئیات بالا بر اساس رشته‌توییت و وبلاگ رسمی خودشونه.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "کدنویسی"
-  ]
- },
- "updated": "2026-11-30T20:17:29+00:00",
  "ai": {
   "title": "مؤسسه Ai2 مدل‌های باز Olmicro را با جزئیات آموزش منتشر کرد",
   "short": "مدل‌های باز Olmicro",
@@ -153,5 +104,54 @@
    "src": "5b24aafd4932",
    "added": 7
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/allen_ai/status/2127440274473292054",
+   "domain": "x.com",
+   "author": {
+    "name": "Ai2",
+    "handle": "allen_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1819065604370051072/UrIOp6zI_200x200.png"
+   },
+   "text": "Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make research into modern language models more accessible at modest compute budgets. 🧵\n\nhttps://github.com/allenai/olmicro",
+   "date": 1796056262,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYYvp99XAAE-2IF.jpg?name=orig",
+     "ratio": 0.7141
+    }
+   ],
+   "links": [
+    "https://github.com/allenai/olmicro"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/allenai/olmicro",
+   "domain": "github.com",
+   "title": "GitHub - allenai/olmicro",
+   "description": "Contribute to allenai/olmicro development by creating an account on GitHub.",
+   "image": "https://opengraph.githubassets.com/27fca15b4a9f7f2b1ce11ec91787fe44c4e3f6c67623b1bb7700b1c880d877e5/allenai/olmicro",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "مؤسسه Ai2 یه مجموعه مدل زبانی کوچیک و کاملاً باز به اسم Olmicro روانه میدون کرده تا پژوهشگرا بتونن با سخت‌افزار معمولی هم روی مدل‌های امروزی کار کنن",
+  "source_title": "Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make…",
+  "body": [
+   "مؤسسه Ai2 یه مجموعه مدل زبانی کوچیک و کاملاً باز به اسم Olmicro روانه میدون کرده تا پژوهشگرا بتونن با سخت‌افزار معمولی هم روی مدل‌های امروزی کار کنن. این تیم فقط محصول نهایی رو تحویل نداده، بلکه مثل آشپزی که کل دستور پخت و مراحل وسط کار رو هم رو می‌کنه، کل فرآیند آموزش رو برای بررسی و آزمایش دوباره باز گذاشته. 🔬",
+   "• این مجموعه شامل ۵ مدل از ۲۷۵ میلیون تا ۲.۷ میلیارد پارامتر با ۱۷۰۷ چک‌پوینت میانی، داده‌ها و کدهای آموزشه؛ به گزارش Ai2، مدل ۲.۷ میلیاردی در آزمون OlmoBaseEval با کمتر از نصف توکن‌های آموزشی (۵.۲۷ تریلیون در برابر ۱۱.۲ تریلیون)، امتیازی هم‌سطح SmolLM3 3B گرفته (۵۶.۵٪ در برابر ۵۶.۷٪).",
+   "• به خاطر معماری ترکیبی (۸۰٪ لایه‌های Gated DeltaNet و ۲۰٪ توجه کامل)، این مدل‌ها تا حدود ۶۴ هزار توکن متن رو پشتیبانی می‌کنن و به برآورد تیم سازنده، نسخه ۲.۷ میلیاردی در این طول متن حدود ۱.۵۵ GiB حافظه مصرف می‌کنه، در حالی که نسخه تمام‌توجهش ۷.۵۰ GiB نیاز داره.",
+   "• توی آزمایش‌های خودشون، فقط ۴۰۰ مرحله یادگیری تقویتی (بدون آموزش نظارت‌شده قبلی) دقت MATH-500 رو در هر پنج مدل دو برابر کرده و امتیاز مدل ۲.۷ میلیاردی رو در آزمون AIME 2026 از ۱.۵٪ به ۱۴.۵٪ (و با تنظیم دقیق نظارت‌شده به ۳۵٪) رسونده."
+  ],
+  "why": "این عرضه شروع سری هفتگی Beyond the Model از Ai2 هست که توی این هفته سه پروژه پژوهشی باز دیگه هم دنبالش میاد؛ البته صفحه گیت‌هابش در دسترس نبود و جزئیات بالا بر اساس رشته‌توییت و وبلاگ رسمی خودشونه.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-11-30T23:07:26+00:00"
 }

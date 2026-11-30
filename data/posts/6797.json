@@ -15,6 +15,19 @@
   "image": "https://cdn4.telesco.pe/file/qSngYUJ2sLQZwFirJx7ewZzz9n-m4tnqCt9MZbdvAW9FjOe4KnmyTpvi5h6YxP8J4hFZ3cpDqKdCyxDP8UMprrVpcrAjpfY2O7aVdtmjMQSDS_uQttLTq2CHBinQNTUGRO7dBFIQDL7PKPajJhhXG-hh7ZGWOyv7F4ob0tP9Kv4vUqdMT0yl5o6WKbrTFqVZIWTwGjRKJvm-UOimEQz_LWYBAbtL2HoNxGRANK_kyDJJTjN5LK2QJUbu5oSfGeP-8AmZ3BM3XhNTzxLuWc6h6H1fUoFlp4MZhDyPr23hTro0yQD00AhHJQq_VyMs_qqbB7Y5GkkiNAIE6H584oOB3g.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1f8ad98b6e04"
+  },
+  "speech": {
+   "v": 1,
+   "src": "6f6eab10a2b3",
+   "added": 12
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -57,18 +70,5 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-11-30T17:16:03+00:00",
- "ai": {
-  "en": {
-   "failed": true,
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "1f8ad98b6e04"
-  },
-  "speech": {
-   "v": 1,
-   "src": "6f6eab10a2b3",
-   "added": 12
-  }
- }
+ "updated": "2026-11-30T23:07:27+00:00"
 }
