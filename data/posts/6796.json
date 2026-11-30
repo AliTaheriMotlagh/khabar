@@ -70,5 +70,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-11-30T16:40:33+00:00"
+ "updated": "2026-11-30T16:40:33+00:00",
+ "ai": {
+  "title": "تنسنت مدل سه‌بعدی Hy3D 3.6 را برای طراحی حرفه‌ای منتشر کرد",
+  "short": "مدل Hy3D 3.6 از تنسنت",
+  "topics": [
+   "چین"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c744e1d90577",
+  "en": {
+   "title": "Tencent Hy releases Hy3D 3.6 for professional 3D model creation",
+   "short": "Tencent Hy releases Hy3D 3.6 for 3D creation",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "993595ad2bac"
+  }
+ }
 }
