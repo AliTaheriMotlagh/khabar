@@ -62,5 +62,23 @@
    "امنیت"
   ]
  },
- "updated": "2026-11-30T18:59:06+00:00"
+ "updated": "2026-11-30T18:59:06+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی: پیشرفت هوش مصنوعی نباید کنترل آینده را از دست انسان خارج کند",
+  "short": "اوپن‌ای‌آی: کنترل آینده",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7500e26eb298",
+  "en": {
+   "title": "OpenAI proposes shared AI safety standards to ensure people remain in control",
+   "short": "OpenAI proposes AI safety standards",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "79211cc71b13"
+  }
+ }
 }
