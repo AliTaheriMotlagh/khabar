@@ -63,5 +63,25 @@
    "کوانتوم"
   ]
  },
- "updated": "2026-11-30T23:07:26+00:00"
+ "updated": "2026-11-30T23:07:26+00:00",
+ "ai": {
+  "title": "آنتروپیک با کلود، چهار مقاله درباره رمزنگاری شبکه‌ای منتشر کرد",
+  "short": "آنتروپیک و رمزنگاری",
+  "topics": [
+   "آنتروپیک",
+   "کوانتوم",
+   "امنیت"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a7ee222a0d3e",
+  "en": {
+   "title": "Anthropic releases theoretical lattice cryptography papers",
+   "short": "Anthropic publishes lattice crypto papers",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "97558f70ad80"
+  }
+ }
 }
