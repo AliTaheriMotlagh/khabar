@@ -12,7 +12,7 @@
   "site": "X (formerly Twitter)",
   "title": "Kaden Zheng (@kadenzheng) on X",
   "description": "What if inside every Transformer, there was a smaller, faster, and better one?\nWith Model Carving, we let gradient descent find it during training: up to 34% smaller, 1.6× faster decoding, and be…",
-  "image": "https://cdn4.telesco.pe/file/bQsjln6TmepRzitR3Lts_deLuyuUmn2IWNV18jMp42CZdeP8zdnbN1mlwlbPulDMT4oUzHwccH-z92bFwxgxBSEXlX8v8dMReQCVxNJO1_L6b0QQlnBBDjj5QNao3SU0_tas7pNxqN27g2Bbv5DMo4XDPhPmBQkbyce5oZLS2Y_TCUKvKyDefufiPDW_3Gg5a2crMa9cW-y-HxYS__bfrIIlWwO2ejEiZNBAAmo-xq6zciXLna6dw5auSTmbr6C4AnF6PFmyNEz_pARu3b1HNvq-bWT632M2KJezE5jqoZTgXm9eVenweR1VgkzFynYWoNr50VNyl78BJulA0NsoJw.jpg"
+  "image": "https://cdn4.telesco.pe/file/BZu7p6wn1QeCCuvJz1amRdtmrOdgDzi_8i4THuMYAj_KX7mpzfHUlfdOy2fax7eqPkEiHdjuPzgG9IXCdhT6SvNSs9yQvkh01n-37JeQK0e78Vmdi5poNY0tK7f9erid4wRXpx1rqLfvcg1g3yqyCYKTsINvMCqROlexGRHhM7gpLyomxy4OBTmYkOXgUDlViQk-utYZCwx0tdFJLziBdF9HEZyATrtLWqolwDoaYLdYR6n0tKpjLr8nM7Z6kV3EebRWJRBLYYiOPMUIFIWU0LMVKhsUHMNTgtQRS5Q6fb66FG2srkrIRxxXT4IhLT5HZn2B_tnH25flKoncdA1zvA.jpg"
  },
  "gholam": {
   "text": "رفقا، کیدن ژنگ و پراتیوشا شارما (پژوهشگرهای هاروارد و دانشگاه نیویورک) یه روش تازه به اسم «Model Carving» معرفی کردن که داستانش اینه: به جای اینکه لباسِ مدل هوش مصنوعی رو از اول ثابت بدوزیم یا آخر کار بیفتیم به جونش برای هرس کردن، خودِ آموزش هم‌زمان با یادگیری، بخش‌های اضافی شبکه رو می‌تراشه و کنار می‌ذاره! 🗿\nتوی این روش به هر زیرلایه یه دریچه یادگیرنده وصل می‌شه که هزینه محاسباتیش هم پایش نوشته می‌شه؛ هر کدوم به‌اندازه خرجش فایده نرسونه، دریچه‌ش صفر می‌شه و کلاً از مدل حذف می‌شه.\n\n• طبق گزارشی که نویسنده‌ها تو پیش‌انتشار مقاله‌شون (در حال داوری برای ICLR 2027) دادن، مدل‌های تراش‌خورده موقع اجرا تا ۳۴ درصد محاسبات کمتری می‌برن و تا ۱.۶ برابر سریع‌تر خروجی می‌دن، در حالی که به کیفیتی می‌رسن که مدل‌های معمولی با تا ۱.۷ برابر توان محاسباتی بیشتر بهش می‌رسیدن.\n• یه مدل ۲.۷ میلیاردی که با این روش به ۱.۷۵ میلیارد پارامتر آب رفته، با بودجه اجرای برابر روی آزمون‌های ریاضی MATH-500 و GSM8K به‌ترتیب ۳۷ و ۳۲ درصد مسائل بیشتری نسبت به نسخه ۲.۷ میلیاردی معمولی حل کرده و مصرف کش KV رو هم ۳۱ درصد پایین آورده.\n• به گفته پژوهشگرها، این روش تا ۳.۷ امتیاز توی معیار CORE-22 از تقطیر و هرسِ بعد از آموزش جلوتره و این برتری حتی بعد از تنظیم دستوری و کوانتیزه‌سازی ۴ بیتی هم سر جاش می‌مونه.\n\nبه قول مجسمه‌سازها، اینجا خودِ سنگ نشون می‌ده کجاش اضافیه؛ البته یادمون باشه این نتایج فعلاً مال یه پیش‌انتشار علمیه و آزمایش‌هاشون هم تا مقیاس ۲.۷ میلیارد پارامتر انجام شده.",
@@ -152,5 +152,5 @@
   "why_label": "حرف آخر",
   "tags": []
  },
- "updated": "2026-11-30T10:37:44+00:00"
+ "updated": "2026-11-30T16:40:33+00:00"
 }

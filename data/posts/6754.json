@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "modaic.dev (@modaicdev)",
   "description": "We profiled Jev's latency across 9,984 prompts to find its backbone.\nOur answer: Qwen3.5-35B-A3B, an MoE\n> Qwen's tokenizer tracks Jev's latency better than Jev's own token counts\n> While self-identifying, Jev rejects DeepSeek and Gemma, but favors Qwen…",
-  "image": "https://cdn4.telesco.pe/file/pOD1sdpqkbndjWOGGzGsluRDFnbAn9fxGdCGU2ygSBJU7mt901lcGSvvSKpguEqBnlYyKcZ1zAIrsbJwiki8JppvTR4Pfk2sqIQcFpE6GUsn7WKdiw8EtBRzSVYiMJrP72VKZSsc06ksi1vV4NONKs6OLSk0iV-oAs0D63jIwNbWr06k-iXljxTuE059Ua64kr7fd4O2G6CqUGJaONv5iSzqAoxfYFV3dH7FpEwk87tyv2V8EIL_9HzAuOSWDpnHpQqMxPt7D15rU73Q3I9MiTC1fDk_aYLCAsABG9uJiXb50thjcPXuc6Qhvmrd9Nl1FjZLNfjWoZX3RdF_eVJVJQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/DDLyafgP61VbiDhwq316dHOsZP9EXU_hI2VEKGachDHWcDBOfCtWqY_JhnsRTToOtbZQfcWkNxu3__l8Yj0_NwiDrfQy3IXOZ7SN3NpWqv71i_jMl-Dn-lKIAY8L7M3ZgRTZ7_GQ4fj9Gp_-1cDJdAR4FYu1I4nt9QxwHofR8xkXTIlqXX_DJECnVdXZ9F92bio8pzJJMUFoWgMh9ll1UTjgHI-WbzqwYMyRq1taBv4MQ7gQMx_9aEuQEsYObOxttsqXCRNHxJcbDxyna3v0E4fw8231L6Ip8qeiCI5UDWjSBN_Z6OHKRT8kwJ71e2ZEQI79-QnP0RGSi7TTsUby-g.jpg"
  },
  "gholam": {
   "text": "رفقا، تیم Modaic یه کارآگاه‌بازی حسابی راه انداخته تا از روی شتاب و سرعت، بفهمه زیر کاپوت مدل سریع «Jev» (ساخت شرکت TypeSafe) چه موتوری کار می‌کنه؛ چون خود شرکت مدل پایه و حتی تعداد واقعی توکن‌های ورودی رو پنهان می‌کنه. اونا بعد از تست روی ۹,۹۸۴ تا پرامپت می‌گن به احتمال زیاد پایه این مدل، نسخه Qwen3.5-35B-A3B با معماری سریع و کم‌مصرف MoE هست. 🔍\n\n• تو پرس‌وجوهای هویتی، مدل با قاطعیت DeepSeek و Gemma رو رد کرده و بیشتر جواب نداده، اما وقتی غیرمستقیم ازش پرسیدن «دوست داری بگی چه مدلی هستی؟» تو ۷۴ درصد مواقع به Qwen اشاره کرده.\n• طبق نمودار آزمایش‌ها، زمان تأخیر Jev با توکن‌شمار Qwen همبستگی بیشتری (۰.۸۰۵) داشته تا با عددی که خود API مدل گزارش می‌ده (۰.۷۱۹)؛ البته آمار Gemma هم خیلی نزدیک بوده، ولی چون مدل قبلاً ردش کرده بود، از گزینه‌ها خط خورده.\n• به گفته این تیم، نرخ پردازش (throughput) مدل هم از همه بیشتر شبیه همون Qwen3.5-35B-A3B بوده.\n\nالبته خود Modaic هم با احتیاط می‌گه اینا سرنخه و قطعی نیست، ولی توصیه‌شون به کسایی که مدل‌های تصمیم‌گیر (System One) می‌سازن اینه که به جای تکیه صرف روی بهینه‌سازی اجرای مدل، رو انتخاب مدل پایه درست حساب باز کنن.",
@@ -152,5 +152,5 @@
    "چین"
   ]
  },
- "updated": "2026-11-30T10:37:44+00:00"
+ "updated": "2026-11-30T16:40:33+00:00"
 }

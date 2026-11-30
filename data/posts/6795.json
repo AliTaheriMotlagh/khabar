@@ -18,41 +18,6 @@
   "text": "سلام رفقا! اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه. این مدل که کار ایمان فرجی هست، تو صفحه هاگینگ‌فیسش با عنوان Iman-Pars-Turbo-2B (نسخه ۷) معرفی شده و تا اینجای کار ۱۰۰ بار دانلود خورده؛ یه جورایی مثل این می‌مونه که موتور آشنای Gemma2 رو برای جاده‌های فارسی تیون کرده باشن تا روان‌تر حرکت کنه. 💻\n\n• طبق توضیحات صفحه مدل، این شبکه ۲۶ لایه داره و با فیلتر متنی فارسی جلوی قاطی شدن کلمه‌های انگلیسی یا آلمانی رو وسط متن فارسی می‌گیره، ولی جهت و حروف کدهای برنامه‌نویسی و فرمول‌ها رو درست نگه می‌داره.\n• بر اساس بنچمارک‌هایی که سازنده روی دو کارت گرافیک Tesla T4 گزارش کرده، سرعت تولید تکی روی یک کارت حدود ۳۴.۳ توکن بر ثانیه و در پردازش دسته‌ای دوکارته (Batch=128) به ۴۲۹۳.۱ توکن بر ثانیه می‌رسه.\n• اکانت معرفی‌کننده می‌گه این مدل برای چت‌بات، تولید محتوا، استدلال و ابزارهای آموزشی فارسی مناسبه و طبق تصویر صفحه‌اش با مجوز Apache-2.0 منتشر شده.",
   "date": "2026-11-30T15:33:52+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/HuggingModels/status/2127239197232935060",
-   "domain": "x.com",
-   "author": {
-    "name": "Hugging Models",
-    "handle": "HuggingModels",
-    "avatar": "https://pbs.twimg.com/profile_images/2058883195702247424/P16UlZ-4_200x200.jpg"
-   },
-   "text": "Meet Optimized-Persian-LLM: a Gemma2-based model fine-tuned for Persian. It brings efficient reasoning to Farsi speakers, powered by PyTorch and CUDA graphs for speed. A big step for Persian NLP!",
-   "date": 1796008321,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYV4xu_aQAA2WUR.jpg?name=orig",
-     "ratio": 1.2462
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه",
-  "source_title": "Meet Optimized-Persian-LLM: a Gemma2-based model fine-tuned for Persian. It brings efficient reasoning to Farsi speakers, powered by…",
-  "body": [
-   "اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه. این مدل که کار ایمان فرجی هست، تو صفحه هاگینگ‌فیسش با عنوان Iman-Pars-Turbo-2B (نسخه ۷) معرفی شده و تا اینجای کار ۱۰۰ بار دانلود خورده؛ یه جورایی مثل این می‌مونه که موتور آشنای Gemma2 رو برای جاده‌های فارسی تیون کرده باشن تا روان‌تر حرکت کنه. 💻",
-   "• طبق توضیحات صفحه مدل، این شبکه ۲۶ لایه داره و با فیلتر متنی فارسی جلوی قاطی شدن کلمه‌های انگلیسی یا آلمانی رو وسط متن فارسی می‌گیره، ولی جهت و حروف کدهای برنامه‌نویسی و فرمول‌ها رو درست نگه می‌داره.",
-   "• بر اساس بنچمارک‌هایی که سازنده روی دو کارت گرافیک Tesla T4 گزارش کرده، سرعت تولید تکی روی یک کارت حدود ۳۴.۳ توکن بر ثانیه و در پردازش دسته‌ای دوکارته (Batch=128) به ۴۲۹۳.۱ توکن بر ثانیه می‌رسه.",
-   "• اکانت معرفی‌کننده می‌گه این مدل برای چت‌بات، تولید محتوا، استدلال و ابزارهای آموزشی فارسی مناسبه و طبق تصویر صفحه‌اش با مجوز Apache-2.0 منتشر شده."
-  ],
-  "why": null,
-  "tags": []
- },
- "updated": "2026-11-30T15:37:26+00:00",
  "ai": {
   "title": "مدل Optimized-Persian-LLM: نسخه فارسی‌ساز شده Gemma2 با سرعت بالا",
   "short": "مدل فارسی Gemma2",
@@ -146,5 +111,40 @@
    "src": "572d483705cb",
    "added": 5
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/HuggingModels/status/2127239197232935060",
+   "domain": "x.com",
+   "author": {
+    "name": "Hugging Models",
+    "handle": "HuggingModels",
+    "avatar": "https://pbs.twimg.com/profile_images/2058883195702247424/P16UlZ-4_200x200.jpg"
+   },
+   "text": "Meet Optimized-Persian-LLM: a Gemma2-based model fine-tuned for Persian. It brings efficient reasoning to Farsi speakers, powered by PyTorch and CUDA graphs for speed. A big step for Persian NLP!",
+   "date": 1796008321,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYV4xu_aQAA2WUR.jpg?name=orig",
+     "ratio": 1.2462
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه",
+  "source_title": "Meet Optimized-Persian-LLM: a Gemma2-based model fine-tuned for Persian. It brings efficient reasoning to Farsi speakers, powered by…",
+  "body": [
+   "اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه. این مدل که کار ایمان فرجی هست، تو صفحه هاگینگ‌فیسش با عنوان Iman-Pars-Turbo-2B (نسخه ۷) معرفی شده و تا اینجای کار ۱۰۰ بار دانلود خورده؛ یه جورایی مثل این می‌مونه که موتور آشنای Gemma2 رو برای جاده‌های فارسی تیون کرده باشن تا روان‌تر حرکت کنه. 💻",
+   "• طبق توضیحات صفحه مدل، این شبکه ۲۶ لایه داره و با فیلتر متنی فارسی جلوی قاطی شدن کلمه‌های انگلیسی یا آلمانی رو وسط متن فارسی می‌گیره، ولی جهت و حروف کدهای برنامه‌نویسی و فرمول‌ها رو درست نگه می‌داره.",
+   "• بر اساس بنچمارک‌هایی که سازنده روی دو کارت گرافیک Tesla T4 گزارش کرده، سرعت تولید تکی روی یک کارت حدود ۳۴.۳ توکن بر ثانیه و در پردازش دسته‌ای دوکارته (Batch=128) به ۴۲۹۳.۱ توکن بر ثانیه می‌رسه.",
+   "• اکانت معرفی‌کننده می‌گه این مدل برای چت‌بات، تولید محتوا، استدلال و ابزارهای آموزشی فارسی مناسبه و طبق تصویر صفحه‌اش با مجوز Apache-2.0 منتشر شده."
+  ],
+  "why": null,
+  "tags": []
+ },
+ "updated": "2026-11-30T16:40:33+00:00"
 }

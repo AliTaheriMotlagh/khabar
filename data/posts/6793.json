@@ -18,56 +18,6 @@
   "text": "رفقا، یه خبر جالب تو دنیای هوش مصنوعی داغ شده؛ ندیم کوبیسی، متخصص رمزنگاری، گفته نسخه پیش‌انتشار یه تحقیق جدید از آنتروپیک به دستش رسیده که قراره همین هفته (و احتمالاً ظرف ۲۴ ساعت آینده) منتشر بشه. به گفته اون، این نتیجه خیلی مهمه، ربطی به الگوریتم RSA نداره و ظاهراً کلش فقط با پرامپت‌زدن به «کلود» پیدا شده! 🚦\n\nنویسنده این رشته‌توییت احتمال داده شاید همین موضوع یکی از دلایل احتیاط بیشتر آنتروپیک باشه، هرچند تو متن منتشرشده از داریو آمودی تأکید شده که این وقفه‌ها پیشگیرانه بوده و به خاطر حادثه امنیتی خاصی نیست. به هر حال، انگار آنتروپیک قبل از اینکه دوباره پاشو بذاره رو گاز، زده کنار تا ترمز و فرمونش رو یه چک حسابی بکنه:\n\n• پیش‌آموزش مدل بعدی آنتروپیک حداقل ۶ هفته (از نوامبر به ژانویه) عقب افتاده، انتشار عمومی مدل‌های مرزی جدید تا آماده شدن فیلترهای تشخیص سوءاستفاده متوقف شده و بیش از ۱۰۰ نفر دیگه از تیم‌های اصلی هم به بخش‌های ایمنی و امنیت منتقل می‌شن.\n• یه دوره انتظار ۱۴ روزه هم گذاشتن تا بلافاصله بعد از آموزش هر مدل مرزی جدید، ازش برای قوی‌تر کردن مدل بعدی استفاده نشه.\n• به گفته نویسنده پست، آمودی دنبال اینه که برای همه شرکت‌های پیشرو یه دوره انتظار ۶۰ تا ۹۰ روزه و آزمایش‌های دولتی (با امکان متوقف‌کردن انتشار) قانونی بشه.\n\nتا خود آنتروپیک مقاله رو منتشر نکنه جزئیات دقیق این کشف رمزنگاری معلوم نیست و باید صبر کرد و دید دقیقاً چی پیدا شده.",
   "date": "2026-11-30T14:21:54+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2127393665194574312",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "Confirmed and its getting very interesting: cryptographer Nadim Kobeissi says he has a copy of the result Anthropic plans to publish this week. \"Yes, it's very significant.\"\n\nAccording to Kobeissi, it seems to have been found entirely by prompting Claude. The paper should be out within 24 hours.",
-   "date": 1796045149,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYYFQCSWwAAm9kr.jpg?name=orig",
-     "ratio": 1.0147
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Nadim Kobeissi",
-     "handle": "kaepora",
-     "avatar": "https://pbs.twimg.com/profile_images/2125540980036423681/vGMNh7wp_200x200.jpg"
-    },
-    "text": "I've obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.\n\nYes, there is a result. Yes, it's very significant.\n\nPerhaps uncharacteristically, and as much as I would honestly like to, I won't share more until Anthropic publishes the result, which should be within the next 24 hours and definitely this week. I don't want to be rude to the authors.\n\nBut yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.\n\nI will say that the result does not concern RSA; I think it's okay to defuse that rumor since it was silly to begin with.",
-    "date": 1796036259,
-    "media": [],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "یه خبر جالب تو دنیای هوش مصنوعی داغ شده؛ ندیم کوبیسی، متخصص رمزنگاری، گفته نسخه پیش‌انتشار یه تحقیق جدید از آنتروپیک به دستش رسیده که قراره همین هفته (و احتمالاً ظرف ۲۴ ساعت آینده) منتشر بشه",
-  "source_title": "Confirmed and its getting very interesting: cryptographer Nadim Kobeissi says he has a copy of the result Anthropic plans to publish this…",
-  "body": [
-   "یه خبر جالب تو دنیای هوش مصنوعی داغ شده؛ ندیم کوبیسی، متخصص رمزنگاری، گفته نسخه پیش‌انتشار یه تحقیق جدید از آنتروپیک به دستش رسیده که قراره همین هفته (و احتمالاً ظرف ۲۴ ساعت آینده) منتشر بشه. به گفته اون، این نتیجه خیلی مهمه، ربطی به الگوریتم RSA نداره و ظاهراً کلش فقط با پرامپت‌زدن به «کلود» پیدا شده! 🚦",
-   "نویسنده این رشته‌توییت احتمال داده شاید همین موضوع یکی از دلایل احتیاط بیشتر آنتروپیک باشه، هرچند تو متن منتشرشده از داریو آمودی تأکید شده که این وقفه‌ها پیشگیرانه بوده و به خاطر حادثه امنیتی خاصی نیست. به هر حال، انگار آنتروپیک قبل از اینکه دوباره پاشو بذاره رو گاز، زده کنار تا ترمز و فرمونش رو یه چک حسابی بکنه:",
-   "• پیش‌آموزش مدل بعدی آنتروپیک حداقل ۶ هفته (از نوامبر به ژانویه) عقب افتاده، انتشار عمومی مدل‌های مرزی جدید تا آماده شدن فیلترهای تشخیص سوءاستفاده متوقف شده و بیش از ۱۰۰ نفر دیگه از تیم‌های اصلی هم به بخش‌های ایمنی و امنیت منتقل می‌شن.",
-   "• یه دوره انتظار ۱۴ روزه هم گذاشتن تا بلافاصله بعد از آموزش هر مدل مرزی جدید، ازش برای قوی‌تر کردن مدل بعدی استفاده نشه.",
-   "• به گفته نویسنده پست، آمودی دنبال اینه که برای همه شرکت‌های پیشرو یه دوره انتظار ۶۰ تا ۹۰ روزه و آزمایش‌های دولتی (با امکان متوقف‌کردن انتشار) قانونی بشه."
-  ],
-  "why": "تا خود آنتروپیک مقاله رو منتشر نکنه جزئیات دقیق این کشف رمزنگاری معلوم نیست و باید صبر کرد و دید دقیقاً چی پیدا شده.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-11-30T14:24:26+00:00",
  "ai": {
   "title": "آنتروپیک انتشار مدل‌های مرزی را متوقف کرد تا تحقیق رمزنگاری نادیم کوبیسی را بررسی کند",
   "short": "آنتروپیک و تحقیق کوبیسی",
@@ -151,5 +101,55 @@
    "v": 2,
    "src": "e12c34afb0ef"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2127393665194574312",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Confirmed and its getting very interesting: cryptographer Nadim Kobeissi says he has a copy of the result Anthropic plans to publish this week. \"Yes, it's very significant.\"\n\nAccording to Kobeissi, it seems to have been found entirely by prompting Claude. The paper should be out within 24 hours.",
+   "date": 1796045149,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYYFQCSWwAAm9kr.jpg?name=orig",
+     "ratio": 1.0147
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Nadim Kobeissi",
+     "handle": "kaepora",
+     "avatar": "https://pbs.twimg.com/profile_images/2125540980036423681/vGMNh7wp_200x200.jpg"
+    },
+    "text": "I've obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.\n\nYes, there is a result. Yes, it's very significant.\n\nPerhaps uncharacteristically, and as much as I would honestly like to, I won't share more until Anthropic publishes the result, which should be within the next 24 hours and definitely this week. I don't want to be rude to the authors.\n\nBut yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.\n\nI will say that the result does not concern RSA; I think it's okay to defuse that rumor since it was silly to begin with.",
+    "date": 1796036259,
+    "media": [],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "یه خبر جالب تو دنیای هوش مصنوعی داغ شده؛ ندیم کوبیسی، متخصص رمزنگاری، گفته نسخه پیش‌انتشار یه تحقیق جدید از آنتروپیک به دستش رسیده که قراره همین هفته (و احتمالاً ظرف ۲۴ ساعت آینده) منتشر بشه",
+  "source_title": "Confirmed and its getting very interesting: cryptographer Nadim Kobeissi says he has a copy of the result Anthropic plans to publish this…",
+  "body": [
+   "یه خبر جالب تو دنیای هوش مصنوعی داغ شده؛ ندیم کوبیسی، متخصص رمزنگاری، گفته نسخه پیش‌انتشار یه تحقیق جدید از آنتروپیک به دستش رسیده که قراره همین هفته (و احتمالاً ظرف ۲۴ ساعت آینده) منتشر بشه. به گفته اون، این نتیجه خیلی مهمه، ربطی به الگوریتم RSA نداره و ظاهراً کلش فقط با پرامپت‌زدن به «کلود» پیدا شده! 🚦",
+   "نویسنده این رشته‌توییت احتمال داده شاید همین موضوع یکی از دلایل احتیاط بیشتر آنتروپیک باشه، هرچند تو متن منتشرشده از داریو آمودی تأکید شده که این وقفه‌ها پیشگیرانه بوده و به خاطر حادثه امنیتی خاصی نیست. به هر حال، انگار آنتروپیک قبل از اینکه دوباره پاشو بذاره رو گاز، زده کنار تا ترمز و فرمونش رو یه چک حسابی بکنه:",
+   "• پیش‌آموزش مدل بعدی آنتروپیک حداقل ۶ هفته (از نوامبر به ژانویه) عقب افتاده، انتشار عمومی مدل‌های مرزی جدید تا آماده شدن فیلترهای تشخیص سوءاستفاده متوقف شده و بیش از ۱۰۰ نفر دیگه از تیم‌های اصلی هم به بخش‌های ایمنی و امنیت منتقل می‌شن.",
+   "• یه دوره انتظار ۱۴ روزه هم گذاشتن تا بلافاصله بعد از آموزش هر مدل مرزی جدید، ازش برای قوی‌تر کردن مدل بعدی استفاده نشه.",
+   "• به گفته نویسنده پست، آمودی دنبال اینه که برای همه شرکت‌های پیشرو یه دوره انتظار ۶۰ تا ۹۰ روزه و آزمایش‌های دولتی (با امکان متوقف‌کردن انتشار) قانونی بشه."
+  ],
+  "why": "تا خود آنتروپیک مقاله رو منتشر نکنه جزئیات دقیق این کشف رمزنگاری معلوم نیست و باید صبر کرد و دید دقیقاً چی پیدا شده.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-11-30T16:40:33+00:00"
 }
