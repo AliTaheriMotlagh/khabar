@@ -1,0 +1,61 @@
+{
+ "id": 6797,
+ "url": "https://t.me/dlmehr/6797",
+ "date": "2026-11-30T16:58:40+00:00",
+ "text": "https://x.com/MistralAI/status/2127405079850271079",
+ "forwarded_from": "Ali Farajnia",
+ "digest": false,
+ "hash": "905f9b702c61",
+ "media": [],
+ "preview": {
+  "url": "https://x.com/MistralAI/status/2127405079850271079",
+  "site": "X (formerly Twitter)",
+  "title": "Mistral AI (@MistralAI) on X",
+  "description": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\nIt delivers the strongest image and video…",
+  "image": "https://cdn4.telesco.pe/file/qSngYUJ2sLQZwFirJx7ewZzz9n-m4tnqCt9MZbdvAW9FjOe4KnmyTpvi5h6YxP8J4hFZ3cpDqKdCyxDP8UMprrVpcrAjpfY2O7aVdtmjMQSDS_uQttLTq2CHBinQNTUGRO7dBFIQDL7PKPajJhhXG-hh7ZGWOyv7F4ob0tP9Kv4vUqdMT0yl5o6WKbrTFqVZIWTwGjRKJvm-UOimEQz_LWYBAbtL2HoNxGRANK_kyDJJTjN5LK2QJUbu5oSfGeP-8AmZ3BM3XhNTzxLuWc6h6H1fUoFlp4MZhDyPr23hTro0yQD00AhHJQq_VyMs_qqbB7Y5GkkiNAIE6H584oOB3g.jpg"
+ },
+ "gholam": null,
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/MistralAI/status/2127405079850271079",
+   "domain": "x.com",
+   "author": {
+    "name": "Mistral AI",
+    "handle": "MistralAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg"
+   },
+   "text": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\n\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. It runs on a single NVIDIA H100 or H200 GPU, on-premise or in your VPC.\n\nReal collections are messy: images and videos at any resolution, captions from one word to a paragraph, in many languages.\n\nClipstral turns all of it into points in one shared space. Same meaning, same place.\n\nSearch, classification and deduplication become a nearest-neighbour lookup.\n\nWeights, code, tech report: https://mistral.ai/news/mistral-multimodal-embed",
+   "date": 1796047870,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYYGhE8XcAAGTTA.jpg?name=orig",
+     "ratio": 0.5625
+    }
+   ],
+   "links": [
+    "https://mistral.ai/news/mistral-multimodal-embed"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "domain": "mistral.ai",
+   "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+   "description": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+   "image": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png",
+   "site": "Mistral"
+  }
+ ],
+ "article": {
+  "title": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one…",
+  "source_title": null,
+  "body": [],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-11-30T17:16:03+00:00"
+}
