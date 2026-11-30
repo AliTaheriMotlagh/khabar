@@ -52,5 +52,23 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-11-30T15:37:26+00:00"
+ "updated": "2026-11-30T15:37:26+00:00",
+ "ai": {
+  "title": "مدل Optimized-Persian-LLM: نسخه فارسی‌ساز شده Gemma2 با سرعت بالا",
+  "short": "مدل فارسی Gemma2",
+  "topics": [
+   "متن‌باز",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7ea3da725548",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9f8bb96feb02"
+  }
+ }
 }
