@@ -69,5 +69,21 @@
   "why_label": "حرف آخر",
   "tags": []
  },
- "updated": "2026-11-30T17:28:35+00:00"
+ "updated": "2026-11-30T17:28:35+00:00",
+ "ai": {
+  "title": "Sakana AI دو معماری CMM و Plastic CTM را برای حافظه و یادگیری معرفی کرد",
+  "short": "حافظه و یادگیری در Sakana AI",
+  "topics": [],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d2f58078f6be",
+  "en": {
+   "title": "Researchers Introduce Continuous Memory Machine for Learning",
+   "short": "New CMM architecture improves memory and learning",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "112d881235db"
+  }
+ }
 }
