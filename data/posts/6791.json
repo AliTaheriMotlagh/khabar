@@ -1,0 +1,67 @@
+{
+ "id": 6791,
+ "url": "https://t.me/dlmehr/6791",
+ "date": "2026-11-30T05:14:47+00:00",
+ "text": "https://fxtwitter.com/dok2001/status/2127167771930743196?a=mf0AqwV0UamfuYTVOWk&s=46",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "e12aec37079e",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/dok2001/status/2127167771930743196?a=mf0AqwV0UamfuYTVOWk&s=46",
+  "site": "FxTwitter · radar.cloudflare.com",
+  "title": "Dane Knecht 🦭 (@dok2001)",
+  "description": "As the risk of a cryptanalysis breakthrough evolves, @Cloudflare we adapt and plan for all scenarios.\nWhether that motivation comes from a nation state or frontier AI lab, we have known that existing cryptography approaches would not be sufficient in the…",
+  "image": "https://cdn4.telesco.pe/file/e0biI_V09MdPjS1cyP7aCwCNoezZs-yaq61h-75w3Km25sQ7osMqbEApGYF-uuqH82mkV4ESCXwX56SCongvgMzEcudfPmHTOuHWzZrbuBqGH_Reb6tci4YTqVjyGPtTD6MBwdBspty9p_dnpDRRDBP4psHwj_02d14sk8Sl-SxA6WJRJNm1a-bsw2hE0nC03R-TvZbag3Ync864qlEupOpwagIXBw2XfcqD1YVzCTokqPng7EbiQuQQfw1RlMkM6iTS4mwEEm5Z1DxD9PbYg2jbu7kcPYtuKU4ae8XQOFIpvfWW1vA5E8b2yMgPsKbfl6Bf3vEo8ky2kbbbHRDZaA.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفیق، یه پست از طرف پلی‌مارکت منتشر شده که می‌گه ایلان ماسک از چند نفر شنیده ممکنه یه آزمایشگاه پیشرفته هوش مصنوعی رمزنگاری ۲۰۴۸ بیتی RSA رو شکسته باشه؛ ادعایی که فعلاً در حد همین شنیده‌هاست و تایید نشده. در واکنش به این بحث، حساب کاربری dok2001 از کلادفلر توضیح داده که اونا مدت‌هاست می‌دونستن رمزنگاری فعلی در بلندمدت جوابگو نیست و پیش‌پیش به فکر محکم کردن قفل‌وبست‌های امنیتی برای مقابله با حملات شتاب‌گرفته با هوش مصنوعی افتادن 🔐\n\n• به گفته این پست، کلادفلر از سال ۲۰۲۲ توافق کلید پساکوانتومی رو برای همه سایت‌ها و APIهای پشت شبکه‌ش فعال کرده و در دوازده ماه گذشته (تا زمان انتشار پست)، ۷۲ درصد درخواست‌های انسانی HTTPS از این روش استفاده کردن تا جلوی جمع‌آوری داده‌ها برای رمزگشایی در آینده گرفته بشه.\n• از اونجا که زیرساخت گواهی‌های فعلی وب (WebPKI) هنوز به RSA و امضاهای منحنی بیضوی وابسته‌ست و شکستنشون می‌تونه به مهاجما اجازه جعل سرور و رمزگشایی ارتباطات رو بده، کلادفلر با گوگل و چند مجموعه دیگه دارن روی ارتقاش به گواهی‌های درخت مرکل و رمزنگاری پساکوانتومی کار می‌کنن.\n• بر اساس این توضیحات، هدفشون اینه که اولین استقرارهای این سیستم جدید رو در سال ۲۰۲۷ انجام بدن.\n\nصفحه آمار کلادفلر که همراه پست لینک شده بود هم قابل مشاهده نبود تا جزئیات بیشتری ازش بیاریم.",
+  "date": "2026-11-30T05:15:20+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/dok2001/status/2127167771930743196",
+   "domain": "x.com",
+   "author": {
+    "name": "Dane Knecht 🦭",
+    "handle": "dok2001",
+    "avatar": "https://pbs.twimg.com/profile_images/1933364396434001920/nNinLkYf_200x200.jpg"
+   },
+   "text": "As the risk of a cryptanalysis breakthrough evolves, @Cloudflare we adapt and plan for all scenarios.\n\nWhether that motivation comes from a nation state or frontier AI lab, we have known that existing cryptography approaches would not be sufficient in the long run.\n\nIn 2022 @cloudflare enabled post-quantum key agreement for every website and API behind Cloudflare. Over the last twelve months, 72% of human HTTPS requests sent our way used it. That defends against attacks which harvest encrypted data now for decryption later. We are aggressively pushing for its adoption on all of the services that sit behind our network as well as the rest of the industry.\n\nThe WebPKI still relies on RSA and elliptic curve signatures that, if cracked, would let attackers impersonate servers and decrypt secure connections. To fix this, we're working with Google and others to upgrade the WebPKI to Merkle Tree Certificates and post-quantum cryptography, with a goal of 2027 for initial deployments.\n\nWe move now as an industry to defend against AI-accelerated attacks.\n\nhttps://radar.cloudflare.com/post-quantum",
+   "date": 1795991292,
+   "media": [],
+   "links": [
+    "https://radar.cloudflare.com/post-quantum"
+   ],
+   "quote": {
+    "author": {
+     "name": "Polymarket",
+     "handle": "Polymarket",
+     "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_200x200.jpg"
+    },
+    "text": "BREAKING: Elon Musk reveals he’s heard from multiple people that a frontier AI lab may have cracked 2048-bit RSA encryption.",
+    "date": 1795987140,
+    "media": [],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "یه پست از طرف پلی‌مارکت منتشر شده که می‌گه ایلان ماسک از چند نفر شنیده ممکنه یه آزمایشگاه پیشرفته هوش مصنوعی رمزنگاری ۲۰۴۸ بیتی RSA رو شکسته باشه؛ ادعایی که فعلاً در حد همین شنیده‌هاست و تایید نشده",
+  "source_title": "As the risk of a cryptanalysis breakthrough evolves, @Cloudflare we adapt and plan for all scenarios.",
+  "body": [
+   "یه پست از طرف پلی‌مارکت منتشر شده که می‌گه ایلان ماسک از چند نفر شنیده ممکنه یه آزمایشگاه پیشرفته هوش مصنوعی رمزنگاری ۲۰۴۸ بیتی RSA رو شکسته باشه؛ ادعایی که فعلاً در حد همین شنیده‌هاست و تایید نشده. در واکنش به این بحث، حساب کاربری dok2001 از کلادفلر توضیح داده که اونا مدت‌هاست می‌دونستن رمزنگاری فعلی در بلندمدت جوابگو نیست و پیش‌پیش به فکر محکم کردن قفل‌وبست‌های امنیتی برای مقابله با حملات شتاب‌گرفته با هوش مصنوعی افتادن 🔐",
+   "• به گفته این پست، کلادفلر از سال ۲۰۲۲ توافق کلید پساکوانتومی رو برای همه سایت‌ها و APIهای پشت شبکه‌ش فعال کرده و در دوازده ماه گذشته (تا زمان انتشار پست)، ۷۲ درصد درخواست‌های انسانی HTTPS از این روش استفاده کردن تا جلوی جمع‌آوری داده‌ها برای رمزگشایی در آینده گرفته بشه.",
+   "• از اونجا که زیرساخت گواهی‌های فعلی وب (WebPKI) هنوز به RSA و امضاهای منحنی بیضوی وابسته‌ست و شکستنشون می‌تونه به مهاجما اجازه جعل سرور و رمزگشایی ارتباطات رو بده، کلادفلر با گوگل و چند مجموعه دیگه دارن روی ارتقاش به گواهی‌های درخت مرکل و رمزنگاری پساکوانتومی کار می‌کنن.",
+   "• بر اساس این توضیحات، هدفشون اینه که اولین استقرارهای این سیستم جدید رو در سال ۲۰۲۷ انجام بدن."
+  ],
+  "why": "صفحه آمار کلادفلر که همراه پست لینک شده بود هم قابل مشاهده نبود تا جزئیات بیشتری ازش بیاریم.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایلان ماسک"
+  ]
+ },
+ "updated": "2026-11-30T05:18:35+00:00"
+}
