@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "swyx (@swyx)",
   "description": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\nthis pretrain pplx estimate probably better reflects reality at least…",
-  "image": "https://cdn4.telesco.pe/file/dggDkVMSEXi-pBSDpLWZegWnSB50iSMmQEMsV6tgNfXtQTFCjGLdwxBrVSh22ivIWiTvnA8WxPk36tiANmh1LlrMKABTa4ll1YlnomVc3zcHQJuYDrDUW5I860s2uNOQLz05i484eSA4kdFsanTGokGPtd0BVwEjS2J1n5B7deasuKUj9QwA6bgWl_Sstk8IgSn4bdxw9Abps8VEaO-FOjfPrtfvLzWaVnoKfgQMuTuVdQyDnFPVdWNjkO-bIqDhKRNPutr0rZFa57AcaVMfOB7SuTIbn5VBUDEPuXm9-ccw11BFRgZLOSRCa6xISU-OTU4ooPpBiOmRUndfTjaPug.jpg"
+  "image": "https://cdn4.telesco.pe/file/BnFaGL_IdHn7TjitjvncjGk3AznlfrNa7hpHxUZCimfl7g-0MFVhia7V5I2j_q_T5CqkWvhatrX-8w8i1GgdP6WzpgcH4RUrinAiBIYamiipiGFm0oiWN0LJRPuPKZlpSJgqDsYhSl2NUAq9lmhjn9zdSS-E9HOZpXEgkJmybc9rNKZNnvXReI2hb9Tw-zuFHKzAh6dytdA9jnznkAhPYGHOUaURg3HOEnKo8FJlf_j6A4-R0-8gNyXlk_77QiCCaaJ8ORrghR4I42H73K-7ZoDf12hOTddRmveiNOTZ8ghh0LasqO3JAFzPZySCIYfbgwvc5N9OblsS8lOOZ-Moig.jpg"
  },
  "gholam": {
   "text": "رفیق، این روزا بحث اینکه مدل‌های متن‌باز چقدر به مدل‌های بسته نزدیک شدن خیلی داغه و swyx با استناد به یه شاخص تخمینی جدید اومده زاویه واقع‌بینانه‌تری به ماجرا بده. 📊 پایه این بحث، شاخصیه که کاربری به اسم anpaure معرفی کرده و مدعیه باهاش تونسته کیفیت مرحله پیش‌آموزش (log-perplexity) مدل‌های مطرح رو تخمین بزنه.\n\n• به گفته swyx، شنیده شده بعضی مدل‌های متن‌باز مطرح بیشتر برای نمره آوردن توی بنچمارک‌های عمومی کوک شدن و توی آزمون‌های خصوصی خیلی پایین‌تر می‌افتن؛ اون برآورد می‌کنه مدل‌های باز حدود ۱.۵ سال عقب‌ترن و بهترینشون فعلاً هم‌رده Opus 4.1 و Gemini 2.5 هست که به باور خودش برای استانداردهای ۲۰۲۷ دیگه کارایی نداره.\n• خود anpaure هم توی گزارشش ادعا کرده مدل‌های پایه چینی حدود ۸ تا ۱۲ ماه از مدل‌های آمریکایی عقب‌ترن و طبق نمودار بارگذاری‌شده‌اش، Claude Fable 5.2 (۰.۷۴۹) و Gemini 4 Carbon (۰.۷۵۶) کمترین و در واقع بهترین عدد log-perplexity رو بین مدل‌های پایه ثبت کردن.\n• البته swyx یادآوری می‌کنه که آموزش تکمیلی (post-training) رو هم نباید دست‌کم گرفت و مثلاً برای GLM خیلی روش سرمایه‌گذاری شده، اما معتقده اون «ذات باهوش مدل بزرگ» رو بیشتر از روی همین مرحله پیش‌آموزش می‌شه فهمید.\n\nخلاصه مثل ساختمونی که رنگ و لعابش مهمه ولی زور اصلیش از پی و فونداسیونشه، اینا می‌گن اصل قضیه همون پایه اولیه‌ست؛ البته فراموش نکنیم کل این اعداد فعلاً فقط تخمین و مدل‌سازی شخصی همون کاربره و یه آمار رسمی و قطعی حساب نمی‌شه.",
@@ -183,5 +183,5 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-11-30T01:29:25+00:00"
+ "updated": "2026-11-30T10:37:43+00:00"
 }
