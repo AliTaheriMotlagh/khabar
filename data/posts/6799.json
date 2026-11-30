@@ -1,0 +1,73 @@
+{
+ "id": 6799,
+ "url": "https://t.me/dlmehr/6799",
+ "date": "2026-11-30T17:22:17+00:00",
+ "text": "https://fxtwitter.com/sakanaailabs/status/2127383746383130663?a=jwNLWrasMOzcWxuZipM&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "2ebe8bc30283",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/sakanaailabs/status/2127383746383130663?a=jwNLWrasMOzcWxuZipM&s=52",
+  "site": "FxTwitter",
+  "title": "Sakana AI (@SakanaAILabs)",
+  "description": "From Continuous Thought to Continuous Memory\nNew Blog: https://pub.sakana.ai/cmm\nMemory is central to how humans learn. Last year, we introduced the CTM, an architecture that leverages neuron synchronization for computation. Here we push these ideas further…",
+  "image": null
+ },
+ "gholam": {
+  "text": "سلام رفیق! تیم Sakana AI اومده ادامه پروژه پارسال خودش (CTM) رو با دو تا معماری جدید به اسم CMM و Plastic CTM معرفی کرده تا هوش مصنوعی هم بتونه بهتر از تجربه‌هاش یاد بگیره و حافظه‌ش قد بکشه. 🧠\n\n• ماشین حافظه پیوسته (CMM): به گفته این تیم، مدل جدید با الهام از سازمان‌دهی حافظه تو مغز، یه حافظه کوتاه‌مدت و یه حافظه بلندمدت جدا داره و یه ترنسفورمر هم این وسط کمک می‌کنه اطلاعات بینشون خونده، نوشته و مرتب بشه؛ این کار تو ورکشاپ PALM کنفرانس نورپس ۲۰۲۶ ارائه شده.\n• مدل Plastic CTM: این نسخه که مقاله‌ش تو ژورنال TMLR منتشر شده، هنگام اجرا و بر اساس همگام‌سازی عصب‌ها وزن‌های خودش رو تند و فرز تغییر می‌ده تا در لحظه بهتر با شرایط جدید هماهنگ بشه.\n• بررسی ۱۵ مدل: محقق‌های این مجموعه می‌گن توی بزرگ‌ترین ارزیابی تا این لحظه، ۱۵ مدل مختلف رو روی ۵ بنچمارک سنجیدن و متوجه شدن بعضی آزمون‌های رایج دیگه اشباع شدن و یک سری مدل‌ها هم عملاً از قابلیت انعطاف‌پذیری‌شون استفاده نمی‌کنن.\n\nطبق گزارش خودشون، هر دو روش تو تست‌های حافظه و تطبیق از مدل‌های پایه و رقیب جلو زدن و کد و بنچمارک‌هاشون هم قراره منتشر بشه تا بقیه پژوهشگرها روشون کار کنن؛ انگار هوش مصنوعی هم کم‌کم یاد گرفته بین یادداشت دم‌دستی و بایگانی بلندمدت فرق بذاره!",
+  "date": "2026-11-30T17:23:23+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SakanaAILabs/status/2127383746383130663",
+   "domain": "x.com",
+   "author": {
+    "name": "Sakana AI",
+    "handle": "SakanaAILabs",
+    "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_200x200.jpg"
+   },
+   "text": "From Continuous Thought to Continuous Memory\n\nNew Blog: https://pub.sakana.ai/cmm\n\nMemory is central to how humans learn. Last year, we introduced the CTM, an architecture that leverages neuron synchronization for computation. Here we push these ideas further, improving the CTM’s memory and ability to learn from experience.\n\nThe Continuous Memory Machine (CMM) maintains two memory stores. Short-term memory feeds Neuron-Level Models, small networks that learn how to activate based on recent activity. Long-term memory stores information needed for later. A Transformer updates both, acting as an expressive read-write and self-organization mechanism.\n\nThe CMM excels on tasks that require memory and adaptation, outperforming a suite of baselines from the Gated DeltaNet to the Differentiable Neural Computer, while maintaining the emergent reasoning patterns of the CTM.\n\nThe CMM emits interpretable memory strategies. Observing the CMM’s attention reveals when the model is storing to or pulling from long-term memory.\n\nAlongside the CMM, we introduce the Plastic CTM, a CTM variant that uses neural synchronization to drive fast weight changes. The Plastic CTM demonstrates strong performance on in-context learning tasks and displays fundamentally different adaptation strategies when compared to existing fast weight architectures.\n\nMore broadly, we conduct the most comprehensive study of plastic RNNs to date, comparing 15 models across 5 different benchmarks. Analysis reveals that commonly used benchmarks are saturated and that some models fail to utilize plasticity. \n\nAcross both projects, we want to better understand how recurrent networks use memory and develop new ways for them to retain and draw on past experience. We’re releasing the code and benchmarks from both studies so others can build on this work.\n\nCMM Paper: https://arxiv.org/abs/2610.07907\nPlastic CTM Paper: https://openreview.net/forum?id=8z0trg6tku 🐟",
+   "date": 1796042784,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2127383640158109696/vid/avc1/720x720/xGFgYwgZeNnjNebH.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127383640158109696/img/8Rtq9kzTlo15rEMc.jpg",
+     "ratio": 1.0,
+     "duration": 85.3,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://pub.sakana.ai/cmm",
+    "https://arxiv.org/abs/2610.07907",
+    "https://openreview.net/forum?id=8z0trg6tku"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://pub.sakana.ai/cmm/",
+   "domain": "pub.sakana.ai",
+   "title": "From Continuous Thought to Continuous Memory — Sakana AI",
+   "description": "Two extensions to the Continuous Thought Machine: self-organising short- and long-term memory in the Continuous Memory Machine, and synchronization-driven fast weights in the Plastic CTM.",
+   "image": null,
+   "site": "Sakana AI"
+  }
+ ],
+ "article": {
+  "title": "تیم Sakana AI اومده ادامه پروژه پارسال خودش (CTM) رو با دو تا معماری جدید به اسم CMM و Plastic CTM معرفی کرده تا هوش مصنوعی هم بتونه بهتر از تجربه‌هاش یاد بگیره و حافظه‌ش قد بکشه",
+  "source_title": "From Continuous Thought to Continuous Memory",
+  "body": [
+   "تیم Sakana AI اومده ادامه پروژه پارسال خودش (CTM) رو با دو تا معماری جدید به اسم CMM و Plastic CTM معرفی کرده تا هوش مصنوعی هم بتونه بهتر از تجربه‌هاش یاد بگیره و حافظه‌ش قد بکشه. 🧠",
+   "• ماشین حافظه پیوسته (CMM): به گفته این تیم، مدل جدید با الهام از سازمان‌دهی حافظه تو مغز، یه حافظه کوتاه‌مدت و یه حافظه بلندمدت جدا داره و یه ترنسفورمر هم این وسط کمک می‌کنه اطلاعات بینشون خونده، نوشته و مرتب بشه؛ این کار تو ورکشاپ PALM کنفرانس نورپس ۲۰۲۶ ارائه شده.",
+   "• مدل Plastic CTM: این نسخه که مقاله‌ش تو ژورنال TMLR منتشر شده، هنگام اجرا و بر اساس همگام‌سازی عصب‌ها وزن‌های خودش رو تند و فرز تغییر می‌ده تا در لحظه بهتر با شرایط جدید هماهنگ بشه.",
+   "• بررسی ۱۵ مدل: محقق‌های این مجموعه می‌گن توی بزرگ‌ترین ارزیابی تا این لحظه، ۱۵ مدل مختلف رو روی ۵ بنچمارک سنجیدن و متوجه شدن بعضی آزمون‌های رایج دیگه اشباع شدن و یک سری مدل‌ها هم عملاً از قابلیت انعطاف‌پذیری‌شون استفاده نمی‌کنن."
+  ],
+  "why": "طبق گزارش خودشون، هر دو روش تو تست‌های حافظه و تطبیق از مدل‌های پایه و رقیب جلو زدن و کد و بنچمارک‌هاشون هم قراره منتشر بشه تا بقیه پژوهشگرها روشون کار کنن؛ انگار هوش مصنوعی هم کم‌کم یاد گرفته بین یادداشت دم‌دستی و بایگانی بلندمدت فرق بذاره!",
+  "why_label": "حرف آخر",
+  "tags": []
+ },
+ "updated": "2026-11-30T17:28:35+00:00"
+}
