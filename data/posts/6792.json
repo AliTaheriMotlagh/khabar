@@ -61,5 +61,24 @@
    "امنیت"
   ]
  },
- "updated": "2026-11-30T14:24:26+00:00"
+ "updated": "2026-11-30T14:24:26+00:00",
+ "ai": {
+  "title": "داریو آمودِی: آنتروپیک سرعت مدل‌ها را شش هفته عقب‌تر انداخت تا ایمنی برقرار شود",
+  "short": "آنتروپیک ایمنی را اولویت کرد",
+  "topics": [
+   "آنتروپیک",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6aaf93f16017",
+  "en": {
+   "title": "Anthropic CEO Dario Amodei Proposes AI Legislation Principles",
+   "short": "Anthropic CEO proposes AI legislation principles",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "232f1393e8fe"
+  }
+ }
 }
