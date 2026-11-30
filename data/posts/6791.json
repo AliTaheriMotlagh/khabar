@@ -63,5 +63,24 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-11-30T05:18:35+00:00"
+ "updated": "2026-11-30T05:18:35+00:00",
+ "ai": {
+  "title": "کلادفلر برای مقابله با هک‌های هوش مصنوعی، رمزنگاری پساکوانتومی را گسترش داد",
+  "short": "کلادفلر و رمزنگاری",
+  "topics": [
+   "امنیت",
+   "گوگل"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6662668ba2db",
+  "en": {
+   "title": "Cloudflare pushes post-quantum key agreement adoption across industry",
+   "short": "Cloudflare pushes post-quantum key adoption",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "78c3d4e4421f"
+  }
+ }
 }
