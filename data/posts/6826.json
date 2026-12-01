@@ -61,5 +61,24 @@
    "تراشه"
   ]
  },
- "updated": "2026-12-01T17:37:34+00:00"
+ "updated": "2026-12-01T17:37:34+00:00",
+ "ai": {
+  "title": "AWS امکان اجرای مدل‌های Claude را در دیتاسنترهای مشتریان فراهم کرد",
+  "short": "Claude روی دیتاسنتر AWS",
+  "topics": [
+   "آمازون",
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "849ee934df52",
+  "en": {
+   "title": "AWS to bring Anthropic's Claude to customers' own data centers",
+   "short": "AWS lets companies run Claude models on-site",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1ef52be98d04"
+  }
+ }
 }
