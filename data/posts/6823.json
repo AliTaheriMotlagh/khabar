@@ -61,5 +61,23 @@
    "تراشه"
   ]
  },
- "updated": "2026-12-01T16:55:44+00:00"
+ "updated": "2026-12-01T16:55:44+00:00",
+ "ai": {
+  "title": "دستیار هوش مصنوعی میرای برای مک: کار بدون کلیک و کاملاً آفلاین",
+  "short": "دستیار میرای برای مک",
+  "topics": [
+   "اپل"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d5f34ad14541",
+  "en": {
+   "title": "Mirai Labs launches AI assistant for Mac",
+   "short": "Mirai AI assistant launches for Mac",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f33b56dcda8d"
+  }
+ }
 }

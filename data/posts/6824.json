@@ -66,5 +66,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-01T16:55:44+00:00"
+ "updated": "2026-12-01T16:55:44+00:00",
+ "ai": {
+  "title": "گزارش هاگینگ‌فیس: موج هوش مصنوعی متن‌باز مهم‌ترین حرکت دهه است",
+  "short": "گزارش وضعیت متن‌باز",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2b032820591a",
+  "en": {
+   "title": "Hugging Face hosts 3 million models and 1.5 million Spaces",
+   "short": "Hugging Face hosts 3M models and 1.5M Spaces",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f4510feade50"
+  }
+ }
 }
