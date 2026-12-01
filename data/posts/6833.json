@@ -61,5 +61,22 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-01T20:02:23+00:00"
+ "updated": "2026-12-01T20:02:23+00:00",
+ "ai": {
+  "title": "دیپ‌مایند ابزارهای Antigravity را برای پژوهشگران ارتقا داد: Gemini 4 و Claude Fable",
+  "short": "Antigravity ابزارهای جدید",
+  "topics": [
+   "گوگل"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "241a09a8e437",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1ed2d165f685"
+  }
+ }
 }
