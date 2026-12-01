@@ -15167,6 +15167,24 @@
    "name_en": "Trainium",
    "name_fa": "تراینیوم",
    "kind": "product"
+  },
+  {
+   "slug": "ergo",
+   "name_en": "Ergo",
+   "name_fa": "ارگو",
+   "kind": "model"
+  },
+  {
+   "slug": "aws-bedrock",
+   "name_en": "AWS Bedrock",
+   "name_fa": "آواس بادرک",
+   "kind": "product"
+  },
+  {
+   "slug": "trainium3",
+   "name_en": "Trainium3",
+   "name_fa": "تراینیوم ۳",
+   "kind": "product"
   }
  ]
 }
