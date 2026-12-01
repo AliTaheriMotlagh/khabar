@@ -44,5 +44,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-01T21:06:48+00:00"
+ "updated": "2026-12-01T21:06:48+00:00",
+ "ai": {
+  "title": "ریست سراسری سرویس‌ها فردا ساعت ۴ بعدازظهر به وقت PST",
+  "short": "ریست سراسری فردا",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b457a30ae1ca",
+  "en": {
+   "title": "Global reset scheduled for tomorrow at 4pm PST",
+   "short": "Global reset set for 4pm PST tomorrow",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d86119946780"
+  }
+ }
 }
