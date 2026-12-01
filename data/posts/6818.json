@@ -99,5 +99,24 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-01T15:14:27+00:00"
+ "updated": "2026-12-01T15:14:27+00:00",
+ "ai": {
+  "title": "جنسن هوانگ در کنگره: اعتراف به خیانت و دفاع از انویدیا",
+  "short": "جنسن هوانگ در کنگره",
+  "topics": [
+   "انویدیا",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9bb6df716634",
+  "en": {
+   "title": "Jensen Huang admits infidelity, denies chip diversion allegations",
+   "short": "Huang admits infidelity, denies chip diversion",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a53a66e64922"
+  }
+ }
 }
