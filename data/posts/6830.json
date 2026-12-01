@@ -62,5 +62,25 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-01T18:34:30+00:00"
+ "updated": "2026-12-01T18:34:30+00:00",
+ "ai": {
+  "title": "آمازون مدل وزن‌باز Amazon Ergo را عرضه کرد: برتر در هفت بنچمارک کدنویسی",
+  "short": "مدل Amazon Ergo",
+  "topics": [
+   "آمازون",
+   "کدنویسی",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "31f601f933cd",
+  "en": {
+   "title": "Amazon releases best US open-weights model on seven coding benchmarks",
+   "short": "Amazon releases top US open-weights coding model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e92d4dcd7e3d"
+  }
+ }
 }
