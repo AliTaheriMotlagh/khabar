@@ -1,0 +1,63 @@
+{
+ "id": 6825,
+ "url": "https://t.me/dlmehr/6825",
+ "date": "2026-12-01T17:14:34+00:00",
+ "text": "https://fxtwitter.com/sundarpichai/status/2127810568619012413?a=5FDjn87H-6x5wF-OjZA&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "843203292633",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/sundarpichai/status/2127810568619012413?a=5FDjn87H-6x5wF-OjZA&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Sundar Pichai (@sundarpichai)",
+  "description": "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.\nWorking with our academic partners, we ran 1M+ simulations across nearly 20k human genes + 15k small…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، ساندار پیچای و تیم دیپ‌مایند گوگل از یه مدل هوش مصنوعی متن‌باز جدید به اسم «سل‌جما» (CellGemma) رونمایی کردن که قراره به محققای زیست‌شناسی و سرطان کمک کنه. این مدل پیش‌بینی می‌کنه سلول‌های انسانی در برابر داروها و تغییرات ژنتیکی چه واکنشی نشون می‌دن تا پژوهشگرها به‌جای آزمون‌وخطای کند و پرهزینه، اول تو کامپیوتر گزینه‌های امیدوارکننده رو سوا کنن.\n\n• به گفته دیپ‌مایند، سل‌جما روی بیش از ۵۶۴ میلیون وضعیت سلولی آموزش دیده، بر پایه Gemma 4 E4B ساخته شده و انقدر سبکه که روی یه کارت گرافیک ورک‌استیشن هم اجرا می‌شه.\n• گوگل و همکارای دانشگاهیش با بیش از یک میلیون شبیه‌سازی روی حدود ۲۰ هزار ژن و ۱۵ هزار ترکیب دارویی، داروهایی رو پیدا کردن که سطح پروتئین هدف رو روی سلول‌های سرطان تیروئیدِ مقاوم به درمان بالا می‌برن و باعث شدن تو آزمایشگاه، ایمنی‌درمانیِ CAR T بتونه این سلول‌ها رو از بین ببره.\n• وزن‌های این مدل با مجوز آزاد Apache 2.0 منتشر شده، هرچند این دستاورد فعلاً در حد یه آزمایش اولیه روی سلول‌ها تو محیط آزمایشگاه بوده.",
+  "date": "2026-12-01T17:15:02+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/sundarpichai/status/2127810568619012413",
+   "domain": "x.com",
+   "author": {
+    "name": "Sundar Pichai",
+    "handle": "sundarpichai",
+    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg"
+   },
+   "text": "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.\n\nWorking with our academic partners, we ran 1M+ simulations across nearly 20k human genes + 15k small molecules to prioritize candidate drugs that boost key target surface proteins. Tested in the lab, those drugs worked, enabling solid-tumor CAR T therapy to eliminate resistant human thyroid cancer cells.\n\nBuilt on Gemma 4 E4B, CellGemma can run locally on a single workstation GPU for virtual screens. Open weights under an Apache 2.0 license are live today for researchers everywhere.",
+   "date": 1796144547,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2127809177523523584/vid/avc1/1280x720/0hRBLTOo2uz5IX55.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127809177523523584/img/ZUUU4NknNhnXYGcv.jpg",
+     "ratio": 0.5625,
+     "duration": 10,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "ساندار پیچای و تیم دیپ‌مایند گوگل از یه مدل هوش مصنوعی متن‌باز جدید به اسم «سل‌جما» (CellGemma) رونمایی کردن که قراره به محققای زیست‌شناسی و سرطان کمک کنه",
+  "source_title": "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help…",
+  "body": [
+   "ساندار پیچای و تیم دیپ‌مایند گوگل از یه مدل هوش مصنوعی متن‌باز جدید به اسم «سل‌جما» (CellGemma) رونمایی کردن که قراره به محققای زیست‌شناسی و سرطان کمک کنه. این مدل پیش‌بینی می‌کنه سلول‌های انسانی در برابر داروها و تغییرات ژنتیکی چه واکنشی نشون می‌دن تا پژوهشگرها به‌جای آزمون‌وخطای کند و پرهزینه، اول تو کامپیوتر گزینه‌های امیدوارکننده رو سوا کنن.",
+   "• به گفته دیپ‌مایند، سل‌جما روی بیش از ۵۶۴ میلیون وضعیت سلولی آموزش دیده، بر پایه Gemma 4 E4B ساخته شده و انقدر سبکه که روی یه کارت گرافیک ورک‌استیشن هم اجرا می‌شه.",
+   "• گوگل و همکارای دانشگاهیش با بیش از یک میلیون شبیه‌سازی روی حدود ۲۰ هزار ژن و ۱۵ هزار ترکیب دارویی، داروهایی رو پیدا کردن که سطح پروتئین هدف رو روی سلول‌های سرطان تیروئیدِ مقاوم به درمان بالا می‌برن و باعث شدن تو آزمایشگاه، ایمنی‌درمانیِ CAR T بتونه این سلول‌ها رو از بین ببره.",
+   "• وزن‌های این مدل با مجوز آزاد Apache 2.0 منتشر شده، هرچند این دستاورد فعلاً در حد یه آزمایش اولیه روی سلول‌ها تو محیط آزمایشگاه بوده."
+  ],
+  "why": null,
+  "tags": [
+   "سلامت",
+   "علم",
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-01T17:16:59+00:00"
+}
