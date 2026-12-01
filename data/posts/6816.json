@@ -18,66 +18,6 @@
   "text": "رفیق، یه شرکت به اسم دیپ‌شارد (Deepshard) یه کامپیوتر خونگی هوش مصنوعی به اسم ترافل (Truffle) معرفی کرده که طبق پستِ منتشرشده، ۱۹۹۹ دلار قیمت داره و قراره به جای اینکه هر بار خاطراتت رو توی پرامپت بچپونه، شب‌ها با خیال راحت «بخوابه» و اتفاقای روز رو تو مغز خودش حک کنه. به گفته سازنده‌اش و توضیحاتی که تو سایت محصول اومده، این دستگاه روزها ایمیل، اسلک و پیام‌هات رو می‌خونه و نصفه‌شب با روش LoRA روی داده‌های همون روز خودش رو به‌روزرسانی می‌کنه تا درگیر افت حافظه و شلوغی پرامپت نشه.\n\n• طبق مشخصات سایت و تصویر منتشرشده، مدل ۱۸۰ میلیارد پارامتری Qwen (نسخه 3.8-Flash-Next) رو با دو تا شتاب‌دهنده اختصاصی T1 و مجموعاً ۱۲۸ گیگابایت رم (۹۶ گیگ اختصاصی هوش مصنوعی) روی خود دستگاه اجرا می‌کنه؛ در حالی که پست می‌گه کارهای سخت‌تر رو به مدل‌های ابری می‌سپارده، تو سایتشون گفتن اگه ابزار بیرونی وصل نکنی می‌تونه کاملاً آفلاین و محلی کار کنه.\n• مصرف متوسطش حدود ۶۰ وات از طریق یه درگاه USB-C هست، ۵۱۲ گیگ حافظه SSD داره و با اپ دسکتاپ و آیفون از راه دور هم بهش دسترسی داری.\n• البته تو بخش سوالات متداول سایتشون صادقانه گفتن کار روی کامپایلرشون هنوز در جریانه و فعلاً عددی از سرعت پردازش ندادن؛ قابلیت انتقال دانش به مدل‌های جدیدتر هم هنوز آماده نیست.\n\nخلاصه این بنده خدا شب‌ها خوابِ کاری می‌بینه تا صبح قبراق‌تر باشه؛ فقط امیدواریم وسط رویاهاش ایمیل‌های تبلیغاتی رو زیادی جدی نگیره! 🧠",
   "date": "2026-12-01T05:39:31+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/rohanpaul_ai/status/2127494653402591293",
-   "domain": "x.com",
-   "author": {
-    "name": "Rohan Paul",
-    "handle": "rohanpaul_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
-   },
-   "text": "Continual learning just got hardware built for it.\n\nDeepshard launched Truffle, a $1,999 home AI computer that reads your email, Slack and messages all day, then fine-tunes its own model on them every night. \n\nIt runs Alibaba's 180B-parameter Qwen3.8-Flash-Next on the device itself, sending only harder tasks to cloud models.\n\nChatbots remember you by pasting saved notes into each prompt. Truffle writes what it learned into the model itself.\n\nThe nightly update is a LoRA: the base model stays frozen, and Truffle trains only a small set of extra weights on the day's data, light enough to finish on the box while you sleep. Deepshard's reason is context rot, where an always-on agent gets worse as its prompt keeps growing.",
-   "date": 1796069226,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYZhEP6a4AABwF5.jpg?name=orig",
-     "ratio": 1.0231
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "truffle",
-     "handle": "itsalltruffles",
-     "avatar": "https://pbs.twimg.com/profile_images/2124991442066305024/YW56KMaS_200x200.jpg"
-    },
-    "text": "Truffle¹: A computer shaped by you\n\nIt connects to everything you use, and every night it dreams, training its own model on your day.\n\nOrder now at https://truffle.net",
-    "date": 1796061602,
-    "media": [
-     {
-      "type": "video",
-      "src": "https://video.twimg.com/amplify_video/2127289650301779969/vid/avc1/990x720/djj5eDr_ENUIstMQ.mp4?tag=29",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127289650301779969/img/-4pKbxPXvvyx0bQW.jpg",
-      "ratio": 0.7273,
-      "duration": 292.224,
-      "gif": false
-     }
-    ],
-    "links": [
-     "https://truffle.net"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "یه شرکت به اسم دیپ‌شارد (Deepshard) یه کامپیوتر خونگی هوش مصنوعی به اسم ترافل (Truffle) معرفی کرده که طبق پستِ منتشرشده، ۱۹۹۹ دلار قیمت داره و قراره به جای اینکه هر بار خاطراتت رو توی پرامپت بچپونه، شب‌ها با خیال راحت «بخوابه» و اتفاقای روز رو تو مغز خودش حک کنه",
-  "source_title": "Continual learning just got hardware built for it.",
-  "body": [
-   "یه شرکت به اسم دیپ‌شارد (Deepshard) یه کامپیوتر خونگی هوش مصنوعی به اسم ترافل (Truffle) معرفی کرده که طبق پستِ منتشرشده، ۱۹۹۹ دلار قیمت داره و قراره به جای اینکه هر بار خاطراتت رو توی پرامپت بچپونه، شب‌ها با خیال راحت «بخوابه» و اتفاقای روز رو تو مغز خودش حک کنه. به گفته سازنده‌اش و توضیحاتی که تو سایت محصول اومده، این دستگاه روزها ایمیل، اسلک و پیام‌هات رو می‌خونه و نصفه‌شب با روش LoRA روی داده‌های همون روز خودش رو به‌روزرسانی می‌کنه تا درگیر افت حافظه و شلوغی پرامپت نشه.",
-   "• طبق مشخصات سایت و تصویر منتشرشده، مدل ۱۸۰ میلیارد پارامتری Qwen (نسخه 3.8-Flash-Next) رو با دو تا شتاب‌دهنده اختصاصی T1 و مجموعاً ۱۲۸ گیگابایت رم (۹۶ گیگ اختصاصی هوش مصنوعی) روی خود دستگاه اجرا می‌کنه؛ در حالی که پست می‌گه کارهای سخت‌تر رو به مدل‌های ابری می‌سپارده، تو سایتشون گفتن اگه ابزار بیرونی وصل نکنی می‌تونه کاملاً آفلاین و محلی کار کنه.",
-   "• مصرف متوسطش حدود ۶۰ وات از طریق یه درگاه USB-C هست، ۵۱۲ گیگ حافظه SSD داره و با اپ دسکتاپ و آیفون از راه دور هم بهش دسترسی داری.",
-   "• البته تو بخش سوالات متداول سایتشون صادقانه گفتن کار روی کامپایلرشون هنوز در جریانه و فعلاً عددی از سرعت پردازش ندادن؛ قابلیت انتقال دانش به مدل‌های جدیدتر هم هنوز آماده نیست."
-  ],
-  "why": "خلاصه این بنده خدا شب‌ها خوابِ کاری می‌بینه تا صبح قبراق‌تر باشه؛ فقط امیدواریم وسط رویاهاش ایمیل‌های تبلیغاتی رو زیادی جدی نگیره! 🧠",
-  "why_label": "حرف آخر",
-  "tags": [
-   "چین"
-  ]
- },
- "updated": "2026-12-01T05:42:23+00:00",
  "ai": {
   "title": "دیپ‌شارد کامپیوتر هوشمند ترافل را معرفی کرد: یادگیری مداوم با خواب شبانه",
   "short": "کامپیوتر ترافل دیپ‌شارد",
@@ -154,5 +94,65 @@
    "src": "2b3b341e97c5",
    "added": 3
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2127494653402591293",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "Continual learning just got hardware built for it.\n\nDeepshard launched Truffle, a $1,999 home AI computer that reads your email, Slack and messages all day, then fine-tunes its own model on them every night. \n\nIt runs Alibaba's 180B-parameter Qwen3.8-Flash-Next on the device itself, sending only harder tasks to cloud models.\n\nChatbots remember you by pasting saved notes into each prompt. Truffle writes what it learned into the model itself.\n\nThe nightly update is a LoRA: the base model stays frozen, and Truffle trains only a small set of extra weights on the day's data, light enough to finish on the box while you sleep. Deepshard's reason is context rot, where an always-on agent gets worse as its prompt keeps growing.",
+   "date": 1796069226,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYZhEP6a4AABwF5.jpg?name=orig",
+     "ratio": 1.0231
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "truffle",
+     "handle": "itsalltruffles",
+     "avatar": "https://pbs.twimg.com/profile_images/2124991442066305024/YW56KMaS_200x200.jpg"
+    },
+    "text": "Truffle¹: A computer shaped by you\n\nIt connects to everything you use, and every night it dreams, training its own model on your day.\n\nOrder now at https://truffle.net",
+    "date": 1796061602,
+    "media": [
+     {
+      "type": "video",
+      "src": "https://video.twimg.com/amplify_video/2127289650301779969/vid/avc1/990x720/djj5eDr_ENUIstMQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127289650301779969/img/-4pKbxPXvvyx0bQW.jpg",
+      "ratio": 0.7273,
+      "duration": 292.224,
+      "gif": false
+     }
+    ],
+    "links": [
+     "https://truffle.net"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یه شرکت به اسم دیپ‌شارد (Deepshard) یه کامپیوتر خونگی هوش مصنوعی به اسم ترافل (Truffle) معرفی کرده که طبق پستِ منتشرشده، ۱۹۹۹ دلار قیمت داره و قراره به جای اینکه هر بار خاطراتت رو توی پرامپت بچپونه، شب‌ها با خیال راحت «بخوابه» و اتفاقای روز رو تو مغز خودش حک کنه",
+  "source_title": "Continual learning just got hardware built for it.",
+  "body": [
+   "یه شرکت به اسم دیپ‌شارد (Deepshard) یه کامپیوتر خونگی هوش مصنوعی به اسم ترافل (Truffle) معرفی کرده که طبق پستِ منتشرشده، ۱۹۹۹ دلار قیمت داره و قراره به جای اینکه هر بار خاطراتت رو توی پرامپت بچپونه، شب‌ها با خیال راحت «بخوابه» و اتفاقای روز رو تو مغز خودش حک کنه. به گفته سازنده‌اش و توضیحاتی که تو سایت محصول اومده، این دستگاه روزها ایمیل، اسلک و پیام‌هات رو می‌خونه و نصفه‌شب با روش LoRA روی داده‌های همون روز خودش رو به‌روزرسانی می‌کنه تا درگیر افت حافظه و شلوغی پرامپت نشه.",
+   "• طبق مشخصات سایت و تصویر منتشرشده، مدل ۱۸۰ میلیارد پارامتری Qwen (نسخه 3.8-Flash-Next) رو با دو تا شتاب‌دهنده اختصاصی T1 و مجموعاً ۱۲۸ گیگابایت رم (۹۶ گیگ اختصاصی هوش مصنوعی) روی خود دستگاه اجرا می‌کنه؛ در حالی که پست می‌گه کارهای سخت‌تر رو به مدل‌های ابری می‌سپارده، تو سایتشون گفتن اگه ابزار بیرونی وصل نکنی می‌تونه کاملاً آفلاین و محلی کار کنه.",
+   "• مصرف متوسطش حدود ۶۰ وات از طریق یه درگاه USB-C هست، ۵۱۲ گیگ حافظه SSD داره و با اپ دسکتاپ و آیفون از راه دور هم بهش دسترسی داری.",
+   "• البته تو بخش سوالات متداول سایتشون صادقانه گفتن کار روی کامپایلرشون هنوز در جریانه و فعلاً عددی از سرعت پردازش ندادن؛ قابلیت انتقال دانش به مدل‌های جدیدتر هم هنوز آماده نیست."
+  ],
+  "why": "خلاصه این بنده خدا شب‌ها خوابِ کاری می‌بینه تا صبح قبراق‌تر باشه؛ فقط امیدواریم وسط رویاهاش ایمیل‌های تبلیغاتی رو زیادی جدی نگیره! 🧠",
+  "why_label": "حرف آخر",
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-01T12:15:46+00:00"
 }
