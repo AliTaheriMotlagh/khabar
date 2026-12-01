@@ -1,0 +1,70 @@
+{
+ "id": 6828,
+ "url": "https://t.me/dlmehr/6828",
+ "date": "2026-12-01T17:41:27+00:00",
+ "text": "https://fxtwitter.com/polynoamial/status/2127818010006290451?a=AyuiyvgSN84zz_gVBkc&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "4e82d359c578",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/polynoamial/status/2127818010006290451?a=AyuiyvgSN84zz_gVBkc&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Noam Brown (@polynoamial)",
+  "description": "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance. In truth, human performance is not the ceiling, and we're seeing that clearly in math.\nQuoting Jared Duker Lichtman (@jdlichtman)…",
+  "image": "https://cdn4.telesco.pe/file/Bm22DewwVMJfNZlgNTarTAl_Zp1SJ9U8W_-ajtDCM6JrqzHeCDKvv9VW6PXsMj2brJebcgu9ApE2NcfMkkj7actYkxxU9WQgzPZ0dl6bVHEibRqVM9lHkggLj3VFxsIikGzfljQCbR7W0LEFtP5cNnYCMXaEfDThv3AhCt80D0qnNZ11PJwYPutH8HthvAg_PNixg-hSuDEjnE62lcECW14CGtMSoc7lZ1C-bTeeoXVRyq9sM-Jr6_gHgRh4XMBZ9w4N4zwwnPuZrcZN0XOItD0Y1hpQrWaxnoBpcXuUxeTE_BMSnQ8a8W3S6BNzgaekqF6AbV0mMVsVtfeBkTcNgQ.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، یه بحث جالب راه افتاده که آیا هوش مصنوعی فقط مثل یه شاگرد زرنگ از روی دست ما انسان‌ها تقلید می‌کنه یا می‌تونه خودش وارد میدون بشه و نظریه ریاضی بسازه. کاربر polynoamial توی پستی گفته عملکرد انسان سقف توانایی این مدل‌ها نیست و نمونه‌اش رو می‌شه توی ریاضی دید؛ بعد هم به پست شش ماه پیش fchollet اشاره کرده و پرسیده با اتفاق‌های اخیر هنوز معتقده آدمیزاد با ابزار کمکی به مرز نهایی حل مسئله نزدیکه یا نه. 🤔\n\n• ریشه این بحث یه مقاله جدید از OpenAI به تاریخ ۲۴ نوامبر ۲۰۲۶ درباره هندسه اقلیدسی و تانسورهاست که به گفته jdlichtman بیش از ۸۰ صفحه است و کم‌کم این نظر داره شکل می‌گیره که شاید اولین نمونه نظریه‌پردازی هوش مصنوعی خارج از چارچوب‌های مرسوم ریاضی باشه.\n• متن کامل مقاله اینجا در دسترس نیست، ولی از روی چکیده صفحه اولش و توضیح‌های jdlichtman پیداست که برای تانسورها یه ساختار هندسی تعریف می‌کنه و در مقاله‌های همراه و بعدی، برای به‌دست‌آوردن کران‌هایی در مدارهای حسابی، ضرب ماتریس و اعداد صحیح، تبدیل فوریه متناهی و مجموعه‌های «بدونِ آفتاب‌گردان» ازش استفاده شده.",
+  "date": "2026-12-01T17:41:59+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/polynoamial/status/2127818010006290451",
+   "domain": "x.com",
+   "author": {
+    "name": "Noam Brown",
+    "handle": "polynoamial",
+    "avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_200x200.jpg"
+   },
+   "text": "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance. In truth, human performance is not the ceiling, and we're seeing that clearly in math.",
+   "date": 1796146321,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Jared Duker Lichtman",
+     "handle": "jdlichtman",
+     "avatar": "https://pbs.twimg.com/profile_images/1846780970428780544/2vRj6h54_200x200.jpg"
+    },
+    "text": "A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\n\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure. \n\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n\nhttps://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com",
+    "date": 1796088756,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HYao14gaAAA4h5R.jpg?name=orig",
+      "ratio": 0.5373
+     }
+    ],
+    "links": [
+     "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یه بحث جالب راه افتاده که آیا هوش مصنوعی فقط مثل یه شاگرد زرنگ از روی دست ما انسان‌ها تقلید می‌کنه یا می‌تونه خودش وارد میدون بشه و نظریه ریاضی بسازه",
+  "source_title": "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance. In…",
+  "body": [
+   "یه بحث جالب راه افتاده که آیا هوش مصنوعی فقط مثل یه شاگرد زرنگ از روی دست ما انسان‌ها تقلید می‌کنه یا می‌تونه خودش وارد میدون بشه و نظریه ریاضی بسازه. کاربر polynoamial توی پستی گفته عملکرد انسان سقف توانایی این مدل‌ها نیست و نمونه‌اش رو می‌شه توی ریاضی دید؛ بعد هم به پست شش ماه پیش fchollet اشاره کرده و پرسیده با اتفاق‌های اخیر هنوز معتقده آدمیزاد با ابزار کمکی به مرز نهایی حل مسئله نزدیکه یا نه. 🤔",
+   "• ریشه این بحث یه مقاله جدید از OpenAI به تاریخ ۲۴ نوامبر ۲۰۲۶ درباره هندسه اقلیدسی و تانسورهاست که به گفته jdlichtman بیش از ۸۰ صفحه است و کم‌کم این نظر داره شکل می‌گیره که شاید اولین نمونه نظریه‌پردازی هوش مصنوعی خارج از چارچوب‌های مرسوم ریاضی باشه.",
+   "• متن کامل مقاله اینجا در دسترس نیست، ولی از روی چکیده صفحه اولش و توضیح‌های jdlichtman پیداست که برای تانسورها یه ساختار هندسی تعریف می‌کنه و در مقاله‌های همراه و بعدی، برای به‌دست‌آوردن کران‌هایی در مدارهای حسابی، ضرب ماتریس و اعداد صحیح، تبدیل فوریه متناهی و مجموعه‌های «بدونِ آفتاب‌گردان» ازش استفاده شده."
+  ],
+  "why": null,
+  "tags": [
+   "علم"
+  ]
+ },
+ "updated": "2026-12-01T17:56:38+00:00"
+}
