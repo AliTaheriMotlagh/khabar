@@ -19,36 +19,6 @@
   "text": "داداش، طبق پستی که استفانی پالازولو (با همکاری امیر) منتشر کرده، تیتر گزارش جدیدِ دی‌اینفورمیشن می‌گوید OpenAI به پژوهشگرانش گفته سراغ ریاضیاتِ رمزنگاری‌شکن نروند. بر اساس این پست، مارک چن، مدیر ارشد پژوهش OpenAI، اخیراً از کارکنان خواسته استفاده از مدل‌های این شرکت برای حل مسائل مرتبط با رمزنگاری را متوقف کنند و گفته باید «با احتیاط قدم بردارند»، چون پیشرفت در این زمینه می‌تواند حتی بیشتر از باگ PHP «اینترنت را ذوب کند». خلاصه انگار در این حوزه، بازی با فرمول‌ها مثل دست زدن به سیم لخت است و هر احتیاطی لازم دارد! البته متن کامل گزارش دی‌اینفورمیشن اینجا در دسترس نبود، بنابراین جزئیات بیشتری از این دستور یا منظور دقیق چن از آن باگ مشخص نیست. 🔐",
   "date": "2026-12-01T00:00:29+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/steph_palazzolo/status/2127539440759210149",
-   "domain": "x.com",
-   "author": {
-    "name": "Stephanie Palazzolo",
-    "handle": "steph_palazzolo",
-    "avatar": "https://pbs.twimg.com/profile_images/1833305113374371840/jyaxOqPL_200x200.jpg"
-   },
-   "text": "OpenAI chief research officer Mark Chen recently told staff to stop using its models to solve problems related to cryptography.\n\nChen said they needed to \"tread carefully\" as breakthroughs could \"melt the internet\" even more than the PHP bug.\n\nw/ @amir:\n\nhttps://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
-   "date": 1796079905,
-   "media": [],
-   "links": [
-    "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
-   ]
-  }
- ],
- "article": {
-  "title": "طبق پستی که استفانی پالازولو (با همکاری امیر) منتشر کرده، تیتر گزارش جدیدِ دی‌اینفورمیشن می‌گوید OpenAI به پژوهشگرانش گفته سراغ ریاضیاتِ رمزنگاری‌شکن نروند",
-  "source_title": "OpenAI chief research officer Mark Chen recently told staff to stop using its models to solve problems related to cryptography.",
-  "body": [
-   "طبق پستی که استفانی پالازولو (با همکاری امیر) منتشر کرده، تیتر گزارش جدیدِ دی‌اینفورمیشن می‌گوید OpenAI به پژوهشگرانش گفته سراغ ریاضیاتِ رمزنگاری‌شکن نروند. بر اساس این پست، مارک چن، مدیر ارشد پژوهش OpenAI، اخیراً از کارکنان خواسته استفاده از مدل‌های این شرکت برای حل مسائل مرتبط با رمزنگاری را متوقف کنند و گفته باید «با احتیاط قدم بردارند»، چون پیشرفت در این زمینه می‌تواند حتی بیشتر از باگ PHP «اینترنت را ذوب کند». خلاصه انگار در این حوزه، بازی با فرمول‌ها مثل دست زدن به سیم لخت است و هر احتیاطی لازم دارد! البته متن کامل گزارش دی‌اینفورمیشن اینجا در دسترس نبود، بنابراین جزئیات بیشتری از این دستور یا منظور دقیق چن از آن باگ مشخص نیست. 🔐"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-01T00:04:24+00:00",
  "ai": {
   "title": "OpenAI از کارکنان خواست از مدل‌ها برای حل مسائل رمزنگاری استفاده نکنند",
   "short": "OpenAI ممنوعیت رمزنگاری",
@@ -121,5 +91,35 @@
    "v": 2,
    "src": "a6765510ea93"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/steph_palazzolo/status/2127539440759210149",
+   "domain": "x.com",
+   "author": {
+    "name": "Stephanie Palazzolo",
+    "handle": "steph_palazzolo",
+    "avatar": "https://pbs.twimg.com/profile_images/1833305113374371840/jyaxOqPL_200x200.jpg"
+   },
+   "text": "OpenAI chief research officer Mark Chen recently told staff to stop using its models to solve problems related to cryptography.\n\nChen said they needed to \"tread carefully\" as breakthroughs could \"melt the internet\" even more than the PHP bug.\n\nw/ @amir:\n\nhttps://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+   "date": 1796079905,
+   "media": [],
+   "links": [
+    "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
+   ]
+  }
+ ],
+ "article": {
+  "title": "طبق پستی که استفانی پالازولو (با همکاری امیر) منتشر کرده، تیتر گزارش جدیدِ دی‌اینفورمیشن می‌گوید OpenAI به پژوهشگرانش گفته سراغ ریاضیاتِ رمزنگاری‌شکن نروند",
+  "source_title": "OpenAI chief research officer Mark Chen recently told staff to stop using its models to solve problems related to cryptography.",
+  "body": [
+   "طبق پستی که استفانی پالازولو (با همکاری امیر) منتشر کرده، تیتر گزارش جدیدِ دی‌اینفورمیشن می‌گوید OpenAI به پژوهشگرانش گفته سراغ ریاضیاتِ رمزنگاری‌شکن نروند. بر اساس این پست، مارک چن، مدیر ارشد پژوهش OpenAI، اخیراً از کارکنان خواسته استفاده از مدل‌های این شرکت برای حل مسائل مرتبط با رمزنگاری را متوقف کنند و گفته باید «با احتیاط قدم بردارند»، چون پیشرفت در این زمینه می‌تواند حتی بیشتر از باگ PHP «اینترنت را ذوب کند». خلاصه انگار در این حوزه، بازی با فرمول‌ها مثل دست زدن به سیم لخت است و هر احتیاطی لازم دارد! البته متن کامل گزارش دی‌اینفورمیشن اینجا در دسترس نبود، بنابراین جزئیات بیشتری از این دستور یا منظور دقیق چن از آن باگ مشخص نیست. 🔐"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-01T05:10:22+00:00"
 }

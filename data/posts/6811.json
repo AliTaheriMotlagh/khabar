@@ -18,56 +18,6 @@
   "text": "رفیق، یه مقاله جدید از OpenAI تو دنیای ریاضی حسابی خبرساز شده؛ کاربری به اسم jdlichtman می‌گه داره این جمع‌بندی شکل می‌گیره که این پژوهش شاید اولین نمونه از نظریه‌پردازی هوش مصنوعی بیرون از «پوش محدب» ریاضیات آشنا باشه.\n\n• به گفته این کاربر، مقاله در بیش از ۸۰ صفحه یه چارچوب تازه می‌سازه که نشون می‌ده تنسورها چطور ساختار هندسی پنهان تولید می‌کنن، و در مخزن گیت‌هاب OpenAI هم با تاریخ ۲۴ نوامبر ۲۰۲۶ و عنوان «هندسه اقلیدسی در طیف مجانبی تنسورها» کنار فرمالیزاسیون‌های Lean ثبت شده.\n• از روی اسکرین‌شات چکیده مقاله هم پیداست که پژوهش برای تنسورها در فضای هیلبرت حقیقی نوعی «هزینه» تعریف می‌کنه؛ طوری که هزینه یک بیتِ مشترک بین چند نقطه برابر با میانگین پهنای پوش محدب اون‌هاست و مثلاً برای یک مثلث، دقیقاً می‌شه نصف محیطش.\n• هم چکیده مقاله و هم jdlichtman به مقاله‌های همراه و بعدی اشاره می‌کنن که با همین چارچوب به دستاوردهایی مثل کران‌های پایین برای مدارهای حسابی، کران نمایی برای خانواده‌های مجموعه‌های بدون آفتابگردان و همچنین کران‌هایی در ضرب ماتریس، ضرب اعداد صحیح و تبدیل فوریه متناهی رسیده‌اند.\n\nالبته اینجا فقط تصویر صفحه اول و اطلاعات کلی صفحه گیت‌هاب در دسترسه و متن کامل مقاله پیش ما نیست؛ ولی اگه تا دیروز هوش مصنوعی فقط مشق‌های ریاضی ما رو حل می‌کرد، حالا انگار خودش دست به قلم شده و چارچوب نظری ۸۰ صفحه‌ای می‌نویسه! 📐",
   "date": "2026-12-01T03:03:17+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/jdlichtman/status/2127576567090188736",
-   "domain": "x.com",
-   "author": {
-    "name": "Jared Duker Lichtman",
-    "handle": "jdlichtman",
-    "avatar": "https://pbs.twimg.com/profile_images/1846780970428780544/2vRj6h54_200x200.jpg"
-   },
-   "text": "A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\n\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure. \n\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n\nhttps://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com",
-   "date": 1796088756,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYao14gaAAA4h5R.jpg?name=orig",
-     "ratio": 0.5373
-    }
-   ],
-   "links": [
-    "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com",
-   "domain": "github.com",
-   "title": "math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math",
-   "description": "Contribute to openai/math development by creating an account on GitHub.",
-   "image": "https://opengraph.githubassets.com/08fc2db1612b794353fc0e5c107f6964cc4f6f02c2e9b6a9be663c29dfdd1568/openai/math",
-   "site": "GitHub"
-  }
- ],
- "article": {
-  "title": "یه مقاله جدید از OpenAI تو دنیای ریاضی حسابی خبرساز شده",
-  "source_title": "A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"",
-  "body": [
-   "یه مقاله جدید از OpenAI تو دنیای ریاضی حسابی خبرساز شده؛ کاربری به اسم jdlichtman می‌گه داره این جمع‌بندی شکل می‌گیره که این پژوهش شاید اولین نمونه از نظریه‌پردازی هوش مصنوعی بیرون از «پوش محدب» ریاضیات آشنا باشه.",
-   "• به گفته این کاربر، مقاله در بیش از ۸۰ صفحه یه چارچوب تازه می‌سازه که نشون می‌ده تنسورها چطور ساختار هندسی پنهان تولید می‌کنن، و در مخزن گیت‌هاب OpenAI هم با تاریخ ۲۴ نوامبر ۲۰۲۶ و عنوان «هندسه اقلیدسی در طیف مجانبی تنسورها» کنار فرمالیزاسیون‌های Lean ثبت شده.",
-   "• از روی اسکرین‌شات چکیده مقاله هم پیداست که پژوهش برای تنسورها در فضای هیلبرت حقیقی نوعی «هزینه» تعریف می‌کنه؛ طوری که هزینه یک بیتِ مشترک بین چند نقطه برابر با میانگین پهنای پوش محدب اون‌هاست و مثلاً برای یک مثلث، دقیقاً می‌شه نصف محیطش.",
-   "• هم چکیده مقاله و هم jdlichtman به مقاله‌های همراه و بعدی اشاره می‌کنن که با همین چارچوب به دستاوردهایی مثل کران‌های پایین برای مدارهای حسابی، کران نمایی برای خانواده‌های مجموعه‌های بدون آفتابگردان و همچنین کران‌هایی در ضرب ماتریس، ضرب اعداد صحیح و تبدیل فوریه متناهی رسیده‌اند."
-  ],
-  "why": "البته اینجا فقط تصویر صفحه اول و اطلاعات کلی صفحه گیت‌هاب در دسترسه و متن کامل مقاله پیش ما نیست؛ ولی اگه تا دیروز هوش مصنوعی فقط مشق‌های ریاضی ما رو حل می‌کرد، حالا انگار خودش دست به قلم شده و چارچوب نظری ۸۰ صفحه‌ای می‌نویسه! 📐",
-  "why_label": "حرف آخر",
-  "tags": [
-   "اوپن‌ای‌آی",
-   "علم"
-  ]
- },
- "updated": "2026-12-01T03:06:27+00:00",
  "ai": {
   "title": "OpenAI مقاله‌ای ۸۰ صفحه‌ای درباره هندسه تنسورها منتشر کرد",
   "short": "OpenAI و هندسه تنسورها",
@@ -145,5 +95,55 @@
    "src": "a194e09c71e1",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/jdlichtman/status/2127576567090188736",
+   "domain": "x.com",
+   "author": {
+    "name": "Jared Duker Lichtman",
+    "handle": "jdlichtman",
+    "avatar": "https://pbs.twimg.com/profile_images/1846780970428780544/2vRj6h54_200x200.jpg"
+   },
+   "text": "A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\n\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure. \n\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n\nhttps://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com",
+   "date": 1796088756,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYao14gaAAA4h5R.jpg?name=orig",
+     "ratio": 0.5373
+    }
+   ],
+   "links": [
+    "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com",
+   "domain": "github.com",
+   "title": "math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf at main · openai/math",
+   "description": "Contribute to openai/math development by creating an account on GitHub.",
+   "image": "https://opengraph.githubassets.com/08fc2db1612b794353fc0e5c107f6964cc4f6f02c2e9b6a9be663c29dfdd1568/openai/math",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "یه مقاله جدید از OpenAI تو دنیای ریاضی حسابی خبرساز شده",
+  "source_title": "A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"",
+  "body": [
+   "یه مقاله جدید از OpenAI تو دنیای ریاضی حسابی خبرساز شده؛ کاربری به اسم jdlichtman می‌گه داره این جمع‌بندی شکل می‌گیره که این پژوهش شاید اولین نمونه از نظریه‌پردازی هوش مصنوعی بیرون از «پوش محدب» ریاضیات آشنا باشه.",
+   "• به گفته این کاربر، مقاله در بیش از ۸۰ صفحه یه چارچوب تازه می‌سازه که نشون می‌ده تنسورها چطور ساختار هندسی پنهان تولید می‌کنن، و در مخزن گیت‌هاب OpenAI هم با تاریخ ۲۴ نوامبر ۲۰۲۶ و عنوان «هندسه اقلیدسی در طیف مجانبی تنسورها» کنار فرمالیزاسیون‌های Lean ثبت شده.",
+   "• از روی اسکرین‌شات چکیده مقاله هم پیداست که پژوهش برای تنسورها در فضای هیلبرت حقیقی نوعی «هزینه» تعریف می‌کنه؛ طوری که هزینه یک بیتِ مشترک بین چند نقطه برابر با میانگین پهنای پوش محدب اون‌هاست و مثلاً برای یک مثلث، دقیقاً می‌شه نصف محیطش.",
+   "• هم چکیده مقاله و هم jdlichtman به مقاله‌های همراه و بعدی اشاره می‌کنن که با همین چارچوب به دستاوردهایی مثل کران‌های پایین برای مدارهای حسابی، کران نمایی برای خانواده‌های مجموعه‌های بدون آفتابگردان و همچنین کران‌هایی در ضرب ماتریس، ضرب اعداد صحیح و تبدیل فوریه متناهی رسیده‌اند."
+  ],
+  "why": "البته اینجا فقط تصویر صفحه اول و اطلاعات کلی صفحه گیت‌هاب در دسترسه و متن کامل مقاله پیش ما نیست؛ ولی اگه تا دیروز هوش مصنوعی فقط مشق‌های ریاضی ما رو حل می‌کرد، حالا انگار خودش دست به قلم شده و چارچوب نظری ۸۰ صفحه‌ای می‌نویسه! 📐",
+  "why_label": "حرف آخر",
+  "tags": [
+   "اوپن‌ای‌آی",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-01T05:10:22+00:00"
 }

@@ -19,51 +19,6 @@
   "text": "سلام رفقا! شرکت آنتروپیک اعلام کرده با کمک مدل‌های منتشرنشده‌ی کلود به یه سری یافته‌ی تئوری درباره‌ی «رمزنگاری شبکه‌ای» (روش‌هایی برای مقاوم‌سازی داده‌ها در برابر کامپیوترهای کوانتومی) رسیده و چهارتا مقاله در این زمینه منتشر کرده.\n\n• به گفته‌ی آنتروپیک، یکی از مقاله‌ها یه الگوریتم کوانتومی رو معرفی می‌کنه که از نظر تئوری و برای کلیدهای خیلی بزرگ‌تر از حد واقعی، بعضی مسائل ریاضیِ پشت استانداردهای ML-KEM و ML-DSA رو سریع‌تر از قبل حل می‌کنه؛ اما برای کلیدهای واقعی و امروزی به‌شدت کُنده و خطری برای امنیت سیستم‌های فعلی نداره.\n• گروهی از رمزنگارهای مستقل (CIRG) که آنتروپیک ۱۶ نوامبر نتایج رو باهاشون به اشتراک گذاشته بود، توی ارزیابی اولیه‌شون گفتن هزینه‌ی این حمله روی استانداردهای فعلی هنوز در حد «کهکشانیه» و خیلی از تهدید عملی دوره، هرچند ممکنه در آینده این روش بهتر بشه.\n• با اینکه این نتیجه کمی از اطمینان بلندمدت به شبکه‌های «ساختاریافته» کم کرده، آنتروپیک میگه سه مقاله‌ی دیگه‌ش اعتماد به شبکه‌های «بدون ساختار» رو بالاتر برده و گروه CIRG هم این بخش رو نشانه‌ی خوبی برای امنیت اون سیستم‌ها دونسته.\n\nحکایتش مثل این می‌مونه که یه ماشین مسابقه‌ای بسازن که فقط تو اتوبان‌های بی‌نهایت‌دراز رکورد بزنه، ولی تو خیابون‌های واقعی از دوچرخه هم عقب بیفته؛ با این حال هر دو گروه توصیه می‌کنن انتقال به رمزنگاری پساکوانتومی ادامه پیدا کنه و از سیستم‌های ترکیبی و انعطاف‌پذیر استفاده بشه تا اگه روزی یه روش لنگ زد، سریع بشه عوضش کرد. 🔐",
   "date": "2026-11-30T23:04:20+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://cirg.org/statements/1/\n\nAll four papers are available here: https://github.com/anthropics/formal-math/tree/main/lattices",
-   "date": 1796079692,
-   "media": [],
-   "links": [
-    "https://cirg.org/statements/1/",
-    "https://github.com/anthropics/formal-math/tree/main/lattices"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://cirg.org/statements/1/",
-   "domain": "cirg.org",
-   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
-   "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
-   "image": null,
-   "site": "cirg.org"
-  }
- ],
- "article": {
-  "title": "شرکت آنتروپیک اعلام کرده با کمک مدل‌های منتشرنشده‌ی کلود به یه سری یافته‌ی تئوری درباره‌ی «رمزنگاری شبکه‌ای» (روش‌هایی برای مقاوم‌سازی داده‌ها در برابر کامپیوترهای کوانتومی) رسیده و چهارتا مقاله در این زمینه منتشر کرده",
-  "source_title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using…",
-  "body": [
-   "شرکت آنتروپیک اعلام کرده با کمک مدل‌های منتشرنشده‌ی کلود به یه سری یافته‌ی تئوری درباره‌ی «رمزنگاری شبکه‌ای» (روش‌هایی برای مقاوم‌سازی داده‌ها در برابر کامپیوترهای کوانتومی) رسیده و چهارتا مقاله در این زمینه منتشر کرده.",
-   "• به گفته‌ی آنتروپیک، یکی از مقاله‌ها یه الگوریتم کوانتومی رو معرفی می‌کنه که از نظر تئوری و برای کلیدهای خیلی بزرگ‌تر از حد واقعی، بعضی مسائل ریاضیِ پشت استانداردهای ML-KEM و ML-DSA رو سریع‌تر از قبل حل می‌کنه؛ اما برای کلیدهای واقعی و امروزی به‌شدت کُنده و خطری برای امنیت سیستم‌های فعلی نداره.",
-   "• گروهی از رمزنگارهای مستقل (CIRG) که آنتروپیک ۱۶ نوامبر نتایج رو باهاشون به اشتراک گذاشته بود، توی ارزیابی اولیه‌شون گفتن هزینه‌ی این حمله روی استانداردهای فعلی هنوز در حد «کهکشانیه» و خیلی از تهدید عملی دوره، هرچند ممکنه در آینده این روش بهتر بشه.",
-   "• با اینکه این نتیجه کمی از اطمینان بلندمدت به شبکه‌های «ساختاریافته» کم کرده، آنتروپیک میگه سه مقاله‌ی دیگه‌ش اعتماد به شبکه‌های «بدون ساختار» رو بالاتر برده و گروه CIRG هم این بخش رو نشانه‌ی خوبی برای امنیت اون سیستم‌ها دونسته."
-  ],
-  "why": "حکایتش مثل این می‌مونه که یه ماشین مسابقه‌ای بسازن که فقط تو اتوبان‌های بی‌نهایت‌دراز رکورد بزنه، ولی تو خیابون‌های واقعی از دوچرخه هم عقب بیفته؛ با این حال هر دو گروه توصیه می‌کنن انتقال به رمزنگاری پساکوانتومی ادامه پیدا کنه و از سیستم‌های ترکیبی و انعطاف‌پذیر استفاده بشه تا اگه روزی یه روش لنگ زد، سریع بشه عوضش کرد. 🔐",
-  "why_label": "حرف آخر",
-  "tags": [
-   "آنتروپیک",
-   "کوانتوم"
-  ]
- },
- "updated": "2026-11-30T23:07:26+00:00",
  "ai": {
   "title": "آنتروپیک با کلود، چهار مقاله درباره رمزنگاری شبکه‌ای منتشر کرد",
   "short": "آنتروپیک و رمزنگاری",
@@ -143,5 +98,50 @@
    "v": 2,
    "src": "d6fbb208a22a"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://cirg.org/statements/1/\n\nAll four papers are available here: https://github.com/anthropics/formal-math/tree/main/lattices",
+   "date": 1796079692,
+   "media": [],
+   "links": [
+    "https://cirg.org/statements/1/",
+    "https://github.com/anthropics/formal-math/tree/main/lattices"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://cirg.org/statements/1/",
+   "domain": "cirg.org",
+   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+   "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+   "image": null,
+   "site": "cirg.org"
+  }
+ ],
+ "article": {
+  "title": "شرکت آنتروپیک اعلام کرده با کمک مدل‌های منتشرنشده‌ی کلود به یه سری یافته‌ی تئوری درباره‌ی «رمزنگاری شبکه‌ای» (روش‌هایی برای مقاوم‌سازی داده‌ها در برابر کامپیوترهای کوانتومی) رسیده و چهارتا مقاله در این زمینه منتشر کرده",
+  "source_title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using…",
+  "body": [
+   "شرکت آنتروپیک اعلام کرده با کمک مدل‌های منتشرنشده‌ی کلود به یه سری یافته‌ی تئوری درباره‌ی «رمزنگاری شبکه‌ای» (روش‌هایی برای مقاوم‌سازی داده‌ها در برابر کامپیوترهای کوانتومی) رسیده و چهارتا مقاله در این زمینه منتشر کرده.",
+   "• به گفته‌ی آنتروپیک، یکی از مقاله‌ها یه الگوریتم کوانتومی رو معرفی می‌کنه که از نظر تئوری و برای کلیدهای خیلی بزرگ‌تر از حد واقعی، بعضی مسائل ریاضیِ پشت استانداردهای ML-KEM و ML-DSA رو سریع‌تر از قبل حل می‌کنه؛ اما برای کلیدهای واقعی و امروزی به‌شدت کُنده و خطری برای امنیت سیستم‌های فعلی نداره.",
+   "• گروهی از رمزنگارهای مستقل (CIRG) که آنتروپیک ۱۶ نوامبر نتایج رو باهاشون به اشتراک گذاشته بود، توی ارزیابی اولیه‌شون گفتن هزینه‌ی این حمله روی استانداردهای فعلی هنوز در حد «کهکشانیه» و خیلی از تهدید عملی دوره، هرچند ممکنه در آینده این روش بهتر بشه.",
+   "• با اینکه این نتیجه کمی از اطمینان بلندمدت به شبکه‌های «ساختاریافته» کم کرده، آنتروپیک میگه سه مقاله‌ی دیگه‌ش اعتماد به شبکه‌های «بدون ساختار» رو بالاتر برده و گروه CIRG هم این بخش رو نشانه‌ی خوبی برای امنیت اون سیستم‌ها دونسته."
+  ],
+  "why": "حکایتش مثل این می‌مونه که یه ماشین مسابقه‌ای بسازن که فقط تو اتوبان‌های بی‌نهایت‌دراز رکورد بزنه، ولی تو خیابون‌های واقعی از دوچرخه هم عقب بیفته؛ با این حال هر دو گروه توصیه می‌کنن انتقال به رمزنگاری پساکوانتومی ادامه پیدا کنه و از سیستم‌های ترکیبی و انعطاف‌پذیر استفاده بشه تا اگه روزی یه روش لنگ زد، سریع بشه عوضش کرد. 🔐",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آنتروپیک",
+   "کوانتوم"
+  ]
+ },
+ "updated": "2026-12-01T05:10:22+00:00"
 }
