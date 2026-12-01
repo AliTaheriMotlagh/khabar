@@ -18,6 +18,24 @@
   "text": "رفقا، توی عکسی که کاربر @llm_wizard از یه اسلاید ارائه انویدیا گذاشته، خانواده مدل‌های باز، بهینه و هوشمند Nemotron دیده میشه و خود پست هم به «سوپر سایز» بودن مدل Super 4 اشاره کرده. 👀\n\n• طبق نوشته‌های اسلاید، مدل‌های Lightning 3.5 (30B-A3B)، Super VL 3.5 (120B-A12B) و Ultra 3 (550B-A55B) همین الان در دسترس هستن.\n• مدل جدید Super 4 هم با یه فلش زیر Super VL 3.5 نشون داده شده، کنارش مشخصه 420B-A20B خورده و فعلاً برچسب «به‌زودی» داره.\n\nتوی این پست و اسلاید تاریخ دقیق عرضه یا جزئیات فنی بیشتری درباره مدل جدید دیده نمیشه.",
   "date": "2026-12-01T16:43:58+00:00"
  },
+ "ai": {
+  "title": "انویدیا مدل‌های Nemotron 4 را با سایزهای ۳۰ تا ۵۵۰ میلیارد پارامتری معرفی کرد",
+  "short": "انویدیا: Nemotron 4",
+  "topics": [
+   "انویدیا"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0e8e8c358fa5",
+  "en": {
+   "title": "Nemotron 4 Super Size Model Released by Google",
+   "short": "Google releases Nemotron 4 Super Size model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "fc86be578193"
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -54,23 +72,5 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-01T16:55:45+00:00",
- "ai": {
-  "title": "انویدیا مدل‌های Nemotron 4 را با سایزهای ۳۰ تا ۵۵۰ میلیارد پارامتری معرفی کرد",
-  "short": "انویدیا: Nemotron 4",
-  "topics": [
-   "انویدیا"
-  ],
-  "type": "ابزار و محصول",
-  "model": "qwen3.5-9b-q4_k_m",
-  "v": 2,
-  "src": "0e8e8c358fa5",
-  "en": {
-   "title": "Nemotron 4 Super Size Model Released by Google",
-   "short": "Google releases Nemotron 4 Super Size model",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "fc86be578193"
-  }
- }
+ "updated": "2026-12-01T18:16:17+00:00"
 }
