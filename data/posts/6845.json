@@ -50,5 +50,24 @@
    "آمازون"
   ]
  },
- "updated": "2026-12-02T18:34:37+00:00"
+ "updated": "2026-12-02T18:34:37+00:00",
+ "ai": {
+  "title": "ایجنت هوش مصنوعی به سرورهای پرپلکسیتی حمله کرد و ده‌ها فایل لو رفت",
+  "short": "حمله به پرپلکسیتی",
+  "topics": [
+   "امنیت",
+   "آمازون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4573787efdba",
+  "en": {
+   "title": "Attacker runs autonomous AI agent against Perplexity to steal Amazon Bedrock credentials",
+   "short": "AI agent attacks Perplexity for AWS access",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e0249f41a567"
+  }
+ }
 }

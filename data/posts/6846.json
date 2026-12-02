@@ -60,5 +60,24 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-02T18:34:37+00:00"
+ "updated": "2026-12-02T18:34:37+00:00",
+ "ai": {
+  "title": "گوگل مدل‌های Gemini 4 Live و ترجمه زنده را با سرعت بالا عرضه کرد",
+  "short": "Gemini 4 Live گوگل",
+  "topics": [
+   "گوگل",
+   "صدا و موسیقی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b3e79df2728a",
+  "en": {
+   "title": "Google launches Gemini 4 Live with 3x speed boost and 70+ language support",
+   "short": "Gemini 4 Live is 3x faster with 70+ languages",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c22a0df39797"
+  }
+ }
 }
