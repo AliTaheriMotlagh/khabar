@@ -1,0 +1,83 @@
+{
+ "id": 6851,
+ "url": "https://t.me/dlmehr/6851",
+ "date": "2026-12-02T18:55:41+00:00",
+ "text": "https://fxtwitter.com/kimmonismus/status/2128180627715313939?a=QCiY1DkFbahei17EsGY&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "c369ce1438cb",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/kimmonismus/status/2128180627715313939?a=QCiY1DkFbahei17EsGY&s=52",
+  "site": "FxTwitter",
+  "title": "Chubby ♨️ (@kimmonismus)",
+  "description": "One of the biggest problems with voice agents is the small stuff. They sound great in a demo, then read \"18 St. Charles St.\" back as \"18 Street Charles Street\".\nOn a real call that means a driver at the wrong pickup point, or a customer who hears the wrong…",
+  "image": "https://cdn4.telesco.pe/file/TYsurJenZuM_WreVxPD0a5b3YjqEmGRSZgx21BqtHxQ0zfyTaSz3sswG3RJfAAp0jbs57TidE40kfeB6SxknwC-YIG_J2daAo6033groh50BL0t1szIDaQE1wozOvuyezgQYgD5pmkUcarXBsE7JGJFuQwNmGhwRxjH10OHK8Q0T0cO8mjnQ8JFb-P9AB1mYXLhpNZw3-u3zMStkjOldOxc2scYXMpUVKPEmnbyF3DMhyZqRLM5Txs_YK273qYYQXXgfLE4kYJWV8Ue-dDiwq0uoQ2VTXKH2a8raMCnsc_P516rQX__uBYeKiYjV00UQsfY576K7DgHKePxQvPgJuw.jpg"
+ },
+ "gholam": {
+  "text": "سلام رفیق! یکی از دردسرهای همیشگیِ دستیارهای صوتی هوش مصنوعی اینه که تو دمو مثل بلبل حرف می‌زنن، ولی سر تماس واقعی مثلاً آدرس «18 St. Charles St.» رو اشتباهی «18 Street Charles Street» می‌خونن؛ همین سوتیِ ریز هم باعث می‌شه راننده بره یه آدرس دیگه یا مشتری کلافه بشه و اپراتور انسانی بخواد. 🎙️\n\nبه گفته نویسنده این پست، شرکت فیش آدیو (Fish Audio) دقیقاً برای حل همین مشکل دوتا مدل جدید به اسم‌های S3 Pro و Transcribe Stream 2 رو عرضه کرده تا کار کردن با خط‌های تلفن واقعی شدنی‌تر بشه:\n\n• مدل S3 Pro برای تبدیل متن به صداست که اسم‌ها، آدرس‌ها، دوز دارو و مبلغ‌ها رو طبیعی می‌خونه؛ فیش آدیو تو صفحه این مدل نوشته تأخیرش حدود ۱۰۰ میلی‌ثانیه‌ست و با استناد به بنچمارک‌هایی مثل Artificial Analysis و Cekura ادعا کرده دقت تلفظش ۹۵.۸ درصد و خواندن اعداد و آدرس‌هاش ۱۰۰ درصده.\n• در کنارش، Transcribe Stream 2 برای تبدیل صدا به متنه تا بفهمه تماس‌گیرنده واقعاً حرفش تموم شده یا نه، و به گفته این شرکت تو خط‌های شلوغ هم برای تشخیص اسم و ایمیل و شماره دقت بالایی داره و پریدن وسط حرف رو طبیعی مدیریت می‌کنه.\n• نویسنده پست قیمت S3 Pro رو حدود ۰.۸۸ دلار در ساعت (نزدیک به یک‌سوم قیمت ElevenLabs) اعلام کرده و خود فیش آدیو هم وعده کاهش ۵۰ درصدی هزینه برای کسب‌وکارها و یه ماه استفاده رایگان (برای ثبت‌نام تا ۴۸ ساعت بعد از پست معرفیش) گذاشته.",
+  "date": "2026-12-02T18:56:29+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2128180627715313939",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "One of the biggest problems with voice agents is the small stuff. They sound great in a demo, then read \"18 St. Charles St.\" back as \"18 Street Charles Street\".\n\nOn a real call that means a driver at the wrong pickup point, or a customer who hears the wrong amount and asks for a human.\n\n@FishAudio just launched S3 Pro, a text-to-speech model built to read amounts, doses, addresses and names the way a person would say them. Alongside it they shipped transcribe-stream-2, the speech-to-text side that can tell when a caller is actually done talking.\n\nFish Audio puts S3 Pro at about $0.88 per hour of audio, roughly a third of ElevenLabs' price.\n\nThis is the part of voice AI that decides whether companies put it on their real phone lines.",
+   "date": 1796232775,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYjQ-lDWsAEZfyd.jpg?name=orig",
+     "ratio": 0.8287
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Fish Audio",
+     "handle": "FishAudio",
+     "avatar": "https://pbs.twimg.com/profile_images/2081294228852989952/IIWh4zkw_200x200.jpg"
+    },
+    "text": "Introducing S3 Pro and Transcribe Stream 2, a big step forward for voice AI.\n\nUntil now, enterprises have had to choose a voice model that's fast, expressive or accurate, never all together. \n\nToday, we're solving that.\n\nS3 Pro is our new text-to-speech model. It's fast, natural, expressive, and precisely controllable in 90+ languages.\n\nTranscribe Stream 2 is our realtime speech-to-text model. It handles interruptions naturally and is the most accurate STT model for names, emails, and numbers, even on noisy phone lines.\n\nBoth are production-ready and live today.\n\nFor enterprises: We'll cut your voice AI costs by 50%. If we don't, We will cover your Fish Audio bill for 12 months: http://s.fish.audio/pft5d2\n\nTo celebrate this launch, we're offering everyone one month of S3 Pro (free if you sign up in the next 48 hours): http://s.fish.audio/r5g63q",
+    "date": 1796231315,
+    "media": [
+     {
+      "type": "video",
+      "src": "https://video.twimg.com/amplify_video/2128172883310673920/vid/avc1/1280x720/BiklfzG1g-yG0bzY.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128172883310673920/img/Qbb52kRudRyY_AUs.jpg",
+      "ratio": 0.5625,
+      "duration": 165.582,
+      "gif": false
+     }
+    ],
+    "links": [
+     "http://s.fish.audio/pft5d2",
+     "http://s.fish.audio/r5g63q"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یکی از دردسرهای همیشگیِ دستیارهای صوتی هوش مصنوعی اینه که تو دمو مثل بلبل حرف می‌زنن، ولی سر تماس واقعی مثلاً آدرس «18 St",
+  "source_title": "One of the biggest problems with voice agents is the small stuff. They sound great in a demo, then read \"18 St. Charles St.\" back as \"18…",
+  "body": [
+   "یکی از دردسرهای همیشگیِ دستیارهای صوتی هوش مصنوعی اینه که تو دمو مثل بلبل حرف می‌زنن، ولی سر تماس واقعی مثلاً آدرس «18 St. Charles St.» رو اشتباهی «18 Street Charles Street» می‌خونن؛ همین سوتیِ ریز هم باعث می‌شه راننده بره یه آدرس دیگه یا مشتری کلافه بشه و اپراتور انسانی بخواد. 🎙️",
+   "به گفته نویسنده این پست، شرکت فیش آدیو (Fish Audio) دقیقاً برای حل همین مشکل دوتا مدل جدید به اسم‌های S3 Pro و Transcribe Stream 2 رو عرضه کرده تا کار کردن با خط‌های تلفن واقعی شدنی‌تر بشه:",
+   "• مدل S3 Pro برای تبدیل متن به صداست که اسم‌ها، آدرس‌ها، دوز دارو و مبلغ‌ها رو طبیعی می‌خونه؛ فیش آدیو تو صفحه این مدل نوشته تأخیرش حدود ۱۰۰ میلی‌ثانیه‌ست و با استناد به بنچمارک‌هایی مثل Artificial Analysis و Cekura ادعا کرده دقت تلفظش ۹۵.۸ درصد و خواندن اعداد و آدرس‌هاش ۱۰۰ درصده.",
+   "• در کنارش، Transcribe Stream 2 برای تبدیل صدا به متنه تا بفهمه تماس‌گیرنده واقعاً حرفش تموم شده یا نه، و به گفته این شرکت تو خط‌های شلوغ هم برای تشخیص اسم و ایمیل و شماره دقت بالایی داره و پریدن وسط حرف رو طبیعی مدیریت می‌کنه.",
+   "• نویسنده پست قیمت S3 Pro رو حدود ۰.۸۸ دلار در ساعت (نزدیک به یک‌سوم قیمت ElevenLabs) اعلام کرده و خود فیش آدیو هم وعده کاهش ۵۰ درصدی هزینه برای کسب‌وکارها و یه ماه استفاده رایگان (برای ثبت‌نام تا ۴۸ ساعت بعد از پست معرفیش) گذاشته."
+  ],
+  "why": null,
+  "tags": [
+   "صدا و موسیقی",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-02T19:25:44+00:00"
+}
