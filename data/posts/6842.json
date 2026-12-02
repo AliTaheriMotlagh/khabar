@@ -58,5 +58,24 @@
    "آموزش"
   ]
  },
- "updated": "2026-12-02T16:21:29+00:00"
+ "updated": "2026-12-02T16:21:29+00:00",
+ "ai": {
+  "title": "دستیار هوش مصنوعی آنا (Anna) برای مدیریت زندگی خانوادگی و مدرسه",
+  "short": "دستیار آنا برای خانواده",
+  "topics": [
+   "ایجنت",
+   "آموزش"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "686df4d3e47e",
+  "en": {
+   "title": "Parents pay for Anna despite free personal agents available",
+   "short": "Parents choose paid Anna over free agents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "71840bab541f"
+  }
+ }
 }
