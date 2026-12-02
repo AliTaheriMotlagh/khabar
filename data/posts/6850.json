@@ -1,0 +1,62 @@
+{
+ "id": 6850,
+ "url": "https://t.me/dlmehr/6850",
+ "date": "2026-12-02T18:47:19+00:00",
+ "text": "https://fxtwitter.com/arjunkmrm/status/2128150195246661867?a=gMnnHTMpucXhR4vxOXg&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "3a0cd988c1f2",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/arjunkmrm/status/2128150195246661867?a=gMnnHTMpucXhR4vxOXg&s=52",
+  "site": "FxTwitter · hatchery.build",
+  "title": "june (@arjunkmrm)",
+  "description": "I wrote about the bitter lesson for agent memory.\nWe show that an agent running SQL queries on its own event logs achieves SOTA on all major memory benchmarks, and scales with model intelligence.\nWe also found that dreaming doesn't add meaningful gains…",
+  "image": "https://cdn4.telesco.pe/file/Pc9lGztKSzbehx3iquLITgT9IZ-dojcXFSWzHamptpBj-bQF3lfQ6vr-SNTEG40-pHSGnD3SN3BIi8xLuCgqNPNiUuNlDWGIjc5TaeIK9kHOMN15Vs5TEa4J9oLjdD3_QU0OMag3HpDSs5uPCgatgDIcHpY3UU3g9XF2cTnwpnb8zW-87eEhr6YW7dpoV9F4U54IyaqR3teOZa51y_vSufE0eroxjjjMyBgElNSwJu18lLAj0rTva_-jqyl5Tu5D-pi_Y-eCBlKS_kAFfywrXZ4V8eyohPgJaqzAzU2xqW8kphaoYwBglhAs6F4ZIjsWRPFD4cz2LKA8Qa_UaGIwMA.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفیق، یه نویسنده و پژوهشگر (با نام کاربری arjunkmrm) مقاله تازه‌ای درباره حافظه ایجنت‌های هوش مصنوعی منتشر کرده و سراغ همون «درس تلخ» معروف ریچارد ساتن رفته؛ یعنی روش‌های ساده و عمومی آخرش از سیستم‌های پیچیده و دست‌ساز جلو می‌زنن. نویسنده وضعیت مدل‌های هوش مصنوعی رو شبیه شخصیت فیلم «ممنتو» می‌دونه که حافظه بلندمدت ندارن و توضیح می‌ده سیستم‌های فعلی وقتی می‌خوان تجربه‌ها رو از قبل خلاصه و فشرده کنن، کلی جزئیات به‌دردبخور رو از قلم می‌ندازن.\n\nایشون می‌گه توی آزمایش‌هاشون بی‌خیال خلاصه‌سازی قبلی شدن و گذاشتن ایجنت مستقیم روی لاگ‌های خام و دست‌نخورده خودش با SQL سرچ بزنه؛ به گفته خودشون این کار روی بنچمارک‌های اصلی حافظه به بهترین نتایج رسیده و با باهوش‌تر شدن مدل‌ها، حتی «رویاپردازی» یا مرتب‌سازی حافظه تو زمان بیکاری هم برتری خاصی نسبت به آرشیو خام نداشته. پیشنهاد نهایی مقاله هم اینه که به جای دستکاری اطلاعات از قبل، یه ساختار لایه‌ای روی همین لاگ‌های ثابت بسازیم تا هوش مصنوعی موقع نیاز خودش سر فرصت بگرده و دنبال جواب بره؛ البته چون بخش پایانی مقاله و عدد و رقم دقیق آزمایش‌ها توی متنِ در دسترس کامل نیومده، این نتایج فعلاً در حد گزارش خود نویسنده‌ست. 💡",
+  "date": "2026-12-02T18:47:52+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/arjunkmrm/status/2128150195246661867",
+   "domain": "x.com",
+   "author": {
+    "name": "june",
+    "handle": "arjunkmrm",
+    "avatar": "https://pbs.twimg.com/profile_images/2041803900513349637/BlfDkixk_200x200.jpg"
+   },
+   "text": "I wrote about the bitter lesson for agent memory.\n\nWe show that an agent running SQL queries on its own event logs achieves SOTA on all major memory benchmarks, and scales with model intelligence.\n\nWe also found that dreaming doesn't add meaningful gains over raw logs as models get more capable.\n\nCurrent memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. As model capability increases, they get better at finding relevant information directly from the uncompressed logs. An engineered memory store eventually becomes a bottleneck.\n\nInspired by information theory (and epistemic foraging), this essay proposes that the goal of memory systems is to increase the epistemic value of search over an event log. It also suggests a design for a memory system that's built as a hierarchy of derived views over an immutable event log. \n\nRead more here:\nhttps://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "date": 1796225520,
+   "media": [],
+   "links": [
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "domain": "hatchery.build",
+   "title": "The bitter lesson for agent memory",
+   "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+   "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+   "site": "Hatchery"
+  }
+ ],
+ "article": {
+  "title": "یه نویسنده و پژوهشگر (با نام کاربری arjunkmrm) مقاله تازه‌ای درباره حافظه ایجنت‌های هوش مصنوعی منتشر کرده و سراغ همون «درس تلخ» معروف ریچارد ساتن رفته",
+  "source_title": "I wrote about the bitter lesson for agent memory.",
+  "body": [
+   "یه نویسنده و پژوهشگر (با نام کاربری arjunkmrm) مقاله تازه‌ای درباره حافظه ایجنت‌های هوش مصنوعی منتشر کرده و سراغ همون «درس تلخ» معروف ریچارد ساتن رفته؛ یعنی روش‌های ساده و عمومی آخرش از سیستم‌های پیچیده و دست‌ساز جلو می‌زنن. نویسنده وضعیت مدل‌های هوش مصنوعی رو شبیه شخصیت فیلم «ممنتو» می‌دونه که حافظه بلندمدت ندارن و توضیح می‌ده سیستم‌های فعلی وقتی می‌خوان تجربه‌ها رو از قبل خلاصه و فشرده کنن، کلی جزئیات به‌دردبخور رو از قلم می‌ندازن.",
+   "ایشون می‌گه توی آزمایش‌هاشون بی‌خیال خلاصه‌سازی قبلی شدن و گذاشتن ایجنت مستقیم روی لاگ‌های خام و دست‌نخورده خودش با SQL سرچ بزنه؛ به گفته خودشون این کار روی بنچمارک‌های اصلی حافظه به بهترین نتایج رسیده و با باهوش‌تر شدن مدل‌ها، حتی «رویاپردازی» یا مرتب‌سازی حافظه تو زمان بیکاری هم برتری خاصی نسبت به آرشیو خام نداشته. پیشنهاد نهایی مقاله هم اینه که به جای دستکاری اطلاعات از قبل، یه ساختار لایه‌ای روی همین لاگ‌های ثابت بسازیم تا هوش مصنوعی موقع نیاز خودش سر فرصت بگرده و دنبال جواب بره؛ البته چون بخش پایانی مقاله و عدد و رقم دقیق آزمایش‌ها توی متنِ در دسترس کامل نیومده، این نتایج فعلاً در حد گزارش خود نویسنده‌ست. 💡"
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-02T18:53:27+00:00"
+}
