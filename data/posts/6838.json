@@ -1,0 +1,83 @@
+{
+ "id": 6838,
+ "url": "https://t.me/dlmehr/6838",
+ "date": "2026-12-02T04:37:23+00:00",
+ "text": "https://fxtwitter.com/zixuanli_/status/2127979176611193169?a=mYjcbA-HAHRz2IawmeU&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "cbe3f63a83c7",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/zixuanli_/status/2127979176611193169?a=mYjcbA-HAHRz2IawmeU&s=52",
+  "site": "FxTwitter · docs.z.ai",
+  "title": "Zixuan Li (@ZixuanLi_)",
+  "description": "GLM-5.4 API is available and production-ready, with pricing unchanged from GLM-5.3.\nIt handles multi-step coding and agent work more reliably. For simpler requests where you want to reduce thinking time, try prompting for faster convergence or lowering the…",
+  "image": "https://cdn4.telesco.pe/file/gMAZxg2PY-ieLYdivj_FIrRGG9o5dZWCeSuVYGEV1cJPsGOJa6A4K6pJquOplWrLqT4bJ88A22d9Qu2k5EfsGGGqJXAZlZ_zmYlcCScn2C6sBTmcuGuvs_VMrcIsXXqiUoheRzDpOM-fKqNF-7qA_rIf64USm80tKq7KsgVysdt21zfTWMEAII1BeGDt4HvcNMh1lZ1sVirIsRLG0b7KqPaEf_U6DdHedL5Fds9I56uckWf6DITevEa-jgXiOJZNiqedSgOHonNjVsQs72VDi9iag5EmX9mi4fV_Ph56aOzM_fidvhkTET5g0qpyDh_yPdbD8wmshRFG5Ubko5f35Q.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، خبر اومده که API مدل جدید GLM-5.4 از طرف Z.ai منتشر شده و طبق اعلام این شرکت و نویسنده پست، با همون قیمت قبلی GLM-5.3 در دسترس قرار گرفته. نکته جالبش معماری «لوپ ترنسفورمر» هست؛ یعنی مدل به جای اینکه تعداد پارامترهاش رو زیاد کنه، ۲۸ لایه از مدل پایه رو دو دور می‌چرخونه تا عمیق‌تر فکر کنه—یه جورایی مثل اینکه به جای بزرگ‌تر کردن قابلمه، بذاری غذا یه قل بیشتر بخوره و جا بیفته! 💡\n\n• طبق مستندات رسمی Z.ai، این مدل از ورودی متن، تصویر، ویدیو و فایل پشتیبانی می‌کنه، تا ۱ میلیون توکن فضا داره و حداکثر خروجی‌اش ۱۲۸ هزار توکنه.\n• شرکت سازنده می‌گه قدرت استدلالش به حد مدل‌های ۲ تا ۳ تریلیون پارامتری رسیده و توی کدنویسی چندمرحله‌ای، کارهای ایجنتی و حتی نوشتن کد برای بازی و مدل‌سازی سه‌بعدی بهتر عمل می‌کنه.\n• البته خود Z.ai و نویسنده پست اشاره کردن که مدل یه عیب هم داره و گاهی زیادی توی «فکر کردن ماراتنی» گیر می‌کنه؛ پس برای کارهای ساده بهتره میزان تلاش فکریش رو بیارین پایین یا ازش بخواین زودتر جمع‌بندی کنه.",
+  "date": "2026-12-02T04:38:04+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ZixuanLi_/status/2127979176611193169",
+   "domain": "x.com",
+   "author": {
+    "name": "Zixuan Li",
+    "handle": "ZixuanLi_",
+    "avatar": "https://pbs.twimg.com/profile_images/2063659642111332353/jaPleXSN_200x200.jpg"
+   },
+   "text": "GLM-5.4 API is available and production-ready, with pricing unchanged from GLM-5.3.\n\nIt handles multi-step coding and agent work more reliably. For simpler requests where you want to reduce thinking time, try prompting for faster convergence or lowering the thinking effort.\n\nhttp://docs.z.ai/guides/llm/glm-5.4",
+   "date": 1796184746,
+   "media": [],
+   "links": [
+    "http://docs.z.ai/guides/llm/glm-5.4"
+   ],
+   "quote": {
+    "author": {
+     "name": "Z.ai",
+     "handle": "Zai_org",
+     "avatar": "https://pbs.twimg.com/profile_images/1970775077181411328/W8XKaUIh_200x200.jpg"
+    },
+    "text": "GLM-5.4 API is now available on https://Z.ai API Platform (https://api.z.ai) and across partner ecosystems.\n\nStronger performance with the Loop Transformer architecture. Pricing remains the same as GLM-5.3.",
+    "date": 1796184566,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HYgX2DBWMAA8NJ9.jpg?name=orig",
+      "ratio": 0.5222
+     }
+    ],
+    "links": [
+     "https://Z.ai",
+     "https://api.z.ai"
+    ]
+   }
+  },
+  {
+   "kind": "link",
+   "url": "https://docs.z.ai/guides/llm/glm-5.4",
+   "domain": "docs.z.ai",
+   "title": "GLM-5.4 - Overview - Z.AI DEVELOPER DOCUMENT",
+   "description": null,
+   "image": "https://zhipu-32152247.mintlify.site/_mintlify/api/og/v2?division=Models&title=GLM-5.4&theme=e598d81587661c063148304b&signature=72e0fa199a4041f8be4419d7d4acca89bec4d009923bda31be39c3cbb877fbbf",
+   "site": "Overview - Z.AI DEVELOPER DOCUMENT"
+  }
+ ],
+ "article": {
+  "title": "API مدل جدید GLM-5.4 از طرف Z.ai منتشر شده و طبق اعلام این شرکت و نویسنده پست، با همون قیمت قبلی GLM-5.3 در دسترس قرار گرفته",
+  "source_title": "GLM-5.4 API is available and production-ready, with pricing unchanged from GLM-5.3.",
+  "body": [
+   "API مدل جدید GLM-5.4 از طرف Z.ai منتشر شده و طبق اعلام این شرکت و نویسنده پست، با همون قیمت قبلی GLM-5.3 در دسترس قرار گرفته. نکته جالبش معماری «لوپ ترنسفورمر» هست؛ یعنی مدل به جای اینکه تعداد پارامترهاش رو زیاد کنه، ۲۸ لایه از مدل پایه رو دو دور می‌چرخونه تا عمیق‌تر فکر کنه—یه جورایی مثل اینکه به جای بزرگ‌تر کردن قابلمه، بذاری غذا یه قل بیشتر بخوره و جا بیفته! 💡",
+   "• طبق مستندات رسمی Z.ai، این مدل از ورودی متن، تصویر، ویدیو و فایل پشتیبانی می‌کنه، تا ۱ میلیون توکن فضا داره و حداکثر خروجی‌اش ۱۲۸ هزار توکنه.",
+   "• شرکت سازنده می‌گه قدرت استدلالش به حد مدل‌های ۲ تا ۳ تریلیون پارامتری رسیده و توی کدنویسی چندمرحله‌ای، کارهای ایجنتی و حتی نوشتن کد برای بازی و مدل‌سازی سه‌بعدی بهتر عمل می‌کنه.",
+   "• البته خود Z.ai و نویسنده پست اشاره کردن که مدل یه عیب هم داره و گاهی زیادی توی «فکر کردن ماراتنی» گیر می‌کنه؛ پس برای کارهای ساده بهتره میزان تلاش فکریش رو بیارین پایین یا ازش بخواین زودتر جمع‌بندی کنه."
+  ],
+  "why": null,
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-02T04:41:27+00:00"
+}

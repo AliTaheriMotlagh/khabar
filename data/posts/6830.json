@@ -18,51 +18,6 @@
   "text": "رفقا، آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده؛ به قولی دیگه بازار مدل‌های وزن‌باز قدرتمند فقط دست آزمایشگاه‌های چینی نیست و آمازون هم دست‌پر اومده تو گود. 🤖\n\n• طبق اعلام آمازون، Ergo بین مدل‌های وزن‌باز آمریکایی توی هر هفت بنچمارک کدنویسیِ گزارش‌شده اول شده و در تست DeepSWE امتیاز ۷۴.۲٪ گرفته (پایین‌تر از مدل Kimi K3.1 Pro با ۷۷.۹٪). توی ارزیابی داخلی خود آمازون (AI SWE) هم با امتیاز ۶۵.۴ از کیمی و نسل قبلی مدل‌های بسته مثل GPT-5.5 جلو زده، هرچند هنوز به مدل‌های بسته جدیدی مثل Opus 5.5 و GPT-6 Astra نمی‌رسه.\n• آمازون می‌گه این مدل توی تست‌های مهندسی نرم‌افزار به طور میانگین ۱۴.۳ دقیقه زمان و ۱.۴۱ دلار هزینه برای هر کار داشته که ۵۰٪ سریع‌تر و حدود ۱۰٪ ارزون‌تر از Kimi K3.1 Pro بوده.\n• نویسنده پست هم نوشته که این مدل ۱.۱ تریلیون پارامتر (۵۵ میلیارد فعال) و پنجره متنی یک میلیونی داره و روی Bedrock با سرعت بالای ۴۰۰ توکن در ثانیه و قیمت ۱ دلار ورودی و ۳ دلار خروجی برای هر میلیون توکن عرضه شده.\n\nاون‌طور که آمازون توضیح داده، وزن‌باز بودن این مدل باعث می‌شه شرکت‌ها بتونن اون رو روی سخت‌افزارهای خودشون اجرا کنن یا با داده‌های اختصاصی‌شون شخصی‌سازیش کنن.",
   "date": "2026-12-01T18:32:50+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2127830217989197963",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "What?! Amazon just released the best US open-weights model on all seven coding benchmarks it reports.\n\n- 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2). Only China's Kimi K3.1 Pro scores higher.\n\n- $1 input / $3 output per million tokens, 400+ tokens per second on Bedrock. 1.1T parameters, 55B active, 1M context.\n\nUntil now the best open models mostly came from Chinese labs. \n\nNow any company can download a US model, run it on its own servers and get coding agents close to the frontier for a fraction of the price!",
-   "date": 1796149231,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYeR3tAXwAAjLAG.jpg?name=orig",
-     "ratio": 0.553
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYeR6nrWEAARF0_.jpg?name=orig",
-     "ratio": 0.5226
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده",
-  "source_title": "What?! Amazon just released the best US open-weights model on all seven coding benchmarks it reports.",
-  "body": [
-   "آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده؛ به قولی دیگه بازار مدل‌های وزن‌باز قدرتمند فقط دست آزمایشگاه‌های چینی نیست و آمازون هم دست‌پر اومده تو گود. 🤖",
-   "• طبق اعلام آمازون، Ergo بین مدل‌های وزن‌باز آمریکایی توی هر هفت بنچمارک کدنویسیِ گزارش‌شده اول شده و در تست DeepSWE امتیاز ۷۴.۲٪ گرفته (پایین‌تر از مدل Kimi K3.1 Pro با ۷۷.۹٪). توی ارزیابی داخلی خود آمازون (AI SWE) هم با امتیاز ۶۵.۴ از کیمی و نسل قبلی مدل‌های بسته مثل GPT-5.5 جلو زده، هرچند هنوز به مدل‌های بسته جدیدی مثل Opus 5.5 و GPT-6 Astra نمی‌رسه.",
-   "• آمازون می‌گه این مدل توی تست‌های مهندسی نرم‌افزار به طور میانگین ۱۴.۳ دقیقه زمان و ۱.۴۱ دلار هزینه برای هر کار داشته که ۵۰٪ سریع‌تر و حدود ۱۰٪ ارزون‌تر از Kimi K3.1 Pro بوده.",
-   "• نویسنده پست هم نوشته که این مدل ۱.۱ تریلیون پارامتر (۵۵ میلیارد فعال) و پنجره متنی یک میلیونی داره و روی Bedrock با سرعت بالای ۴۰۰ توکن در ثانیه و قیمت ۱ دلار ورودی و ۳ دلار خروجی برای هر میلیون توکن عرضه شده."
-  ],
-  "why": "اون‌طور که آمازون توضیح داده، وزن‌باز بودن این مدل باعث می‌شه شرکت‌ها بتونن اون رو روی سخت‌افزارهای خودشون اجرا کنن یا با داده‌های اختصاصی‌شون شخصی‌سازیش کنن.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "آمازون",
-   "کدنویسی",
-   "ایجنت"
-  ]
- },
- "updated": "2026-12-01T18:34:30+00:00",
  "ai": {
   "title": "آمازون مدل وزن‌باز Amazon Ergo را عرضه کرد: برتر در هفت بنچمارک کدنویسی",
   "short": "مدل Amazon Ergo",
@@ -162,5 +117,50 @@
    "src": "45dde4bd1e56",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2127830217989197963",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "What?! Amazon just released the best US open-weights model on all seven coding benchmarks it reports.\n\n- 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2). Only China's Kimi K3.1 Pro scores higher.\n\n- $1 input / $3 output per million tokens, 400+ tokens per second on Bedrock. 1.1T parameters, 55B active, 1M context.\n\nUntil now the best open models mostly came from Chinese labs. \n\nNow any company can download a US model, run it on its own servers and get coding agents close to the frontier for a fraction of the price!",
+   "date": 1796149231,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYeR3tAXwAAjLAG.jpg?name=orig",
+     "ratio": 0.553
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYeR6nrWEAARF0_.jpg?name=orig",
+     "ratio": 0.5226
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده",
+  "source_title": "What?! Amazon just released the best US open-weights model on all seven coding benchmarks it reports.",
+  "body": [
+   "آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده؛ به قولی دیگه بازار مدل‌های وزن‌باز قدرتمند فقط دست آزمایشگاه‌های چینی نیست و آمازون هم دست‌پر اومده تو گود. 🤖",
+   "• طبق اعلام آمازون، Ergo بین مدل‌های وزن‌باز آمریکایی توی هر هفت بنچمارک کدنویسیِ گزارش‌شده اول شده و در تست DeepSWE امتیاز ۷۴.۲٪ گرفته (پایین‌تر از مدل Kimi K3.1 Pro با ۷۷.۹٪). توی ارزیابی داخلی خود آمازون (AI SWE) هم با امتیاز ۶۵.۴ از کیمی و نسل قبلی مدل‌های بسته مثل GPT-5.5 جلو زده، هرچند هنوز به مدل‌های بسته جدیدی مثل Opus 5.5 و GPT-6 Astra نمی‌رسه.",
+   "• آمازون می‌گه این مدل توی تست‌های مهندسی نرم‌افزار به طور میانگین ۱۴.۳ دقیقه زمان و ۱.۴۱ دلار هزینه برای هر کار داشته که ۵۰٪ سریع‌تر و حدود ۱۰٪ ارزون‌تر از Kimi K3.1 Pro بوده.",
+   "• نویسنده پست هم نوشته که این مدل ۱.۱ تریلیون پارامتر (۵۵ میلیارد فعال) و پنجره متنی یک میلیونی داره و روی Bedrock با سرعت بالای ۴۰۰ توکن در ثانیه و قیمت ۱ دلار ورودی و ۳ دلار خروجی برای هر میلیون توکن عرضه شده."
+  ],
+  "why": "اون‌طور که آمازون توضیح داده، وزن‌باز بودن این مدل باعث می‌شه شرکت‌ها بتونن اون رو روی سخت‌افزارهای خودشون اجرا کنن یا با داده‌های اختصاصی‌شون شخصی‌سازیش کنن.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آمازون",
+   "کدنویسی",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-02T04:41:27+00:00"
 }

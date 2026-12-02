@@ -19,49 +19,6 @@
   "text": "رفقا، گوگل دیپ‌مایند اول دسامبر ۲۰۲۶ خبر داده که برای پلتفرم علمی خودش یعنی Antigravity ابزارهای جدیدی راه انداخته تا پژوهشگرا به جای کلنجار رفتن با کوهی از مقاله‌ها و جدول‌های اکسل، وقتشون رو بذارن روی خودِ تحقیق. 🔬 انگار یه دستیار تیز و فرز کنارت نشسته که سوزن رو توی انبار کاهِ پی‌دی‌اف‌ها پیدا می‌کنه، منتها با نشانی دقیق تا مبادا از خودش عدد دربیاره!\n\n• ابزار Dataset Curator داده‌ها رو از متن، نمودارها و فایل‌های ضمیمه استخراج می‌کنه و برای هر رقم، دقیقاً صفحه و جایِ منبع اصلی رو نشون می‌ده تا بشه صحتش رو راحت چک کرد.\n• ابزار Citation Checker رفرنس‌های مقاله رو با پایگاه‌های معتبر تطبیق می‌ده تا ببینه منبعِ ذکرشده واقعاً وجود داره و حرف نویسنده رو تأیید می‌کنه یا فقط یه ارجاعِ بی‌ربط و خیالیه.\n• طبق بنچمارک داخلی دیپ‌مایند روی ۱۰۳۶ مقاله، مدل‌های Gemini 4 Carbon (با هزینه حدود ۱.۰۵ دلار برای هر مقاله) و Claude Fable 5.2 هر دو به امتیاز دقت ۰.۶۵ (F1) رسیدن و Gemini 4 Neon هم با هزینه حدود ۰.۳۸ دلار امتیاز ۰.۶۳ گرفته.\n\nدر کنار این‌ها، قابلیت Paper Finder هم ارتقا پیدا کرده تا دریافت خودکار مقاله‌های دسترسی‌آزاد و فایل‌های ضمیمه‌شون راحت‌تر انجام بشه.",
   "date": "2026-12-01T19:59:18+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/pushmeet/status/2127826656031027439",
-   "domain": "x.com",
-   "author": {
-    "name": "Pushmeet Kohli",
-    "handle": "pushmeet",
-    "avatar": "https://pbs.twimg.com/profile_images/650718639784509440/yaRuXASm_200x200.jpg"
-   },
-   "text": "Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for Science harness. \n\nTo make these tools even more effective, we are launching skills in Antigravity to help scientists curate data and perform verification of scientific citations.  \n\nRead more at : https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "date": 1796148382,
-   "media": [],
-   "links": [
-    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "domain": "deepmind.google",
-   "title": "Google Antigravity: Agentic Scientific Literature Workflows",
-   "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
-   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
-   "site": "Google DeepMind"
-  }
- ],
- "article": {
-  "title": "گوگل دیپ‌مایند اول دسامبر ۲۰۲۶ خبر داده که برای پلتفرم علمی خودش یعنی Antigravity ابزارهای جدیدی راه انداخته تا پژوهشگرا به جای کلنجار رفتن با کوهی از مقاله‌ها و جدول‌های اکسل، وقتشون رو بذارن روی خودِ تحقیق",
-  "source_title": "Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for…",
-  "body": [
-   "گوگل دیپ‌مایند اول دسامبر ۲۰۲۶ خبر داده که برای پلتفرم علمی خودش یعنی Antigravity ابزارهای جدیدی راه انداخته تا پژوهشگرا به جای کلنجار رفتن با کوهی از مقاله‌ها و جدول‌های اکسل، وقتشون رو بذارن روی خودِ تحقیق. 🔬 انگار یه دستیار تیز و فرز کنارت نشسته که سوزن رو توی انبار کاهِ پی‌دی‌اف‌ها پیدا می‌کنه، منتها با نشانی دقیق تا مبادا از خودش عدد دربیاره!",
-   "• ابزار Dataset Curator داده‌ها رو از متن، نمودارها و فایل‌های ضمیمه استخراج می‌کنه و برای هر رقم، دقیقاً صفحه و جایِ منبع اصلی رو نشون می‌ده تا بشه صحتش رو راحت چک کرد.",
-   "• ابزار Citation Checker رفرنس‌های مقاله رو با پایگاه‌های معتبر تطبیق می‌ده تا ببینه منبعِ ذکرشده واقعاً وجود داره و حرف نویسنده رو تأیید می‌کنه یا فقط یه ارجاعِ بی‌ربط و خیالیه.",
-   "• طبق بنچمارک داخلی دیپ‌مایند روی ۱۰۳۶ مقاله، مدل‌های Gemini 4 Carbon (با هزینه حدود ۱.۰۵ دلار برای هر مقاله) و Claude Fable 5.2 هر دو به امتیاز دقت ۰.۶۵ (F1) رسیدن و Gemini 4 Neon هم با هزینه حدود ۰.۳۸ دلار امتیاز ۰.۶۳ گرفته."
-  ],
-  "why": "در کنار این‌ها، قابلیت Paper Finder هم ارتقا پیدا کرده تا دریافت خودکار مقاله‌های دسترسی‌آزاد و فایل‌های ضمیمه‌شون راحت‌تر انجام بشه.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "گوگل"
-  ]
- },
- "updated": "2026-12-01T20:02:23+00:00",
  "ai": {
   "title": "دیپ‌مایند ابزارهای Antigravity را برای پژوهشگران ارتقا داد: Gemini 4 و Claude Fable",
   "short": "Antigravity ابزارهای جدید",
@@ -164,5 +121,48 @@
    "src": "d9c6d2eeb933",
    "added": 6
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/pushmeet/status/2127826656031027439",
+   "domain": "x.com",
+   "author": {
+    "name": "Pushmeet Kohli",
+    "handle": "pushmeet",
+    "avatar": "https://pbs.twimg.com/profile_images/650718639784509440/yaRuXASm_200x200.jpg"
+   },
+   "text": "Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for Science harness. \n\nTo make these tools even more effective, we are launching skills in Antigravity to help scientists curate data and perform verification of scientific citations.  \n\nRead more at : https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "date": 1796148382,
+   "media": [],
+   "links": [
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "domain": "deepmind.google",
+   "title": "Google Antigravity: Agentic Scientific Literature Workflows",
+   "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
+   "site": "Google DeepMind"
+  }
+ ],
+ "article": {
+  "title": "گوگل دیپ‌مایند اول دسامبر ۲۰۲۶ خبر داده که برای پلتفرم علمی خودش یعنی Antigravity ابزارهای جدیدی راه انداخته تا پژوهشگرا به جای کلنجار رفتن با کوهی از مقاله‌ها و جدول‌های اکسل، وقتشون رو بذارن روی خودِ تحقیق",
+  "source_title": "Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for…",
+  "body": [
+   "گوگل دیپ‌مایند اول دسامبر ۲۰۲۶ خبر داده که برای پلتفرم علمی خودش یعنی Antigravity ابزارهای جدیدی راه انداخته تا پژوهشگرا به جای کلنجار رفتن با کوهی از مقاله‌ها و جدول‌های اکسل، وقتشون رو بذارن روی خودِ تحقیق. 🔬 انگار یه دستیار تیز و فرز کنارت نشسته که سوزن رو توی انبار کاهِ پی‌دی‌اف‌ها پیدا می‌کنه، منتها با نشانی دقیق تا مبادا از خودش عدد دربیاره!",
+   "• ابزار Dataset Curator داده‌ها رو از متن، نمودارها و فایل‌های ضمیمه استخراج می‌کنه و برای هر رقم، دقیقاً صفحه و جایِ منبع اصلی رو نشون می‌ده تا بشه صحتش رو راحت چک کرد.",
+   "• ابزار Citation Checker رفرنس‌های مقاله رو با پایگاه‌های معتبر تطبیق می‌ده تا ببینه منبعِ ذکرشده واقعاً وجود داره و حرف نویسنده رو تأیید می‌کنه یا فقط یه ارجاعِ بی‌ربط و خیالیه.",
+   "• طبق بنچمارک داخلی دیپ‌مایند روی ۱۰۳۶ مقاله، مدل‌های Gemini 4 Carbon (با هزینه حدود ۱.۰۵ دلار برای هر مقاله) و Claude Fable 5.2 هر دو به امتیاز دقت ۰.۶۵ (F1) رسیدن و Gemini 4 Neon هم با هزینه حدود ۰.۳۸ دلار امتیاز ۰.۶۳ گرفته."
+  ],
+  "why": "در کنار این‌ها، قابلیت Paper Finder هم ارتقا پیدا کرده تا دریافت خودکار مقاله‌های دسترسی‌آزاد و فایل‌های ضمیمه‌شون راحت‌تر انجام بشه.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-02T04:41:27+00:00"
 }
