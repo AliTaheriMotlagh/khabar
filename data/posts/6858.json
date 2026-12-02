@@ -51,5 +51,23 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-02T21:28:33+00:00"
+ "updated": "2026-12-02T21:28:33+00:00",
+ "ai": {
+  "title": "ترنا بایوساینسز با RNA-Logix داروی mRNA را در سه روز طراحی کرد",
+  "short": "RNA-Logix دارو در ۳ روز",
+  "topics": [
+   "سلامت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8fbca37516bb",
+  "en": {
+   "title": "RNA-Logix designs mRNA medicine for lung fibrosis in three days",
+   "short": "RNA-Logix designs mRNA medicine for lung fibrosis",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "629843649136"
+  }
+ }
 }
