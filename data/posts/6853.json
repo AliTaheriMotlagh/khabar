@@ -1,0 +1,60 @@
+{
+ "id": 6853,
+ "url": "https://t.me/dlmehr/6853",
+ "date": "2026-12-02T19:53:08+00:00",
+ "text": "https://fxtwitter.com/andrewcurran_/status/2128215012368081009?a=V7idyR5d48NayfKMYqo&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "5a88bea712ca",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/andrewcurran_/status/2128215012368081009?a=V7idyR5d48NayfKMYqo&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Andrew Curran (@AndrewCurran_)",
+  "description": "New paper from Claude, who once again appears to be working completely autonomously. While working on this problem an internal Claude research model read a summary of OpenAI's October AI-generated proof on hyperinvariant subspaces, 'took inspiration' from…",
+  "image": "https://cdn4.telesco.pe/file/eOdCCnD29-LgkL_WhynGVwJjyzSQY0k9vbM-n5Vcqf-vK7booDuOuYaF82yzVDaW6hOXS6Uy0icg3s5S_flUCEYTTNm20fnTK-yl1deuT3GbOzLpvCt4yevFsRQ1CQY99gB_J6BZ-ulBMjId-VYu_lPTO1nrhx3fOcssv4PP8RBBzo8Q-3L-YSC-ALS5U-NeMF81TCKL5kY0hFs970kmQsGOSX3rqfrf83aCeA_EVWVYQ-Oc0UXZfwcfBsGYD-ilwLpdBmRa30XZSOKzcpaf_e7lOB5wHHxV6T-ALphvT-08ixmEHJ4cDjUsEpOufrXhsdlXCkfjF4tPZ4mBS6DskA.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، یه خبر جالب از دنیای هوش مصنوعی و ریاضی منتشر شده که پای کلود و اوپن‌ای‌آی رو هم‌زمان وسط می‌کشه. 🤖 طبق پستی از اندرو کوران، مدل تحقیقاتی داخلی کلود ظاهراً به شکل خودکار مقاله‌ای با عنوان مثال نقض برای «مسئله زیرفضای ناوردا» روی فضای هیلبرت ℓ² نوشته و فایل‌هاش توی مخزن گیت‌هاب آنتروپیک قرار گرفته.\n\n• کوران می‌گه کلود حین کار روی این مسئله، خلاصه‌ای از اثبات اکتبر ۲۰۲۶ اوپن‌ای‌آی درباره زیرفضاهای فوق‌ناوردا رو خونده، ازش الهام گرفته و ۹ روز بعد مسئله اصلی رو حل کرده؛ یه جورایی مثل پژوهشگری که از ایده رقیب هم سرنخ می‌گیره!\n• توی بخش نقل‌قول‌شده از مقاله هم اومده که کلود روز ۵ نوامبر ۲۰۲۶ این ساختار بلوکی رو دیده و طبق چکیده مقاله، با ساختن یه عملگر خطی کراندار روی ℓ² و استفاده از برهان خلف، استدلال کرده که هیچ زیرفضای ناوردا و بسته دیگه‌ای جز {0} و کل ℓ² وجود نداره.\n• نسخه PDF مقاله و فایل‌های Lean این پروژه روز ۲ دسامبر ۲۰۲۶ روی گیت‌هاب ثبت شدن، اما چون متن کامل PDF توی پیش‌نمایش گیت‌هاب باز نمی‌شه، فعلاً به جزئیات کامل اثبات دسترسی نداریم.",
+  "date": "2026-12-02T19:53:45+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AndrewCurran_/status/2128215012368081009",
+   "domain": "x.com",
+   "author": {
+    "name": "Andrew Curran",
+    "handle": "AndrewCurran_",
+    "avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_200x200.jpg"
+   },
+   "text": "New paper from Claude, who once again appears to be working completely autonomously. While working on this problem an internal Claude research model read a summary of OpenAI's October AI-generated proof on hyperinvariant subspaces, 'took inspiration' from it, and cracked the full problem nine days later.\n\nFrom the paper:\n'On November 5, 2026, while working on this proof. Claude read a construction from OpenAI's October 2026 result on hyperinvariant subspaces [Xie26, §9.4.3]. Claude took inspiration from the construction of OA126), as summarized in Xic26, §9.4.3: both build an operator from shift-like blocks, the invariant subspaces of each block forming a chain.'",
+   "date": 1796240973,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYjwRoIaMAA2xum.jpg?name=orig",
+     "ratio": 0.4234
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه خبر جالب از دنیای هوش مصنوعی و ریاضی منتشر شده که پای کلود و اوپن‌ای‌آی رو هم‌زمان وسط می‌کشه",
+  "source_title": "New paper from Claude, who once again appears to be working completely autonomously. While working on this problem an internal Claude…",
+  "body": [
+   "یه خبر جالب از دنیای هوش مصنوعی و ریاضی منتشر شده که پای کلود و اوپن‌ای‌آی رو هم‌زمان وسط می‌کشه. 🤖 طبق پستی از اندرو کوران، مدل تحقیقاتی داخلی کلود ظاهراً به شکل خودکار مقاله‌ای با عنوان مثال نقض برای «مسئله زیرفضای ناوردا» روی فضای هیلبرت ℓ² نوشته و فایل‌هاش توی مخزن گیت‌هاب آنتروپیک قرار گرفته.",
+   "• کوران می‌گه کلود حین کار روی این مسئله، خلاصه‌ای از اثبات اکتبر ۲۰۲۶ اوپن‌ای‌آی درباره زیرفضاهای فوق‌ناوردا رو خونده، ازش الهام گرفته و ۹ روز بعد مسئله اصلی رو حل کرده؛ یه جورایی مثل پژوهشگری که از ایده رقیب هم سرنخ می‌گیره!",
+   "• توی بخش نقل‌قول‌شده از مقاله هم اومده که کلود روز ۵ نوامبر ۲۰۲۶ این ساختار بلوکی رو دیده و طبق چکیده مقاله، با ساختن یه عملگر خطی کراندار روی ℓ² و استفاده از برهان خلف، استدلال کرده که هیچ زیرفضای ناوردا و بسته دیگه‌ای جز {0} و کل ℓ² وجود نداره.",
+   "• نسخه PDF مقاله و فایل‌های Lean این پروژه روز ۲ دسامبر ۲۰۲۶ روی گیت‌هاب ثبت شدن، اما چون متن کامل PDF توی پیش‌نمایش گیت‌هاب باز نمی‌شه، فعلاً به جزئیات کامل اثبات دسترسی نداریم."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "اوپن‌ای‌آی",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-02T20:12:11+00:00"
+}

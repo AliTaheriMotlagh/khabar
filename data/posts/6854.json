@@ -1,0 +1,73 @@
+{
+ "id": 6854,
+ "url": "https://t.me/dlmehr/6854",
+ "date": "2026-12-02T20:05:06+00:00",
+ "text": "https://fxtwitter.com/alex_whedon/status/2128158992551587996?a=hvlkSZCc5igG4Yepppg&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "117f6951f576",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/alex_whedon/status/2128158992551587996?a=hvlkSZCc5igG4Yepppg&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Alexander Whedon (@alex_whedon)",
+  "description": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.\nIt's 20x cheaper than Sonnet and has a 4M-token context window.\nIt sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length.\n- $.10 in / $.50…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، الکس ودون و شرکت Subquadratic از یک مدل هوش مصنوعی جدید به اسم SubQ Savant رونمایی کردن که به گفته خودشون قدم بزرگی برای جایگزینی مدل‌های ترنسفورمریِ فعلیه 🧠\nبر اساس توضیحات نویسنده و سایت شرکت، این مدل به‌جای اینکه مثل ترنسفورمرها همه توکن‌ها رو دوتا‌دوتا با هم مقایسه کنه، با معماری اختصاصیِ SSA فقط بخش‌های مرتبط رو انتخاب می‌کنه؛ یه جورایی مثل کتاب‌خونِ کاربلدی که وسط یه انبار پرونده، دقیقاً دست می‌ذاره رو همون صفحه‌ای که لازمه و الکی وقتش رو سر حاشیه‌ها تلف نمی‌کنه.\n\n• حافظه و هزینه: سایت شرکت اعلام کرده Savant پنجره متنی ۴ میلیون توکنی داره و هزینه‌ش (۰.۱۰ دلار ورودی و ۰.۵۰ دلار خروجی به ازای هر میلیون توکن) طبق جدول خودشون حدود ۲۰ برابر ارزون‌تر از Sonnet 5.5 درمیاد.\n• کاربرد و عملکرد: به گفته سازنده‌ها، این مدل برای کار با مخزن‌های کامل کد، اسناد مالی و ایجنت‌های طولانی طراحی شده و توی تست ۴ میلیونیِ RULER امتیاز ۹۲.۶٪ گرفته؛ البته توی جدول بنچمارک خودشون، در آزمون‌هایی مثل کدنویسی (DeepSWE) و استدلال علمی (GPQA Diamond) امتیاز Sonnet 5.5 همچنان بالاتره.\n• دسترسی و ظرفیت: مدل الان از طریق API سازگار با OpenAI و همچنین Vercel AI Gateway در دسترسه و به گفته نویسنده به ۱۰ هزار کاربر اول ۱۵ دلار اعتبار رایگان می‌دن، هرچند حساب رسمی شرکت توی پست جداگونه‌ای گفته فعلاً تقاضا از ظرفیت پردازششون جلو زده و دارن GPU اضافه می‌کنن تا تأخیرها کم بشه.",
+  "date": "2026-12-02T20:05:57+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/alex_whedon/status/2128158992551587996",
+   "domain": "x.com",
+   "author": {
+    "name": "Alexander Whedon",
+    "handle": "alex_whedon",
+    "avatar": "https://pbs.twimg.com/profile_images/2044881108668497920/_KSq9YdU_200x200.jpg"
+   },
+   "text": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.\n\nIt's 20x cheaper than Sonnet and has a 4M-token context window.\n\nIt sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length.\n\n- $.10 in / $.50 out, no long context premium\n- 386 tokens per second (output)\n- Time to first token: <45s at 4M tokens\n- 92.6% on RULER at 4M tokens\n- 66.4% on DeepSWE\n\nThis is the new workhorse model for developers and enterprise AI teams.\n\nStart contextmaxxing and tokenmaxxing today: http://subq.ai\n\nFirst 10K people to sign up get $15 in free tokens (150M tokens in / 30M tokens out)",
+   "date": 1796227617,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2128153082211033088/vid/avc1/1280x720/sRJQAPS6I11Jl8Ns.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128153082211033088/img/FHt8oZyv0TSXM34X.jpg",
+     "ratio": 0.5625,
+     "duration": 115.041,
+     "gif": false
+    }
+   ],
+   "links": [
+    "http://subq.ai"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://subq.ai/",
+   "domain": "subq.ai",
+   "title": "Subquadratic — Efficiency is Intelligence",
+   "description": "Subquadratic is a frontier AI research and infrastructure company building a new class of LLMs.",
+   "image": "https://subq.ai/images/introducing-subq.png",
+   "site": "Subquadratic"
+  }
+ ],
+ "article": {
+  "title": "الکس ودون و شرکت Subquadratic از یک مدل هوش مصنوعی جدید به اسم SubQ Savant رونمایی کردن که به گفته خودشون قدم بزرگی برای جایگزینی مدل‌های ترنسفورمریِ فعلیه 🧠",
+  "source_title": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.",
+  "body": [
+   "الکس ودون و شرکت Subquadratic از یک مدل هوش مصنوعی جدید به اسم SubQ Savant رونمایی کردن که به گفته خودشون قدم بزرگی برای جایگزینی مدل‌های ترنسفورمریِ فعلیه 🧠",
+   "بر اساس توضیحات نویسنده و سایت شرکت، این مدل به‌جای اینکه مثل ترنسفورمرها همه توکن‌ها رو دوتا‌دوتا با هم مقایسه کنه، با معماری اختصاصیِ SSA فقط بخش‌های مرتبط رو انتخاب می‌کنه؛ یه جورایی مثل کتاب‌خونِ کاربلدی که وسط یه انبار پرونده، دقیقاً دست می‌ذاره رو همون صفحه‌ای که لازمه و الکی وقتش رو سر حاشیه‌ها تلف نمی‌کنه.",
+   "• حافظه و هزینه: سایت شرکت اعلام کرده Savant پنجره متنی ۴ میلیون توکنی داره و هزینه‌ش (۰.۱۰ دلار ورودی و ۰.۵۰ دلار خروجی به ازای هر میلیون توکن) طبق جدول خودشون حدود ۲۰ برابر ارزون‌تر از Sonnet 5.5 درمیاد.",
+   "• کاربرد و عملکرد: به گفته سازنده‌ها، این مدل برای کار با مخزن‌های کامل کد، اسناد مالی و ایجنت‌های طولانی طراحی شده و توی تست ۴ میلیونیِ RULER امتیاز ۹۲.۶٪ گرفته؛ البته توی جدول بنچمارک خودشون، در آزمون‌هایی مثل کدنویسی (DeepSWE) و استدلال علمی (GPQA Diamond) امتیاز Sonnet 5.5 همچنان بالاتره.",
+   "• دسترسی و ظرفیت: مدل الان از طریق API سازگار با OpenAI و همچنین Vercel AI Gateway در دسترسه و به گفته نویسنده به ۱۰ هزار کاربر اول ۱۵ دلار اعتبار رایگان می‌دن، هرچند حساب رسمی شرکت توی پست جداگونه‌ای گفته فعلاً تقاضا از ظرفیت پردازششون جلو زده و دارن GPU اضافه می‌کنن تا تأخیرها کم بشه."
+  ],
+  "why": null,
+  "tags": [
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-02T20:12:11+00:00"
+}
