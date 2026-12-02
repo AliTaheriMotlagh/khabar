@@ -65,5 +65,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-02T20:31:06+00:00"
+ "updated": "2026-12-02T20:31:06+00:00",
+ "ai": {
+  "title": "کاترین متکلف: بزرگ کردن مدل‌ها زیست‌شناسی را حل نمی‌کند",
+  "short": "چرا هوش مصنوعی در زیست‌شناسی شکست خورد",
+  "topics": [
+   "علم"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "95847dea3b97",
+  "en": {
+   "title": "New NeurIPS paper examines how professional incentives limit biological insight",
+   "short": "Incentives limit biological insight in AI",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "88820acecfe6"
+  }
+ }
 }

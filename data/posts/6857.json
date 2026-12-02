@@ -58,5 +58,24 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-02T20:31:06+00:00"
+ "updated": "2026-12-02T20:31:06+00:00",
+ "ai": {
+  "title": "GPT-6.2 Astra و Gemini 4 Carbon گفتگو را با دیدن تصویر موج صدا انجام دادند",
+  "short": "گفتگو با تصویر موج صدا",
+  "topics": [
+   "گوگل",
+   "آنتروپیک"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "37a54341f071",
+  "en": {
+   "title": "Frontier LLMs Generate Speech via Spectrograms Without Code",
+   "short": "Frontier LLMs generate speech via spectrograms",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "17d303bc2a57"
+  }
+ }
 }
