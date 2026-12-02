@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Wall St Engine (@wallstengine)",
   "description": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL\nErgo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks.\nThe model weights are available for free on Hugging Face, with…",
-  "image": "https://cdn4.telesco.pe/file/DheOLUo1HIcEmzRDMZaLCIVaLZdObT9z5TB-bb-M8HSNQIB0yJdU1BZOOfUoH_2KbcC7q1_4oUaZmmIBx6u45J9ByW-4mTDKiqpr2Igq1S2Ge_7vBFFyLd8u6SYWPMFMNU3e7WwBqqdsupQHYHQgcAVkcoz2IOFSItngZFo_njEU6uMKG-MOyqfe6IMrH_jimFhQwXrTb3vDCUuCzrRaSWhAqI-lv1Aa7G_gvQmOTy9QFUujs1YGA679mQ3AWiU331bwCH0ysXdpJf1fTWv9O0qlH1l_kd09JdyCVbZncURVzjhFQ--YIgseasXb2Yh-glRety_DcQJnfbS-2-QSLQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/hW_XnmaGyNOty7zw_UomZnV8hdW2k6h_w-al3JL-BaAOE1tl-NFzuWBXKrje4r4tXGPh5E5qlQVijU9QFCT-jiy_R3UM6yhg7Q1Ic1SPWemDK8ktzMQ_s7jr6EZfAiCS4lzc2LoMwdTusLeTzYa32THUBa2_PT3n8uwZgS_yDQD6DJLNZZaSLcd0IyHrUIoX2TRv3K6vcxwcssaDZQ-erEy5pXlGbLipSEoS2wPUfztjfxgtZ_KjswUp6sgQPPkZ1N5nXoiNHF2V1S6BDNKtshmtimd0LfO7ZTKDu_tAN5CZQWkEu6ZlqOnAMkFgoB-CpKOJPMxqEsIHF0mwKUhHHg.jpg"
  },
  "gholam": {
   "text": "رفیق، طبق پستی که صفحه wallstengine گذاشته، آمازون اولین مدل هوش مصنوعی با وزن‌های باز خودش رو به اسم «ارگو» (Ergo) بیرون داده؛ مدلی که برای برنامه‌نویسی عامل‌محور و کارهای طولانی‌مدت ساخته شده. به زبان ساده، هم می‌شه روی سرویس ابری خودشون ازش کار کشید و هم می‌شه وزن‌هاش رو آورد روی سرور خودی و با خیال راحت پخت‌وپزش کرد. 🤖\n\n• این مدل با ساختار ترکیب متخصصان (MoE) در کل ۱.۱ تریلیون پارامتر داره که ۵۵ میلیاردش فعاله، و وزن‌هاش به شکل رایگان و با اجازه استفاده تجاری روی هاگینگ‌فیس منتشر شده.\n• روی AWS Bedrock برای هر میلیون توکن ورودی ۱ دلار و خروجی ۳ دلار قیمت خورده؛ ضمن اینکه شرکت‌ها می‌تونن با ابزارهای vLLM یا SGLang مدل رو روی زیرساخت خودشون شخصی‌سازی و اجرا کنن تا داده‌های حساس، پرامپت‌ها و دانش اختصاصی کسب‌وکارشون دست خودشون بمونه.\n• به نقل از همین پست، ارگو روی تراشه‌های اختصاصی آمازون بهینه شده و روی Trainium3 سرعت خروجی بالای ۴۰۰ توکن در ثانیه داره و توی حالت توربوی Trainium3SR تا ۲۲۰۰ توکن در ثانیه هم می‌رسه.",
@@ -151,5 +151,5 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-02T11:00:36+00:00"
+ "updated": "2026-12-02T17:57:27+00:00"
 }

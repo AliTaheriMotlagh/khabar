@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Hugging Models (@HuggingModels)",
   "description": "Meet Optimized-Persian-LLM: a Gemma2-based model fine-tuned for Persian. It brings efficient reasoning to Farsi speakers, powered by PyTorch and CUDA graphs for speed. A big step for Persian NLP!",
-  "image": "https://cdn4.telesco.pe/file/Ypccj-OhTLUQl1y6wuxHvq5MS6XUg7TU6Zaws416s-YAB9VTie4Qv32lIZRm8gNTM23qmyd9WFfiS9V8NsiTovWwaP6kwOwek9Qx37On2PhgPQsahh5QHUqHBt1kTSqv4ee8t0D0dG_tNqL2w13sSBrK2ggRBRsQNZdTGOx0P3UF5rAQX35bJ6jvWL6DBxWcZXFrgAvgXsRLvpGvn7B0ZcS5LpcPTc1hwMufO1upv4vGD0siezCroipxylfmrN7HAeLftI7X4sK4zAAOsWIX-PUWw5LPZkbILZ_3JWU_SOdf0RdXQMppHbnH1lSCCK_PaSsQBDCK0lvJMXsb7r6rvg.jpg"
+  "image": "https://cdn4.telesco.pe/file/dcc96C6roxbX7FmQLpd-CNkK6Xh4XywwhGH9rfO3TJlokD1lUj8EOmtOAP4QYfljIRo_UIbnkvVi5KnKuZKkXFZBzx-Oi7c2Ib4j_5DM0Fg5ZqdKld-C1OequdztrZNMTqg7ovLB_3VBQJhkTZUudLNKtHf6xYEo8RXutqq9Cnkzy9r9d968DugIKEfyHUyIPbKoBRhLYZPTrp_7WSYh44cK8ww5PBk3evan7l1_Pmau7lS3r0OZeylFihT6vurk0FboT5P_YEI056xLvoUGCef9CT1Jb7LXXqpF2dyMV3P3H22dUzS1dp1-hvT6-gSHqwoV5NyESdU1qTlbssYr2Q.jpg"
  },
  "gholam": {
   "text": "سلام رفقا! اکانت HuggingModels یک مدل زبانی جدید به اسم Optimized-Persian-LLM معرفی کرده که بر پایه Gemma2 برای زبان فارسی تنظیم شده و برای سرعت بیشتر از PyTorch و CUDA Graphs استفاده می‌کنه. این مدل که کار ایمان فرجی هست، تو صفحه هاگینگ‌فیسش با عنوان Iman-Pars-Turbo-2B (نسخه ۷) معرفی شده و تا اینجای کار ۱۰۰ بار دانلود خورده؛ یه جورایی مثل این می‌مونه که موتور آشنای Gemma2 رو برای جاده‌های فارسی تیون کرده باشن تا روان‌تر حرکت کنه. 💻\n\n• طبق توضیحات صفحه مدل، این شبکه ۲۶ لایه داره و با فیلتر متنی فارسی جلوی قاطی شدن کلمه‌های انگلیسی یا آلمانی رو وسط متن فارسی می‌گیره، ولی جهت و حروف کدهای برنامه‌نویسی و فرمول‌ها رو درست نگه می‌داره.\n• بر اساس بنچمارک‌هایی که سازنده روی دو کارت گرافیک Tesla T4 گزارش کرده، سرعت تولید تکی روی یک کارت حدود ۳۴.۳ توکن بر ثانیه و در پردازش دسته‌ای دوکارته (Batch=128) به ۴۲۹۳.۱ توکن بر ثانیه می‌رسه.\n• اکانت معرفی‌کننده می‌گه این مدل برای چت‌بات، تولید محتوا، استدلال و ابزارهای آموزشی فارسی مناسبه و طبق تصویر صفحه‌اش با مجوز Apache-2.0 منتشر شده.",
@@ -146,5 +146,5 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-02T11:00:37+00:00"
+ "updated": "2026-12-02T17:57:28+00:00"
 }
