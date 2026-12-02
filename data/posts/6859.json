@@ -1,0 +1,70 @@
+{
+ "id": 6859,
+ "url": "https://t.me/dlmehr/6859",
+ "date": "2026-12-02T22:45:32+00:00",
+ "text": "https://fxtwitter.com/dair_ai/status/2128148440840544678?a=F6-fwrdLJkI9RyG5eWQ&s=46",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "9341ba5e9aa0",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/dair_ai/status/2128148440840544678?a=F6-fwrdLJkI9RyG5eWQ&s=46",
+  "site": "FxTwitter",
+  "title": "DAIR.AI (@dair_ai)",
+  "description": "Intriguing paper from Microsoft.\n(bookmark it)\nThey look closely at how much an agent harness should decide on the model's behalf. With frontier models, the answer is very little.\nDon't underestimate the power of a minimal agent harness.\nFreehand gives…",
+  "image": "https://cdn4.telesco.pe/file/hL-tUz-ur37IINMjslzpw4hX9jO3VvR4g-ZXi-NrwL7XwyoaS39kxDvcn6Rd7rcngxfC72tvczQj5PDZuMXNBEflbNVZYhgABFyoIAMeiv2No3R8kfco1Wys983Bm3tLw9-u_4PKXnG9Obvir9eybFZDaorQHT59N1J_lRfvuHKU3hoYjB2oPrFxXXzJJGdDtvccDJ1TTpAoU1VkN-_vSx68Jg1P1yBg6utevtQB2TRYrAlmSXzhiafcUksb3G0x2AzRDHK_lU9ym_ae5C06bY3WY6lMD88OO17tvJxyN_V43hgU2vdxNVjcCKcE9U1V5y4gr9Qxrb82CDn9pGS0_g.jpg"
+ },
+ "gholam": {
+  "text": "سلام رفقا! مایکروسافت همراه چند تا دانشگاه یه مقاله جدید به اسم «Freehand» منتشر کرده که می‌گه هرچی مدل‌های هوش مصنوعی قوی‌تر می‌شن، بسترهای اجرایی (Agent Harness) باید کمتر براشون تصمیم بگیرن. به گفته نویسنده‌ها، ابزارهای فعلی از قبل کلی دستورالعمل، محدودیت زمان و قواعد ثابت به مدل تحمیل می‌کنن؛ یه جورایی انگار به یه سرآشپز کاربلد بگی حق نداری از خودت ابتکار به خرج بدی و باید موبه‌مو طبق دستور روی بسته بپزی! توی روش Freehand فقط یه محیط خط فرمان (Shell)، حافظه شخصی و یه کنتور هزینه به مدل می‌دن و بقیه تصمیم‌ها، از مسیر کار گرفته تا زمان‌بندی و مدیریت حافظه، با خود مدله. 💡\n\n• طبق گزارش مقاله، روی سه خانواده مدل رده‌بالا (که در نمودارها نمونه‌های GPT-6-astra و Claude Opus 5.5 دیده می‌شن)، این روش توی هر ۱۱ حالت از ابزارهای رسمی یعنی Codex، Claude Code و Gemini CLI جلو زده؛ به‌طور میانگین ۵.۱ امتیاز بهتر با ۴۹ درصد هزینه کمتر، و توی تست مقایسه هم‌زمان هم ابزارهای رقیب ۱۷ تا ۶۲ درصد زمان بیشتری بردن.\n• البته نکته مهمش اینه که پژوهشگرها می‌گن روی مدل‌های ضعیف‌تر قضیه برعکسه و همون ابزارهای رسمی با چارچوب از پیش تعیین‌شده دوباره برنده می‌شن؛ پس میزان آزادی عمل کاملاً به توان خود مدل بستگی داره.",
+  "date": "2026-12-02T22:46:24+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/dair_ai/status/2128148440840544678",
+   "domain": "x.com",
+   "author": {
+    "name": "DAIR.AI",
+    "handle": "dair_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1643277398522187778/31dedbLo_200x200.jpg"
+   },
+   "text": "Intriguing paper from Microsoft.\n\n(bookmark it)\n\nThey look closely at how much an agent harness should decide on the model's behalf. With frontier models, the answer is very little.\n\nDon't underestimate the power of a minimal agent harness.\n\nFreehand gives the model a shell, its own memory, and a cost meter. The model decides everything else, including its workflow, its timeouts, and what to keep in context.\n\nWith frontier models, Freehand beats each model's own harness (Codex, Claude Code, and Gemini CLI) in all 11 settings. It scores 5.1 points higher on average at 49% lower cost, and the other harnesses take 17-62% longer on the same tasks.\n\nThere is no fixed prompt workflow, tool suite, or compaction threshold. Every one of those presets is a decision made before the model sees the task.\n\nWith lower-tier models, the first-party harnesses win again. So the right amount of scaffolding depends on the model you run.\n\nhttps://arxiv.org/abs/2612.02442\n\nChat with Paper: https://academy.dair.ai/papers/freehand-the-bitter-lesson-comes-to-agent-harnesses-2612.02442",
+   "date": 1796225102,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYizunmaUAA6N2k.jpg?name=orig",
+     "ratio": 1.2818
+    }
+   ],
+   "links": [
+    "https://arxiv.org/abs/2612.02442",
+    "https://academy.dair.ai/papers/freehand-the-bitter-lesson-comes-to-agent-harnesses-2612.02442"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "domain": "arxiv.org",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "description": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "site": "arXiv.org"
+  }
+ ],
+ "article": {
+  "title": "مایکروسافت همراه چند تا دانشگاه یه مقاله جدید به اسم «Freehand» منتشر کرده که می‌گه هرچی مدل‌های هوش مصنوعی قوی‌تر می‌شن، بسترهای اجرایی (Agent Harness) باید کمتر براشون تصمیم بگیرن",
+  "source_title": "Intriguing paper from Microsoft.",
+  "body": [
+   "مایکروسافت همراه چند تا دانشگاه یه مقاله جدید به اسم «Freehand» منتشر کرده که می‌گه هرچی مدل‌های هوش مصنوعی قوی‌تر می‌شن، بسترهای اجرایی (Agent Harness) باید کمتر براشون تصمیم بگیرن. به گفته نویسنده‌ها، ابزارهای فعلی از قبل کلی دستورالعمل، محدودیت زمان و قواعد ثابت به مدل تحمیل می‌کنن؛ یه جورایی انگار به یه سرآشپز کاربلد بگی حق نداری از خودت ابتکار به خرج بدی و باید موبه‌مو طبق دستور روی بسته بپزی! توی روش Freehand فقط یه محیط خط فرمان (Shell)، حافظه شخصی و یه کنتور هزینه به مدل می‌دن و بقیه تصمیم‌ها، از مسیر کار گرفته تا زمان‌بندی و مدیریت حافظه، با خود مدله. 💡",
+   "• طبق گزارش مقاله، روی سه خانواده مدل رده‌بالا (که در نمودارها نمونه‌های GPT-6-astra و Claude Opus 5.5 دیده می‌شن)، این روش توی هر ۱۱ حالت از ابزارهای رسمی یعنی Codex، Claude Code و Gemini CLI جلو زده؛ به‌طور میانگین ۵.۱ امتیاز بهتر با ۴۹ درصد هزینه کمتر، و توی تست مقایسه هم‌زمان هم ابزارهای رقیب ۱۷ تا ۶۲ درصد زمان بیشتری بردن.",
+   "• البته نکته مهمش اینه که پژوهشگرها می‌گن روی مدل‌های ضعیف‌تر قضیه برعکسه و همون ابزارهای رسمی با چارچوب از پیش تعیین‌شده دوباره برنده می‌شن؛ پس میزان آزادی عمل کاملاً به توان خود مدل بستگی داره."
+  ],
+  "why": null,
+  "tags": [
+   "مایکروسافت",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-02T22:49:25+00:00"
+}
