@@ -57,5 +57,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-02T23:08:23+00:00"
+ "updated": "2026-12-02T23:08:23+00:00",
+ "ai": {
+  "title": "مدرنا سرورهای انویدیا را برای آموزش مدل‌های متن‌باز خریداری کرد",
+  "short": "مدرنا سرور انویدیا",
+  "topics": [
+   "انویدیا",
+   "متن‌باز"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6a8955469df4",
+  "en": {
+   "title": "Moderna buys Nvidia servers to keep human data in-house",
+   "short": "Moderna buys Nvidia servers for AI training",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2a80932f9970"
+  }
+ }
 }
