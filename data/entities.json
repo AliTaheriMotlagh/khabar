@@ -15305,6 +15305,18 @@
    "name_en": "Synthwell",
    "name_fa": "سینت‌ول",
    "kind": "product"
+  },
+  {
+   "slug": "gemini-4-live",
+   "name_en": "Gemini 4 Live",
+   "name_fa": "جمنی ۴ لایو",
+   "kind": "model"
+  },
+  {
+   "slug": "gemini-4-live-translate",
+   "name_en": "Gemini 4 Live Translate",
+   "name_fa": "جمنی ۴ لایو ترنسلیت",
+   "kind": "model"
   }
  ]
 }
