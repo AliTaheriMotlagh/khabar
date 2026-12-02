@@ -56,5 +56,24 @@
    "علم"
   ]
  },
- "updated": "2026-12-02T20:12:11+00:00"
+ "updated": "2026-12-02T20:12:11+00:00",
+ "ai": {
+  "title": "کلود به‌صورت خودکار مقاله ریاضی درباره زیرفضای ناوردا نوشت",
+  "short": "کلود مقاله ریاضی نوشت",
+  "topics": [
+   "آنتروپیک",
+   "علم"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e09bc00cdd5d",
+  "en": {
+   "title": "Claude autonomously solves hyperinvariant subspaces problem after reading OpenAI paper",
+   "short": "Claude cracks math problem using OpenAI research",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ed69b4965099"
+  }
+ }
 }

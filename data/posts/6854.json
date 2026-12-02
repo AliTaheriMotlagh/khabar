@@ -69,5 +69,22 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-02T20:12:11+00:00"
+ "updated": "2026-12-02T20:12:11+00:00",
+ "ai": {
+  "title": "SubQ Savant: معماری جدید Subquadratic جایگزین ترنسفورمرها می‌شود",
+  "short": "SubQ Savant معرفی شد",
+  "topics": [
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8bb28e061d6e",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9c5eec24de3b"
+  }
+ }
 }

@@ -58,5 +58,22 @@
    "علم"
   ]
  },
- "updated": "2026-12-02T20:12:10+00:00"
+ "updated": "2026-12-02T20:12:10+00:00",
+ "ai": {
+  "title": "Recension AI مدل زیستی Coatl-1 را با ۱۲ هزار دلار آموزش داد",
+  "short": "مدل زیستی Coatl-1",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0ed5f9eb39db",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "12f97d59a6cc"
+  }
+ }
 }
