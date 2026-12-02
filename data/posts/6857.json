@@ -1,0 +1,62 @@
+{
+ "id": 6857,
+ "url": "https://t.me/dlmehr/6857",
+ "date": "2026-12-02T20:22:47+00:00",
+ "text": "https://fxtwitter.com/intelligence_ai/status/2127866629535252668?a=aWwWVwyEsCFgWMD8o5E&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "a2a9f157b9a0",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/intelligence_ai/status/2127866629535252668?a=aWwWVwyEsCFgWMD8o5E&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Intelligence (DesignArena) (@Intelligence_ai)",
+  "description": "Frontier LLMs are native text-to-speech models.\nWe discovered that models like Fable 5.2 and GPT-6.2 can hold entire conversations by drawing spectrograms (pictures of sound).\nMore impressively, this ability comes entirely from their model weights, without…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، یه گزارش جالب از اکانت Intelligence_ai منتشر شده که می‌گه مدل‌های زبانی جدید می‌تونن بدون هیچ ابزار صوتی یا اجرای کد، فقط با کشیدن «عکسِ صدا» (طیف‌نگاره) با هم گپ بزنن؛ انگار دو نفر با نقاشیِ موجِ صدا حرف همو بفهمن. به گفته این حساب، مدل GPT-6.2 Astra مکالمه رو با نوشتن دستی ۸۷ خط کد SVG شروع کرده و مدل Fable 5.2 فقط با دیدن تصویر اون طیف‌نگاره جواب داده؛ توی ۶ نوبت هم ۳۸ کلمه از ۳۹ کلمه رو درست گرفتن و فقط یه جا Astra به‌جای «کلود» خونده «کول» که خب حتی بین هوش مصنوعی‌هام گاهی بدشنوی پیش میاد 😄\n\nنویسنده می‌گه توی یه آزمایش سخت‌تر هم این دو مدل همراه با Gemini 4 Carbon هر کدوم هزار تا طیف‌نگاره از کلمه‌های مشابه انگلیسی کشیدن و بعد همه‌شون ۳ هزار تا تصویر رو خوندن:\n• به نقل از این رشته‌توییت، Astra با ۸۲ درصد و Gemini 4 Carbon با ۷۹.۹ درصد عملاً هم‌رده بودن، منتها Carbon (از گوگل دیپ‌مایند) ۷۴۰ درصد توکن فکریِ بیشتری برای هر کلمه خرج کرده.\n• مدل Fable 5.2 در مجموع ۵۳.۹ درصد کلمه‌ها رو درست خونده و بیشتر سرِ فهمیدن طیف‌نگاره‌های Astra (۲۸.۵ درصد) گیر کرده.\n• نویسنده گفته برای تبدیل این تصویرها به صدای قابل پخش هم از روش ریاضی Griffin-Lim استفاده کرده و پای هیچ مدل صوتی هوش مصنوعی وسط نبوده.",
+  "date": "2026-12-02T20:23:13+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Intelligence_ai/status/2127866629535252668",
+   "domain": "x.com",
+   "author": {
+    "name": "Intelligence (DesignArena)",
+    "handle": "Intelligence_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/2128007094620307456/7mKTAqqA_200x200.jpg"
+   },
+   "text": "Frontier LLMs are native text-to-speech models.\n\nWe discovered that models like Fable 5.2 and GPT-6.2 can hold entire conversations by drawing spectrograms (pictures of sound).\n\nMore impressively, this ability comes entirely from their model weights, without access to even basic code execution or tool calls.",
+   "date": 1796157912,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2127866612825120768/vid/avc1/1280x720/UzLw8pe7TEmU1Cyy.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127866612825120768/img/2NmAgsonIJgxqTFd.jpg",
+     "ratio": 0.5625,
+     "duration": 16.042,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه گزارش جالب از اکانت Intelligence_ai منتشر شده که می‌گه مدل‌های زبانی جدید می‌تونن بدون هیچ ابزار صوتی یا اجرای کد، فقط با کشیدن «عکسِ صدا» (طیف‌نگاره) با هم گپ بزنن",
+  "source_title": "Frontier LLMs are native text-to-speech models.",
+  "body": [
+   "یه گزارش جالب از اکانت Intelligence_ai منتشر شده که می‌گه مدل‌های زبانی جدید می‌تونن بدون هیچ ابزار صوتی یا اجرای کد، فقط با کشیدن «عکسِ صدا» (طیف‌نگاره) با هم گپ بزنن؛ انگار دو نفر با نقاشیِ موجِ صدا حرف همو بفهمن. به گفته این حساب، مدل GPT-6.2 Astra مکالمه رو با نوشتن دستی ۸۷ خط کد SVG شروع کرده و مدل Fable 5.2 فقط با دیدن تصویر اون طیف‌نگاره جواب داده؛ توی ۶ نوبت هم ۳۸ کلمه از ۳۹ کلمه رو درست گرفتن و فقط یه جا Astra به‌جای «کلود» خونده «کول» که خب حتی بین هوش مصنوعی‌هام گاهی بدشنوی پیش میاد 😄",
+   "نویسنده می‌گه توی یه آزمایش سخت‌تر هم این دو مدل همراه با Gemini 4 Carbon هر کدوم هزار تا طیف‌نگاره از کلمه‌های مشابه انگلیسی کشیدن و بعد همه‌شون ۳ هزار تا تصویر رو خوندن:",
+   "• به نقل از این رشته‌توییت، Astra با ۸۲ درصد و Gemini 4 Carbon با ۷۹.۹ درصد عملاً هم‌رده بودن، منتها Carbon (از گوگل دیپ‌مایند) ۷۴۰ درصد توکن فکریِ بیشتری برای هر کلمه خرج کرده.",
+   "• مدل Fable 5.2 در مجموع ۵۳.۹ درصد کلمه‌ها رو درست خونده و بیشتر سرِ فهمیدن طیف‌نگاره‌های Astra (۲۸.۵ درصد) گیر کرده.",
+   "• نویسنده گفته برای تبدیل این تصویرها به صدای قابل پخش هم از روش ریاضی Griffin-Lim استفاده کرده و پای هیچ مدل صوتی هوش مصنوعی وسط نبوده."
+  ],
+  "why": null,
+  "tags": [
+   "صدا و موسیقی"
+  ]
+ },
+ "updated": "2026-12-02T20:31:06+00:00"
+}
