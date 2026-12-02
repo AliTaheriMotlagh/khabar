@@ -15437,6 +15437,24 @@
    "name_en": "Author",
    "name_fa": "نویسنده",
    "kind": "person"
+  },
+  {
+   "slug": "freehand",
+   "name_en": "Freehand",
+   "name_fa": "فری‌هند",
+   "kind": "model"
+  },
+  {
+   "slug": "gemini-cli",
+   "name_en": "Gemini CLI",
+   "name_fa": "جمنای سی‌ال‌آی",
+   "kind": "product"
+  },
+  {
+   "slug": "open-weight-ai-models",
+   "name_en": "Open-weight AI models",
+   "name_fa": "مدل‌های هوش مصنوعی با وزن باز",
+   "kind": "product"
   }
  ]
 }
