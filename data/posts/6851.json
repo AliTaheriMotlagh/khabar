@@ -79,5 +79,23 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-02T19:25:44+00:00"
+ "updated": "2026-12-02T19:25:44+00:00",
+ "ai": {
+  "title": "فیش آدیو مدل‌های S3 Pro و Transcribe Stream 2 را برای تماس‌های واقعی عرضه کرد",
+  "short": "مدل‌های جدید فیش آدیو",
+  "topics": [
+   "صدا و موسیقی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d47794c52b6b",
+  "en": {
+   "title": "Fish Audio launches S3 Pro and Transcribe Stream 2 for voice AI",
+   "short": "Fish Audio launches S3 Pro and Transcribe Stream 2",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b263ea98b582"
+  }
+ }
 }

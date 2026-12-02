@@ -52,5 +52,23 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-02T18:53:28+00:00"
+ "updated": "2026-12-02T18:53:28+00:00",
+ "ai": {
+  "title": "Replit مدل پیش‌فرض خود را به جمینای نئون تغییر داد",
+  "short": "Replit به جمینای نئون",
+  "topics": [
+   "گوگل"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "cc347b22796d",
+  "en": {
+   "title": "Replit Defaults Everyone to Neon Model for Daily Operations",
+   "short": "Replit switches all users to Neon model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "352f093be88f"
+  }
+ }
 }
