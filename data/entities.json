@@ -15335,6 +15335,24 @@
    "name_en": "Transcribe Stream 2",
    "name_fa": "ترنسکرایب استریم ۲",
    "kind": "model"
+  },
+  {
+   "slug": "gpt-62-cyber",
+   "name_en": "GPT-6.2 Cyber",
+   "name_fa": "جی‌پی‌تی ۶.۲ سایبری",
+   "kind": "model"
+  },
+  {
+   "slug": "amazon-bedrock",
+   "name_en": "Amazon Bedrock",
+   "name_fa": "آمازون بده‌راک",
+   "kind": "product"
+  },
+  {
+   "slug": "durov",
+   "name_en": "Durov",
+   "name_fa": "دورف",
+   "kind": "person"
   }
  ]
 }
