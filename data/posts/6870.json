@@ -1,0 +1,76 @@
+{
+ "id": 6870,
+ "url": "https://t.me/dlmehr/6870",
+ "date": "2026-12-03T15:39:53+00:00",
+ "text": "https://fxtwitter.com/kimmonismus/status/2128513336044409053?a=5jCiyIzsMzKAt-0scQA&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "85a3d0cc346e",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/kimmonismus/status/2128513336044409053?a=5jCiyIzsMzKAt-0scQA&s=52",
+  "site": "FxTwitter",
+  "title": "Chubby ♨️ (@kimmonismus)",
+  "description": "Full benchmarks for Minimax M4 look very solid and is one of the very best open weight models on the market but still falls short to US closed source.\nStill, good to see and really promising!\nQuoting Chubby\n♨️\n(@kimmonismus)\nThe most interesting part of…",
+  "image": "https://cdn4.telesco.pe/file/Xqm_5R13yM2BwrK6Ha8jL_3T7wtIyy-CvT25RwxZLYxeSGD4oFsbiXfy32WY4rEeW31HicbuIzVVVlVRHyaKEr16pjyGhEF8w45RKMJvy0GFL9lyXGB1ynhXAGkh5i_dlJb3T2jBR8yL3dntoM-PzRkLXKIXGa4EKkRa8zoPdnf6lxriRIrV4I7m8wo-9cw2puujhrPHh21bSbXah_2qECHfVDCET0YLSpVEyWFVyWueztCfcOaniGJ4CTBgL3oAN2jdNZaLgnZGPrJ_bdjglw6pdAhpHfTBRwYJo9ogWEq-fcVSaammXZ3DtrSgwrerNI4e9yKh7XBaOvKnfzCwjw.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، یه خبر فنیِ جالب از دنیای هوش مصنوعی داریم؛ شرکت MiniMax گزارش مدل متن‌باز (open-weight) جدیدش یعنی MiniMax-M4 رو منتشر کرده و به گفته‌ی نویسنده‌ی این پست، هم بنچمارک‌هاش خیلی خوبه و هم سخت‌افزاری که روش اجرا می‌شه دیدنیه. انگار تونستن با امکانات کمتر، پا به پای رقبای پرزورتر تو جاده بدوئن!\n\n• بر اساس گزارش MiniMax، این مدل ۲.۷۴ تریلیون پارامتری تو ۲۷ تا از ۳۰ بنچمارک مختلف (از کدنویسی و پژوهش گرفته تا طراحی تراشه و مالی) بین مدل‌های متن‌باز اول شده، ولی در کل هنوز از مدل‌های بسته‌ی آمریکایی مثل کلود، جی‌پی‌تی و جمینای عقب‌تره.\n• نکته‌ی جالب ماجرا به گفته‌ی نویسنده‌ی پست اینه که M4 روی تراشه‌ی Ascend 950DT هواوی اجرا می‌شه؛ تراشه‌ای که حافظه‌ش نصف و توان محاسباتی FP4 اون یک‌هشتم Nvidia GB300 هست.\n• طبق آمار گزارش MiniMax، با وجود همین محدودیت سخت‌افزاری، سرعتش به ۱۵۸۹ توکن بر ثانیه به ازای هر تراشه (با سرعت ۱۰۰ توکن بر ثانیه برای هر کاربر) رسیده که با مدل‌های کوچک‌تر DeepSeek و GLM روی GB300 برابری می‌کنه.\n\nخلاصه با اینکه هنوز به پای مدل‌های بسته‌ی آمریکایی نرسیده، نویسنده‌ی پست این نتیجه رو برای دنیای متن‌باز خیلی امیدوارکننده می‌دونه. ⚡",
+  "date": "2026-12-03T15:41:01+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2128513336044409053",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Full benchmarks for Minimax M4 look very solid and is one of the very best open weight models on the market but still falls short to US closed source.\n\nStill, good to see and really promising!",
+   "date": 1796312099,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYn_ahyWMAADOve.jpg?name=orig",
+     "ratio": 1.2152
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Chubby♨️",
+     "handle": "kimmonismus",
+     "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+    },
+    "text": "The most interesting part of MiniMax M4 is the chip it runs on: MiniMax just published the report for its 2.74T open-weight model, which tops every other open model on 27 of 30 benchmarks, according to MiniMax.\n\nHowever, it's served on Huawei's Ascend 950DT, with half the memory of Nvidia's GB300 and an eighth of its FP4 compute. Still 1,589 tokens per second per chip, matching DeepSeek and GLM on GB300.",
+    "date": 1796311102,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HYn4BKdXwAAk8UG.png?name=orig",
+      "ratio": 0.667
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "یه خبر فنیِ جالب از دنیای هوش مصنوعی داریم",
+  "source_title": "Full benchmarks for Minimax M4 look very solid and is one of the very best open weight models on the market but still falls short to US…",
+  "body": [
+   "یه خبر فنیِ جالب از دنیای هوش مصنوعی داریم؛ شرکت MiniMax گزارش مدل متن‌باز (open-weight) جدیدش یعنی MiniMax-M4 رو منتشر کرده و به گفته‌ی نویسنده‌ی این پست، هم بنچمارک‌هاش خیلی خوبه و هم سخت‌افزاری که روش اجرا می‌شه دیدنیه. انگار تونستن با امکانات کمتر، پا به پای رقبای پرزورتر تو جاده بدوئن!",
+   "• بر اساس گزارش MiniMax، این مدل ۲.۷۴ تریلیون پارامتری تو ۲۷ تا از ۳۰ بنچمارک مختلف (از کدنویسی و پژوهش گرفته تا طراحی تراشه و مالی) بین مدل‌های متن‌باز اول شده، ولی در کل هنوز از مدل‌های بسته‌ی آمریکایی مثل کلود، جی‌پی‌تی و جمینای عقب‌تره.",
+   "• نکته‌ی جالب ماجرا به گفته‌ی نویسنده‌ی پست اینه که M4 روی تراشه‌ی Ascend 950DT هواوی اجرا می‌شه؛ تراشه‌ای که حافظه‌ش نصف و توان محاسباتی FP4 اون یک‌هشتم Nvidia GB300 هست.",
+   "• طبق آمار گزارش MiniMax، با وجود همین محدودیت سخت‌افزاری، سرعتش به ۱۵۸۹ توکن بر ثانیه به ازای هر تراشه (با سرعت ۱۰۰ توکن بر ثانیه برای هر کاربر) رسیده که با مدل‌های کوچک‌تر DeepSeek و GLM روی GB300 برابری می‌کنه."
+  ],
+  "why": "خلاصه با اینکه هنوز به پای مدل‌های بسته‌ی آمریکایی نرسیده، نویسنده‌ی پست این نتیجه رو برای دنیای متن‌باز خیلی امیدوارکننده می‌دونه. ⚡",
+  "why_label": "حرف آخر",
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-03T15:57:32+00:00"
+}
