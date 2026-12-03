@@ -65,5 +65,24 @@
    "علم"
   ]
  },
- "updated": "2026-12-03T04:45:25+00:00"
+ "updated": "2026-12-03T04:45:25+00:00",
+ "ai": {
+  "title": "ترنس تائو: هوش مصنوعی ریاضی را انقلاب صنعتی کرده اما دانشجوها را خسته کرده",
+  "short": "ترنس تائو درباره AI در ریاضی",
+  "topics": [
+   "علم",
+   "سیاست و قانون"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1599fa4a0485",
+  "en": {
+   "title": "Terence Tao urges Congress to rein in Silicon Valley AI rollout",
+   "short": "Tao warns of careless AI deployment in math",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4c6ca9004a25"
+  }
+ }
 }
