@@ -66,5 +66,23 @@
   "why_label": "حرف آخر",
   "tags": []
  },
- "updated": "2026-12-03T16:53:25+00:00"
+ "updated": "2026-12-03T16:53:25+00:00",
+ "ai": {
+  "title": "Ai2 مدل بینایی‌زبانی مولمو ۳ را با قابلیت درک سه‌بعدی منتشر کرد",
+  "short": "مولمو ۳ با درک سه‌بعدی",
+  "topics": [
+   "رباتیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "feee4396bb64",
+  "en": {
+   "title": "AllenAI releases Molmo 3 vision-language model family with 3D perception",
+   "short": "AllenAI releases Molmo 3 with 3D perception",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8aa53414053f"
+  }
+ }
 }
