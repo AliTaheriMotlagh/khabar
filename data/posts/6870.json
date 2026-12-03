@@ -72,5 +72,25 @@
    "چین"
   ]
  },
- "updated": "2026-12-03T15:57:32+00:00"
+ "updated": "2026-12-03T15:57:32+00:00",
+ "ai": {
+  "title": "مدل متن‌باز MiniMax-M4 با سخت‌افزار هواوی در بنچمارک‌ها رتبه اول شد",
+  "short": "MiniMax-M4 قوی‌ترین متن‌باز",
+  "topics": [
+   "چین",
+   "متن‌باز",
+   "تراشه"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d493e160a2d3",
+  "en": {
+   "title": "MiniMax M4 tops 27 of 30 benchmarks on Huawei chip",
+   "short": "MiniMax M4 leads open models on 27 benchmarks",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d4c14fe6691c"
+  }
+ }
 }
