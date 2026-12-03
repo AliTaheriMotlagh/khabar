@@ -55,5 +55,23 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-03T20:44:07+00:00"
+ "updated": "2026-12-03T20:44:07+00:00",
+ "ai": {
+  "title": "مدل Intent-1 شرکت MagicX: دستیار هوشمند با سرعت ۵۰ تا ۲۰۰ میلی‌ثانیه",
+  "short": "مدل Intent-1 از MagicX",
+  "topics": [
+   "ایجنت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "737bf3f7a375",
+  "en": {
+   "title": "Anthropic launches Intent-1 model for faster real-time assistants",
+   "short": "Intent-1 model speeds up real-time assistants",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5cf32529c340"
+  }
+ }
 }
