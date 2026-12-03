@@ -1,0 +1,64 @@
+{
+ "id": 6876,
+ "url": "https://t.me/dlmehr/6876",
+ "date": "2026-12-03T19:59:29+00:00",
+ "text": "https://fxtwitter.com/google/status/2128538250834772238?a=IcOd6fhjIEVGsuDZgao&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "b737e5360c4b",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/google/status/2128538250834772238?a=IcOd6fhjIEVGsuDZgao&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Google (@Google)",
+  "description": "MedGemma 2, our most advanced open model for healthcare, is now available.\nHealthcare doesn't look the same everywhere. Every clinic and hospital navigates its own local languages, care guidelines, privacy rules, and connectivity limits.\nWith MedGemma,…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، گوگل امروز از «MedGemma 2» رونمایی کرده که پیشرفته‌ترین مدل هوش مصنوعی بازش برای حوزه‌ی پزشکیه و قراره به تیم‌های درمانی کمک کنه ابزارهای سازگار با زبان و قوانین خودشون رو بسازن. 🩺 این مدل مثل یه دستیار کاربلد عمل می‌کنه که به جای جواب‌های کلی، پرونده‌های مجاز بیمار رو می‌خونه و کنارش رفرنس هم می‌ذاره تا پزشک بتونه حرفش رو بررسی کنه؛ البته گوگل خودش تأکید کرده که این سیستم «تجهیزات پزشکی» نیست و حتماً باید با نظارت کادر درمان و اعتبارسنجی محلی استفاده بشه.\n\n• گوگل تو وبلاگش توضیح داده که این مدل روی پایه‌ی Gemma 4 ساخته شده و می‌تونه با استاندارد پرونده‌های الکترونیک (FHIR) کار کنه، برای محاسبه‌ی امتیازهای بالینی کد بسازه و به مقالات علمی (مثل PubMed) یا دستورالعمل‌های خود بیمارستان استناد کنه.\n• برای اینکه همه‌جا حتی جاهایی که آنتن و اینترنت درست‌وحسابی نیست بشه ازش استفاده کرد، دو نسخه داره؛ یکی مدل 26B MoE برای سرور و میزبانی محلی (که موقع اجرا فقط ۴ میلیارد پارامترش فعال می‌شه تا سریع و کم‌هزینه‌تر باشه) و یکی هم مدل جمع‌وجور E4B که کامل و آفلاین روی گوشی، تبلت و لپ‌تاپ اجرا می‌شه تا اطلاعات بیمار همونجا روی دستگاه بمونه.\n• به گفته‌ی گوگل، نسل قبلی این مدل از سال ۲۰۲۵ تا امروز بیش از ۱۰ میلیون بار دانلود شده و بیش از هزار مدل و ابزار تخصصی ازش ساختن؛ از راهنمایی پیامکی مادران به زبان محلی در تانزانیا و کنیا و ابزارهای آفلاین در اوگاندا گرفته تا تریاژ سرپایی و غربالگری پوست در بیمارستانی در دهلی نو.\n\nتوسعه‌دهنده‌ها از امروز می‌تونن از طریق پلتفرم‌هایی مثل هاگینگ‌فیس، اُلما یا سرویس ابری گوگل به این مدل دسترسی داشته باشن و برای محیط‌های درمانی خودشون آماده‌ش کنن.",
+  "date": "2026-12-03T20:00:10+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Google/status/2128538250834772238",
+   "domain": "x.com",
+   "author": {
+    "name": "Google",
+    "handle": "Google",
+    "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_200x200.jpg"
+   },
+   "text": "MedGemma 2, our most advanced open model for healthcare, is now available.\n\nHealthcare doesn't look the same everywhere. Every clinic and hospital navigates its own local languages, care guidelines, privacy rules, and connectivity limits.\n\nWith MedGemma, health organizations, researchers, and developers have an open starting point to build adaptable tools that support clinicians in real-world care.\n\n🌍 Closing real-world care gaps: Since 2025, health teams have downloaded MedGemma models 10M+ times and contributed 1,000+ specialized models and applications back to the community. That work is already helping mothers in Tanzania and Kenya text symptoms in local languages for nurse-approved guidance, supporting isolated frontline workers in rural Uganda with offline clinical tools, and helping clinicians manage high-volume triage at a medical center in New Delhi.\n\n🩺 Built for clinician oversight: MedGemma 2 (built on @GoogleGemma 4) goes beyond simple Q&A. Applications built with MedGemma 2 can pull from authorized patient records, generate code for guideline-based clinical score evaluations, and cite a hospital's own care protocols so clinicians can verify responses.\n\n📱 Sized for any setting, even without internet: Choose 26B MoE for server or local hosting, or compact E4B designed to run completely offline on phones, tablets, and laptops. Running offline means health teams in remote clinics with little or no internet can still use locally adapted clinical tools while keeping patient data right on the device.",
+   "date": 1796318039,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2128537809422053376/vid/avc1/1280x720/wN1q6Hut0FHAWYwS.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128537809422053376/img/pN3liEP9V4CU4bqh.jpg",
+     "ratio": 0.5625,
+     "duration": 198.75,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "گوگل امروز از «MedGemma 2» رونمایی کرده که پیشرفته‌ترین مدل هوش مصنوعی بازش برای حوزه‌ی پزشکیه و قراره به تیم‌های درمانی کمک کنه ابزارهای سازگار با زبان و قوانین خودشون رو بسازن",
+  "source_title": "MedGemma 2, our most advanced open model for healthcare, is now available.",
+  "body": [
+   "گوگل امروز از «MedGemma 2» رونمایی کرده که پیشرفته‌ترین مدل هوش مصنوعی بازش برای حوزه‌ی پزشکیه و قراره به تیم‌های درمانی کمک کنه ابزارهای سازگار با زبان و قوانین خودشون رو بسازن. 🩺 این مدل مثل یه دستیار کاربلد عمل می‌کنه که به جای جواب‌های کلی، پرونده‌های مجاز بیمار رو می‌خونه و کنارش رفرنس هم می‌ذاره تا پزشک بتونه حرفش رو بررسی کنه؛ البته گوگل خودش تأکید کرده که این سیستم «تجهیزات پزشکی» نیست و حتماً باید با نظارت کادر درمان و اعتبارسنجی محلی استفاده بشه.",
+   "• گوگل تو وبلاگش توضیح داده که این مدل روی پایه‌ی Gemma 4 ساخته شده و می‌تونه با استاندارد پرونده‌های الکترونیک (FHIR) کار کنه، برای محاسبه‌ی امتیازهای بالینی کد بسازه و به مقالات علمی (مثل PubMed) یا دستورالعمل‌های خود بیمارستان استناد کنه.",
+   "• برای اینکه همه‌جا حتی جاهایی که آنتن و اینترنت درست‌وحسابی نیست بشه ازش استفاده کرد، دو نسخه داره؛ یکی مدل 26B MoE برای سرور و میزبانی محلی (که موقع اجرا فقط ۴ میلیارد پارامترش فعال می‌شه تا سریع و کم‌هزینه‌تر باشه) و یکی هم مدل جمع‌وجور E4B که کامل و آفلاین روی گوشی، تبلت و لپ‌تاپ اجرا می‌شه تا اطلاعات بیمار همونجا روی دستگاه بمونه.",
+   "• به گفته‌ی گوگل، نسل قبلی این مدل از سال ۲۰۲۵ تا امروز بیش از ۱۰ میلیون بار دانلود شده و بیش از هزار مدل و ابزار تخصصی ازش ساختن؛ از راهنمایی پیامکی مادران به زبان محلی در تانزانیا و کنیا و ابزارهای آفلاین در اوگاندا گرفته تا تریاژ سرپایی و غربالگری پوست در بیمارستانی در دهلی نو."
+  ],
+  "why": "توسعه‌دهنده‌ها از امروز می‌تونن از طریق پلتفرم‌هایی مثل هاگینگ‌فیس، اُلما یا سرویس ابری گوگل به این مدل دسترسی داشته باشن و برای محیط‌های درمانی خودشون آماده‌ش کنن.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "سلامت",
+   "گوگل",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-03T20:03:31+00:00"
+}
