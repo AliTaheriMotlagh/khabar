@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Cerebras (@cerebras)",
   "description": "Cerebras and @NVIDIA are announcing a multi-year collaboration to accelerate disaggregated inference. Today, demand for ultrafast inference currently far outstrips supply. By partnering, we look forward to enabling access to ultrafast inference in data centers…",
-  "image": "https://cdn4.telesco.pe/file/t0rAk_r7xMiesohbz5IlXB4xCLUdGLoHJ8d5WqIPXKOH_oPqeDODPS4a5R4NonNPjQuFDm7XzSZYa3vnEIit8Cj7MgrZBy5XBQpzkhpPMdVrlie05L_Xa2haMjPDuIDvYyhji5QnXB4qG4XMlXpnoz8ibiyo79dRfzd0WlnS2pRC451dGwVVZBV8SOyw4vsWPdLTBZKOKCyO1iOQySdRxJXkmnsqKHQ8Mzi_DyDR3ziS1gK3axxEKug5es0copHx_-taMbclY3pBa2HeSAYYqLfNeuqdAVBSfxzZzUGP2nROtcOJCSRZyAuzAftNTIlclEZV9jXQ91bXKXZF3k_JSg.jpg"
+  "image": "https://cdn4.telesco.pe/file/EGElz3Qf3PIJnNIwmO36EgrHtT25W_o-FpIpipwqmZOhbT1XRJw2xX7GjU7OZv1mg8MdvwgoIRDMlrAuMTpP8E4yZv6tnKZ20dclTVkiQVFgSuOXDX6DOxOcZt6PTTKGBFPp4ba9Y_PcN6abc7op2HwBczz4QmgXDlkj4HLpF5x4VQclhFErqg8qCBXQH7s9mwr4SSyRsdL2Utr50ZtAeCF0DEdAiYtsJN4QUzWyyFbdlcmu6xyEyCVxjWbcMRFrT31M6OAe4hIKm2u2XuC2YSSUgUT6YyDINMrvEQOADmZpZoNCIagNqEH4Wpc18-AIe4JWsNhqvSFAarrtASvOSQ.jpg"
  },
  "gholam": {
   "text": "رفقا، شرکت‌های انویدیا و سربراس (Cerebras) اعلام کردن که برای سرعت دادن به پردازش‌های هوش مصنوعی یه همکاری چندساله رو شروع کردن 🤝\nایده‌شون تقسیم کار تو مرحله استنتاجه؛ یعنی به جای اینکه یه سیستم همه‌کاره باشه، کار رو می‌شکنن تا ایجنت‌های هوش مصنوعی سریع‌تر جواب بدن، یه چیزی مثل آشپزخونه که یکی آماده‌سازی اولیه رو ردیف می‌کنه و اون یکی همون لحظه غذا رو می‌کشه و تحویل می‌ده تا کار مشتری لنگ نمونه.\n\n• طبق اطلاعیه رسمی، تو چیدمان اولیه‌شون رک‌های GB300 NVL72 انویدیا مسئول پردازش پرامپت می‌شن، سیستم‌های CS-3 سربراس تولید سریع توکن رو دست می‌گیرن و نرم‌افزار NVIDIA Dynamo هماهنگ‌شون می‌کنه.\n• شرکت‌ها می‌گن این راهکار قراره تا آخر امسال (۲۰۲۶) روی کلاد سربراس در دسترس باشه و استقرارش تو دیتاسنترهای مشتری‌ها هم شروع شده؛ برای کاربردهاش هم به مواردی مثل برنامه‌نویسی، پژوهش علمی، تحلیل مالی و خدمات خرید آنلاین اشاره کردن.\n• تو نقشه راه ۲۰۲۷ هم برنامه دارن این همکاری رو به سیستم‌های Vera Rubin NVL72 انویدیا و CS-4 و CS-5 سربراس برسونن و دارن اتصال از طریق NVLink Fusion و معماری MGX رو هم بررسی می‌کنن.\n\nسربراس می‌گه الان تقاضا برای استنتاج فوق‌سریع خیلی از عرضه جلو زده و امیدوارن با این شراکت، دسترسی بهش تو دیتاسنترهای دنیا بیشتر بشه.",
@@ -142,5 +142,5 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-03T13:16:04+00:00"
+ "updated": "2026-12-03T19:27:40+00:00"
 }
