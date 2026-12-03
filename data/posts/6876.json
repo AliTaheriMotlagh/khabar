@@ -60,5 +60,18 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-03T20:03:31+00:00"
+ "updated": "2026-12-03T20:03:31+00:00",
+ "ai": {
+  "failed": true,
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7ce1fd8a8bac",
+  "en": {
+   "title": "Google releases MedGemma 2, most advanced open healthcare model",
+   "short": "Google releases MedGemma 2 open healthcare model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "52104a040ef5"
+  }
+ }
 }
