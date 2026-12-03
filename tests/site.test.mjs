@@ -28,7 +28,10 @@ const posts = Object.fromEntries(
 const topicsOf = (p) => (!p.digest && p.ai && !p.ai.failed && (p.ai.v ?? 0) >= 2 && p.ai.topics?.length ? p.ai.topics : p.article.tags);
 
 function timeline(file) {
-  const tl = html(file).match(/<ol class="tl" data-tl>([\s\S]*?)<\/ol>\s*(?:<nav|<\/section)/)?.[1] ?? '';
+  // The timeline's own </ol>: a story's summary nests an <ol class="digest-list">, and on the home page the list is
+  // followed by the «موضوع‌های من» empty note (Timeline.astro's tl-mine-empty) before the pager.
+  const tl = html(file).match(/<ol class="tl" data-tl>([\s\S]*?)<\/ol>\s*(?:<p class="tl-mine-empty"|<nav|<\/section)/)?.[1] ?? '';
+  assert.ok(tl, `${file}: the timeline is found`);
   const rows = [];
   for (const m of tl.matchAll(/<li class="tl-day" data-day="([\d-]+)">[\s\S]*?<\/li>|<li class="tl-item" data-id="(\d+)" data-kind="(\w+)"[^>]*>\s*<span class="tl-dot"[^>]*><\/span>\s*<time class="tl-time" datetime="([^"]+)"[^>]*>([^<]*)<\/time>/g)) {
     if (m[1]) rows.push({ day: m[1], count: m[0].match(/<small data-num>([^<]+) خبر<\/small>/)?.[1] ?? null });
