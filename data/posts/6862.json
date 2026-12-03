@@ -19,35 +19,6 @@
   "text": "یه خبر خوش برای رفقای برنامه‌نویس؛ OpenAI اعلام کرده که تیم‌های این شرکت و SpaceX حسابی زحمت کشیدن و به یه توافق جدید رسیدن. طبق گفته‌ی OpenAI، این توافق پای مدل‌های این شرکت، از جمله مدل Astra رو به ابزار Build (همون Cursor سابق) باز می‌کنه. اون‌ها همچنین گفتن کنار هم به پیشرفت‌های فنی مهمی رسیدن تا بتونن مدل‌هاشون رو توی ابزاری که توسعه‌دهنده‌ها هر روز باهاش سر و کار دارن، همچنان در دسترس نگه دارن. 💻",
   "date": "2026-12-03T00:14:34+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/OpenAI/status/2128275305320399293",
-   "domain": "x.com",
-   "author": {
-    "name": "OpenAI",
-    "handle": "OpenAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
-   },
-   "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
-   "date": 1796255348,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "یه خبر خوش برای رفقای برنامه‌نویس؛ OpenAI اعلام کرده که تیم‌های این شرکت و SpaceX حسابی زحمت کشیدن و به یه توافق جدید رسیدن",
-  "source_title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including…",
-  "body": [
-   "یه خبر خوش برای رفقای برنامه‌نویس؛ OpenAI اعلام کرده که تیم‌های این شرکت و SpaceX حسابی زحمت کشیدن و به یه توافق جدید رسیدن. طبق گفته‌ی OpenAI، این توافق پای مدل‌های این شرکت، از جمله مدل Astra رو به ابزار Build (همون Cursor سابق) باز می‌کنه. اون‌ها همچنین گفتن کنار هم به پیشرفت‌های فنی مهمی رسیدن تا بتونن مدل‌هاشون رو توی ابزاری که توسعه‌دهنده‌ها هر روز باهاش سر و کار دارن، همچنان در دسترس نگه دارن. 💻"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "ایلان ماسک"
-  ]
- },
- "updated": "2026-12-03T00:18:25+00:00",
  "ai": {
   "title": "OpenAI و اسپیس‌ایکس توافق جدیدی برای دسترسی مدل‌ها به ابزار Build کردند",
   "short": "مدل‌های OpenAI به Build آمدند",
@@ -132,5 +103,34 @@
    "v": 2,
    "src": "d467de0e1d26"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "domain": "x.com",
+   "author": {
+    "name": "OpenAI",
+    "handle": "OpenAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
+   },
+   "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
+   "date": 1796255348,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه خبر خوش برای رفقای برنامه‌نویس؛ OpenAI اعلام کرده که تیم‌های این شرکت و SpaceX حسابی زحمت کشیدن و به یه توافق جدید رسیدن",
+  "source_title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including…",
+  "body": [
+   "یه خبر خوش برای رفقای برنامه‌نویس؛ OpenAI اعلام کرده که تیم‌های این شرکت و SpaceX حسابی زحمت کشیدن و به یه توافق جدید رسیدن. طبق گفته‌ی OpenAI، این توافق پای مدل‌های این شرکت، از جمله مدل Astra رو به ابزار Build (همون Cursor سابق) باز می‌کنه. اون‌ها همچنین گفتن کنار هم به پیشرفت‌های فنی مهمی رسیدن تا بتونن مدل‌هاشون رو توی ابزاری که توسعه‌دهنده‌ها هر روز باهاش سر و کار دارن، همچنان در دسترس نگه دارن. 💻"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "ایلان ماسک"
+  ]
+ },
+ "updated": "2026-12-03T13:16:04+00:00"
 }

@@ -19,47 +19,6 @@
   "text": "رفیق، هشت‌تا از غول‌های دنیای فناوری یعنی آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اوپن‌ای‌آی و اوراکل توی یه بیانیه مشترک هم‌صدا شدن. تو این بیانیه که آنتروپیک هم منتشرش کرده، این شرکت‌ها اعلام کردن از توصیه دولت آمریکا حسابی حمایت می‌کنن؛ همون توصیه‌ای که از سازمان‌ها می‌خواد هرچه سریع‌تر به سمت الگوریتم‌های استاندارد رمزنگاری پسا-کوانتومی (PQC) موسسه ملی استاندارد و فناوری (NIST) کوچ کنن و به این جابه‌جایی سرعت بدن. به گفته خودشون، الان هم دارن تلاش می‌کنن هوای سازمان‌ها و دولت‌ها رو داشته باشن تا این تغییر و به‌نوعی قفل‌وبست‌های جدید تو کل اینترنت پیاده بشه. 🔐",
   "date": "2026-12-03T04:08:31+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\n\nhttps://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "date": 1796267934,
-   "media": [],
-   "links": [
-    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "domain": "anthropic.com",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "هشت‌تا از غول‌های دنیای فناوری یعنی آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اوپن‌ای‌آی و اوراکل توی یه بیانیه مشترک هم‌صدا شدن",
-  "source_title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:",
-  "body": [
-   "هشت‌تا از غول‌های دنیای فناوری یعنی آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اوپن‌ای‌آی و اوراکل توی یه بیانیه مشترک هم‌صدا شدن. تو این بیانیه که آنتروپیک هم منتشرش کرده، این شرکت‌ها اعلام کردن از توصیه دولت آمریکا حسابی حمایت می‌کنن؛ همون توصیه‌ای که از سازمان‌ها می‌خواد هرچه سریع‌تر به سمت الگوریتم‌های استاندارد رمزنگاری پسا-کوانتومی (PQC) موسسه ملی استاندارد و فناوری (NIST) کوچ کنن و به این جابه‌جایی سرعت بدن. به گفته خودشون، الان هم دارن تلاش می‌کنن هوای سازمان‌ها و دولت‌ها رو داشته باشن تا این تغییر و به‌نوعی قفل‌وبست‌های جدید تو کل اینترنت پیاده بشه. 🔐"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "کوانتوم",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-03T04:12:21+00:00",
  "ai": {
   "title": "آمازون، گوگل و اوپن‌ای‌آی: حمایت از رمزنگاری پسا-کوانتومی",
   "short": "غول‌ها روی PQC توافق کردند",
@@ -154,5 +113,46 @@
    "v": 2,
    "src": "c38976c462c3"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\n\nhttps://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": 1796267934,
+   "media": [],
+   "links": [
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "domain": "anthropic.com",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "هشت‌تا از غول‌های دنیای فناوری یعنی آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اوپن‌ای‌آی و اوراکل توی یه بیانیه مشترک هم‌صدا شدن",
+  "source_title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:",
+  "body": [
+   "هشت‌تا از غول‌های دنیای فناوری یعنی آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اوپن‌ای‌آی و اوراکل توی یه بیانیه مشترک هم‌صدا شدن. تو این بیانیه که آنتروپیک هم منتشرش کرده، این شرکت‌ها اعلام کردن از توصیه دولت آمریکا حسابی حمایت می‌کنن؛ همون توصیه‌ای که از سازمان‌ها می‌خواد هرچه سریع‌تر به سمت الگوریتم‌های استاندارد رمزنگاری پسا-کوانتومی (PQC) موسسه ملی استاندارد و فناوری (NIST) کوچ کنن و به این جابه‌جایی سرعت بدن. به گفته خودشون، الان هم دارن تلاش می‌کنن هوای سازمان‌ها و دولت‌ها رو داشته باشن تا این تغییر و به‌نوعی قفل‌وبست‌های جدید تو کل اینترنت پیاده بشه. 🔐"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "کوانتوم",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-03T13:16:04+00:00"
 }
