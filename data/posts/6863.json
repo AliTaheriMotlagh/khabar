@@ -1,0 +1,73 @@
+{
+ "id": 6863,
+ "url": "https://t.me/dlmehr/6863",
+ "date": "2026-12-03T02:10:24+00:00",
+ "text": "https://fxtwitter.com/asha_shar/status/2128202307942908195?a=COpZIbXGt0aUHJPY8cw&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "546cb047d1a3",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/asha_shar/status/2128202307942908195?a=COpZIbXGt0aUHJPY8cw&s=52",
+  "site": "FxTwitter",
+  "title": "ASHA (@asha_shar)",
+  "description": "Today, we’re taking the first steps toward making it easier to build with XBOX. We want developers of every size to have access to our tools and players and will be doing more here in the new year. Updates:\nMore out of every game:\n• AMD FSR 4.1.2 and FSR…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، مثل اینکه اکس‌باکس تصمیم گرفته حسابی کار بازی‌سازها رو راحت‌تر کنه؛ اکانت @asha_shar از موج جدید ابزارها و تغییرات اکس‌باکس خبر داده و گفته قراره تو سال جدید میلادی هم کارهای بیشتری برای دسترسی بهتر توسعه‌دهنده‌ها (از تیم‌های کوچیک تا بزرگ) انجام بدن. دیگه خبری از معطلی‌های طولانیِ شبیه صف نونوایی برای تایید اولیه نیست و حتی کنسول‌های معمولی تو بازار هم می‌تونن مثل کیت توسعه (devkit) کار کنن.\n\n• سرعت و خروجی بهتر: پشتیبانی از AMD FSR 4.1.2 و نسخه Lite، کامپایلر جدید شیدر با ۴ تا ۵ برابر سرعت بیشتر و تا ۱۶ درصد بهبود عملکرد حین اجرا، تحویل پیشرفته شیدر برای لود سریع‌تر روی پی‌سی و دسترسی رایگان به PlayFab Foundation Mode برای همه بازی‌های اکس‌باکس.\n• انتشار سریع‌تر و ابزارهای تازه: کاهش زمان تایید کانسپت بیشتر بازی‌ها از حداکثر ۱۴ روز به ۱ روز، کاهش زمان راه‌اندازی PC Remote Tools از ۱۰ تا ۲۰ دقیقه به حدود ۱ دقیقه، و عرضه پیش‌نمایش عمومی XBOX CLI روی گیت‌هاب با قابلیت اسکریپت‌نویسی.\n• تست و تعامل با بازیکن‌ها: امکان برگزاری پلی‌تست خصوصی تا ۱۰ هزار بازیکن روی پی‌سی و کنسول بدون نیاز به گواهی تایید (certification)، کدهای یک‌بارمصرف پلی‌تست و ساده‌تر شدن قوانین Achievement و Gamerscore.\n\nتوی سایت جدید مستندات اکس‌باکس هم که لینک شده، علاوه بر راهنمای کامل پورت بازی، انتشار در Partner Center و مراحل گواهی‌گیری، یه بخش مخصوص ایجنت‌های هوش مصنوعی گذاشتن تا برنامه‌نویس‌ها بتونن ابزارهایی مثل Copilot، Claude، Cursor یا VS Code رو از طریق پروتکل MCP مستقیم به مستندات وصل کنن. 🎮",
+  "date": "2026-12-03T02:10:55+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/asha_shar/status/2128202307942908195",
+   "domain": "x.com",
+   "author": {
+    "name": "ASHA",
+    "handle": "asha_shar",
+    "avatar": "https://pbs.twimg.com/profile_images/2110017759937794048/j_6N0xCa_200x200.jpg"
+   },
+   "text": "Today, we’re taking the first steps toward making it easier to build with XBOX. We want developers of every size to have access to our tools and players and will be doing more here in the new year. Updates:\n\nMore out of every game:\n• AMD FSR 4.1.2 and FSR 4.1.2 Lite\n• New shader compiler providing 4-5x speedup in compilation and up to 16% performance gains at runtime\n• Advanced Shader Delivery for faster PC load times\n• PlayFab Foundation Mode for all XBOX titles at no extra cost\n\nShip sooner:\n• Concept approval: from up to 14 days to 1 day for most titles\n• Retail XBOX consoles now work as devkits\n• PC Remote Tools setup: from 10–20 min to approximately one min\n• New dev docs at http://docs.xbox.com\n\nReach more players:\n• XBOX CLI in public preview on GitHub, with scriptable and agent-friendly workflows\n• Private playtests with up to 10K players across PC and console, no certification required\n• Single-use Playtest review codes\n• Simplified Achievement and Gamerscore policies",
+   "date": 1796237944,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2128199618064416768/vid/avc1/1280x720/fjgNd_Lw53baAjbx.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128199618064416768/img/AbPOzppb3E7uapDA.jpg",
+     "ratio": 0.5625,
+     "duration": 15.45,
+     "gif": false
+    }
+   ],
+   "links": [
+    "http://docs.xbox.com"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://docs.xbox.com/",
+   "domain": "docs.xbox.com",
+   "title": "XBOX Game Development - XBOX Game Development Documentation",
+   "description": "Build and ship games for XBOX Series X|S consoles, XBOX One family consoles, and Windows PC using the GDK, PlayFab, and XBOX services.",
+   "image": "https://microsoft-4404708b.mintlify.site/images/We_Are_Xbox_Email-Signature_200x200.png",
+   "site": "XBOX Game Development Documentation"
+  }
+ ],
+ "article": {
+  "title": "مثل اینکه اکس‌باکس تصمیم گرفته حسابی کار بازی‌سازها رو راحت‌تر کنه",
+  "source_title": "Today, we’re taking the first steps toward making it easier to build with XBOX. We want developers of every size to have access to our…",
+  "body": [
+   "مثل اینکه اکس‌باکس تصمیم گرفته حسابی کار بازی‌سازها رو راحت‌تر کنه؛ اکانت @asha_shar از موج جدید ابزارها و تغییرات اکس‌باکس خبر داده و گفته قراره تو سال جدید میلادی هم کارهای بیشتری برای دسترسی بهتر توسعه‌دهنده‌ها (از تیم‌های کوچیک تا بزرگ) انجام بدن. دیگه خبری از معطلی‌های طولانیِ شبیه صف نونوایی برای تایید اولیه نیست و حتی کنسول‌های معمولی تو بازار هم می‌تونن مثل کیت توسعه (devkit) کار کنن.",
+   "• سرعت و خروجی بهتر: پشتیبانی از AMD FSR 4.1.2 و نسخه Lite، کامپایلر جدید شیدر با ۴ تا ۵ برابر سرعت بیشتر و تا ۱۶ درصد بهبود عملکرد حین اجرا، تحویل پیشرفته شیدر برای لود سریع‌تر روی پی‌سی و دسترسی رایگان به PlayFab Foundation Mode برای همه بازی‌های اکس‌باکس.",
+   "• انتشار سریع‌تر و ابزارهای تازه: کاهش زمان تایید کانسپت بیشتر بازی‌ها از حداکثر ۱۴ روز به ۱ روز، کاهش زمان راه‌اندازی PC Remote Tools از ۱۰ تا ۲۰ دقیقه به حدود ۱ دقیقه، و عرضه پیش‌نمایش عمومی XBOX CLI روی گیت‌هاب با قابلیت اسکریپت‌نویسی.",
+   "• تست و تعامل با بازیکن‌ها: امکان برگزاری پلی‌تست خصوصی تا ۱۰ هزار بازیکن روی پی‌سی و کنسول بدون نیاز به گواهی تایید (certification)، کدهای یک‌بارمصرف پلی‌تست و ساده‌تر شدن قوانین Achievement و Gamerscore."
+  ],
+  "why": "توی سایت جدید مستندات اکس‌باکس هم که لینک شده، علاوه بر راهنمای کامل پورت بازی، انتشار در Partner Center و مراحل گواهی‌گیری، یه بخش مخصوص ایجنت‌های هوش مصنوعی گذاشتن تا برنامه‌نویس‌ها بتونن ابزارهایی مثل Copilot، Claude، Cursor یا VS Code رو از طریق پروتکل MCP مستقیم به مستندات وصل کنن. 🎮",
+  "why_label": "حرف آخر",
+  "tags": [
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-03T02:14:26+00:00"
+}
