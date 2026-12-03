@@ -4,7 +4,7 @@ import '../styles/global.css';
 import fontFa from '@fontsource-variable/vazirmatn/files/vazirmatn-arabic-wght-normal.woff2?url';
 import fontEn from '@fontsource-variable/vazirmatn/files/vazirmatn-latin-wght-normal.woff2?url';
 import { SITE } from '../site';
-import { abs, feedRev, url } from '../lib/posts';
+import { abs, feedRev, lastingPicture, url } from '../lib/posts';
 import { FEEDS, type FeedDef } from '../lib/feed';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -40,8 +40,14 @@ interface Props {
   lang?: 'fa' | 'en';
   /** The same page in the other language (paths from url()), for hreflang and the language switch. */
   alternates?: { fa?: string | null; en?: string | null };
+  /** Another page that stands for this one in search (a duplicate's original), as a path from url(): rel=canonical
+   *  and og:url point there, and the page carries no hreflang (it isn't the one indexed). Default: this page. */
+  canonical?: string | null;
+  /** false: the other-language twin is a duplicate that points elsewhere for search (its own canonical), so the two
+   *  aren't paired with hreflang; the language switch still opens it. */
+  twinIndexed?: boolean;
 }
-const { lang = 'fa', alternates = {}, title, description: fullDescription = lang === 'en' ? EN.description : SITE.description, image, imageAlt, type = 'website', published, modified, section, tags = [], jsonLd = [], noindex, progress, feed, prev, next } = Astro.props;
+const { lang = 'fa', alternates = {}, title, description: fullDescription = lang === 'en' ? EN.description : SITE.description, image, imageAlt, type = 'website', published, modified, section, tags = [], jsonLd = [], noindex, progress, feed, prev, next, canonical: canonicalPath, twinIndexed = true } = Astro.props;
 const en = lang === 'en';
 const siteName = en ? EN.name : SITE.name;
 // Search results show about 155 characters: cut at a word, never mid-word, so the snippet reads as a sentence.
@@ -60,12 +66,16 @@ const rev = feedRev();
 const fullTitle = title ? `${title} | ${siteName}` : `${siteName} — ${en ? EN.tagline : SITE.tagline}`;
 // Canonical always points at the primary domain, so the GitHub Pages mirror never competes with it in search.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const canonical = abs(Astro.url.pathname.slice(base.length));
-const ogImage = image ? new URL(image, SITE.url).href : abs('og.png');
 const absPage = (h: string) => abs(h.slice(base.length));
+const self = abs(Astro.url.pathname.slice(base.length));
+const canonical = canonicalPath ? absPage(canonicalPath) : self;
+// A Telegram picture's address is signed and expires: social cards and search get the relay on the primary domain.
+const ogImage = image ? new URL(lastingPicture(image) ?? image, SITE.url).href : abs('og.png');
 // hreflang: this page, and its other-language twin when there is one; x-default is the Persian page (the site's default).
-const faHref = en ? (alternates.fa ? absPage(alternates.fa) : null) : canonical;
-const enHref = en ? canonical : alternates.en ? absPage(alternates.en) : null;
+// Only on a page that is itself the one to index: hreflang on a noindex page or a duplicate contradicts its canonical.
+const paired = !noindex && canonical === self;
+const faHref = !paired ? null : en ? (alternates.fa && twinIndexed ? absPage(alternates.fa) : null) : canonical;
+const enHref = !paired ? null : en ? canonical : alternates.en && twinIndexed ? absPage(alternates.en) : null;
 // The language switch in the header: the twin page, else the other edition's home.
 const switchHref = en ? alternates.fa ?? url() : alternates.en ?? url('en/');
 const org = {

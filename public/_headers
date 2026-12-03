@@ -24,3 +24,11 @@
 
 /tag/*
   Access-Control-Allow-Origin: *
+
+# The project's *.pages.dev addresses (each deployment's own, and the project's alias) serve the same pages as
+# blog.remixt.app: never indexed there (the pages' canonical already names the primary domain).
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

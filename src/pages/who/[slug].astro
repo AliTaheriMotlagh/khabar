@@ -7,7 +7,7 @@ import Icon from '../../components/Icon.astro';
 import { SITE } from '../../site';
 import { abs, faNum } from '../../lib/posts';
 import { breadcrumbs, listLd } from '../../lib/seo';
-import { KIND_ONE, MIN, whoHref, whoList } from '../../lib/who';
+import { KIND_ONE, MIN, whoCanonical, whoHref, whoList } from '../../lib/who';
 import type { Entity } from '../../lib/knowledge';
 import type { Post } from '../../lib/posts';
 
@@ -29,6 +29,7 @@ const jsonLd = [
   title={`اخبار ${e.name_fa}`}
   description={`همه‌ی خبرهای ${name} به فارسی: ${posts.slice(0, 3).map((p) => p.short).join('، ')} و ${faNum(Math.max(0, posts.length - 3))} خبر دیگر — ${SITE.name}`}
   image={posts.find((p) => p.cover)?.cover?.src}
+  canonical={whoCanonical(e.slug)}
   jsonLd={jsonLd}
 >
   <div class="container">

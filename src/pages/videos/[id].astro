@@ -65,7 +65,7 @@ const crumbs = breadcrumbs([{ name: VIDEOS_TITLE, path: 'videos/' }, { name: tit
             <aside class="why"><b>با خودتان ببرید</b><ul class="vd-takeaways">{v.ai.takeaways.map((t) => <li>{t}</li>)}</ul></aside>
           )}
           {v.ai.names && v.ai.names.length > 0 && (
-            <nav class="who-chips" aria-label="نام‌هایی که در این قسمت آمده">{v.ai.names.map((n) => <a href={url(`investigate/?q=${encodeURIComponent(n)}`)} title="این نام در خبرهای سایت" dir="auto">{n}</a>)}</nav>
+            <nav class="who-chips" aria-label="نام‌هایی که در این قسمت آمده">{v.ai.names.map((n) => <a href={url(`investigate/?q=${encodeURIComponent(n)}`)} rel="nofollow" title="این نام در خبرهای سایت" dir="auto">{n}</a>)}</nav>
           )}
           {v.ai.category && <p class="muted">دسته: {v.ai.category} · خلاصه از {v.ai.from === 'subtitles' ? 'زیرنویس ویدیو' : 'توضیح ویدیو'}، با هوش مصنوعی سایت</p>}
         </section>

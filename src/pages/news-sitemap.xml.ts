@@ -1,8 +1,8 @@
 // Google News sitemap: articles from the last two days (https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap),
 // the Persian stories and their English pages (each its own language; the pair linked with xhtml:link hreflang).
 import { SITE } from '../site';
-import { abs, getFeed } from '../lib/posts';
-import { EN, enOf } from '../lib/en';
+import { abs, getFeed, pageTitle } from '../lib/posts';
+import { EN, enIndexed, enOf } from '../lib/en';
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
@@ -13,11 +13,14 @@ export function GET() {
     en ? `<xhtml:link rel="alternate" hreflang="fa" href="${fa}"/><xhtml:link rel="alternate" hreflang="en" href="${en}"/>` : '';
   const body = items
     .flatMap((p) => {
-      const e = p.kind === 'digest' ? null : enOf(p.id);
+      // An English page that repeats an older one (enCanonical) or is a short tweet copied whole isn't for search.
+      const twin = p.kind === 'digest' ? null : enOf(p.id);
+      const e = twin && enIndexed(twin) ? twin : null;
+      const title = pageTitle(p);
       const fa = abs(`p/${p.id}/`);
       const en = e ? abs(`en/p/${e.id}/`) : null;
       const out = [
-        `<url><loc>${fa}</loc>${pair(fa, en)}<news:news><news:publication><news:name>${esc(SITE.name)}</news:name><news:language>fa</news:language></news:publication><news:publication_date>${p.date}</news:publication_date><news:title>${esc(p.article.title)}</news:title></news:news></url>`,
+        `<url><loc>${fa}</loc>${pair(fa, en)}<news:news><news:publication><news:name>${esc(SITE.name)}</news:name><news:language>fa</news:language></news:publication><news:publication_date>${p.date}</news:publication_date><news:title>${esc(title)}</news:title></news:news></url>`,
       ];
       if (e && en)
         out.push(

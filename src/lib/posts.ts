@@ -214,6 +214,15 @@ export function feedPicture(raw: string | null | undefined, size: keyof typeof W
   if (relay) return { url: abs(relay) };
   return FILTERED.test(new URL(src).hostname) ? null : { url: src };
 }
+/** A picture's lasting address for search engines and social cards (og:image, JSON-LD, sitemap): a Telegram picture's
+ *  own address is signed and expires, so it goes through the relay on the primary domain (robots.txt allows /api/img/);
+ *  any other picture as it is — crawlers aren't filtered. */
+export function lastingPicture(raw: string | null | undefined, size: keyof typeof WIDTH = 'large') {
+  const src = sized(raw, size);
+  if (!src) return null;
+  if (!/^https:\/\//.test(src) || !TG_CDN.test(src) || !fresh(raw)) return src;
+  return abs(relayed(raw, src, size)!);
+}
 /** Attributes for an <img>: the first address, and the others to fall back to. */
 export const pic = (raw: string | null | undefined, size: keyof typeof WIDTH = 'medium') => {
   const p = picture(raw, size);
@@ -672,6 +681,9 @@ const fmt = (opts: Intl.DateTimeFormatOptions) => {
 export const faDate = (iso: string, opts: Intl.DateTimeFormatOptions = { dateStyle: 'long' }) => fmt(opts).format(new Date(iso));
 export const faTime = (iso: string) => fmt({ hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
 export const dayKey = (iso: string) => tehranDay(iso);
+/** A story page's title for search (<title>, og, JSON-LD, the news sitemap): every 24-hour summary starts with the same
+ *  line («خلاصه اخبار ۲۴ ساعت گذشته»), so its day makes each one its own — ~100 pages shared one title. */
+export const pageTitle = (p: Post) => (p.kind === 'digest' ? `${p.article.title.replace(/[\s.]+$/, '')} — ${faDate(p.date)}` : p.article.title);
 export const faNum = (n: number | string) => (typeof n === 'number' ? n.toLocaleString('fa-IR') : n.replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[+d]));
 export const duration = (s?: number | string | null) => {
   if (s == null || s === '') return '';

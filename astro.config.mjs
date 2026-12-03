@@ -42,15 +42,23 @@ function seoIndex() {
   return { posts, videos, newest };
 }
 const seo = seoIndex();
-/** @param {string} page */
-function isNoindex(page) {
+const listedCache = new Map();
+/** Whether a built page belongs in the sitemap: indexable (no robots noindex) and its own canonical. A noindex page
+ *  listed is Search Console's "Excluded by 'noindex' tag"; a duplicate that names another page as canonical (a /who/
+ *  page that is also a topic, an English page repeating an older one) is "Alternate page with proper canonical tag".
+ *  Read from the built page. @param {string} page */
+function listed(page) {
+  if (listedCache.has(page)) return listedCache.get(page);
+  let ok = true;
   try {
-    const rel = decodeURIComponent(new URL(page).pathname).slice(BASE.length).replace(/^\//, '');
+    const p = new URL(page).pathname;
+    const rel = decodeURIComponent(p).slice(BASE.length).replace(/^\//, '');
     const html = fs.readFileSync(path.resolve('dist', rel, 'index.html'), 'utf8').slice(0, 20000);
-    return /<meta name="robots" content="noindex/.test(html);
-  } catch {
-    return false;
-  }
+    const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+    ok = !/<meta name="robots" content="noindex/.test(html) && (!canonical || decodeURI(new URL(canonical).pathname) === decodeURI(p.slice(BASE.length) || '/'));
+  } catch {}
+  listedCache.set(page, ok);
+  return ok;
 }
 // Which English pages exist (the build writes them; listed again here for the sitemap's hreflang pairs).
 const EN_PAGES = new Set();
@@ -59,7 +67,7 @@ const enDir = path.resolve('dist/en');
 function scanEn(dir, rel) {
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }) : []) {
     if (f.isDirectory()) scanEn(path.join(dir, f.name), `${rel}${f.name}/`);
-    else if (f.name === 'index.html') EN_PAGES.add(`${BASE}/en/${rel}`);
+    else if (f.name === 'index.html' && listed(`${PRIMARY}${BASE}/en/${rel}`)) EN_PAGES.add(`${BASE}/en/${rel}`);
   }
 }
 const BASE = (process.env.BASE_PATH || '/').replace(/\/$/, ''); // the mirror's /khabar prefix, '' on the primary
@@ -72,9 +80,10 @@ export default defineConfig({
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   integrations: [
     sitemap({
-      // A page that tells search engines not to index it (an unlisted brief, the reader's own pages) stays out of the
-      // sitemap too: listing it is what Search Console reports as "Excluded by 'noindex' tag". Read from the built page.
-      filter: (page) => !/\/(saved|search|me|offline|admin)\/$/.test(page) && !isNoindex(page),
+      // Only pages to be indexed (listed(): no noindex, their own canonical). A list's later pages (/page/2/, a topic's
+      // /2/…) stay crawlable and linked but aren't listed: their stories are, each on its own, and Google spends its
+      // crawl on what can rank ("Discovered – currently not indexed").
+      filter: (page) => !/\/(saved|search|me|offline|admin)\/$/.test(page) && !/\/(page|tag\/[^/]+|topic\/[^/]+)\/\d+\/$/.test(page) && listed(page),
       // The English edition's pages sit at /en/<same path>: the sitemap pairs them (hreflang) with their Persian twins.
       i18n: { defaultLocale: 'fa', locales: { fa: 'fa-IR', en: 'en' } },
       serialize(item) {

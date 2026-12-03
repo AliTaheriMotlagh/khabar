@@ -8,9 +8,9 @@ import Media from '../../../components/Media.astro';
 import Reactions from '../../../components/Reactions.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import { SITE } from '../../../site';
-import { abs, pic, picture, sized, url } from '../../../lib/posts';
+import { abs, lastingPicture, pic, picture, sized, url } from '../../../lib/posts';
 import { shortUrl, translateUrl } from '../../../lib/source';
-import { EN, enDate, enRelated, enTopicHref, getEn, type EnPost } from '../../../lib/en';
+import { EN, enCanonical, enDate, enIndexed, enRelated, enTopicHref, getEn, type EnPost } from '../../../lib/en';
 import { filmOf } from '../../../lib/films';
 
 export function getStaticPaths() {
@@ -21,6 +21,7 @@ interface Props { e: EnPost; newer: EnPost | null; older: EnPost | null }
 const { e, newer, older } = Astro.props;
 const p = e.post;
 const coverSrc = p.cover ? sized(p.cover.src || p.cover.poster, 'large') : null;
+const seoImage = p.cover ? lastingPicture(p.cover.src || p.cover.poster) : null;
 const shareUrl = abs(`en/p/${e.id}/`);
 const description = [e.excerpt || e.title].join(' ').slice(0, 300);
 const rel = enRelated(e);
@@ -40,8 +41,8 @@ const jsonLd = [
     dateModified: p.updated || e.date,
     mainEntityOfPage: { '@type': 'WebPage', '@id': shareUrl },
     url: shareUrl,
-    image: coverSrc ? [coverSrc] : [abs('og.png')],
-    thumbnailUrl: coverSrc || abs('og.png'),
+    image: seoImage ? [seoImage] : [abs('og.png')],
+    thumbnailUrl: seoImage || abs('og.png'),
     keywords: e.topics.map((t) => t.en).join(', '),
     ...(e.topics[0] && { articleSection: e.topics[0].en }),
     ...(e.type && { genre: e.type }),
@@ -58,7 +59,7 @@ const jsonLd = [
         '@type': 'VideoObject',
         name: `News film: ${e.title}`.slice(0, 110),
         description,
-        thumbnailUrl: [film.cover || coverSrc || abs('og.png')],
+        thumbnailUrl: [film.cover || seoImage || abs('og.png')],
         uploadDate: film.at,
         contentUrl: film.mp4,
         embedUrl: `${shareUrl}#story-film`,
@@ -91,6 +92,8 @@ const jsonLd = [
   section={e.topics[0]?.en}
   tags={e.topics.map((t) => t.en)}
   jsonLd={jsonLd}
+  canonical={enCanonical(e)?.href}
+  noindex={!enCanonical(e) && !enIndexed(e)}
   progress
 >
   <div class="container narrow">
@@ -156,7 +159,7 @@ const jsonLd = [
       {
         p.entities.length > 0 && (
           <nav class="who-chips" aria-label="People and companies in this story" data-pagefind-ignore>
-            {p.entities.map((x) => <a href={url(`en/investigate/?q=${encodeURIComponent(x.name_en)}`)}>{x.name_en}</a>)}
+            {p.entities.map((x) => <a href={url(`en/investigate/?q=${encodeURIComponent(x.name_en)}`)} rel="nofollow">{x.name_en}</a>)}
           </nav>
         )
       }

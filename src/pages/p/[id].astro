@@ -9,13 +9,13 @@ import SaveButton from '../../components/SaveButton.astro';
 import Reactions from '../../components/Reactions.astro';
 import Comments from '../../components/Comments.astro';
 import { SITE } from '../../site';
-import { abs, getFeed, getPosts, related, sized, faDate, faNum, pic, picture, tagHref, url, whyLabel, type Post } from '../../lib/posts';
+import { abs, getFeed, getPosts, lastingPicture, pageTitle, related, sized, faDate, faNum, pic, picture, tagHref, url, whyLabel, type Post } from '../../lib/posts';
 import Quiz from '../../components/Quiz.astro';
 import ThreadBox from '../../components/ThreadBox.astro';
 import StoryFacts from '../../components/StoryFacts.astro';
 import StatusChip from '../../components/StatusChip.astro';
 import AdSlot from '../../components/AdSlot.astro';
-import { enOf } from '../../lib/en';
+import { enIndexed, enOf } from '../../lib/en';
 import { hasWhoPage } from '../../lib/who';
 import { filmOf } from '../../lib/films';
 
@@ -32,6 +32,9 @@ const { post, newer, older } = Astro.props;
 const a = post.article;
 const description = [post.excerpt || a.title, a.why].filter(Boolean).join(' ').slice(0, 300) || SITE.description;
 const coverSrc = post.cover ? sized(post.cover.src || post.cover.poster, 'large') : null;
+// What search engines keep: a Telegram picture's own address expires (posts.ts lastingPicture).
+const seoImage = post.cover ? lastingPicture(post.cover.src || post.cover.poster) : null;
+const seoTitle = pageTitle(post);
 const shareUrl = abs(`p/${post.id}/`);
 const enc = encodeURIComponent;
 const ownMedia = (post.media ?? []).length > 0;
@@ -57,15 +60,15 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
-    headline: a.title.slice(0, 110),
+    headline: seoTitle.slice(0, 110),
     description,
     inLanguage: 'fa-IR',
     datePublished: post.date,
     dateModified: post.updated || post.date,
     mainEntityOfPage: { '@type': 'WebPage', '@id': shareUrl },
     url: shareUrl,
-    image: coverSrc ? [coverSrc] : [abs('og.png')],
-    thumbnailUrl: coverSrc || abs('og.png'),
+    image: seoImage ? [seoImage] : [abs('og.png')],
+    thumbnailUrl: seoImage || abs('og.png'),
     keywords: a.tags.join(', '),
     articleSection: a.tags[0],
     wordCount: words,
@@ -86,7 +89,7 @@ const jsonLd = [
               '@type': 'VideoObject',
               name: `فیلم خبر: ${a.title}`.slice(0, 110),
               description,
-              thumbnailUrl: [film.cover || coverSrc || abs('og.png')],
+              thumbnailUrl: [film.cover || seoImage || abs('og.png')],
               uploadDate: film.at,
               contentUrl: film.mp4,
               embedUrl: `${shareUrl}#story-film`,
@@ -100,7 +103,7 @@ const jsonLd = [
               '@type': 'VideoObject',
               name: a.title.slice(0, 110),
               description,
-              thumbnailUrl: [sized(video.poster, 'large') || coverSrc || abs('og.png')],
+              thumbnailUrl: [lastingPicture(video.poster) || seoImage || abs('og.png')],
               uploadDate: post.date,
               contentUrl: video.src,
               duration: isoDuration(video.duration),
@@ -116,13 +119,13 @@ const jsonLd = [
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: SITE.name, item: abs('') },
       ...(a.tags[0] ? [{ '@type': 'ListItem', position: 2, name: a.tags[0], item: abs(`tag/${enc(a.tags[0])}/`) }] : []),
-      { '@type': 'ListItem', position: a.tags[0] ? 3 : 2, name: a.title.slice(0, 80), item: shareUrl },
+      { '@type': 'ListItem', position: a.tags[0] ? 3 : 2, name: seoTitle.slice(0, 80), item: shareUrl },
     ],
   },
 ];
 ---
 <Base
-  title={a.title}
+  title={seoTitle}
   description={description}
   image={coverSrc}
   imageAlt={a.title}
@@ -135,6 +138,7 @@ const jsonLd = [
   noindex={!post.listed}
   progress
   alternates={{ en: enOf(post.id)?.href }}
+  twinIndexed={!!enOf(post.id) && enIndexed(enOf(post.id)!)}
 >
   <div class="container narrow">
     <article class="article" data-article data-id={post.id} data-title={a.title} data-href={post.href} data-cover={post.cover ? picture(post.cover.src || post.cover.poster, 'small').src : ''} data-tags={a.tags.join(',')} data-minutes={post.minutes} data-pagefind-body>

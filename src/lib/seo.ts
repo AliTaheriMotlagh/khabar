@@ -2,7 +2,7 @@
 // people/company pages. A list is a CollectionPage holding an ItemList of its stories (Google's "carousel" reads it)
 // and a BreadcrumbList, so a topic page shows as «فیوچر فوکوس › موضوع‌ها › اوپن‌ای‌آی» in results.
 import { SITE } from '../site';
-import { abs, sized, type Post } from './posts';
+import { abs, lastingPicture, type Post } from './posts';
 
 type Crumb = { name: string; path: string };
 
@@ -22,7 +22,7 @@ export function listLd({ name, path, posts, crumbs = [], home = false }: { name:
     position: i + 1,
     url: abs(`p/${p.id}/`),
     name: p.article.title.slice(0, 110),
-    ...(p.cover && { image: sized(p.cover.src || p.cover.poster, 'large') }),
+    ...(p.cover && { image: lastingPicture(p.cover.src || p.cover.poster) }),
   }));
   const out: Record<string, unknown>[] = [
     {

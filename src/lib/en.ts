@@ -85,7 +85,7 @@ function headline(lines: string[]): string {
   return clip(h.replace(/^\p{Ll}(?=\p{Ll}*(?:[\s,:;!?]|$))/u, (c) => c.toUpperCase()), 120);
 }
 
-function shapeEn(p: Post): EnPost | null {
+function shapeEn(p: Post, sharedTitles?: Set<string>): EnPost | null {
   if (p.kind === 'digest') return null;
   const links: Link[] = p.links ?? [];
   const tweet = links.find((l) => l.kind === 'tweet' && l.text);
@@ -105,7 +105,10 @@ function shapeEn(p: Post): EnPost | null {
   // page's («x at main · owner/repo», «GitHub - …») or a generic site name never is.
   const codePage = /( at (main|master) · |^GitHub - | · GitHub$|^huggingface\.co|Hugging Face$)/i.test(page?.title ?? '');
   const known = !!page && !!sourceKind(page);
-  const pageTitle = page?.title && !codePage && (known || !tweet) && latin(page.title) > 0.8 && page.title.length >= 20 ? clean(page.title) : '';
+  let pageTitle = page?.title && !codePage && (known || !tweet) && latin(page.title) > 0.8 && page.title.length >= 20 ? clean(page.title) : '';
+  // A linked page's title several different stories share is a profile's or a newsletter's («we all are robots |
+  // Lukas Ziegler | Substack»), not the news: the post's own first sentence instead (one title per page for search).
+  if (sharedTitles?.has(pageTitle)) pageTitle = '';
   const title = (ai && !ai.failed && ai.title) || pageTitle || headline(body);
   const quoteText = tweet?.quote?.text ? clean(tweet.quote.text) : '';
   const author = tweet?.author;
@@ -141,13 +144,51 @@ function shapeEn(p: Post): EnPost | null {
 let cache: EnPost[] | null = null;
 /** Every story with English source text, newest first. */
 export function getEn(): EnPost[] {
-  if (!cache) cache = getStories().map(shapeEn).filter((x): x is EnPost => !!x);
+  if (!cache) {
+    const first = getStories().map((p) => shapeEn(p)).filter((x): x is EnPost => !!x);
+    // Titles taken from a linked page (not the model's) that stories with different words share.
+    const byTitle = new Map<string, Set<string>>();
+    for (const e of first) {
+      const ai = (e.post.ai as { en?: { title?: string; failed?: boolean } } | null | undefined)?.en;
+      if (ai?.title && !ai.failed) continue;
+      byTitle.set(e.title, (byTitle.get(e.title) ?? new Set()).add(e.body.join(' ')));
+    }
+    const shared = new Set([...byTitle].filter(([, bodies]) => bodies.size > 1).map(([t]) => t));
+    cache = shared.size ? getStories().map((p) => shapeEn(p, shared)).filter((x): x is EnPost => !!x) : first;
+  }
   return cache;
 }
 const byId = () => new Map(getEn().map((e) => [e.id, e]));
 let ids: Map<number, EnPost> | null = null;
 /** The English version of a post, if it has one. */
 export const enOf = (id: number) => (ids ??= byId()).get(id) ?? null;
+
+/** Fewer words than this of the source's own text (a short tweet copied whole) and an English page stays out of search:
+ *  noindex, follow — a reader still opens it. Search Console's "Crawled – currently not indexed" were mostly these;
+ *  thin copies of X's posts weigh on how Google sees the whole site (2026-12: 313 of 2,007 pages). */
+export const EN_MIN_WORDS = 30;
+/** Whether an English page is one for search engines: its own canonical (enCanonical) and long enough. */
+export const enIndexed = (e: EnPost) => !enCanonical(e) && [...e.body, e.quote?.text ?? ''].join(' ').split(/\s+/).filter(Boolean).length >= EN_MIN_WORDS;
+
+let twins: Map<number, EnPost> | null = null;
+/** The English page that stands for this one in search, or null for itself: when the channel shares the same source
+ *  twice (a tweet, an article), both English pages carry the same words under the same headline — the oldest is the
+ *  one indexed, the later ones point to it (the Persian pages differ: each has Gholam's own text). */
+export function enCanonical(e: EnPost): EnPost | null {
+  if (!twins) {
+    twins = new Map();
+    const first = new Map<string, EnPost>();
+    const key = (x: EnPost) => `${x.title.toLowerCase().replace(/\W+/g, ' ').trim()}|${x.body.join(' ').toLowerCase().replace(/\W+/g, ' ').trim().slice(0, 400)}`;
+    // getEn() is newest first: walk it oldest first.
+    for (const x of [...getEn()].reverse()) {
+      const k = key(x);
+      const was = first.get(k);
+      if (was) twins.set(x.id, was);
+      else first.set(k, x);
+    }
+  }
+  return twins.get(e.id) ?? null;
+}
 
 /** The channel's newest English 24-hour summary (the Persian site shows the Persian one), its items linked to English
  *  pages where they have one. */

@@ -29,7 +29,7 @@ const jsonLd = [breadcrumbs([{ name: 'People and companies', path: 'en/who/' }],
           <ul class="who-list">
             {items.map(({ e, n }) => (
               <li>
-                <a href={url(`en/investigate/?q=${encodeURIComponent(e.name_en)}`)}><b>{e.name_en}</b></a>
+                <a href={url(`en/investigate/?q=${encodeURIComponent(e.name_en)}`)} rel="nofollow"><b>{e.name_en}</b></a>
                 <span class="muted">{n}</span>
               </li>
             ))}

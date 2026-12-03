@@ -3,6 +3,26 @@
 One place for everything unfinished. Last checked 2026-11-25 (data through post 6725).
 Tick items off here; move anything that becomes a lasting rule into CLAUDE.md.
 
+## Progress (2026-12-03): Search Console's index report — robots, canonicals, duplicates, thin pages
+
+From the report of 2026-11-27 (3,922 indexed; 754 blocked by robots, 663 alternate canonical, 481 404, 1,105 discovered
+and 222 crawled but not indexed, 6 duplicates). An audit of the build (every page's canonical, hreflang, links, titles):
+- [x] robots.txt `Allow: /api/img/`: every picture (pages, sitemap `image:loc`) comes through the relay, and it was blocked.
+- [x] og:image / JSON-LD pictures last (`posts.ts lastingPicture`: Telegram's signed URLs → the relay on the primary domain).
+- [x] 24-hour summaries' titles carry their day (`pageTitle`): ~100 pages shared «خلاصه اخبار ۲۴ ساعت گذشته».
+- [x] /who/ duplicates: a name that is also a topic → canonical /tag/<name>/; names written the same in Persian (mistral /
+  mistral-ai, codex / codecox…) → the busiest (`who.ts whoCanonical`). English pages repeating an older one's source →
+  its canonical (`en.ts enCanonical`); a shared non-model page title («… | Substack») → the post's first sentence.
+- [x] English pages under 30 words of source text (a tweet copied whole, 313 of 2,007): `noindex, follow` (`enIndexed`),
+  unpaired from their Persian twin (Base `twinIndexed`), out of the sitemaps.
+- [x] Sitemap lists only indexable, self-canonical pages, and no list's later pages (5,418 → 4,618 URLs). No hreflang on
+  a noindex/non-canonical page. `rel=nofollow` on explorer-search links (`?q=`, robots-blocked). `*.pages.dev` → noindex.
+- [x] `tests/seo.test.mjs`: no internal link to an unbuilt page, hreflang reciprocal, unique story titles, sitemap pages
+  indexable + self-canonical, no Telegram og:image, robots allows the relay.
+- The 404s were mostly links to unbuilt /who/ pages, fixed 2026-11-26 (validation started); the build has none now.
+- Open: Search Console → validate "Blocked by robots.txt" and "Duplicate…" after the deploy. Pre-existing, not SEO: 3 site
+  tests (timeline day/lead, rss) fail on today's data before and after these changes.
+
 ## Progress (2026-11-28, night): films fixed — reels, publishing, subtitles, bulletins, SEO
 
 - [x] Reels with the source's video and pictures: the video/picture in a slot at the top, headline/card/subtitles below
