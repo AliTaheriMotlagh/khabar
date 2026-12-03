@@ -59,5 +59,25 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-03T04:12:21+00:00"
+ "updated": "2026-12-03T04:12:21+00:00",
+ "ai": {
+  "title": "آمازون، گوگل و اوپن‌ای‌آی: حمایت از رمزنگاری پسا-کوانتومی",
+  "short": "غول‌ها روی PQC توافق کردند",
+  "topics": [
+   "آمازون",
+   "آنتروپیک",
+   "اپل"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a6eb90d61da5",
+  "en": {
+   "title": "Tech giants join joint statement on post-quantum cryptography transition",
+   "short": "Tech firms support PQC migration guidance",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8ef7d3dd163d"
+  }
+ }
 }
