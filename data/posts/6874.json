@@ -56,5 +56,25 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-03T18:43:24+00:00"
+ "updated": "2026-12-03T18:43:24+00:00",
+ "ai": {
+  "title": "کلود روی اپل واچ آمد: شروع گفت‌وگوی صوتی از مچ دست",
+  "short": "کلود روی اپل واچ",
+  "topics": [
+   "آنتروپیک",
+   "اپل",
+   "صدا و موسیقی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5a21e76c47cb",
+  "en": {
+   "title": "Claude Now Available on Apple Watch for Voice Conversations",
+   "short": "Claude launches on Apple Watch for voice chats",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1223451ce847"
+  }
+ }
 }
