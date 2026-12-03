@@ -58,5 +58,21 @@
    "علم"
   ]
  },
- "updated": "2026-12-03T17:34:25+00:00"
+ "updated": "2026-12-03T17:34:25+00:00",
+ "ai": {
+  "title": "میسترال مدل Crashtral را آورد: پیش‌بینی فیزیک تصادف خودرو در چند ثانیه",
+  "short": "مدل Crashtral میسترال",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ca6846fdac24",
+  "en": {
+   "title": "Mistral launches Crashtral physics model predicting vehicle crash trajectories in seconds",
+   "short": "Mistral introduces Crashtral physics model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "20579f9b2f93"
+  }
+ }
 }
