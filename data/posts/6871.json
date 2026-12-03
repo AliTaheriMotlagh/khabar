@@ -1,0 +1,70 @@
+{
+ "id": 6871,
+ "url": "https://t.me/dlmehr/6871",
+ "date": "2026-12-03T16:49:33+00:00",
+ "text": "https://fxtwitter.com/allen_ai/status/2128523607835807865?a=VkbH2lEamNl3m-UuI88&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "da0137bee89c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/allen_ai/status/2128523607835807865?a=VkbH2lEamNl3m-UuI88&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Ai2 (@allen_ai)",
+  "description": "Introducing Molmo 3: a vision-language model family that adds 3D perception & grounding to Molmo’s image and video understanding.\nWe’re releasing 4B + 8B models, training data, and code so researchers can inspect, customize, and build on them.\nhttps://…",
+  "image": null
+ },
+ "gholam": {
+  "text": "سلام رفقا! مؤسسه Ai2 از خانواده مدل‌های بینایی-زبانی Molmo 3 (در دو نسخه 4B و 8B) رونمایی کرده که همراه با وزن‌ها، کدها و ۱۱ دیتاست آموزشی به‌صورت باز منتشر شده. اگه مدل‌های قبلی عکس رو مثل یه پوستر تخت می‌دیدن، به گفته سازنده‌ها این نسخه چشم سه‌بعدی هم باز کرده و می‌تونه عمق، فاصله‌ها و نحوه کار با وسایل رو بفهمه؛ مثلاً با دیدن عکس یه کتری، هم نقطه گرفتن دسته رو نشون می‌ده و هم جهت حرکت دست رو مشخص می‌کنه. 🤖\n\n• توانایی‌های سه‌بعدی: طبق توضیحات Ai2، مولمو ۳ بدون نیاز به مدلِ جداگانه اشیا رو برش (سگمنت) می‌زنه، دورشون باکس سه‌بعدی می‌کشه، فاصله‌شون تا دوربین رو به متر تخمین می‌زنه، جهت سطوح رو تشخیص می‌ده و یه نقطه ثابت رو بین زاویه‌های مختلف دوربین ردیابی می‌کنه.\n• عملکرد در تست‌ها: این تیم اعلام کرده در ارزیابی‌های خودشون، مولمو ۳ توی پیش‌بینی عمق و جهت سطح از مدل‌های بسته‌ای مثل Gemini 4 Argon و GPT-6 Astra بهتر بوده و نسخه 4B هم در بنچمارک‌های رباتیکیِ استاندارد هم‌تراز مدل‌های هم‌اندازه Qwen و در کارهای فضایی سخت‌تر، قوی‌تر عمل کرده؛ هرچند خودشون هم یادآوری کردن که در بعضی کارها مدل‌های تخصصی هنوز برتری دارن.\n\nبه گفته Ai2، این مدل چهارمین و آخرین رونمایی هفته تحقیقاتی اخیرشونه تا پژوهشگرا بتونن درک سه‌بعدی مدل‌ها رو محک بزنن و برای کاربردهایی مثل رباتیک و واقعیت افزوده روش کار کنن.",
+  "date": "2026-12-03T16:50:48+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/allen_ai/status/2128523607835807865",
+   "domain": "x.com",
+   "author": {
+    "name": "Ai2",
+    "handle": "allen_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1819065604370051072/UrIOp6zI_200x200.png"
+   },
+   "text": "Introducing Molmo 3: a vision-language model family that adds 3D perception & grounding to Molmo’s image and video understanding.\n\nWe’re releasing 4B + 8B models, training data, and code so researchers can inspect, customize, and build on them.\n\nhttps://huggingface.co/collections/allenai/molmo3",
+   "date": 1796314548,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/ext_tw_video/2128523531071680512/pu/vid/avc1/1280x720/21zurotKKT_DqdnW.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2128523531071680512/pu/img/KtOHLyNSmbjE-cok.jpg",
+     "ratio": 0.5625,
+     "duration": 139.4,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://huggingface.co/collections/allenai/molmo3"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://huggingface.co/collections/allenai/molmo3",
+   "domain": "huggingface.co",
+   "title": "Molmo3 - a allenai Collection",
+   "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/collections/allenai/molmo3-6b0f42dbff2244afe9a5d94c.png",
+   "site": "huggingface.co"
+  }
+ ],
+ "article": {
+  "title": "مؤسسه Ai2 از خانواده مدل‌های بینایی-زبانی Molmo 3 (در دو نسخه 4B و 8B) رونمایی کرده که همراه با وزن‌ها، کدها و ۱۱ دیتاست آموزشی به‌صورت باز منتشر شده",
+  "source_title": "Introducing Molmo 3: a vision-language model family that adds 3D perception & grounding to Molmo’s image and video understanding.",
+  "body": [
+   "مؤسسه Ai2 از خانواده مدل‌های بینایی-زبانی Molmo 3 (در دو نسخه 4B و 8B) رونمایی کرده که همراه با وزن‌ها، کدها و ۱۱ دیتاست آموزشی به‌صورت باز منتشر شده. اگه مدل‌های قبلی عکس رو مثل یه پوستر تخت می‌دیدن، به گفته سازنده‌ها این نسخه چشم سه‌بعدی هم باز کرده و می‌تونه عمق، فاصله‌ها و نحوه کار با وسایل رو بفهمه؛ مثلاً با دیدن عکس یه کتری، هم نقطه گرفتن دسته رو نشون می‌ده و هم جهت حرکت دست رو مشخص می‌کنه. 🤖",
+   "• توانایی‌های سه‌بعدی: طبق توضیحات Ai2، مولمو ۳ بدون نیاز به مدلِ جداگانه اشیا رو برش (سگمنت) می‌زنه، دورشون باکس سه‌بعدی می‌کشه، فاصله‌شون تا دوربین رو به متر تخمین می‌زنه، جهت سطوح رو تشخیص می‌ده و یه نقطه ثابت رو بین زاویه‌های مختلف دوربین ردیابی می‌کنه.",
+   "• عملکرد در تست‌ها: این تیم اعلام کرده در ارزیابی‌های خودشون، مولمو ۳ توی پیش‌بینی عمق و جهت سطح از مدل‌های بسته‌ای مثل Gemini 4 Argon و GPT-6 Astra بهتر بوده و نسخه 4B هم در بنچمارک‌های رباتیکیِ استاندارد هم‌تراز مدل‌های هم‌اندازه Qwen و در کارهای فضایی سخت‌تر، قوی‌تر عمل کرده؛ هرچند خودشون هم یادآوری کردن که در بعضی کارها مدل‌های تخصصی هنوز برتری دارن."
+  ],
+  "why": "به گفته Ai2، این مدل چهارمین و آخرین رونمایی هفته تحقیقاتی اخیرشونه تا پژوهشگرا بتونن درک سه‌بعدی مدل‌ها رو محک بزنن و برای کاربردهایی مثل رباتیک و واقعیت افزوده روش کار کنن.",
+  "why_label": "حرف آخر",
+  "tags": []
+ },
+ "updated": "2026-12-03T16:53:25+00:00"
+}
