@@ -47,5 +47,23 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-12-03T00:18:25+00:00"
+ "updated": "2026-12-03T00:18:25+00:00",
+ "ai": {
+  "title": "OpenAI و اسپیس‌ایکس توافق جدیدی برای دسترسی مدل‌ها به ابزار Build کردند",
+  "short": "مدل‌های OpenAI به Build آمدند",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "81b156ac85e4",
+  "en": {
+   "title": "OpenAI and SpaceX reach agreement to bring models to Build",
+   "short": "OpenAI and SpaceX agree on Build integration",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "79e53956b9dc"
+  }
+ }
 }
