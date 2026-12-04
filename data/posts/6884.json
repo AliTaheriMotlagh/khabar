@@ -18,56 +18,6 @@
   "text": "رفقا، قضیه از این قراره که بعد از اینکه OpenAI ماه گذشته نمودار خطای پیش‌آموزش (Pretraining Loss) مدل‌هاش رو منتشر کرد و پیشنهاد داد آزمایشگاه‌ها از این معیار برای کنترل سرعت پیشرفت هوش مصنوعی استفاده کنن، شرکت آنتروپیک هم جوابش رو داد و نمودار خودش رو به همراه یادداشتی از جرد کاپلان، مدیر ارشد علمی‌اش، منتشر کرد 📊\n\nکاپلان می‌گه تکیه به عدد «لاس» مثل این می‌مونه که فقط حجم موتورِ خالصِ یه ماشین رو بسنجی و کاری به تیونینگ نهایی‌اش نداشته باشی؛ قبل از شروع مرحله آخر اطلاعات خوبی می‌ده، اما کل ماجرا رو نشون نمی‌ده:\n• به گفته کاپلان، لاس ابزار خوبیه و از معیار کل توان محاسباتی (compute) دقیق‌تره؛ طوری که بیشتر مدل‌های کلودِ امسال، از جمله مدل‌های مرزی، با کمتر از 1e26 فلاپس آموزش دیدن.\n• اما او می‌گه استفاده از لاس به عنوان سقف محدودیت سه تا ایراد داره: اول اینکه پیشرفت‌های مرحله یادگیری تقویتی (RL) رو نشون نمی‌ده (مثلاً مدل‌های 3.5، 3.6 و 3.7 سونت یا همین‌طور GPT-4o و o3 خطای پیش‌آموزش خیلی نزدیکی داشتن ولی امتیاز توانمندی کلی‌شون حسابی بالا رفته)؛ دوم اینکه می‌شه با تغییر شیوه آموزش عددش رو بدتر نشون داد؛ و سوم اینکه محدود کردنش ممکنه شرکت‌ها رو سمت RL سنگین‌تر هل بده که به باور او مسیر خطرناک‌تریه.\n• توی نمودار همراه پست هم روند افت خطا از مدل‌های قدیمی‌تر تا مدل‌های جدیدی مثل Fable 5.2 در آنتروپیک و GPT-6.2 Astra در OpenAI و چند مدل داخلیِ منتشرنشده دیده می‌شه، البته پایین تصویر تاکید شده چون دیتاست و واحد دو شرکت فرق داره، ارتفاع نمودارها مستقیم با هم قابل مقایسه نیست.",
   "date": "2026-12-04T20:55:41+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2128932614069444731",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "date": 1796412063,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg?name=orig",
-     "ratio": 0.5625
-    }
-   ],
-   "links": [
-    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "domain": "anthropic.com",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-   "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "بعد از اینکه OpenAI ماه گذشته نمودار خطای پیش‌آموزش (Pretraining Loss) مدل‌هاش رو منتشر کرد و پیشنهاد داد آزمایشگاه‌ها از این معیار برای کنترل سرعت پیشرفت هوش مصنوعی استفاده کنن، شرکت آنتروپیک هم جوابش رو داد و نمودار خودش رو به همراه یادداشتی از جرد کاپلان، مدیر ارشد علمی‌اش، منتشر کرد 📊",
-  "source_title": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.",
-  "body": [
-   "بعد از اینکه OpenAI ماه گذشته نمودار خطای پیش‌آموزش (Pretraining Loss) مدل‌هاش رو منتشر کرد و پیشنهاد داد آزمایشگاه‌ها از این معیار برای کنترل سرعت پیشرفت هوش مصنوعی استفاده کنن، شرکت آنتروپیک هم جوابش رو داد و نمودار خودش رو به همراه یادداشتی از جرد کاپلان، مدیر ارشد علمی‌اش، منتشر کرد 📊",
-   "کاپلان می‌گه تکیه به عدد «لاس» مثل این می‌مونه که فقط حجم موتورِ خالصِ یه ماشین رو بسنجی و کاری به تیونینگ نهایی‌اش نداشته باشی؛ قبل از شروع مرحله آخر اطلاعات خوبی می‌ده، اما کل ماجرا رو نشون نمی‌ده:",
-   "• به گفته کاپلان، لاس ابزار خوبیه و از معیار کل توان محاسباتی (compute) دقیق‌تره؛ طوری که بیشتر مدل‌های کلودِ امسال، از جمله مدل‌های مرزی، با کمتر از 1e26 فلاپس آموزش دیدن.",
-   "• اما او می‌گه استفاده از لاس به عنوان سقف محدودیت سه تا ایراد داره: اول اینکه پیشرفت‌های مرحله یادگیری تقویتی (RL) رو نشون نمی‌ده (مثلاً مدل‌های 3.5، 3.6 و 3.7 سونت یا همین‌طور GPT-4o و o3 خطای پیش‌آموزش خیلی نزدیکی داشتن ولی امتیاز توانمندی کلی‌شون حسابی بالا رفته)؛ دوم اینکه می‌شه با تغییر شیوه آموزش عددش رو بدتر نشون داد؛ و سوم اینکه محدود کردنش ممکنه شرکت‌ها رو سمت RL سنگین‌تر هل بده که به باور او مسیر خطرناک‌تریه.",
-   "• توی نمودار همراه پست هم روند افت خطا از مدل‌های قدیمی‌تر تا مدل‌های جدیدی مثل Fable 5.2 در آنتروپیک و GPT-6.2 Astra در OpenAI و چند مدل داخلیِ منتشرنشده دیده می‌شه، البته پایین تصویر تاکید شده چون دیتاست و واحد دو شرکت فرق داره، ارتفاع نمودارها مستقیم با هم قابل مقایسه نیست."
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-04T20:59:26+00:00",
  "ai": {
   "title": "جرد کاپلان نمودار خطای آنتروپیک را منتشر کرد و هشدار داد",
   "short": "نمودار خطای آنتروپیک",
@@ -160,5 +110,55 @@
    "v": 2,
    "src": "5802b012e696"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": 1796412063,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg?name=orig",
+     "ratio": 0.5625
+    }
+   ],
+   "links": [
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "domain": "anthropic.com",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+   "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "بعد از اینکه OpenAI ماه گذشته نمودار خطای پیش‌آموزش (Pretraining Loss) مدل‌هاش رو منتشر کرد و پیشنهاد داد آزمایشگاه‌ها از این معیار برای کنترل سرعت پیشرفت هوش مصنوعی استفاده کنن، شرکت آنتروپیک هم جوابش رو داد و نمودار خودش رو به همراه یادداشتی از جرد کاپلان، مدیر ارشد علمی‌اش، منتشر کرد 📊",
+  "source_title": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.",
+  "body": [
+   "بعد از اینکه OpenAI ماه گذشته نمودار خطای پیش‌آموزش (Pretraining Loss) مدل‌هاش رو منتشر کرد و پیشنهاد داد آزمایشگاه‌ها از این معیار برای کنترل سرعت پیشرفت هوش مصنوعی استفاده کنن، شرکت آنتروپیک هم جوابش رو داد و نمودار خودش رو به همراه یادداشتی از جرد کاپلان، مدیر ارشد علمی‌اش، منتشر کرد 📊",
+   "کاپلان می‌گه تکیه به عدد «لاس» مثل این می‌مونه که فقط حجم موتورِ خالصِ یه ماشین رو بسنجی و کاری به تیونینگ نهایی‌اش نداشته باشی؛ قبل از شروع مرحله آخر اطلاعات خوبی می‌ده، اما کل ماجرا رو نشون نمی‌ده:",
+   "• به گفته کاپلان، لاس ابزار خوبیه و از معیار کل توان محاسباتی (compute) دقیق‌تره؛ طوری که بیشتر مدل‌های کلودِ امسال، از جمله مدل‌های مرزی، با کمتر از 1e26 فلاپس آموزش دیدن.",
+   "• اما او می‌گه استفاده از لاس به عنوان سقف محدودیت سه تا ایراد داره: اول اینکه پیشرفت‌های مرحله یادگیری تقویتی (RL) رو نشون نمی‌ده (مثلاً مدل‌های 3.5، 3.6 و 3.7 سونت یا همین‌طور GPT-4o و o3 خطای پیش‌آموزش خیلی نزدیکی داشتن ولی امتیاز توانمندی کلی‌شون حسابی بالا رفته)؛ دوم اینکه می‌شه با تغییر شیوه آموزش عددش رو بدتر نشون داد؛ و سوم اینکه محدود کردنش ممکنه شرکت‌ها رو سمت RL سنگین‌تر هل بده که به باور او مسیر خطرناک‌تریه.",
+   "• توی نمودار همراه پست هم روند افت خطا از مدل‌های قدیمی‌تر تا مدل‌های جدیدی مثل Fable 5.2 در آنتروپیک و GPT-6.2 Astra در OpenAI و چند مدل داخلیِ منتشرنشده دیده می‌شه، البته پایین تصویر تاکید شده چون دیتاست و واحد دو شرکت فرق داره، ارتفاع نمودارها مستقیم با هم قابل مقایسه نیست."
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-04T23:59:07+00:00"
 }

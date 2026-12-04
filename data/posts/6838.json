@@ -12,7 +12,7 @@
   "site": "FxTwitter · docs.z.ai",
   "title": "Zixuan Li (@ZixuanLi_)",
   "description": "GLM-5.4 API is available and production-ready, with pricing unchanged from GLM-5.3.\nIt handles multi-step coding and agent work more reliably. For simpler requests where you want to reduce thinking time, try prompting for faster convergence or lowering the…",
-  "image": "https://cdn4.telesco.pe/file/EqWV6OaspTl2Apb45uGpU4eSWf4IG7BugeXv69qgF4eABGa1LufQcu4zj4d72zFqlm4_dTcnh7x8zR8BxClb6RkwE5XJkflNgePxjwi4CedKgGXxfD44AGLUW-tIvEpn8kuR58FzU1BEToSBGzXFcCI4RE4mNJFPRcvwaTJRhPovHAEbCZhAAy7m5NzzSpt97cngsZbycXIlUspvVfjEIEbCuOdKGnXP_gB2hXgSZgDmRwyNXYppmxWmBOeG90V0M67gH_XUoOTU1gdSdJbwy5_gkh-MlBn85tZebjUW6H7q3ZSGuUyczLhRq3xEVNb2wZ687-9TTOq6Za-Y6lzIqQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/Ig42efOkQ53nCl2z4tgHSdhCUHsrSHHzGWkp-RsHWduoDEyCqtefYvOMSdlOuxjUzTDzYHw_t9tZgvAjJkSsNEsm1vthEbG94O0MZszoyu7kdA6iSoaMKGjEhX0YdSj7he3BEV66FMf68XixTTFktrL21nLjOUmeQXfBmUAGq2r9cV4as0nnzuVg_XAA1rrss-h5iaq-KCIIlZ8LY4qVKHQmnVdFKu55SNFjk981FzQty115VnzJhlR1sVXXqONcN15UUvyUAAZVtgKG5yMrLFD51TZosCubaL0-pSJKJM1prJQUFkL_S9LBes918XkbDq1LF5f4kn4JiaKAN4daZA.jpg"
  },
  "gholam": {
   "text": "رفیق، خبر اومده که API مدل جدید GLM-5.4 از طرف Z.ai منتشر شده و طبق اعلام این شرکت و نویسنده پست، با همون قیمت قبلی GLM-5.3 در دسترس قرار گرفته. نکته جالبش معماری «لوپ ترنسفورمر» هست؛ یعنی مدل به جای اینکه تعداد پارامترهاش رو زیاد کنه، ۲۸ لایه از مدل پایه رو دو دور می‌چرخونه تا عمیق‌تر فکر کنه—یه جورایی مثل اینکه به جای بزرگ‌تر کردن قابلمه، بذاری غذا یه قل بیشتر بخوره و جا بیفته! 💡\n\n• طبق مستندات رسمی Z.ai، این مدل از ورودی متن، تصویر، ویدیو و فایل پشتیبانی می‌کنه، تا ۱ میلیون توکن فضا داره و حداکثر خروجی‌اش ۱۲۸ هزار توکنه.\n• شرکت سازنده می‌گه قدرت استدلالش به حد مدل‌های ۲ تا ۳ تریلیون پارامتری رسیده و توی کدنویسی چندمرحله‌ای، کارهای ایجنتی و حتی نوشتن کد برای بازی و مدل‌سازی سه‌بعدی بهتر عمل می‌کنه.\n• البته خود Z.ai و نویسنده پست اشاره کردن که مدل یه عیب هم داره و گاهی زیادی توی «فکر کردن ماراتنی» گیر می‌کنه؛ پس برای کارهای ساده بهتره میزان تلاش فکریش رو بیارین پایین یا ازش بخواین زودتر جمع‌بندی کنه.",
@@ -144,5 +144,5 @@
    "چین"
   ]
  },
- "updated": "2026-12-04T17:10:38+00:00"
+ "updated": "2026-12-04T23:59:08+00:00"
 }
