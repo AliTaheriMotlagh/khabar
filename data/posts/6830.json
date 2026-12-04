@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Chubby ♨️ (@kimmonismus)",
   "description": "What?! Amazon just released the best US open-weights model on all seven coding benchmarks it reports.\n- 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2). Only China's Kimi K3.1 Pro scores higher.\n- $1 input / $3 output per million tokens…",
-  "image": "https://cdn4.telesco.pe/file/rhQtvss00CcmntK4zhJvOPNFmDhJRGfOIaaGMcMhdcT_gAPZWssJGj0EF7S63h-LR0zUfvHh5SNLpcGrJGwUCq3VCPpiAU4Oidon-C1_iuUVNu1oCKJ_vSyRePZhuyMdjvy0cVAmEqV0mV25uURQQvqowu_wrg-Elaq234aiuUF9SScyq7U9xEo1CzcOTqqgODnEZv28mYznH0_IicgDaGynEAHt49r7Ov-KqyrX-LHb8QOZ2lWZiIEya4B30PUy4QQ8OnZwB43KS7qMxOoSP9lVzj37oYcDHQ3yg6naQd8la_w4kL_2PQ_irlJeqgkBe5yolfeD6k8lmI4YTR83QQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/lULRZBeSBh3ThvzghwDxYc9XQ4YKWKS4pE2LTOAndpH47JCs1Ee-llPOI2I2o_YhRVCSHWrShfZm-ivTH7W1fZK2oO0VisuhwxBK1IiO2G-3GJn0IHO4w2Vxh3Qy0S5ajAmsX5vpy4gdW-BJ0kDES_LkzaIGTSg8z89f81KBAg9nMWR0E6A_vI0uMK60S2akwmF9c7lyBwdTUWJ2xNkfB6eHVT3VlQvo4CL5BJd_jpWXfnlhjMA5WHxOvy4rmj7kol_PoWGAqO5804_U1Y90ZruSGZg82UI7s9MBf3WlJHqfmOYpew9vR3Epkv9CedKFhbf0zPflz6BqdBid3ZLFWw.jpg"
  },
  "gholam": {
   "text": "رفقا، آمازون اول دسامبر ۲۰۲۶ یه مدل هوش مصنوعی وزن‌باز جدید به اسم Amazon Ergo معرفی کرده که مخصوص برنامه‌نویسی و کارهای ایجنتی طراحی شده؛ به قولی دیگه بازار مدل‌های وزن‌باز قدرتمند فقط دست آزمایشگاه‌های چینی نیست و آمازون هم دست‌پر اومده تو گود. 🤖\n\n• طبق اعلام آمازون، Ergo بین مدل‌های وزن‌باز آمریکایی توی هر هفت بنچمارک کدنویسیِ گزارش‌شده اول شده و در تست DeepSWE امتیاز ۷۴.۲٪ گرفته (پایین‌تر از مدل Kimi K3.1 Pro با ۷۷.۹٪). توی ارزیابی داخلی خود آمازون (AI SWE) هم با امتیاز ۶۵.۴ از کیمی و نسل قبلی مدل‌های بسته مثل GPT-5.5 جلو زده، هرچند هنوز به مدل‌های بسته جدیدی مثل Opus 5.5 و GPT-6 Astra نمی‌رسه.\n• آمازون می‌گه این مدل توی تست‌های مهندسی نرم‌افزار به طور میانگین ۱۴.۳ دقیقه زمان و ۱.۴۱ دلار هزینه برای هر کار داشته که ۵۰٪ سریع‌تر و حدود ۱۰٪ ارزون‌تر از Kimi K3.1 Pro بوده.\n• نویسنده پست هم نوشته که این مدل ۱.۱ تریلیون پارامتر (۵۵ میلیارد فعال) و پنجره متنی یک میلیونی داره و روی Bedrock با سرعت بالای ۴۰۰ توکن در ثانیه و قیمت ۱ دلار ورودی و ۳ دلار خروجی برای هر میلیون توکن عرضه شده.\n\nاون‌طور که آمازون توضیح داده، وزن‌باز بودن این مدل باعث می‌شه شرکت‌ها بتونن اون رو روی سخت‌افزارهای خودشون اجرا کنن یا با داده‌های اختصاصی‌شون شخصی‌سازیش کنن.",
@@ -162,5 +162,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-04T02:17:26+00:00"
+ "updated": "2026-12-04T08:19:55+00:00"
 }
