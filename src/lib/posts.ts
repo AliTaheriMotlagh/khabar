@@ -639,6 +639,16 @@ export const whyLabel = (a: { why_label?: string | null }) => a.why_label || 'چ
 /** The channel's Persian morning summary (posted ~07:36 Tehran), the home page's brief. */
 export const latestDigest = () => getPosts().find((p) => p.kind === 'digest') ?? null;
 
+/** What pipeline/research.py found around a story (data/research/<id>.json), or null. Read when its page is built. */
+export function researchOf(id: number): import('./research').Research | null {
+  const file = path.join(process.cwd(), 'data', 'research', `${id}.json`);
+  try {
+    return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
+  } catch {
+    return null;
+  }
+}
+
 export function getChannel(): { title?: string; description?: string; avatar?: string | null; subscribers?: string } {
   const file = path.join(process.cwd(), 'data', 'channel.json');
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};

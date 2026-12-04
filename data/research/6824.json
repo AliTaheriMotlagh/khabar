@@ -1,0 +1,82 @@
+{
+ "coverage": [
+  {
+   "title": "Hugging Face counts 18,400 open science datasets in 2026, up from 4,200",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXlaQTVHRXZtTHhDamZFODBLZGhja3FjUVdUb0VmTUpERktZOWNFdjJOSWZmUkRsWWlEWEFMOVdkd3k0LVlGSmVac0libFlHOFl4Q2dDR3JvMFZhZk5iM0VvLWNESzdmY09SanhqUkg0M051NmhYSU1BLW1UQklFWVR6NnVwT2FqNDYxcWFIOFdZTVk?oc=5",
+   "date": "2026-12-01T05:32:19+00:00"
+  },
+  {
+   "title": "Hugging Face finds open AI nearing coding leaders, but lagging in science",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmo1eEZCbnowaGNYcWVsU1RVSElORlVhY1lpU293c2dZUDhIOEgtZDJBaGQwNGdlOGJMMldvS19ZdjFrU1NkRktmbDNETlVXaTk2RmZ5UWF6NExITjdaZnZFMGtONkRFMVJJM1N1Qm8zeklROG9RSFNadWxBX3kybzViNy12QjFqaE9ac001QVpFTWtwQXN5bjRnMWl0dVIyMnlvbzhsM0JqUQ?oc=5",
+   "date": "2026-11-30T22:52:35+00:00"
+  },
+  {
+   "title": "Open models near frontier at one-tenth cost, Hugging Face report says",
+   "site": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR3JFSjktYTJodWtIeVBQRjdMSVYzRGdvbkVLTTNLME5OVjZXa1RiamNmNUU1NjhmY29tbG5leGNvUE5pczNQSjV5a0FzaTJTQzZsZlpmSTVXcTJFT1Y3WHVodWZBRWd4RkJXbFpTVDBhdld1eS1HZWxOR0Fza0I5VU83aGxoelMyRG5pbjJfVWxnSUl3MFBzNGFSYVQ1QQ?oc=5",
+   "date": "2026-12-01T00:59:03+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://news.ycombinator.com/item?id=50714498",
+   "points": 6,
+   "comments": 0
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+   "downloads": 17200741,
+   "likes": 1057,
+   "task": "text-generation"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V3.2",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+   "downloads": 13545816,
+   "likes": 1521,
+   "task": "text-generation"
+  },
+  {
+   "id": "mistralai/Mistral-7B-Instruct-v0.3",
+   "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+   "downloads": 1654258,
+   "likes": 2872,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد. این شرکت بیش از همه به‌خاطر کتابخانه ترنسفورمر برای برنامه‌های پردازش زبان‌های طبیعی و همچنین پلتفرمی که به کاربران اجازه می‌دهد مدل‌های یادگیری ماشین و داده‌مجموعه‌ها را به اشتراک گذاشته و کارهای خود را به نمایش بگذارند، شناخته"
+  },
+  {
+   "name": "کوئن",
+   "lang": "fa",
+   "title": "کوئن",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A6%D9%86",
+   "text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است. در ژوئیه ۲۰۲۴، در برخی بنچمارک‌ها به‌عنوان برترین مدل زبانی چینی رتبه‌بندی شد و در سطح جهانی پس از مدل‌های برتر آنتروپیک و اوپن‌ای‌آی در جایگاه سوم قرار گرفت."
+  },
+  {
+   "name": "دیپ‌سیک",
+   "lang": "fa",
+   "title": "دیپ‌سیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%BE%E2%80%8C%D8%B3%DB%8C%DA%A9",
+   "text": "دیپ‌سیک (به انگلیسی: DeepSeek)(چینی: 深度求索; پین‌یین: Shēndù Qiúsuǒ) یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد. دفتر اصلی این شرکت در هانگژو، ژجیانگ مستقر است و مالکیت و تأمین مالی آن منحصراً برعهده شرکت های-فلایر است که یک صندوق پوشش ریسک چینی است و یکی از بنیان‌گذاران آن، لیانگ ونفنگ، در سال ۲۰۲۳ این شرکت را تأسیس کرده و خودش نیز به‌عنوان مدیرعامل فعالیت می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:32:01+00:00",
+ "q": "Hugging Face hosts 3 million models and 1.5 million Spaces",
+ "errors": []
+}

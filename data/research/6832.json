@@ -1,0 +1,72 @@
+{
+ "coverage": [
+  {
+   "title": "Google CellGemma AI: New model could accelerate cancer research and improve CAR T-cell therapy, know how it works",
+   "site": "Newspoint on MSN",
+   "url": "https://www.msn.com/en-in/science/general/google-cellgemma-ai-new-model-could-accelerate-cancer-research-and-improve-car-t-cell-therapy-know-how-it-works/ar-AA2iNThS",
+   "date": "2026-12-03T06:46:47+00:00"
+  },
+  {
+   "title": "Google DeepMind launches CellGemma, an open model that predicts how cells react to drugs",
+   "site": "Moneycontrol",
+   "url": "https://www.moneycontrol.com/technology/google-deepmind-launches-cellgemma-an-open-model-that-predicts-how-cells-react-to-drugs-article-14093590.html",
+   "date": "2026-12-01T21:04:00+00:00"
+  },
+  {
+   "title": "Google DeepMind's CellGemma AI Predicts How Cells Respond To Drugs",
+   "site": "Forbes",
+   "url": "https://www.forbes.com/sites/jonmarkman/2026/12/03/google-deepminds-cellgemma-ai-predicts-how-cells-respond-to-drugs/",
+   "date": "2026-12-03T08:59:00+00:00"
+  },
+  {
+   "title": "Google DeepMind releases open CellGemma to predict how cells react to drugs",
+   "site": "Cryptopolitan on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-deepmind-releases-open-cellgemma-to-predict-how-cells-react-to-drugs/ar-AA2iEbHK",
+   "date": "2026-12-01T13:15:48+00:00"
+  },
+  {
+   "title": "Google DeepMind Releases CellGemma AI for Drug Research",
+   "site": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-deepmind-cellgemma-drug-research/",
+   "date": "2026-12-02T10:25:00+00:00"
+  },
+  {
+   "title": "Google DeepMind’s CellGemma uses AI to identify potential cancer treatment strategies",
+   "site": "The American Bazaar",
+   "url": "https://americanbazaaronline.com/2026/12/01/google-deepmind-cellgemma-ai-cancer-research-493537/",
+   "date": "2026-12-01T17:40:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "galinilin/cellgemma-e4b-GGUF",
+   "url": "https://huggingface.co/galinilin/cellgemma-e4b-GGUF",
+   "downloads": 7829,
+   "likes": 5,
+   "task": "text-generation"
+  },
+  {
+   "id": "google/gemma-4-E4B-it",
+   "url": "https://huggingface.co/google/gemma-4-E4B-it",
+   "downloads": 3782915,
+   "likes": 1989,
+   "task": "any-to-any"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل دیپ‌مایند",
+   "lang": "fa",
+   "title": "گوگل دیپ‌مایند",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84_%D8%AF%DB%8C%D9%BE%E2%80%8C%D9%85%D8%A7%DB%8C%D9%86%D8%AF",
+   "text": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر سال ۲۰۱۰ تحت عنوان فناوری‌های ذهن عمیق تأسیس شد. سپس هنگامی که در سال ۲۰۱۴ توسط شرکت گوگل خریداری شد نامش به گوگل دیپ‌مایند تغییر یافت."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:31:29+00:00",
+ "q": "Google DeepMind releases CellGemma AI model to predict cellular responses",
+ "errors": []
+}

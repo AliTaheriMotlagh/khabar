@@ -134,10 +134,12 @@ jobs:
           en=$(python -m pipeline.ai_en --pending)
           more=$(python -m pipeline.ai_more --pending --total)
           threads=$(python -m pipeline.threads --pending)
+          # «بررسی بیشتر» (pipeline/research.py): the web around each new story, refreshed while it's new.
+          research=$(python -m pipeline.research --pending)
           # New stories also need their vectors (related stories) and the podcast's host lines.
           news=$([ '${{ steps.commit.outputs.changed }}' = true ] && echo 1 || echo 0)
           echo "core=$core" | tee -a "$GITHUB_OUTPUT"
-          echo "pending=$((core + en + more + threads + news))" | tee -a "$GITHUB_OUTPUT"
+          echo "pending=$((core + en + more + threads + research + news))" | tee -a "$GITHUB_OUTPUT"
       - uses: actions/cache@v6
         if: steps.ai.outputs.pending > 0
         with:
@@ -203,6 +205,7 @@ jobs:
           KV_REST_API_URL: ${{ secrets.KV_REST_API_URL }}
           KV_REST_API_TOKEN: ${{ secrets.KV_REST_API_TOKEN }}
           KV_PREFIX: ${{ vars.KV_PREFIX }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           curl -sf -m 2 http://127.0.0.1:8080/health >/dev/null || scripts/ai-server.sh
           # Each tool gets its own cap (SIGINT, then KILL 20 s later), so one slow answer can't starve the ones after it
@@ -215,6 +218,8 @@ jobs:
           step 420 python -m pipeline.daily
           step 240 python -m pipeline.videos --summarize --limit=1
           step 120 python -m pipeline.comments
+          # Last: the web around each story and the model's background for it (free sources, no keys but GitHub's).
+          step 300 python -m pipeline.research
       - name: Commit the extras
         id: commit_more
         if: steps.ai.outputs.pending > 0

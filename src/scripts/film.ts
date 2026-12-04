@@ -549,7 +549,14 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
     ctx.globalAlpha *= a * p;
     // Where nothing else is: beside the source card (it's on the right), else top right.
     const left = scenes[n].shot === 'source';
-    ctx.translate(REEL ? W / 2 : left ? M + 170 * k : W - M - 160 * k, REEL ? (left && !box ? H * 0.62 : H * 0.24) : H * 0.26);
+    // Inside the frame, whole: beside the source card it gets the gap left of the card (squeezed to fit, the card is
+    // `sourceCard`'s width), elsewhere it's centred on its spot and kept off the edges.
+    ctx.font = `900 ${82 * k}px ${FONT}`;
+    const gap = W - M - Math.min(620 * k, W * 0.48) - 24 * k - M * 0.5;
+    const maxW = !REEL && left ? gap / 1.1 : W * 0.5;
+    const half = (Math.min(ctx.measureText(c.text).width, maxW) / 2) * 1.1;
+    const cx = REEL ? W / 2 : left ? M * 0.5 + gap / 2 : W - M - 160 * k;
+    ctx.translate(Math.min(W - M * 0.5 - half, Math.max(M * 0.5 + half, cx)), REEL ? (left && !box ? H * 0.62 : H * 0.24) : H * 0.26);
     const burst = ease((t - c.from) / 0.7);
     if (burst < 1) {
       ctx.strokeStyle = `rgb(255 209 102 / ${(0.6 * (1 - burst)).toFixed(3)})`;
@@ -565,7 +572,7 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
     ctx.shadowColor = 'rgb(0 0 0 / .6)';
     ctx.shadowBlur = 30 * k;
     ctx.fillStyle = YELLOW;
-    ctx.fillText(countUp(c.text, ease((t - c.from) / 0.7)), 0, 0, W * 0.5);
+    ctx.fillText(countUp(c.text, ease((t - c.from) / 0.7)), 0, 0, maxW);
     ctx.restore();
   }
 
@@ -577,12 +584,22 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
     const w = REEL ? W - 2 * M : Math.min(620 * k, W * 0.48);
     const x = REEL ? M : W - M - w;
     const body = src.text || src.title || '';
-    ctx.font = `500 ${24 * k}px system-ui, sans-serif`;
-    const lines = wrapLtr(body, w - 56 * k);
-    // In a reel with the source's video or picture in the slot: under it, a few lines, clear of the subtitles.
+    // In a reel with the source's video or picture in the slot: under it, a few lines, clear of the subtitles. The
+    // room is that many lines at 24 px; a longer post gets smaller type (down to 15 px) before anything is cut.
     const under = REEL && !!box;
-    const shown = lines.slice(0, REEL ? (under ? 3 : 9) : 6);
-    const h = 130 * k + shown.length * 36 * k + 40 * k;
+    const room = (REEL ? (under ? 3 : 9) : 6) * 36 * k;
+    let fs = 24 * k;
+    let lh = 36 * k;
+    ctx.font = `500 ${fs}px system-ui, sans-serif`;
+    let lines = wrapLtr(body, w - 56 * k);
+    while (lines.length * lh > room && fs > 15 * k) {
+      fs = Math.max(15 * k, fs * 0.92);
+      lh = fs * 1.45;
+      ctx.font = `500 ${fs}px system-ui, sans-serif`;
+      lines = wrapLtr(body, w - 56 * k);
+    }
+    const shown = lines.slice(0, Math.max(1, Math.floor(room / lh + 0.01)));
+    const h = 130 * k + shown.length * lh + 40 * k;
     const y = (under ? box!.y + box!.h + 34 * k : REEL ? H * 0.16 : H * 0.15) + (1 - p) * 40 * k;
     ctx.save();
     ctx.globalAlpha *= a * p;
@@ -622,11 +639,11 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
     ctx.fillText(src.kind === 'tweet' ? '𝕏' : src.kind === 'youtube' ? '▶' : '', x + w - 28 * k, ay + 32 * k);
     // The words, as posted, each line brought in as the card settles.
     ctx.textAlign = 'left';
-    ctx.font = `500 ${24 * k}px system-ui, sans-serif`;
+    ctx.font = `500 ${fs}px system-ui, sans-serif`;
     shown.forEach((l, i) => {
       const q = ease((t - s.from - 0.6 - i * 0.12) / 0.4);
       ctx.fillStyle = `rgb(15 20 25 / ${(0.15 + 0.85 * q).toFixed(3)})`;
-      ctx.fillText(i === shown.length - 1 && lines.length > shown.length ? `${l} …` : l, x + 28 * k, y + 130 * k + i * 36 * k);
+      ctx.fillText(i === shown.length - 1 && lines.length > shown.length ? `${l} …` : l, x + 28 * k, y + 130 * k - (24 * k - fs) + i * lh);
     });
     if (src.date) {
       ctx.fillStyle = '#536471';
@@ -657,13 +674,20 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
   function points(n: number, t: number, a: number) {
     const s = scenes[n];
     const items: string[] = s.data?.items ?? [];
-    const size = Math.round((REEL ? 34 : 27) * k);
     const w = REEL ? W - 2 * M : W * 0.56;
     const x = REEL ? M : W - M - w;
-    const laid = items.map((it) => wrap(it, w - 110 * k, size, 600));
-    const lh = size * 1.6;
     const gap = 22 * k;
-    const h = laid.reduce((sum, l) => sum + Math.min(3, l.rows.length) * lh + gap, 0) + 40 * k;
+    // Every item whole: a long list gets smaller type (down to 18 px) to stay on screen, above the ticker.
+    const room = REEL ? H * 0.8 : H - TK - 150 * k;
+    let size = Math.round((REEL ? 34 : 27) * k);
+    let laid = items.map((it) => wrap(it, w - 110 * k, size, 600));
+    const height = () => laid.reduce((sum, l) => sum + l.rows.length * size * 1.6 + gap, 0) + 40 * k;
+    while (height() > room && size > 18 * k) {
+      size = Math.max(Math.round(18 * k), Math.round(size * 0.92));
+      laid = items.map((it) => wrap(it, w - 110 * k, size, 600));
+    }
+    const lh = size * 1.6;
+    const h = height();
     const y = REEL ? H * 0.12 : Math.max(110 * k, (H - TK - h) / 2 - 30 * k);
     glass(x, y, w, h, 26 * k, 0.7 * a);
     let yy = y + 30 * k + size;
@@ -685,9 +709,9 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
       ctx.direction = 'rtl';
       ctx.fillText(new Intl.NumberFormat('fa-IR').format(i + 1), x + w - 46 * k, yy - size * 0.35 + 8 * k);
       ctx.font = `600 ${size}px ${FONT}`;
-      drawRows(l.ws, l.rows, x + 30 * k - (1 - p) * 20 * k, yy, lh, () => (now ? '#fff' : 'rgb(255 255 255 / .85)'), 3);
+      drawRows(l.ws, l.rows, x + 30 * k - (1 - p) * 20 * k, yy, lh, () => (now ? '#fff' : 'rgb(255 255 255 / .85)'));
       ctx.restore();
-      yy += Math.min(3, l.rows.length) * lh + gap;
+      yy += l.rows.length * lh + gap;
     });
   }
 
@@ -824,12 +848,14 @@ export function filmPainter(ctx: CanvasRenderingContext2D, W: number, H: number,
       ctx.fillStyle = 'rgb(255 255 255 / .6)';
       ctx.font = `600 ${18 * k}px ${FONT}`;
       ctx.fillText(now ? `امروز · ${day(it.date)}` : day(it.date), lineX - 30 * k, yy - 10 * k);
-      // The whole headline, on two rows at most (squeezed onto one, a full headline is unreadable).
+      // The whole headline, on two rows (squeezed onto one, a full headline is unreadable); a very long one gets a
+      // third, closer row at the smallest size — still above the next item's date — rather than losing its end.
       let size = Math.round((REEL ? 26 : 21) * k);
       let t2 = wrap(it.title, w - 80 * k, size, now ? 800 : 600);
       while (t2.rows.length > 2 && size > 15 * k) t2 = wrap(it.title, w - 80 * k, (size = Math.round(size * 0.9)), now ? 800 : 600);
+      const three = t2.rows.length > 2;
       ctx.font = `${now ? 800 : 600} ${size}px ${FONT}`;
-      drawRows(t2.ws, t2.rows, lineX - 30 * k - (w - 80 * k), yy + 22 * k, size * 1.45, () => '#fff', 2);
+      drawRows(t2.ws, t2.rows, lineX - 30 * k - (w - 80 * k), yy + 22 * k, size * (three ? 1.25 : 1.45), () => '#fff', three ? 3 : 2);
     });
     ctx.restore();
   }

@@ -1,0 +1,40 @@
+{
+ "coverage": [
+  {
+   "title": "GLM-5.4 API Is Live: $1.40 In, $4.40 Out per 1M Tokens",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Vdms5VU1oNW1RWldGWFpiY2JYY3M4bUxUQzdjTUV4RHBndjBmZmViUndwZEhYam9jYVpBeUd1XzVIdVEwQUN0V0lPZ040dGk2Yk1ZRVIyODNVNHZjR25MZERTYXAydw?oc=5",
+   "date": "2026-12-02T05:42:33+00:00"
+  },
+  {
+   "title": "Zhipu's GLM-5.4 Launches on Baidu's Ciyuansuo, Priced Same as Proprietary API",
+   "site": "finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tenNYa2JlOHVoWUZuMFhBeDJQdWZ5MEVHRGpMcDBpckotVmxZamctZU8taWR2VkNFQWc3VmNwUUt0dHBrbjhqNm40SURVTS1vQVhEQnc1cmRYb0VlQmVyQ3YwSmhoLVJJTktaeGZ3SmhEQUI1QVE?oc=5",
+   "date": "2026-12-03T08:05:00+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "GLM-5.4 API Now Available on Z.ai API Platform",
+   "url": "https://news.ycombinator.com/item?id=50726600",
+   "points": 5,
+   "comments": 0
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "jm2787/GLM5.4-5B-1130",
+   "url": "https://huggingface.co/jm2787/GLM5.4-5B-1130",
+   "downloads": 143,
+   "likes": 2,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-04T09:30:50+00:00",
+ "q": "GLM-5.4 API available with unchanged pricing and improved coding",
+ "errors": []
+}

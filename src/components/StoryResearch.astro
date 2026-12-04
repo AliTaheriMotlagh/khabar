@@ -1,0 +1,148 @@
+---
+// «بررسی بیشتر»: what the runner found around the story (pipeline/research.py → data/research/<id>.json) and the
+// tools to dig further — search engines by kind and AI assistants with a ready question, both built in the browser
+// from the section's data-* (src/scripts/research.ts) so every story page stays lean.
+import Icon from './Icon.astro';
+import { researchOf, faDate, faNum, type Post } from '../lib/posts';
+import { ENGINES, compact, faQuery, hasFindings, searchUrl } from '../lib/research';
+import { cleanUrl } from '../lib/source';
+
+interface Props {
+  post: Post;
+  href: string;
+}
+const { post, href } = Astro.props;
+const a = post.article;
+const r = researchOf(post.id);
+const found = hasFindings(r) ? r : null;
+const q = r?.q || (post.ai as { en?: { title?: string } } | undefined)?.en?.title || a.source_title || a.title;
+const source = post.links?.[0]?.url ? cleanUrl(post.links[0].url) : post.url;
+const lead = (a.body[0] ?? '').slice(0, 400);
+const google = ENGINES[0];
+const brief = found?.brief && !found.brief.failed ? found.brief : null;
+const ext = { target: '_blank', rel: 'noopener' };
+---
+
+<section class="research" id="research" aria-labelledby="research-h" data-research data-q={q} data-qfa={faQuery(a.title)} data-title={a.title} data-short={lead} data-src={source} data-href={href} data-pagefind-ignore>
+  <h2 class="section-title" id="research-h"><Icon name="compass" /> بررسی بیشتر</h2>
+  {
+    brief?.background && (
+      <div class="rs-bg">
+        <b>پیشینه <small title="مدل هوش مصنوعی سایت این را فقط از منبع‌های همین بخش نوشته است.">· به قلم هوش مصنوعی</small></b>
+        <p>{brief.background}</p>
+      </div>
+    )
+  }
+  {
+    !!brief?.questions?.length && (
+      <div class="rs-block">
+        <h3><Icon name="search" /> پرسش‌هایی برای پیگیری</h3>
+        <ul class="rs-qs">
+          {brief.questions.map((x) => (
+            <li>
+              <a href={searchUrl(google, x.search)} {...ext} data-rs-search={x.search}>{x.q}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  {
+    !!found?.coverage?.length && (
+      <div class="rs-block">
+        <h3><Icon name="news" /> رسانه‌های دیگر چه نوشتند</h3>
+        <ul class="rs-list">
+          {found.coverage.map((c) => (
+            <li>
+              <a href={c.url} {...ext} referrerpolicy="no-referrer" dir="auto">{c.title}</a>
+              <small dir="auto">{c.site}{c.date && ` · ${faDate(c.date, { day: 'numeric', month: 'long' })}`}</small>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  {
+    !!found?.discuss?.length && (
+      <div class="rs-block">
+        <h3><Icon name="comment" /> گفت‌وگوی متخصص‌ها (Hacker News)</h3>
+        <ul class="rs-list">
+          {found.discuss.map((d) => (
+            <li>
+              <a href={d.url} {...ext} dir="auto">{d.title}</a>
+              <small>{faNum(d.points)} امتیاز · {faNum(d.comments)} نظر</small>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  {
+    !!found?.papers?.length && (
+      <div class="rs-block">
+        <h3><Icon name="book" /> مقاله‌ی علمی</h3>
+        <ul class="rs-list">
+          {found.papers.map((p) => (
+            <li>
+              <a href={p.url} {...ext} dir="ltr">{p.title}</a>
+              <small dir="ltr">{p.authors.join(', ')}{p.more_authors > 0 && ` +${p.more_authors}`}</small>
+              {p.abstract && (
+                <details>
+                  <summary>چکیده (انگلیسی)</summary>
+                  <p dir="ltr">{p.abstract}</p>
+                </details>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  {
+    !!(found?.repos?.length || found?.models?.length) && (
+      <div class="rs-block">
+        <h3><Icon name="github" /> کد و مدل</h3>
+        <ul class="rs-list">
+          {found.repos?.map((g) => (
+            <li>
+              <a href={g.url} {...ext} dir="ltr">{g.name}</a>
+              <small><span dir="auto">{g.desc}</span>{` · ★ ${compact(g.stars)}`}{g.lang && ` · ${g.lang}`}{g.license && g.license !== 'NOASSERTION' && ` · ${g.license}`}</small>
+            </li>
+          ))}
+          {found.models?.map((m) => (
+            <li>
+              <a href={m.url} {...ext} dir="ltr">{m.id}</a>
+              <small>Hugging Face{m.task && ` · ${m.task}`} · {compact(m.downloads)} دانلود</small>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  {
+    !!found?.wiki?.length && (
+      <div class="rs-block">
+        <h3><Icon name="globe" /> چه کسانی، چه شرکت‌هایی</h3>
+        <ul class="rs-wiki">
+          {found.wiki.map((w) => (
+            <li>
+              <b>{w.name}</b>
+              <p dir="auto">{w.text}</p>
+              <a href={w.url} {...ext}>ویکی‌پدیا{w.lang === 'en' ? ' (انگلیسی)' : ''} <Icon name="external" /></a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+  <div class="rs-block">
+    <h3><Icon name="search" /> خودتان جستجو کنید</h3>
+    <div class="rs-tools" data-rs-tools>
+      <a class="chip" href={searchUrl(google, q)} {...ext}>Google</a>
+    </div>
+  </div>
+  <div class="rs-block">
+    <h3><Icon name="sparkles" /> از هوش مصنوعی بپرسید</h3>
+    <div class="rs-ask" data-rs-ask hidden></div>
+  </div>
+</section>

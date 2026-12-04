@@ -1,0 +1,49 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Recension/Coatl-1",
+   "url": "https://huggingface.co/Recension/Coatl-1",
+   "downloads": 102,
+   "likes": 13,
+   "task": "text-generation"
+  },
+  {
+   "id": "mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
+   "url": "https://huggingface.co/mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
+   "downloads": 475,
+   "likes": 2,
+   "task": null
+  },
+  {
+   "id": "ItsnotAilabs/AlphaFold-Embed-8M",
+   "url": "https://huggingface.co/ItsnotAilabs/AlphaFold-Embed-8M",
+   "downloads": 55,
+   "likes": 0,
+   "task": "feature-extraction"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آپاچی ۲.۰",
+   "lang": "fa",
+   "title": "مجوز آپاچی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AC%D9%88%D8%B2_%D8%A2%D9%BE%D8%A7%DA%86%DB%8C",
+   "text": "مجوز آپاچی (به انگلیسی: Apache License) یکی از پروانه‌های نرم‌افزاری آسان‌گیر نرم‌افزار آزاد است که به صورت کپی آزاد توسط بنیاد نرم‌افزار آپاچی منتشر می‌شود. این پروانه به کمک قوانین کپی رایت و تکذیب‌نامه تعریف شده‌است."
+  },
+  {
+   "name": "آلفافولد",
+   "lang": "fa",
+   "title": "آلفافولد",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%84%D9%81%D8%A7%D9%81%D9%88%D9%84%D8%AF",
+   "text": "آلفافولد (به انگلیسی: AlphaFold) برنامه برپایه هوش مصنوعی است که توسط دیپ‌مایند، زیرمجموعه‌ای از شرکت آلفابت، توسعه یافته و پیش‌بینی ساختار پروتئین را انجام می‌دهد. این برنامه به عنوان یک سیستم یادگیری عمیق طراحی شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:29:09+00:00",
+ "q": "Introducing Coatl-1 our first biological foundation model",
+ "errors": []
+}

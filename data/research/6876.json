@@ -1,0 +1,72 @@
+{
+ "coverage": [
+  {
+   "title": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet",
+   "site": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejFHd0xiU1FWRjhCNXdUYks5UVZDUjZGQ19FWE9uR3pqRWd0YTRNNDRqdE5PZEltZXkxdzlweV84S3RGVTVYY1I5eVU2ejU1a3JZYUNESUU4Y3RIdDVjdjlNQjNQbC1lOGtNOVhNNlBSYUNZV1JGa0JLdF9EMTFSazJCVnE1bVpJVkJyNlViQ05XbVZfay11OEdJV0ZhWGNaN0JuWXZQZFNIcDB3M20yQ0ZKOV8?oc=5",
+   "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+   "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+   "site": "blog.google",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5",
+   "date": "2026-12-03T17:11:40+00:00"
+  },
+  {
+   "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI",
+   "site": "SQ Magazine",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5",
+   "date": "2026-12-03T17:49:27+00:00"
+  },
+  {
+   "title": "Google's MedGemma 2 Runs Medical AI Without the Cloud, as Healthcare Models Top 10 Million Downloads",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2N1d19ieGVlcm1wMkhUU1QwNGJpbDBUaUUxYkxOZ2E2anZzUExSb3ZGakwxOUNiTHFiQnhudnN0OWFzVjIteUp4ZlhZWTVudVozc3QtSmVwamRMYXFoQXlITUJ5ZGxFOTBrdzJsLUI1SkEyc1E?oc=5",
+   "date": "2026-12-04T01:05:00+00:00"
+  },
+  {
+   "title": "Google says MedGemma 2 AI model now widely available (GOOG:NASDAQ)",
+   "site": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY0Z1lxdWkwaGdmcTdreUZ5U25JRVYzQ2FrOWpQSHpZRkxWMjc2YnM1bDY2dzlHcG9qWkdMVkVOcFlyMzdlb3o3VFR1ZzNETEw0cVUwcENDdFRySTZyZ2hQMlBKWF92eDFhaWd4M2t4SjF1UnoxdHVmYUZwNnIwNzE1MkZscURRdGJmRTFSVFM5YTdw?oc=5",
+   "date": "2026-12-03T17:22:17+00:00"
+  },
+  {
+   "title": "Google’s MedGemma 2 is out, but it’s not opening a solo practice",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92TmFweDQwTG9QOXhDQUgtX1NBV2FreU1OLWJBb3BTWVowSTR6d0RsSlB6aUFPb2l1T1JkcDhaenBjUQ?oc=5",
+   "date": "2026-12-03T18:20:50+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "google/medgemma-27b-it",
+   "url": "https://huggingface.co/google/medgemma-27b-it",
+   "downloads": 34773,
+   "likes": 517,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF",
+   "downloads": 5271584,
+   "likes": 1346,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد. بنیان‌گذاران این شرکت دو فرد به نام‌های لری پیج و سرگئی برین بودند که هردوی آن‌ها در دانشگاه استنفورد به‌عنوان دانشجوی کارشناسی ارشد حضور "
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:27:24+00:00",
+ "q": "Google releases MedGemma 2 most advanced open healthcare model",
+ "errors": []
+}

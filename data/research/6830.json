@@ -1,0 +1,86 @@
+{
+ "coverage": [
+  {
+   "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+   "site": "About Amazon",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
+   "date": "2026-12-01T17:45:05+00:00"
+  },
+  {
+   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdna9IBgwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdnaw?oc=5",
+   "date": "2026-12-02T06:25:46+00:00"
+  },
+  {
+   "title": "Amazon releases Ergo open-weights model for coding agents",
+   "site": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2haUmY3UjRjTzg3RGpVbEJtc0FBa0ZhYU9WTDdLU0tLcXgzVTdnWEs1VmpJbmZjQTJ2U3dhUlkzWmVrN1hELTN3MmJMTUlmUEtEZ3duZWNaUXBGQWNNX2dTSGRxWUZSLXdGd3k3VlFibjcySnUtcG9ReFVSaGh1b3lxUnA1YWw0Ynk0Z1hfZmxzNDA?oc=5",
+   "date": "2026-12-01T20:36:34+00:00"
+  },
+  {
+   "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents",
+   "site": "Beinsure",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+   "date": "2026-12-02T20:49:34+00:00"
+  },
+  {
+   "title": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips",
+   "site": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5",
+   "date": "2026-12-03T16:37:09+00:00"
+  },
+  {
+   "title": "Amazon Ergo targets a gap: no ‘viable U.S. based open weights model’",
+   "site": "The Next Web",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBURVpWTnlkdDNKenFKbG45OEpkQlE3cmctX0hQVmMzX1hFTUt0OEFPamxEM2Z0VGNYd2ZhZTFwd2g4MGFmd0xMRHBPeVY4VDB2UXdXX3VtdmRnVHZ1V0h3a3ExWS1CQkJWNTdPNmVDU0Q2bjZU?oc=5",
+   "date": "2026-12-02T17:11:03+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "kindlingai/amazon-ergo-exlr8-k2-k3-k4",
+   "url": "https://huggingface.co/kindlingai/amazon-ergo-exlr8-k2-k3-k4",
+   "downloads": 2815,
+   "likes": 2,
+   "task": "text-generation"
+  },
+  {
+   "id": "moonshotai/Kimi-K3.1-Pro",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "downloads": 143262,
+   "likes": 1827,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 957902,
+   "likes": 578,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آمازون",
+   "lang": "fa",
+   "title": "آمازون (شرکت)",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86_%28%D8%B4%D8%B1%DA%A9%D8%AA%29",
+   "text": "آمازون.کام یا آمازون دات کام ( -æm. əˈ-zɑ:n) (به انگلیسی: Amazon.com) شرکت فناوری چندملیتی آمریکایی است، که در زمینه تجارت الکترونیک، رایانش ابری، تبلیغات آنلاین، پخش دیجیتال و هوش مصنوعی فعالیت می‌کند."
+  },
+  {
+   "name": "آمازون ارگو",
+   "lang": "en",
+   "title": "Amazon Ergo",
+   "url": "https://en.wikipedia.org/wiki/Amazon_Ergo",
+   "text": "Amazon Ergo is a generative artificial intelligence (AI) agent developed by Amazon Web Services (AWS), a subsidiary of Amazon. The tool was announced and first released on December 1, 2026, with access through Amazon Bedrock, the company's AI cloud platform."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:31:40+00:00",
+ "q": "Amazon releases best US open-weights model on seven coding benchmarks",
+ "errors": []
+}

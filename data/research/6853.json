@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "Claude Independently Constructs Counterexample, Hilbert Space Invariant Subspace Problem May Face Negative Answer",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tVFZ6Qjk5V25TU1RMbFh6RkIyOGdqczQwWDVWMW5WeER2cERTM1EyU2RWTVFBSEExWXVaTUZSc0lYb0tLZ2puUzVOTnVkZGg0QktwNDNGcXlibkhIdXM0dkl6amdlZ0FuYWstdXpSTHFUeDI1bVE?oc=5",
+   "date": "2026-12-03T00:25:00+00:00"
+  },
+  {
+   "title": "Claude cracks decades-old math problem with new Hilbert space proof",
+   "site": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGFQSldpZFNyR1N3Wjh0REd0UlE2ejlwcWttNTN6NEhQZi1jTDFzWGFGZS1DcWo1THZoVXg1SmJKS2VtRVdwTE81OFNMQURtYTFra1AzVDFQM01IeWZDNnNsMnV4RUFZSmh0ZGl3aHd3aG1fY2gzVFlnOW5VRExlM0lldWgzNDVQUTVValFmbS03dTRFSHV1VEFja3Npa0dlckpLNVBFTms?oc=5",
+   "date": "2026-12-02T23:24:00+00:00"
+  },
+  {
+   "title": "Anthropic publishes Claude counterexample to invariant subspace problem",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemxtTExnTUsxZGJNR0tnQjBvTThKZTh5QmdCUG5UWVh6Zk1wNGJnc2x3d3dWQVc0RVdrTldxWWFySkhOTUJSQ0xvT2xfQ2NjYjFPQVZJcGhuYTVHeFphcTQ0UFpldnR6REJGYnBIVmdrcUFuS1l1aE8yZ0oxeHRweC1PTkFKc0Q4dU5CTVBuRTZwQnp3Nlhj?oc=5",
+   "date": "2026-12-02T08:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
+   "url": "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
+   "downloads": 137338,
+   "likes": 2966,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:29:21+00:00",
+ "q": "Claude autonomously solves hyperinvariant subspaces problem after reading OpenAI paper",
+ "errors": []
+}

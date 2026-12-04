@@ -1,0 +1,59 @@
+{
+ "coverage": [
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2",
+   "site": "Allen Institute for Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+   "date": "2026-12-03T16:57:44+00:00"
+  },
+  {
+   "title": "Molmo 3 Open Weights: 3D Grounding Explained",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGdmMU9LazZ3VjlpRkpvaGZtYjFhLVVkQldqalpMNEZhSDhHMGVGeHVMWmJPV2U2SElXbkkyYmZBcW5OUnlCLW00eXlYLVVlcV9mdGFPZV9FMmUyZnNnTjcyeW9oNElYLXJVekJkYVNSVlJqd2lxY2cyM0RPY2l4YzJKZw?oc=5",
+   "date": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "Ai2 releases Molmo 3, an open model that reads images in 3D",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5",
+   "date": "2026-12-03T22:32:56+00:00"
+  },
+  {
+   "title": "Molmo3-8B vs MolmoWeb2-9B: Ai2 Shipped Twice This Week",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80QlY0US1DVVpNTVJ4VDRGR29JbkpoMFphaDY5MDdqbHlKN0gtcWVHendCOWxOaXAzVkJzeFplOWMtX1FFenhCNEx2UTNJazYxU3RTcUQ1VE82RkRsSHAxbE5YUG1nTEU?oc=5",
+   "date": "2026-12-03T19:59:18+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "allenai/Molmo3-4B",
+   "url": "https://huggingface.co/allenai/Molmo3-4B",
+   "downloads": 212,
+   "likes": 34,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "crosbylegal/gemini-4-argon",
+   "url": "https://huggingface.co/crosbylegal/gemini-4-argon",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  },
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 957902,
+   "likes": 578,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-04T09:27:49+00:00",
+ "q": "AllenAI releases Molmo 3 vision-language model family with 3D perception",
+ "errors": []
+}

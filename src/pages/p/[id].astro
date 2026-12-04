@@ -12,6 +12,7 @@ import { SITE } from '../../site';
 import { abs, getFeed, getPosts, lastingPicture, pageTitle, related, sized, faDate, faNum, pic, picture, tagHref, url, whyLabel, type Post } from '../../lib/posts';
 import Quiz from '../../components/Quiz.astro';
 import ThreadBox from '../../components/ThreadBox.astro';
+import StoryResearch from '../../components/StoryResearch.astro';
 import StoryFacts from '../../components/StoryFacts.astro';
 import StatusChip from '../../components/StatusChip.astro';
 import AdSlot from '../../components/AdSlot.astro';
@@ -226,6 +227,7 @@ const jsonLd = [
         )
       }
       {post.thread && <ThreadBox post={post} />}
+      {post.kind !== 'digest' && <StoryResearch post={post} href={shareUrl} />}
 
       <div class="engage" data-pagefind-ignore>
         <Reactions id={post.id} />

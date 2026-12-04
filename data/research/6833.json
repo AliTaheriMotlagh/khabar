@@ -1,0 +1,49 @@
+{
+ "coverage": [
+  {
+   "title": "Google DeepMind: Are the Gemini 4 Models the Result of RSI?",
+   "site": "AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5",
+   "date": "2026-11-30T11:34:11+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "crosbylegal/gemini-4-carbon",
+   "url": "https://huggingface.co/crosbylegal/gemini-4-carbon",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  },
+  {
+   "id": "Adeely93/wsp-synthetic-qwen3vl-8b-claude-fable-5.2",
+   "url": "https://huggingface.co/Adeely93/wsp-synthetic-qwen3vl-8b-claude-fable-5.2",
+   "downloads": 149,
+   "likes": 0,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2-1123-192759-70e0",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2-1123-192759-70e0",
+   "downloads": 240,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل دیپ‌مایند",
+   "lang": "fa",
+   "title": "گوگل دیپ‌مایند",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84_%D8%AF%DB%8C%D9%BE%E2%80%8C%D9%85%D8%A7%DB%8C%D9%86%D8%AF",
+   "text": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر سال ۲۰۱۰ تحت عنوان فناوری‌های ذهن عمیق تأسیس شد. سپس هنگامی که در سال ۲۰۱۴ توسط شرکت گوگل خریداری شد نامش به گوگل دیپ‌مایند تغییر یافت."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:31:21+00:00",
+ "q": "Our team GoogleDeepMind has been incredibly happy with how scientists across the world are",
+ "errors": []
+}

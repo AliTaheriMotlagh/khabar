@@ -1,0 +1,686 @@
+{
+ "AMD FSR": {
+  "at": "2026-12-04T09:28:16+00:00",
+  "en": "GPUOpen",
+  "en_text": "GPUOpen is a middleware software suite originally developed by AMD's Radeon Technologies Group that offers advanced visual effects for computer games. It was released in 2016.",
+  "none": false
+ },
+ "AWS": {
+  "at": "2026-12-04T09:29:33+00:00",
+  "en": "Amazon Web Services",
+  "en_text": "Amazon Web Services, Inc. (AWS) is a subsidiary of Amazon that provides on-demand cloud computing platforms and APIs to individuals, companies, and governments, on a metered, pay-as-you-go basis.",
+  "fa": "سرویس‌های وب آمازون",
+  "fa_text": "وب‌سرویس‌های آمازون یا خدمات وب آمازون (به انگلیسی: Amazon Web Services) مجموعه‌ای از خدمات وب (وب سرویس) هستند که شرکت آمازون بر روی بستر ابر خود و از طریق اینترنت به عموم عرضه می‌کند. این سرویس‌ها زیرساختهای فناوری اطلاعات را به صورت سرویس‌های انعطاف‌پذیر رایانش ابری به مشتریان اجاره می‌دهد.",
+  "none": false
+ },
+ "AWS Bedrock": {
+  "at": "2026-12-04T09:31:43+00:00",
+  "en": "Amazon Bedrock",
+  "en_text": "Amazon Bedrock is a cloud computing service provided by Amazon Web Services (AWS) for building generative artificial intelligence applications. Launched in 2023, the platform provides a unified API to access foundation models (FMs) from several AI companies, alongside related tools.",
+  "none": false
+ },
+ "Ai2": {
+  "at": "2026-12-04T09:27:46+00:00",
+  "none": true
+ },
+ "Alibaba": {
+  "at": "2026-12-04T09:26:59+00:00",
+  "none": true
+ },
+ "Alice Huang": {
+  "at": "2026-12-04T09:33:10+00:00",
+  "none": true
+ },
+ "AlphaFold": {
+  "at": "2026-12-04T09:29:00+00:00",
+  "en": "AlphaFold",
+  "en_text": "AlphaFold is an artificial intelligence (AI) program developed by DeepMind, a subsidiary of Alphabet, which performs predictions of protein structure. It is designed using deep learning techniques.",
+  "fa": "آلفافولد",
+  "fa_text": "آلفافولد (به انگلیسی: AlphaFold) برنامه برپایه هوش مصنوعی است که توسط دیپ‌مایند، زیرمجموعه‌ای از شرکت آلفابت، توسعه یافته و پیش‌بینی ساختار پروتئین را انجام می‌دهد. این برنامه به عنوان یک سیستم یادگیری عمیق طراحی شده است.",
+  "none": false
+ },
+ "Amazon": {
+  "at": "2026-12-04T09:28:04+00:00",
+  "en": "Amazon (company)",
+  "en_text": "Amazon.com, Inc. (doing business as Amazon) is an American multinational conglomerate engaged in e-commerce, retail, cloud computing, online advertising, digital streaming, entertainment, supermarkets, and artificial intelligence.",
+  "fa": "آمازون (شرکت)",
+  "fa_text": "آمازون.کام یا آمازون دات کام ( -æm. əˈ-zɑ:n) (به انگلیسی: Amazon.com) شرکت فناوری چندملیتی آمریکایی است، که در زمینه تجارت الکترونیک، رایانش ابری، تبلیغات آنلاین، پخش دیجیتال و هوش مصنوعی فعالیت می‌کند.",
+  "none": false
+ },
+ "Amazon Bedrock": {
+  "at": "2026-12-04T09:29:35+00:00",
+  "en": "Amazon Bedrock",
+  "en_text": "Amazon Bedrock is a cloud computing service provided by Amazon Web Services (AWS) for building generative artificial intelligence applications. Launched in 2023, the platform provides a unified API to access foundation models (FMs) from several AI companies, alongside related tools.",
+  "none": false
+ },
+ "Amazon Ergo": {
+  "at": "2026-12-04T09:31:40+00:00",
+  "en": "Amazon Ergo",
+  "en_text": "Amazon Ergo is a generative artificial intelligence (AI) agent developed by Amazon Web Services (AWS), a subsidiary of Amazon. The tool was announced and first released on December 1, 2026, with access through Amazon Bedrock, the company's AI cloud platform.",
+  "none": false
+ },
+ "Anna": {
+  "at": "2026-12-04T09:30:26+00:00",
+  "none": true
+ },
+ "Anthropic": {
+  "at": "2026-12-04T09:24:58+00:00",
+  "en": "Anthropic",
+  "en_text": "Anthropic, PBC (stylized as ANTHROP\\C and A\\) is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs).",
+  "fa": "آنتروپیک",
+  "fa_text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است.",
+  "none": false
+ },
+ "Antigravity": {
+  "at": "2026-12-04T09:31:19+00:00",
+  "none": true
+ },
+ "Apache 2.0": {
+  "at": "2026-12-04T09:27:00+00:00",
+  "en": "Apache License",
+  "en_text": "The Apache License is a permissive free-software and free and open source software license written by the Apache Software Foundation (ASF). It allows users to use the software for any purpose, to distribute it, to modify it, and to distribute modified versions of the software under the terms of the license, without concern for royalties.",
+  "fa": "مجوز آپاچی",
+  "fa_text": "مجوز آپاچی (به انگلیسی: Apache License) یکی از پروانه‌های نرم‌افزاری آسان‌گیر نرم‌افزار آزاد است که به صورت کپی آزاد توسط بنیاد نرم‌افزار آپاچی منتشر می‌شود. این پروانه به کمک قوانین کپی رایت و تکذیب‌نامه تعریف شده‌است.",
+  "none": false
+ },
+ "Apple": {
+  "at": "2026-12-04T09:25:01+00:00",
+  "en": "Apple Inc.",
+  "en_text": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services.",
+  "fa": "اپل",
+  "fa_text": "اپل (به انگلیسی: Apple Inc.) یک شرکت فناوری چندملیتی آمریکایی است که در زمینهٔ طراحی، توسعهٔ فناوری و تولید انواع لوازم الکترونیکی مصرفی، نرم‌افزار، سخت‌افزار رایانه و ارائه خدمات برخط (آنلاین) فعالیت می‌کند. این شرکت نخست با نام شرکت رایانه‌ای اپل (.Apple Computer Inc) در شهر کوپرتینو واقع در درهٔ سیلیکون ایالت کالیفرنیا تأسیس شد.",
+  "none": false
+ },
+ "Apple Watch": {
+  "at": "2026-12-04T09:27:30+00:00",
+  "none": true
+ },
+ "Astra": {
+  "at": "2026-12-04T09:28:24+00:00",
+  "none": true
+ },
+ "Author": {
+  "at": "2026-12-04T09:28:36+00:00",
+  "none": true
+ },
+ "Berkshire Hathaway": {
+  "at": "2026-12-04T09:30:55+00:00",
+  "en": "Berkshire Hathaway",
+  "en_text": "Berkshire Hathaway Inc. () is an American multinational conglomerate holding company headquartered in Omaha, Nebraska.",
+  "fa": "برکشر هاتاوی",
+  "fa_text": "بِرکشِر هاتاوِی (به انگلیسی: Berkshire Hathaway) شرکت هلدینگ خوشه‌ای چندملیتی آمریکایی است، که در زمینه ارائه خدمات بیمه، مبادلات سهام شرکت‌ها، مدیریت صندوق‌های سرمایه‌گذاری مشترک و صندوق‌های پوشش ریسک، سفته‌بازی، مدیریت ثروت، سرمایه‌گذاری و دارایی فعالیت می‌کند. ریشه‌های تأسیس برکشر هاتاوی به سال ۱۹۵۵ و ادغام شرکت‌های برکشر و هاتاوی بازمی‌گردد.",
+  "none": false
+ },
+ "Black Forest Labs": {
+  "at": "2026-12-04T09:27:27+00:00",
+  "none": true
+ },
+ "Build": {
+  "at": "2026-12-04T09:28:24+00:00",
+  "en": "Software build",
+  "en_text": "A software build is the process of converting source code files into standalone software artifact(s) that can be run on a computer, or the result of doing so. It includes functions such as version control, code quality analysis, compilation, and linking.",
+  "none": false
+ },
+ "Cairn": {
+  "at": "2026-12-04T09:29:59+00:00",
+  "none": true
+ },
+ "Catherine McKelvey": {
+  "at": "2026-12-04T09:29:00+00:00",
+  "none": true
+ },
+ "CellGemma": {
+  "at": "2026-12-04T09:31:28+00:00",
+  "none": true
+ },
+ "Cerebras": {
+  "at": "2026-12-04T09:31:48+00:00",
+  "en": "Cerebras Systems",
+  "en_text": "Cerebras Systems Inc., headquartered in Sunnyvale, California, develops semiconductors, supercomputers, and related software to power artificial intelligence deep-learning applications such as inference engines. Products include its wafer scale engine (WSE)-3 semiconductors, its CS-3 supercomputers, and its \"AI inference cloud\" and \"AI training cloud\" APIs, which allow users to access the company'",
+  "fa": "سریبراس",
+  "fa_text": "سریبراس (انگلیسی: Cerebras) شرکت الکترونیک آمریکایی است، که در سال ۲۰۱۵ تأسیس شد.",
+  "none": false
+ },
+ "Claude": {
+  "at": "2026-12-04T09:27:30+00:00",
+  "none": true
+ },
+ "Claude Fable": {
+  "at": "2026-12-04T09:31:21+00:00",
+  "none": true
+ },
+ "Claude Opus 5.5": {
+  "at": "2026-12-04T09:28:43+00:00",
+  "en": "Claude (AI)",
+  "en_text": "Claude is a series of large language models (LLMs) developed by American software company Anthropic. Claude was released as an AI-based chatbot in March 2023.",
+  "fa": "کلاد (هوش مصنوعی)",
+  "fa_text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد.",
+  "none": false
+ },
+ "Cloudflare": {
+  "at": "2026-12-04T09:28:02+00:00",
+  "en": "Cloudflare",
+  "en_text": "Cloudflare, Inc., is an American technology company headquartered in San Francisco, California, that provides a range of internet services, including content delivery network (CDN) services, cloud cybersecurity, DDoS mitigation, and ICANN-accredited domain registration. The company's services act primarily as a reverse proxy between website visitors and a customer's hosting provider, improving per",
+  "fa": "کلودفلر",
+  "fa_text": "کلودفلر (انگلیسی: Cloudflare)، یک شرکت آمریکایی است که خدمات شبکه تحویل محتوا و کاهش حملات DDoS را فراهم می‌کند. کلودفلر عمدتاً به عنوان یک پراکسی معکوس برای وب سایت‌ها عمل می‌کند.",
+  "none": false
+ },
+ "Coatl-1": {
+  "at": "2026-12-04T09:29:09+00:00",
+  "none": true
+ },
+ "Converge AI": {
+  "at": "2026-12-04T09:30:14+00:00",
+  "none": true
+ },
+ "Covey": {
+  "at": "2026-12-04T09:30:15+00:00",
+  "none": true
+ },
+ "Crashtral": {
+  "at": "2026-12-04T09:27:38+00:00",
+  "none": true
+ },
+ "CultureCrave": {
+  "at": "2026-12-04T09:30:04+00:00",
+  "none": true
+ },
+ "DeepSeek": {
+  "at": "2026-12-04T09:32:00+00:00",
+  "en": "DeepSeek",
+  "en_text": "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, China, DeepSeek is owned and funded by High-Flyer, a Chinese hedge fund.",
+  "fa": "دیپ‌سیک",
+  "fa_text": "دیپ‌سیک (به انگلیسی: DeepSeek)(چینی: 深度求索; پین‌یین: Shēndù Qiúsuǒ) یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد. دفتر اصلی این شرکت در هانگژو، ژجیانگ مستقر است و مالکیت و تأمین مالی آن منحصراً برعهده شرکت های-فلایر است که یک صندوق پوشش ریسک چینی است و یکی از بنیان‌گذاران آن، لیانگ ونفنگ، در سال ۲۰۲۳ این شرکت را تأسیس کرده و خودش نیز به‌عنوان مدیرعامل فعالیت می‌کند.",
+  "none": false
+ },
+ "Diablo 4": {
+  "at": "2026-12-04T09:31:00+00:00",
+  "none": true
+ },
+ "DiscoLoop": {
+  "at": "2026-12-04T09:29:38+00:00",
+  "none": true
+ },
+ "Durov": {
+  "at": "2026-12-04T09:29:23+00:00",
+  "none": true
+ },
+ "ElevenLabs": {
+  "at": "2026-12-04T09:29:28+00:00",
+  "en": "ElevenLabs",
+  "en_text": "ElevenLabs Inc. is a software company that specializes in developing natural-sounding speech synthesis software using deep learning.",
+  "none": false
+ },
+ "Enter": {
+  "at": "2026-12-04T09:30:16+00:00",
+  "none": true
+ },
+ "Ergo": {
+  "at": "2026-12-04T09:31:43+00:00",
+  "none": true
+ },
+ "FLUX 3.1 Image": {
+  "at": "2026-12-04T09:27:28+00:00",
+  "none": true
+ },
+ "Financial Times": {
+  "at": "2026-12-04T09:32:37+00:00",
+  "en": "Financial Times",
+  "en_text": "The Financial Times (FT) is a British daily newspaper printed in broadsheet and also published digitally that focuses on business and economic current affairs. Based in London, the paper is owned by a Japanese holding company, Nikkei, with core editorial offices across Britain, the United States and continental Europe.",
+  "fa": "فایننشال تایمز",
+  "fa_text": "فاینَنشال تایمز (به انگلیسی: Financial Times یا FT) یکی از قدیمی‌ترین، مهم‌ترین و پرنفوذترین روزنامه‌های اقتصادی و سیاسی جهان به‌شمار می‌رود که ستاد آن در شهر لندن قرار دارد. روزنامهٔ فایننشال تایمز یکی از روزنامه‌های بسیار مطرح و مهم در سیاست و اقتصاد بریتانیا به حساب می‌آید.",
+  "none": false
+ },
+ "Fish Audio": {
+  "at": "2026-12-04T09:29:26+00:00",
+  "none": true
+ },
+ "Freehand": {
+  "at": "2026-12-04T09:28:41+00:00",
+  "none": true
+ },
+ "GPT-6 Astra": {
+  "at": "2026-12-04T09:27:49+00:00",
+  "none": true
+ },
+ "GPT-6-astra": {
+  "at": "2026-12-04T09:28:43+00:00",
+  "none": true
+ },
+ "GPT-6.2 Cyber": {
+  "at": "2026-12-04T09:29:35+00:00",
+  "none": true
+ },
+ "Gemini 4": {
+  "at": "2026-12-04T09:31:20+00:00",
+  "none": true
+ },
+ "Gemini 4 Argon": {
+  "at": "2026-12-04T09:27:48+00:00",
+  "none": true
+ },
+ "Gemini 4 Live": {
+  "at": "2026-12-04T09:29:52+00:00",
+  "none": true
+ },
+ "Gemini 4 Live Translate": {
+  "at": "2026-12-04T09:29:53+00:00",
+  "none": true
+ },
+ "Gemini 4 Neon": {
+  "at": "2026-12-04T09:29:45+00:00",
+  "none": true
+ },
+ "Gemma 4": {
+  "at": "2026-12-04T09:27:24+00:00",
+  "none": true
+ },
+ "Gemma 4 E4B": {
+  "at": "2026-12-04T09:31:29+00:00",
+  "none": true
+ },
+ "Google": {
+  "at": "2026-12-04T09:27:22+00:00",
+  "en": "Google",
+  "en_text": "Google LLC (also known simply as Google and pronounced or GOO-gəl) is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC,",
+  "fa": "گوگل",
+  "fa_text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد. بنیان‌گذاران این شرکت دو فرد به نام‌های لری پیج و سرگئی برین بودند که هردوی آن‌ها در دانشگاه استنفورد به‌عنوان دانشجوی کارشناسی ارشد حضور ",
+  "none": false
+ },
+ "Google DeepMind": {
+  "at": "2026-12-04T09:28:55+00:00",
+  "en": "Google DeepMind",
+  "en_text": "DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence (AI) research laboratory which is a subsidiary of Alphabet Inc. Founded in the UK on 15 November 2010, a few weeks after its incorporation, it was acquired by Google in 2014, and merged with Google AI's Google Brain division to become Google DeepMind in April 2023.",
+  "fa": "گوگل دیپ‌مایند",
+  "fa_text": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر سال ۲۰۱۰ تحت عنوان فناوری‌های ذهن عمیق تأسیس شد. سپس هنگامی که در سال ۲۰۱۴ توسط شرکت گوگل خریداری شد نامش به گوگل دیپ‌مایند تغییر یافت.",
+  "none": false
+ },
+ "Google Labs": {
+  "at": "2026-12-04T09:27:17+00:00",
+  "en": "Google Labs",
+  "en_text": "Google Labs is an experimental technology initiative developed by Google to create, test, and publicly demonstrate new products and features. Originally launched in 2002, Google Labs served as a platform for early-stage experiments and hosted preview versions of products such as Gmail, Google Calendar, and Google Wave.",
+  "fa": "آزمایشگاه‌های گوگل",
+  "fa_text": "آزمایشگاه‌های گوگل یا گوگل لَبز (انگلیسی: Google Labs) یک نوآوری فناوری تجربی است که توسط گوگل برای ایجاد، آزمایش و نمایش عمومی محصولات و ویژگی‌های جدید توسعه یافته است. این آزمایشگاه که در اصل در سال ۲۰۰۲ راه‌اندازی شد، به عنوان بستری برای آزمایش‌های مراحل اولیه عمل می‌کرد و نسخه‌های پیش‌نمایش محصولاتی مانند جی‌میل، تقویم گوگل و گوگل ویو را میزبانی می‌کرد.",
+  "none": false
+ },
+ "Greylock": {
+  "at": "2026-12-04T09:31:13+00:00",
+  "none": true
+ },
+ "Groktimus": {
+  "at": "2026-12-04T09:30:59+00:00",
+  "none": true
+ },
+ "Groq": {
+  "at": "2026-12-04T09:31:49+00:00",
+  "en": "Groq",
+  "en_text": "Groq, Inc. is an American artificial intelligence (AI) company that builds an AI accelerator application-specific integrated circuit (ASIC).",
+  "none": false
+ },
+ "Harnes": {
+  "at": "2026-12-04T09:28:35+00:00",
+  "none": true
+ },
+ "Hermes": {
+  "at": "2026-12-04T09:33:05+00:00",
+  "none": true
+ },
+ "Huawei": {
+  "at": "2026-12-04T09:27:55+00:00",
+  "en": "Huawei",
+  "en_text": "Huawei Technologies Co., Ltd. (sometimes stylized as HUAWEI; HWAH-way; Chinese: 华为; pinyin: ) is a Chinese multinational technology conglomerate company headquartered in Longgang, Shenzhen, Guangdong.",
+  "fa": "هواوی",
+  "fa_text": "شرکت فناوری‌های هوآوِی (به چینی: 华为技术公司) شرکت فناوری چندملیتی چینی است که در زمینهٔ شبکه‌های رایانه‌ای و ارتباطات فعالیت دارد. دفتر اصلی این شرکت در منطقه لانگانگ شنژن واقع در گوانگ‌دونگ قرار دارد.",
+  "none": false
+ },
+ "Hugging Face": {
+  "at": "2026-12-04T09:31:58+00:00",
+  "en": "Hugging Face",
+  "en_text": "Hugging Face, Inc., is an American company based in New York City. Its online platform allows users to share datasets and machine learning models.",
+  "fa": "هاگینگ فیس",
+  "fa_text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد. این شرکت بیش از همه به‌خاطر کتابخانه ترنسفورمر برای برنامه‌های پردازش زبان‌های طبیعی و همچنین پلتفرمی که به کاربران اجازه می‌دهد مدل‌های یادگیری ماشین و داده‌مجموعه‌ها را به اشتراک گذاشته و کارهای خود را به نمایش بگذارند، شناخته",
+  "none": false
+ },
+ "Instagram": {
+  "at": "2026-12-04T09:30:02+00:00",
+  "none": true
+ },
+ "Intent-1": {
+  "at": "2026-12-04T09:27:12+00:00",
+  "none": true
+ },
+ "ItsDoneByAnna": {
+  "at": "2026-12-04T09:30:28+00:00",
+  "none": true
+ },
+ "Jeff Dean": {
+  "at": "2026-12-04T09:29:39+00:00",
+  "en": "Jeff Dean",
+  "en_text": "Jeffrey Adgate Dean (born July 23, 1968) is an American software engineer. He is best known for his work at Google, which he joined in 1999.",
+  "none": false
+ },
+ "Jensen Huang": {
+  "at": "2026-12-04T09:27:33+00:00",
+  "en": "Jensen Huang",
+  "en_text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world.",
+  "fa": "جنسن هوانگ",
+  "fa_text": "جِنْسِن هوانگ (به چینی: 黃仁勳؛ نام کامل: جن-هسون هوانگ؛ زادهٔ ۱۷ فوریهٔ ۱۹۶۳) مدیر اجرایی، مهندس برق تایوانی-آمریکایی، یکی از بنیان‌گذاران، رئیس و مدیرعامل شرکت انویدیا است. هوانگ از سال ۱۹۹۳ که انویدیا را همراه با کریس مالاخوفسکی و کورتیس پریم بنیان گذاشت، تا کنون ریاست و مدیریت اجرایی این شرکت را برعهده داشته و آن را از آستانهٔ ورشکستگی در دههٔ ۱۹۹۰ عبور داده و به یکی از مهم‌ترین بازیگران صنعت واح",
+  "none": false
+ },
+ "Khosla Ventures": {
+  "at": "2026-12-04T09:31:11+00:00",
+  "en": "Khosla Ventures",
+  "en_text": "Khosla Ventures is a private American venture capital firm based in Menlo Park, California. It was founded by entrepreneur Vinod Khosla in 2004 and as of 2021 had approximately US$15 billion in assets under management.",
+  "none": false
+ },
+ "Kimi K3.1 Pro": {
+  "at": "2026-12-04T09:30:33+00:00",
+  "none": true
+ },
+ "Klemon Delang": {
+  "at": "2026-12-04T09:31:59+00:00",
+  "none": true
+ },
+ "MagicX": {
+  "at": "2026-12-04T09:27:11+00:00",
+  "none": true
+ },
+ "MedGemma 2": {
+  "at": "2026-12-04T09:27:24+00:00",
+  "none": true
+ },
+ "Megaspeed": {
+  "at": "2026-12-04T09:33:11+00:00",
+  "none": true
+ },
+ "Meta": {
+  "at": "2026-12-04T09:25:00+00:00",
+  "en": "Meta Platforms",
+  "en_text": "Meta Platforms, Inc. (doing business as Meta), headquartered in Menlo Park, California, is an American multinational technology company and is one of the Big Tech companies.",
+  "fa": "متا پلتفرمز",
+  "fa_text": "مِتا پلتفرمز (به انگلیسی: Meta Platforms) با نام تجاری متا، شرکت فناوری خوشه‌ای چندملیتی آمریکایی مستقر در منلو پارک، در ایالت کالیفرنیا است. متا در سال ۲۰۰۴ توسط مارک زاکربرگ، ادواردو ساورین، داستین موسکوویتز و کریس هیوز بنیان‌گذاری شد.",
+  "none": false
+ },
+ "MiMo V2.6 Pro": {
+  "at": "2026-12-04T09:30:34+00:00",
+  "none": true
+ },
+ "Microsoft": {
+  "at": "2026-12-04T09:28:13+00:00",
+  "en": "Microsoft",
+  "en_text": "Microsoft Corporation is an American multinational technology conglomerate headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like Windows and has since expanded into areas such as Internet services, cloud computing, artificial intelligence, and video gaming, among others.",
+  "fa": "مایکروسافت",
+  "fa_text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد. این شرکت که در سال ۱۹۷۵ بنیان‌نهاده شد، با توسعه سیستم‌عامل ویندوز و نرم‌افزارهای کاربردی مانند آفیس، پاورپوینت و اکسل در پیدایش و گسترش رایانه‌های شخصی تأثیرگذار بود و از آن زمان فعالیت این شرکت به خدمات اینترنتی، رایا",
+  "none": false
+ },
+ "MiniMax": {
+  "at": "2026-12-04T09:27:52+00:00",
+  "en": "MiniMax Group",
+  "en_text": "MiniMax Group Inc. (Chinese: 稀宇科技; pinyin: Xīyǔ Kējì ) is an artificial intelligence (AI) company based in Shanghai, China.",
+  "fa": "مینی‌مکس گروپ",
+  "fa_text": "شرکت گروه مینی‌مکس (به انگلیسی: MiniMax Group Inc.) (چینی: 稀宇科技; پین‌یین: Xīyǔ Kējì ) یک شرکت هوش مصنوعی مستقر در شانگهای، چین است. این شرکت به ساخت مدل‌های هوشواره‌ای چندحالته و برنامه‌های کاربردی برای مصرف‌کنندگان، از جمله برنامه‌های شخصیت هوش مصنوعی تاکی (Talkie) و شینگ‌یه (Xingye) و سرویس ساخت ویدئوی هایلو ای‌آی (Hailuo AI) می‌پردازد.",
+  "none": false
+ },
+ "MiniMax-M4": {
+  "at": "2026-12-04T09:27:55+00:00",
+  "none": true
+ },
+ "Mistral": {
+  "at": "2026-12-04T09:27:37+00:00",
+  "none": true
+ },
+ "Mistral Crash Dynamics": {
+  "at": "2026-12-04T09:27:39+00:00",
+  "none": true
+ },
+ "Moderna": {
+  "at": "2026-12-04T09:28:28+00:00",
+  "en": "Moderna",
+  "en_text": "Moderna, Inc. ( mə-DUR-nə) (founded as ModeRNA Therapeutics, Inc.) is an American pharmaceutical and biotechnology company based in Cambridge, Massachusetts, that focuses on RNA therapeutics, primarily mRNA vaccines.",
+  "fa": "مدرنا",
+  "fa_text": "مُدِرنا (انگلیسی: Moderna) شرکت زیست‌فناوری و داروسازی آمریکایی است که در کمبریج، ماساچوست مستقر می‌باشد، و تمرکز اصلی آن در زمینه داروپژوهی و نیز توسعهٔ دارو بر پایهٔ آران‌ای پیام‌رسان (mRNA) معطوف است. این شرکت به ساخت ام‌آران‌ای مصنوعی می‌پردازد که می‌تواند برای کمک به ساخت روش‌های پیشگیری و درمان بیماری‌ها، به بدن بیماران تزریق شود.",
+  "none": false
+ },
+ "Molmo 3": {
+  "at": "2026-12-04T09:27:47+00:00",
+  "none": true
+ },
+ "NVIDIA": {
+  "at": "2026-12-04T09:25:02+00:00",
+  "en": "Nvidia",
+  "en_text": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications.",
+  "fa": "انویدیا",
+  "fa_text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد. این شرکت به توسعه واحدهای پردازش گرافیکی (جی‌پی‌یو) و سایر وسایل مانند کارت، سامانه‌های روی تراشه (SoCs) و واسط‌های برنامه‌نویسی کاربردی (APIs) برای بازی، علم داده، رایانش با کارایی بالا، سخت‌افزار هوش مصنوعی (AI) و کاربردهای موبایل و خودرو می‌پردازد.",
+  "none": false
+ },
+ "NVIDIA DGX Station": {
+  "at": "2026-12-04T09:33:06+00:00",
+  "none": true
+ },
+ "NVIDIA Dynamo": {
+  "at": "2026-12-04T09:33:13+00:00",
+  "none": true
+ },
+ "Nadali Azimi": {
+  "at": "2026-12-04T09:28:51+00:00",
+  "none": true
+ },
+ "Nemotron": {
+  "at": "2026-12-04T09:32:35+00:00",
+  "none": true
+ },
+ "NeurIPS": {
+  "at": "2026-12-04T09:29:02+00:00",
+  "none": true
+ },
+ "NousResearch": {
+  "at": "2026-12-04T09:33:05+00:00",
+  "none": true
+ },
+ "Nvidia": {
+  "at": "2026-12-04T09:27:56+00:00",
+  "en": "Nvidia",
+  "en_text": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications.",
+  "fa": "انویدیا",
+  "fa_text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد. این شرکت به توسعه واحدهای پردازش گرافیکی (جی‌پی‌یو) و سایر وسایل مانند کارت، سامانه‌های روی تراشه (SoCs) و واسط‌های برنامه‌نویسی کاربردی (APIs) برای بازی، علم داده، رایانش با کارایی بالا، سخت‌افزار هوش مصنوعی (AI) و کاربردهای موبایل و خودرو می‌پردازد.",
+  "none": false
+ },
+ "Open-weight AI models": {
+  "at": "2026-12-04T09:28:31+00:00",
+  "none": true
+ },
+ "OpenAI": {
+  "at": "2026-12-04T09:26:51+00:00",
+  "en": "OpenAI",
+  "en_text": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.",
+  "fa": "اوپن‌ای‌آی",
+  "fa_text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند.",
+  "none": false
+ },
+ "Opus 5.6": {
+  "at": "2026-12-04T09:31:36+00:00",
+  "none": true
+ },
+ "Oxford University": {
+  "at": "2026-12-04T09:32:40+00:00",
+  "none": true
+ },
+ "Perplexity": {
+  "at": "2026-12-04T09:29:57+00:00",
+  "en": "Perplexity AI",
+  "en_text": "Perplexity AI, Inc., or simply Perplexity, is an American privately held software company offering a web search engine that processes user queries and synthesizes responses. Perplexity products use large language models and include web search capabilities which provide responses based on current Internet content, citing sources used.",
+  "fa": "پرپلکسیتی ای‌آی",
+  "fa_text": "پرپلکسیتی ای‌آی (به انگلیسی: Perplexity.ai) یک موتور جستجوی پژوهشی و گفتگو‌محور مبتنی بر هوش مصنوعی است که با استفاده از پیش‌بینی متن به زبان طبیعی به پرسش‌ها پاسخ می‌دهد. این سرویس که در سال ۲۰۲۲ راه‌اندازی شد، با استفاده از منابع وب، پاسخ‌هایی تولید می‌کند و پیوندهای مرجع را درون متن پاسخ ارائه می‌دهد.",
+  "none": false
+ },
+ "Pillowfort": {
+  "at": "2026-12-04T09:27:19+00:00",
+  "en": "Pillowfort",
+  "en_text": "Pillowfort is an American social media networking service and blogging website. The website was launched in 2017 in open beta.",
+  "none": false
+ },
+ "PlayFab": {
+  "at": "2026-12-04T09:28:16+00:00",
+  "none": true
+ },
+ "Qualcomm": {
+  "at": "2026-12-04T09:31:13+00:00",
+  "en": "Qualcomm",
+  "en_text": "Qualcomm Incorporated () is an American multinational technology corporation headquartered in San Diego, California. The company develops and designs technologies for global communications and computing, including next-generation mobile networks, smart devices, and semiconductors — such as mobile processors and artificial intelligence chips.",
+  "fa": "کوالکام",
+  "fa_text": "کوالکام (به انگلیسی: Qualcomm) یک شرکت فناوری چندملیتی آمریکایی است که در ماه ژوئیه ۱۹۸۵ در سن‌دیگو واقع در کالیفرنیا تأسیس شد و دفتر مرکزی آن نیز هم‌اکنون در همین شهر می‌باشد. کوالکام در زمینه طراحی و توسعهٔ نرم‌افزارها و همچنین طراحی، توسعهٔ فناوری و تولید انواع تجهیزات مخابراتی، چیپست‌ها و قطعات نیمه‌رسانا فعالیت می‌کند.",
+  "none": false
+ },
+ "Qwen": {
+  "at": "2026-12-04T09:32:00+00:00",
+  "en": "Qwen",
+  "en_text": "Qwen (also known as Tongyi Qianwen, Chinese: 通义千问; pinyin: Tōngyì Qiānwèn) is a family of predominantly open-weights large and small language models (LLM and SLM) developed by Alibaba Cloud. Its latest version is Qwen3.8; the 2.4 trillion parameter model was the second largest and second most powerful open weights LLM and Chinese LLM released by 12 August 2026, after Kimi K3.",
+  "fa": "کوئن",
+  "fa_text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است. در ژوئیه ۲۰۲۴، در برخی بنچمارک‌ها به‌عنوان برترین مدل زبانی چینی رتبه‌بندی شد و در سطح جهانی پس از مدل‌های برتر آنتروپیک و اوپن‌ای‌آی در جایگاه سوم قرار گرفت.",
+  "none": false
+ },
+ "Qwen4 Max": {
+  "at": "2026-12-04T09:30:35+00:00",
+  "none": true
+ },
+ "Qwen4-35B-A3B": {
+  "at": "2026-12-04T09:27:00+00:00",
+  "none": true
+ },
+ "RNA-Logix": {
+  "at": "2026-12-04T09:28:51+00:00",
+  "none": true
+ },
+ "Radical Ventures": {
+  "at": "2026-12-04T09:29:40+00:00",
+  "none": true
+ },
+ "Recension AI": {
+  "at": "2026-12-04T09:29:08+00:00",
+  "none": true
+ },
+ "Replit": {
+  "at": "2026-12-04T09:29:42+00:00",
+  "en": "Replit",
+  "en_text": "Replit ( ), formerly Repl.it, is an American technology company that operates a cloud-based platform for writing and running software. Founded in 2016, the company first developed a browser-based Online integrated development environment (IDE) that supported multiple programming languages.",
+  "fa": "رپلیت",
+  "fa_text": "رِپلیت (به انگلیسی: Replit) ()، با نام پیشین رپل. ایت، یک شرکت فناوری آمریکایی است.",
+  "none": false
+ },
+ "Rhino": {
+  "at": "2026-12-04T09:33:07+00:00",
+  "none": true
+ },
+ "Richard Sutton": {
+  "at": "2026-12-04T09:29:30+00:00",
+  "none": true
+ },
+ "Rohan Paul": {
+  "at": "2026-12-04T09:28:08+00:00",
+  "none": true
+ },
+ "S3 Pro": {
+  "at": "2026-12-04T09:29:27+00:00",
+  "none": true
+ },
+ "Senate Banking Committee": {
+  "at": "2026-12-04T09:28:00+00:00",
+  "none": true
+ },
+ "Shokoufeh Azizi": {
+  "at": "2026-12-04T09:31:29+00:00",
+  "none": true
+ },
+ "Slopaganda": {
+  "at": "2026-12-04T09:32:41+00:00",
+  "none": true
+ },
+ "Sonnet 5.5": {
+  "at": "2026-12-04T09:29:17+00:00",
+  "none": true
+ },
+ "Sonnet 5.6": {
+  "at": "2026-12-04T09:31:37+00:00",
+  "none": true
+ },
+ "SpaceX": {
+  "at": "2026-12-04T09:28:22+00:00",
+  "en": "SpaceX",
+  "en_text": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is an aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas. The company operates three primary segments: Space, which develops and flies the Falcon 9",
+  "fa": "اسپیس‌اکس",
+  "fa_text": "کورپوریشن فناوری‌های اکتشاف فضایی (به انگلیسی: Space Exploration Technologies Corporation) یا اسپیس‌اکس، (به انگلیسی: SpaceX) یک شرکت فناوری آمریکایی است که در زمینه طراحی، توسعهٔ فناوری و ساخت محصولات صنایع هوافضایی و همچنین ارائه خدمات اکتشاف فضایی و مخابراتی فعالیت می‌کند. این کورپوریشن در سال ۲۰۰۲ در کالیفرنیا شکل گرفت و اکنون درحال گسترش است.",
+  "none": false
+ },
+ "SubQ Savant": {
+  "at": "2026-12-04T09:29:16+00:00",
+  "none": true
+ },
+ "Subquadratic": {
+  "at": "2026-12-04T09:29:15+00:00",
+  "none": true
+ },
+ "Sundar Pichai": {
+  "at": "2026-12-04T09:29:50+00:00",
+  "en": "Sundar Pichai",
+  "en_text": "Pichai Sundararajan (born June 10, 1972), better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+  "fa": "سوندار پیچای",
+  "fa_text": "پیچای سونداراراجان (به انگلیسی: Pichai Sundararajan) معروف به سوندار پیچای (به انگلیسی: Sundar Pichai) () مهندس و مدیر اجرایی هندی تبار در حوزه فناوری اطلاعات است که از دهم اوت ۲۰۱۵ به عنوان مدیر عامل اجرایی گوگل انتخاب شد. وی بعد از گذشت چهار سال در روز چهارم دسامبر ۲۰۱۹ پس از کناره‌گیری لری پیج با حفظ سمت به عنوان مدیرعامل اجرایی آلفابت برگزیده شد.",
+  "none": false
+ },
+ "Synthwell": {
+  "at": "2026-12-04T09:30:05+00:00",
+  "none": true
+ },
+ "Tacit AI": {
+  "at": "2026-12-04T09:31:11+00:00",
+  "none": true
+ },
+ "Telegram": {
+  "at": "2026-12-04T09:29:22+00:00",
+  "en": "Telegram",
+  "en_text": "A telegram is a written or printed message, originally sent through telegraphy. The use of the telegrams was popular for social and business correspondence in the latter half of the 19th and the first half of the 20th century.",
+  "none": false
+ },
+ "Terence Tao": {
+  "at": "2026-12-04T09:28:06+00:00",
+  "en": "Terence Tao",
+  "en_text": "Terence Chi-Shen Tao (simplified Chinese: 陶哲轩; traditional Chinese: 陶哲軒; pinyin: Táo Zhéxuān; born 17 July 1975) is an Australian and American mathematician. He was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis and additive number theory.",
+  "fa": "ترنس تائو",
+  "fa_text": "ترنس چی شن تائو (به انگلیسی: Terence Chi-Shen Tao) ریاضیدان استرالیایی است که روی آنالیز هارمونیک، معادلات دیفرانسیل پاره‌ای، ماتریس‌های تصادفی، نظریه ارگودیک رمزی، ترکیبیات و نظریه اعداد تحلیلی کار می‌کند. او در حال حاضر استاد دانشگاه کالیفرنیا، لس‌آنجلس است.",
+  "none": false
+ },
+ "Therna Biosciences": {
+  "at": "2026-12-04T09:28:50+00:00",
+  "none": true
+ },
+ "Trainium": {
+  "at": "2026-12-04T09:31:52+00:00",
+  "en": "Annapurna Labs",
+  "en_text": "Annapurna Labs is Amazon's semiconductor division building Amazon's Nitro, Graviton, and Trainium chips product lines. Annapurna was established in Israel in 2011 by Hrvoje Bilic and Nafea Bshara, and acquired by Amazon in January 2015.",
+  "none": false
+ },
+ "Trainium3": {
+  "at": "2026-12-04T09:31:44+00:00",
+  "none": true
+ },
+ "Transcribe Stream 2": {
+  "at": "2026-12-04T09:29:28+00:00",
+  "none": true
+ },
+ "US Congress": {
+  "at": "2026-12-04T09:28:08+00:00",
+  "none": true
+ },
+ "Warren Buffett": {
+  "at": "2026-12-04T09:30:55+00:00",
+  "none": true
+ },
+ "Xbox": {
+  "at": "2026-12-04T09:28:14+00:00",
+  "en": "Xbox",
+  "en_text": "Xbox (stylized in all caps) is a video gaming brand that consists of four main home video game console lines, as well as the streaming service Xbox Cloud Gaming, and online services such as the Xbox network and Xbox Game Pass. The brand is owned by the namesake division of Microsoft.",
+  "fa": "ایکس‌باکس (برند)",
+  "fa_text": "اکس‌باکس یا ایکس‌باکس (به انگلیسی: Xbox) یک برند بازی‌های ویدیویی است که شامل چهار نسل اصلی کنسول‌های خانگی بازی ویدیویی، اپلیکیشن‌ها، بازی‌ها، سرویس استریم کلاد گیمینگ و سرویس‌های آنلاین مانند اکس‌باکس نتورک و گیم‌پس می‌شود. این برند از آن مایکروسافت گیمینگ، زیرمجموعه‌ای از شرکت مایکروسافت است.",
+  "none": false
+ }
+}

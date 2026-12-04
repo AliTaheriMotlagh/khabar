@@ -1,0 +1,60 @@
+{
+ "coverage": [
+  {
+   "title": "Alex Whedon pitches SubQ Savant: 4M-token context, no long-context surcharge",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sbzJpWS0ybmpEUlVpWlpodTNlZDhIWlF0WWpjYVJwOWFKUWhEVUpsR0owN2hlZVVTd1dOSGMxcmNTQQ?oc=5",
+   "date": "2026-12-02T17:43:18+00:00"
+  },
+  {
+   "title": "SubQ Savant: Price, Benchmarks and the 20x Cheaper Claim",
+   "site": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42SzFEX3dURWtHNGdxMDZ2SzNNUmNRTE9UZzJPRXZzandsZF9SWGswZ25VRS1IYjVVUW8zdXoyMVJXYnJ2OExN?oc=5",
+   "date": "2026-12-03T11:59:00+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "SubQ 1.1 Small",
+   "url": "https://news.ycombinator.com/item?id=48556163",
+   "points": 132,
+   "comments": 52
+  },
+  {
+   "title": "SubQ: a sub-quadratic LLM with 12M-token context",
+   "url": "https://news.ycombinator.com/item?id=48023079",
+   "points": 84,
+   "comments": 40
+  },
+  {
+   "title": "SubQSavant: 4M Context Window LLM",
+   "url": "https://news.ycombinator.com/item?id=50731233",
+   "points": 63,
+   "comments": 15
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "diablomike20/Claude-Sonnet-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Sonnet-5.5",
+   "downloads": 2399,
+   "likes": 2,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T09:29:17+00:00",
+ "q": "Introducing SubQ Savant a big leap toward replacing Transformer-based LLMs.",
+ "errors": []
+}
