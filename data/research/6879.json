@@ -1,6 +1,24 @@
 {
  "coverage": [
   {
+   "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcWxfWE5WQlAwR0dqN3ZpNlNmVW50aXdKU081Q0pBb1ItOTRnN3RmYzJMUExpQVZsWUx0MWdHTzJVUmxyQVBUVW5hUTRjNHBuNzRVN2tGTzZTVVRwS3RlRG1PQm4tOTZqVVl4Xzc0cHZwXzZ3X3lRbXpVbXVyRkJxUzVCM2syb19jVlJpTXMxMVo5X1FKQjZkX0pkM2FaUUk3R3dHTWlVaTkxZ1RtRExmYl95TzBXVHFPcHYxR2dDRGVEUE5tM3VtbFVYdm0yR1ZpMmhEWjRUMFRBd0Rh?oc=5",
+   "date": "2026-12-04T19:44:49+00:00"
+  },
+  {
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
+   "date": "2026-12-04T10:17:36+00:00"
+  },
+  {
+   "title": "Qwen4-35B-A3B Release: Apache 2.0 and a 1M-Token Window",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LOHJrOEV1QUJWck4yczNLNVBIRmJLUTBZZ2oySFd4VXI4Mm1FZFkwUEdSNDFZckRLNWV4c0RPOGdtSktzaTZtcThxY3IxVGJ4dlRUdnpiQTNaTXc4blhJZjFUbHh4VUREX2lnNTlZWk9JZDQ?oc=5",
+   "date": "2026-12-04T11:29:13+00:00"
+  },
+  {
    "title": "Qwen4-35B: Alibaba’s Small Open Model Leads Its Class",
    "site": "www.trendingtopics.eu",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWNSV1F6eDJfeWNVSGN4Y2l2b1RnYUFUSThILWdOQWF6dVpma3RrS1VxTXdDeVFEMTVJbExyTW9ySUxuLTFIYWEybm1fU3FXMTBoRHNsd05GX2t6Ql9rSUdTUTctRzF2Mmw5SkZSSzF3TWFSaHdBV0F0RFoySzlZM0xtMlo4MHV1SktJ?oc=5",
@@ -10,39 +28,21 @@
    "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
    "site": "Pandaily",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlN29xZkhFNUE4LTNxWGIyc0I0VjZOUHByTWVaVm1jRi0xUmhoNWFKSXJCaTd5Q0FFRE9VVl81WmFsQlg2eVNkTlVfLXlYendrTXphZm5QWmJJSEk?oc=5",
-   "date": "2026-12-04T06:55:29+00:00"
+   "date": "2026-12-04T07:43:06+00:00"
   },
   {
    "title": "Qwen4-35B-A3B-FP8: Open Weights, 1M Context, Apache 2.0",
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzVKWFd1T2JvekxUeUJUTDk1WjNwaE91NHZyRHZTalNjdko4cUU2OFNPakkxTkVhbHg4TG1aUG56VUMzamFoVmZrT3RsTDdJak9HbHVTc0NDbmdFR2E1Q2M3cUYxM2NEWHo5Q2Qydi16QjhBTE9xbWdxU2RVWnpfb0dRNFJZTWV6UkdYekp4dl8?oc=5",
    "date": "2026-12-04T00:00:00+00:00"
-  },
-  {
-   "title": "Hugging Face Releases Alibaba’s Open-Weight Qwen4-35B-A3B Model",
-   "site": "The Chenab Times",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHFQSGhaN0pwRHdqTTBVekM1THE4UHg5Rzhrb3kzU3pIakN4Z1ZXbmxzaWZCZHNlblR2RXY3RGZabnpua1ZTTjlFS0RQR3J3U1kxNURmMlpKcU9aV1ZITkdsanN3NWRRZnZxeWJyMGZIcmxwU3Q1cWJMVTd2NmhpYWRfMjhfZHhrdjUxXzN6d3pacG4yM3I1bWRlb3VjOFZDeTlj?oc=5",
-   "date": "2026-12-04T08:22:58+00:00"
-  },
-  {
-   "title": "Alibaba open-sources Qwen4-35B-A3B, a mid-size multimodal model",
-   "site": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5FcTR1aW54TGpjanVLTXdZdjhQQW55M1UtLTVkQVN3TnZyUTdXc2J2czFvNmxHVEExYW1uSGN4ekZMVFA4MGV3ejBGZmxIUVpvVUFGLTRfemtEVloxaFZMUTNNdFJRSjdWejZQMkpuLXdsVFc5LTgwSzAyQ2g5a1dsV00wNXJXN1BtV2lSTlBjWFJBemc?oc=5",
-   "date": "2026-12-04T09:19:47+00:00"
-  },
-  {
-   "title": "Alibaba Releases Qwen4-35B-A3B With Million-Token Context",
-   "site": "Demokratis.co.id",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McGRsbU5jdkN4MWRfaGxseHhhRG1nS2ZQQjZxMTVIOWRiSktKNk5tUG4zNHdpYi1MbTB5YUdtdk43U09VUEQ2UlQ4N1RZNk5RN1lKNUN2TGRoZ2V4R0E1NUdXMWZRdmJPbm9tSWRwaEw?oc=5",
-   "date": "2026-12-04T07:51:37+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
-   "points": 674,
-   "comments": 146
+   "points": 955,
+   "comments": 229
   }
  ],
  "papers": [],
@@ -52,7 +52,7 @@
    "id": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "downloads": 12,
-   "likes": 2509,
+   "likes": 4105,
    "task": "image-text-to-text"
   },
   {
@@ -63,11 +63,11 @@
    "task": "image-text-to-text"
   },
   {
-   "id": "mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
-   "url": "https://huggingface.co/mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
-   "downloads": 475,
-   "likes": 2,
-   "task": null
+   "id": "TehVenom/MPT-7b-storywriter-Apache-2.0",
+   "url": "https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0",
+   "downloads": 66,
+   "likes": 7,
+   "task": "text-generation"
   }
  ],
  "wiki": [
@@ -80,7 +80,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:27:01+00:00",
+ "at": "2026-12-04T21:48:31+00:00",
  "q": "Qwen4-35B-A3B Open-Weight Model Released Under Apache 2.0 License",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "علی‌بابا مدل جدید Qwen4-35B-A3B را با لایسنس باز Apache 2.0 منتشر کرده است که یکی از پروانه‌های نرم‌افزاری آسان‌گیر برای نرم‌افزار آزاد محسوب می‌شود.",
+  "questions": [
+   {
+    "q": "معماری MoE دقیقاً چگونه باعث کاهش بار پردازشی می‌شود؟",
+    "search": "Mixture of Experts architecture efficiency explanation"
+   },
+   {
+    "q": "این مدل در چه حوزه‌هایی از مدل‌های رقیب برتری دارد؟",
+    "search": "Qwen4-35B-A3B benchmark comparison strengths"
+   },
+   {
+    "q": "آیا این مدل برای اجرای محلی روی سخت‌افزارهای معمولی مناسب است؟",
+    "search": "Qwen4-35B-A3B local deployment requirements"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "7e0bb6d082f0"
+ }
 }

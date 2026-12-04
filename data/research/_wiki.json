@@ -39,6 +39,10 @@
   "fa_text": "آلفافولد (به انگلیسی: AlphaFold) برنامه برپایه هوش مصنوعی است که توسط دیپ‌مایند، زیرمجموعه‌ای از شرکت آلفابت، توسعه یافته و پیش‌بینی ساختار پروتئین را انجام می‌دهد. این برنامه به عنوان یک سیستم یادگیری عمیق طراحی شده است.",
   "none": false
  },
+ "Alterra Labs": {
+  "at": "2026-12-04T21:47:16+00:00",
+  "none": true
+ },
  "Amazon": {
   "at": "2026-12-04T09:28:04+00:00",
   "en": "Amazon (company)",
@@ -219,6 +223,10 @@
   "at": "2026-12-04T09:31:43+00:00",
   "none": true
  },
+ "FDA": {
+  "at": "2026-12-04T21:47:16+00:00",
+  "none": true
+ },
  "FLUX 3.1 Image": {
   "at": "2026-12-04T09:27:28+00:00",
   "none": true
@@ -277,6 +285,10 @@
  },
  "Gemma 4 E4B": {
   "at": "2026-12-04T09:31:29+00:00",
+  "none": true
+ },
+ "Godel Terminal": {
+  "at": "2026-12-04T21:45:51+00:00",
   "none": true
  },
  "Google": {
@@ -384,6 +396,14 @@
  "MagicX": {
   "at": "2026-12-04T09:27:11+00:00",
   "none": true
+ },
+ "Martin Shkreli": {
+  "at": "2026-12-04T21:45:51+00:00",
+  "en": "Martin Shkreli",
+  "en_text": "Martin Shkreli (; born March 17, 1983) is an American investor and businessman. Shkreli is the co-founder of the hedge funds Elea Capital, MSMB Capital Management, and MSMB Healthcare, the co-founder and former CEO of pharmaceutical firms Retrophin and Turing Pharmaceuticals, and the former CEO of start-up software company Gödel Systems, which he founded in August 2016.",
+  "fa": "مارتین شکرلی",
+  "fa_text": "مارتین شکرلی (انگلیسی: Martin Shkreli، متولد ۱ آوریل ۱۹۸۳) کارآفرین و مدیر اجرایی/مالی شرکت دارویی است. او هم-مؤسس یک صندوق پوشش ریسک و هم-مؤسس و مدیر عالی اجرایی سابق شرکت زیست‌فناوری رتروفورین و مؤسس و مدیرعامل شرکت دارویی تورینگ بود.",
+  "none": false
  },
  "MedGemma 2": {
   "at": "2026-12-04T09:27:24+00:00",
@@ -538,6 +558,10 @@
   "fa": "کوئن",
   "fa_text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است. در ژوئیه ۲۰۲۴، در برخی بنچمارک‌ها به‌عنوان برترین مدل زبانی چینی رتبه‌بندی شد و در سطح جهانی پس از مدل‌های برتر آنتروپیک و اوپن‌ای‌آی در جایگاه سوم قرار گرفت.",
   "none": false
+ },
+ "Qwen3.8-27B": {
+  "at": "2026-12-04T21:47:16+00:00",
+  "none": true
  },
  "Qwen4 Max": {
   "at": "2026-12-04T09:30:35+00:00",

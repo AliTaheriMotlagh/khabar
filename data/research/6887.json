@@ -1,0 +1,60 @@
+{
+ "coverage": [
+  {
+   "title": "New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim",
+   "site": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43bk53OWR4cWQ0aGJmeVdyMVlfTnZHQUpwc3o1QnFGTWlFWVZFNGZIb1dmU2lXWC1hWDRSRW9hbnE2akJmbGJ5dzdwS1JKSTI3WVZyakV6NVNveXRoZmduZU82aVhRVkFud2ViOE53?oc=5",
+   "date": "2026-12-04T08:00:00+00:00"
+  },
+  {
+   "title": "Shkreli cites unnamed sources claiming OpenAI disclosed P=BQP to intelligence community",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1UT1dHWmFoVV9oazk2RkxsVEVxekZIbWViNlVUZmF0Vy1wTER4VHZpLXd5Z1hJT0R3WmNMR1AyMHVxQQ?oc=5",
+   "date": "2026-12-04T21:11:39+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "مارتین شکرلی",
+   "lang": "fa",
+   "title": "مارتین شکرلی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86_%D8%B4%DA%A9%D8%B1%D9%84%DB%8C",
+   "text": "مارتین شکرلی (انگلیسی: Martin Shkreli، متولد ۱ آوریل ۱۹۸۳) کارآفرین و مدیر اجرایی/مالی شرکت دارویی است. او هم-مؤسس یک صندوق پوشش ریسک و هم-مؤسس و مدیر عالی اجرایی سابق شرکت زیست‌فناوری رتروفورین و مؤسس و مدیرعامل شرکت دارویی تورینگ بود."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T21:45:51+00:00",
+ "q": "posted on Godel Terminal 5 min ago:",
+ "errors": [],
+ "brief": {
+  "background": "مارتین شکرلی، بنیان‌گذار شرکت دارویی تورینگ، اخیراً به عنوان یک چهره‌ی بحث‌برانگیز در فضای فناوری شناخته می‌شود. اوپن‌ای‌آی نیز یک مؤسسه‌ی پژوهشی آمریکایی است که هدف آن توسعه‌ی هوش مصنوعی دوستانه و انتشار عمومی تحقیقات خود است.",
+  "questions": [
+   {
+    "q": "مفهوم P=BQP چیست و چرا برای رمزنگاری حیاتی است؟",
+    "search": "P=BQP complexity theory cryptography impact"
+   },
+   {
+    "q": "آیا ادعای نفوذ OpenAI به نهادهای اطلاعاتی در مورد P=BQP تایید شده است؟",
+    "search": "OpenAI P=BQP disclosure confirmation sources"
+   },
+   {
+    "q": "چگونه اقدامات NSA و NIST می‌تواند ضربه‌ی احتمالی P=BQP را کاهش دهد؟",
+    "search": "NSA NIST mitigation strategies P=BQP threat"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "f3b07952c0f0"
+ }
+}
