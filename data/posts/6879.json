@@ -68,5 +68,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-04T02:17:25+00:00"
+ "updated": "2026-12-04T02:17:25+00:00",
+ "ai": {
+  "title": "علی‌بابا مدل متن‌باز Qwen4-35B-A3B را با لایسنس باز منتشر کرد",
+  "short": "مدل متن‌باز Qwen4-35B-A3B",
+  "topics": [
+   "چین",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0ec07954f916",
+  "en": {
+   "title": "Qwen4-35B-A3B Open-Weight Model Released Under Apache 2.0 License",
+   "short": "Qwen4-35B-A3B Open-Weight Model Released",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "af8b0c60a907"
+  }
+ }
 }
