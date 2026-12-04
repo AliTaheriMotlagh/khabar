@@ -1,0 +1,89 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic shares pretraining loss curve; Kaplan warns against loss-only AI speed limits",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15S21PRmozRTVrNXpDX19JcHVHQnZ5STFqempud0VTcURIaTJvaXFZTmtNeE4teU1hMXY4bXBUbEtSQQ?oc=5",
+   "date": "2026-12-04T20:05:14+00:00"
+  },
+  {
+   "title": "Anthropic reveals why compute isn't enough to measure AI",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS0I0SGdMNkVkbGV1T0xvUWw0eVp4TUNJek5LQm1keDZEV25sN3JXd3c0YTJ5VENvOEZpcE4tdWJaUWV3cWxBcjh1b0dndFJxS09pSnhzV1owQzEwYWRJNzFGLTFLM2NyQk1zLVNDOE1FeEotZnZXZl96T3VYQXJBdUgzeGxtTjFsNDdRbXNCTGNjY2E0TWV6cGtrSkZvdw?oc=5",
+   "date": "2026-12-04T21:03:01+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://news.ycombinator.com/item?id=50765700",
+   "points": 56,
+   "comments": 19
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Adeely93/wsp-synthetic-qwen3vl-8b-claude-fable-5.2",
+   "url": "https://huggingface.co/Adeely93/wsp-synthetic-qwen3vl-8b-claude-fable-5.2",
+   "downloads": 149,
+   "likes": 0,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
+   "downloads": 226,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "جرد کاپلان",
+   "lang": "en",
+   "title": "Jared Kaplan",
+   "url": "https://en.wikipedia.org/wiki/Jared_Kaplan",
+   "text": "Jared Daniel Kaplan is an American theoretical physicist and artificial intelligence researcher. He is an associate professor in the Johns Hopkins University Department of Physics & Astronomy, and a co-founder and chief science officer of Anthropic."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-04T21:19:30+00:00",
+ "q": "OpenAI s merettm recently shared the pretraining loss trend for their models. Now our",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است. جرد کاپلان، مدیر ارشد علمی این شرکت و فیزیک‌دان نظری، پیش از این نیز در پژوهش‌های مهمی در حوزه هوش مصنوعی نقش داشته است.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان پیشرفت مدل‌ها پس از مرحله یادگیری تقویتی (RL) را با معیار لاس سنجید؟",
+    "search": "measuring post RLHF progress beyond pretraining loss"
+   },
+   {
+    "q": "آیا محدود کردن مدل‌ها بر اساس لاس می‌تواند آن‌ها را به سمت روش‌های خطرناک‌تر آموزش سوق دهد؟",
+    "search": "pretraining loss limits encouraging dangerous RLHF methods"
+   },
+   {
+    "q": "چرا مقایسه مستقیم ارتفاع نمودارهای خطای آنتروپیک و اوپن‌ای‌آی معتبر نیست؟",
+    "search": "Anthropic OpenAI pretraining loss chart comparison differences"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "3de60ce188ab"
+ }
+}
