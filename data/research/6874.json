@@ -13,6 +13,12 @@
    "date": "2026-12-02T14:22:37+00:00"
   },
   {
+   "title": "Claude for Apple Watch Lands on 6 Plans, Needs watchOS 26",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU0Z5dUhSbFVoR3RMMW1wWDVfWlc2ZlF1WTkyNk1yR2todUttR05UT29BUG84b3A1U1VMYVFSTHhwUUd0U0d3bDBYVkRsdGdJY19qd0E1b1VzMl9PSjZtSjRxMWQxeWFHR2laZHlvN2hSMkJnd09hQmpkcUpEbG14Tkl2b3NJeDU0dkktWWhFTWg?oc=5",
+   "date": "2026-12-03T05:03:08+00:00"
+  },
+  {
    "title": "Claude Adds Voice Conversations on Apple Watch",
    "site": "TradingView",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWWtfYlFFOEpuaWdqcnlhczN5VkhwWV9Ib1NaMVV2S0FsYWJMeWRFcHRLN3NnMXl3b1g0YUg0VVRJenNwU3JDOFB3X1RRSGNMWTFpQnEwVlZvUldqQ0ZqTjVOWXZyV1ZuRi1qQUdqNFR2c3hfRVpLTkFoa1U1QlBJOFZyYUVNS2ZiZTQ3dGJxaFE0al9RX1loMUJDX3FSNDFoU0J4UUFtanFmZFFta0E?oc=5",
@@ -25,16 +31,10 @@
    "date": "2026-12-03T15:44:48+00:00"
   },
   {
-   "title": "Claude comes to Apple Watch as voice-powered AI assistant",
-   "site": "Cult of Mac",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcUF4QWttcEZxTWs2RjhiNDBPVGtrMl9zbFk0MHdvUkZzUjZUbUNJaWhQOTg5WlcxNk5oVTEyYzFBU2Joc2JJakRJcnZ0TTRhdUdxR1ZyWVhUckYwWUtBclVSZ0JndUdGVTJUUGtQSF8?oc=5",
-   "date": "2026-12-02T15:49:21+00:00"
-  },
-  {
-   "title": "Claude is now on Apple Watch, but it's still missing from Wear OS",
-   "site": "Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZ1podmswcDI2NnJzbDc1clVfXzNVdFU5cXh1OXBhckxXUFdIX0hGd3VBT3NRSkQwY1F5S0ZnSnFzdXFQLUVBOG0tZ0tFeUVuYTRRNE0yMmlsb1dkUVdTNkJCOGxqeHdIbkszbg?oc=5",
-   "date": "2026-12-02T11:00:00+00:00"
+   "title": "Claude lands on Apple Watch",
+   "site": "Gadgets & Wearables",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkT0JPcVdsblZvOFJaLVVpc2xaMEx6S19xLXVBcFo4dEpCdlY3R0t4WkR6dy1UZ053YlpRREo2WE1IeFZ0bVNGRUdLUEs2TmNQa1ptMzVySEVWdmpOaWV3VDRQOFpycHZsUjRNMVpXM3pPVU1O?oc=5",
+   "date": "2026-12-01T21:48:23+00:00"
   }
  ],
  "discuss": [],
@@ -51,7 +51,23 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:27:30+00:00",
+ "at": "2026-12-04T22:04:13+00:00",
  "q": "Claude Now Available on Apple Watch for Voice Conversations",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا محدودیت‌هایی در استفاده از این قابلیت روی اپل واچ وجود دارد؟",
+    "search": "Claude Apple Watch limitations"
+   },
+   {
+    "q": "آیا این قابلیت روی ساعت‌های هوشمند دیگران هم در دسترس است؟",
+    "search": "Claude voice assistant smartwatch compatibility"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "bf5bf3850c4a"
+ }
 }

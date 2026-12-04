@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "site": "Google Research",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5",
+   "date": "2026-12-03T17:13:14+00:00"
+  },
+  {
    "title": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet",
    "site": "Forbes",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejFHd0xiU1FWRjhCNXdUYks5UVZDUjZGQ19FWE9uR3pqRWd0YTRNNDRqdE5PZEltZXkxdzlweV84S3RGVTVYY1I5eVU2ejU1a3JZYUNESUU4Y3RIdDVjdjlNQjNQbC1lOGtNOVhNNlBSYUNZV1JGa0JLdF9EMTFSazJCVnE1bVpJVkJyNlViQ05XbVZfay11OEdJV0ZhWGNaN0JuWXZQZFNIcDB3M20yQ0ZKOV8?oc=5",
@@ -13,6 +19,12 @@
    "date": "2026-12-03T17:11:40+00:00"
   },
   {
+   "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+   "site": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3c2Y2JYNV9ZcTlPZ3dKWlRUY0N4ZUxUNzVMU2NUSkZuSDg4MXBhSWNrZ256dEtzWmJFUzRzalhMVDB4UTVDY1hCdV9YM3N1VWFBaDJRWDBJd0V6bFRoXzYzTHJ2M1g1cWN5bFkwLVcxWmpSSmp1VTQxcFZOdXExUzB3bVlrU3lkTGdtQ3A5dlpIRFV4RmN3elhnNA?oc=5",
+   "date": "2026-12-04T10:49:00+00:00"
+  },
+  {
    "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI",
    "site": "SQ Magazine",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5",
@@ -23,18 +35,6 @@
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2N1d19ieGVlcm1wMkhUU1QwNGJpbDBUaUUxYkxOZ2E2anZzUExSb3ZGakwxOUNiTHFiQnhudnN0OWFzVjIteUp4ZlhZWTVudVozc3QtSmVwamRMYXFoQXlITUJ5ZGxFOTBrdzJsLUI1SkEyc1E?oc=5",
    "date": "2026-12-04T01:05:00+00:00"
-  },
-  {
-   "title": "Google says MedGemma 2 AI model now widely available (GOOG:NASDAQ)",
-   "site": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY0Z1lxdWkwaGdmcTdreUZ5U25JRVYzQ2FrOWpQSHpZRkxWMjc2YnM1bDY2dzlHcG9qWkdMVkVOcFlyMzdlb3o3VFR1ZzNETEw0cVUwcENDdFRySTZyZ2hQMlBKWF92eDFhaWd4M2t4SjF1UnoxdHVmYUZwNnIwNzE1MkZscURRdGJmRTFSVFM5YTdw?oc=5",
-   "date": "2026-12-03T17:22:17+00:00"
-  },
-  {
-   "title": "Google’s MedGemma 2 is out, but it’s not opening a solo practice",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92TmFweDQwTG9QOXhDQUgtX1NBV2FreU1OLWJBb3BTWVowSTR6d0RsSlB6aUFPb2l1T1JkcDhaenBjUQ?oc=5",
-   "date": "2026-12-03T18:20:50+00:00"
   }
  ],
  "discuss": [],
@@ -44,15 +44,15 @@
   {
    "id": "google/medgemma-27b-it",
    "url": "https://huggingface.co/google/medgemma-27b-it",
-   "downloads": 34773,
+   "downloads": 32725,
    "likes": 517,
    "task": "image-text-to-text"
   },
   {
-   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-   "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF",
-   "downloads": 5271584,
-   "likes": 1346,
+   "id": "google/gemma-4-31B-it",
+   "url": "https://huggingface.co/google/gemma-4-31B-it",
+   "downloads": 5096160,
+   "likes": 4439,
    "task": "image-text-to-text"
   }
  ],
@@ -62,11 +62,31 @@
    "lang": "fa",
    "title": "گوگل",
    "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
-   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد. بنیان‌گذاران این شرکت دو فرد به نام‌های لری پیج و سرگئی برین بودند که هردوی آن‌ها در دانشگاه استنفورد به‌عنوان دانشجوی کارشناسی ارشد حضور "
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:27:24+00:00",
+ "at": "2026-12-04T22:02:57+00:00",
  "q": "Google releases MedGemma 2 most advanced open healthcare model",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "گوگل یک شرکت فناوری اطلاعات آمریکایی و چندملیتی است که در زمینه‌های جستجوی اینترنتی، رایانش ابری و توسعه نرم‌افزار فعالیت می‌کند.",
+  "questions": [
+   {
+    "q": "مدل MedGemma 2 دقیقاً چه محدودیت‌هایی در استفاده بالینی دارد؟",
+    "search": "MedGemma 2 clinical limitations and disclaimers"
+   },
+   {
+    "q": "چگونه مدل MedGemma 2 پرونده‌های الکترونیک سلامت را پردازش می‌کند؟",
+    "search": "MedGemma 2 FHIR standard implementation"
+   },
+   {
+    "q": "نسخه‌های آفلاین MedGemma 2 چه مزایایی برای مناطق کم‌توسعه دارند؟",
+    "search": "MedGemma 2 offline deployment benefits"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1ffbd83e8f73"
+ }
 }
