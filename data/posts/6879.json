@@ -1,0 +1,72 @@
+{
+ "id": 6879,
+ "url": "https://t.me/dlmehr/6879",
+ "date": "2026-12-04T02:13:42+00:00",
+ "text": "https://fxtwitter.com/alibaba_qwen/status/2128672205282435077?a=TetWGyQBp-0GffBWTkE&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "2cf928beb9be",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/alibaba_qwen/status/2128672205282435077?a=TetWGyQBp-0GffBWTkE&s=52",
+  "site": "FxTwitter",
+  "title": "Qwen (@Alibaba_Qwen)",
+  "description": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!\n🎉\n⚡\nQwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at…",
+  "image": "https://cdn4.telesco.pe/file/T2hDSMCl86AaWvoGPwelu_szAwTtLqxOMehnvTkjOJvPDXMvSbH3zXwEClWVJzFTLKzhctm7usmYz4sEFCqYR52K4G6YfUEiKtSRSlQCk6BE7Ux8hzIIbUJoFNldXwab-wle0jt5ZJRKtK2PhNt9qhn7y-qws-x0lZQzLNvmFaJ3YwfnegUuSVK1t6IhbAEMqNgRJhVr8Ks_KizDmXY99eEacSyPj7cG1BjwJQFKXHH5afpJPPcqjB6rE3Uq9aSATaZkHz73h2yc6PDQLKwrhBuNPsbKYFbspVnDTNZcXy9Y-gC-xi54oirb0IjlGTC4bQCpD8SodxKSMBLvY22www.jpg"
+ },
+ "gholam": {
+  "text": "تیم Qwen علی‌بابا مدل جدید Qwen4-35B-A3B رو با لایسنس باز Apache 2.0 منتشر کرده؛ یه مدل چندوجهی (متن و تصویر) با معماری MoE که از ۳۵ میلیارد پارامتر اصلیش، موقع اجرا فقط ۳ میلیارد پارامتر فعال می‌شه. این مدل مثل اینه که یه انبار بزرگ کتاب داشته باشی، ولی برای هر سوال فقط چند تا جلد لازم رو بیاری رو میز که کار سبک و سریع پیش بره.\n\n• معماری و حافظه: طبق توضیحات صفحه هاگینگ‌فیس، این مدل از ترکیب توجه خطی و اسپارس استفاده می‌کنه و به‌طور بومی از حدود ۱ میلیون توکن (دقیق‌تر ۱,۰۴۸,۵۷۶ توکن) پشتیبانی می‌کنه که برای تحلیل اسناد طولانی و کارهای ایجنتی طراحی شده.\n• عملکرد و بنچمارک‌ها: علی‌بابا میگه این مدل با حدود یک‌سوم اندازه، هم‌تراز Qwen3.8-Flash-Next عمل می‌کنه؛ در نمودار مقایسه‌ای هم توی بنچمارک‌هایی مثل DeepSWE (امتیاز ۶۱.۸)، AutomationBench (۵۷.۹) و HealthBench (۴۷.۴) از رقبا جلوتره، هرچند تو آزمون‌هایی مثل FrontierCode (۱۶.۱ در برابر ۲۷.۱) و GPQA (۸۶.۹ در برابر ۹۱.۷) پایین‌تر از Flash-Next ایستاده.\n• اجرا و امکانات: به گفته سازنده‌ها، نسخه کوانتیزه‌شده مدل روی یک کارت گرافیک هم اجرا می‌شه و ابزارهایی مثل vLLM، SGLang، Ollama و llama.cpp ازش پشتیبانی می‌کنن؛ همچنین سطح تفکر مدل قابل تنظیمه و API رسمیش قراره به‌زودی روی Qwen Cloud در دسترس قرار بگیره.\n\nرفقا، اگه دنبال یه مدل متن‌باز و جمع‌وجور برای اجرای محلی یا کارهای ایجنتی هستین، ارزش یه سرک کشیدن رو داره. 🚀",
+  "date": "2026-12-04T02:14:35+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "domain": "x.com",
+   "author": {
+    "name": "Qwen",
+    "handle": "Alibaba_Qwen",
+    "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg"
+   },
+   "text": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉\n\n⚡ Qwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\n- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. \n\nRuns on a single GPU when quantized. Try the model and start building. 👇\n- Hugging Face: \nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n- ModelScope: \nhttps://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
+   "date": 1796349977,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYqQBgwa8AAy9KG.jpg?name=orig",
+     "ratio": 0.6667
+    }
+   ],
+   "links": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "domain": "huggingface.co",
+   "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+   "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+   "site": "huggingface.co"
+  }
+ ],
+ "article": {
+  "title": "تیم Qwen علی‌بابا مدل جدید Qwen4-35B-A3B رو با لایسنس باز Apache 2.0 منتشر کرده؛ یه مدل چندوجهی (متن و تصویر) با معماری MoE که از ۳۵ میلیارد پارامتر اصلیش، موقع اجرا فقط ۳ میلیارد پارامتر فعال می‌شه",
+  "source_title": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉",
+  "body": [
+   "تیم Qwen علی‌بابا مدل جدید Qwen4-35B-A3B رو با لایسنس باز Apache 2.0 منتشر کرده؛ یه مدل چندوجهی (متن و تصویر) با معماری MoE که از ۳۵ میلیارد پارامتر اصلیش، موقع اجرا فقط ۳ میلیارد پارامتر فعال می‌شه. این مدل مثل اینه که یه انبار بزرگ کتاب داشته باشی، ولی برای هر سوال فقط چند تا جلد لازم رو بیاری رو میز که کار سبک و سریع پیش بره.",
+   "• معماری و حافظه: طبق توضیحات صفحه هاگینگ‌فیس، این مدل از ترکیب توجه خطی و اسپارس استفاده می‌کنه و به‌طور بومی از حدود ۱ میلیون توکن (دقیق‌تر ۱,۰۴۸,۵۷۶ توکن) پشتیبانی می‌کنه که برای تحلیل اسناد طولانی و کارهای ایجنتی طراحی شده.",
+   "• عملکرد و بنچمارک‌ها: علی‌بابا میگه این مدل با حدود یک‌سوم اندازه، هم‌تراز Qwen3.8-Flash-Next عمل می‌کنه؛ در نمودار مقایسه‌ای هم توی بنچمارک‌هایی مثل DeepSWE (امتیاز ۶۱.۸)، AutomationBench (۵۷.۹) و HealthBench (۴۷.۴) از رقبا جلوتره، هرچند تو آزمون‌هایی مثل FrontierCode (۱۶.۱ در برابر ۲۷.۱) و GPQA (۸۶.۹ در برابر ۹۱.۷) پایین‌تر از Flash-Next ایستاده.",
+   "• اجرا و امکانات: به گفته سازنده‌ها، نسخه کوانتیزه‌شده مدل روی یک کارت گرافیک هم اجرا می‌شه و ابزارهایی مثل vLLM، SGLang، Ollama و llama.cpp ازش پشتیبانی می‌کنن؛ همچنین سطح تفکر مدل قابل تنظیمه و API رسمیش قراره به‌زودی روی Qwen Cloud در دسترس قرار بگیره."
+  ],
+  "why": "رفقا، اگه دنبال یه مدل متن‌باز و جمع‌وجور برای اجرای محلی یا کارهای ایجنتی هستین، ارزش یه سرک کشیدن رو داره. 🚀",
+  "why_label": "حرف آخر",
+  "tags": [
+   "چین",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-04T02:17:25+00:00"
+}
