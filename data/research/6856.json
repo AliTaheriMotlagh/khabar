@@ -22,7 +22,23 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:02+00:00",
+ "at": "2026-12-05T01:24:38+00:00",
  "q": "New NeurIPS paper examines how professional incentives limit biological insight",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آلفافولد برنامه‌ای بر پایه هوش مصنوعی است که توسط دیپ‌مایند (زیرمجموعه گوگل) توسعه یافته و پیش‌بینی ساختار پروتئین را انجام می‌دهد.",
+  "questions": [
+   {
+    "q": "چرا مدل‌های بزرگ‌تر در علم پروتئین موفقیت آلفافولد را تکرار نکرده‌اند؟",
+    "search": "why large language models fail in protein structure prediction"
+   },
+   {
+    "q": "چه تغییراتی در معیارهای انتشار مقاله و ارزیابی شغلی پیشنهاد شده است؟",
+    "search": "AI biology research incentives negative results publication"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6ecf95694333"
+ }
 }

@@ -29,7 +29,7 @@
   {
    "title": "SubQSavant: 4M Context Window LLM",
    "url": "https://news.ycombinator.com/item?id=50731233",
-   "points": 63,
+   "points": 64,
    "comments": 15
   }
  ],
@@ -39,7 +39,7 @@
   {
    "id": "diablomike20/Claude-Sonnet-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Sonnet-5.5",
-   "downloads": 2399,
+   "downloads": 2531,
    "likes": 2,
    "task": null
   }
@@ -54,7 +54,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:17+00:00",
+ "at": "2026-12-05T01:26:50+00:00",
  "q": "Introducing SubQ Savant a big leap toward replacing Transformer-based LLMs.",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "",
+  "questions": [
+   {
+    "q": "معماری SSA دقیقاً چگونه پردازش را بهینه می‌کند؟",
+    "search": "SubQ Savant SSA architecture explanation"
+   },
+   {
+    "q": "آیا مدل SubQ Savant در همه بنچمارک‌ها از Sonnet 5.5 بهتر است؟",
+    "search": "SubQ Savant benchmark comparison Sonnet 5.5"
+   },
+   {
+    "q": "چرا تقاضا برای دسترسی به این مدل از ظرفیت فعلی بیشتر است؟",
+    "search": "SubQ Savant API capacity shortage"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "db4ea5390002"
+ }
 }

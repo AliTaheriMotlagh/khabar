@@ -1,0 +1,53 @@
+{
+ "coverage": [
+  {
+   "title": "The 5 stages of AI grief : Machine Gods",
+   "site": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JV2E3Qnh3R0Y3anJlR3VwVXJaRTdDeWRHQ0Q1MS1KYktWYmJGUThobDdYNjBHM2w1Ykp5MkI1SDdpSG5xem5GYXRZUVROaUdGZXBhNkkzYUw?oc=5",
+   "date": "2026-12-04T12:00:00+00:00"
+  },
+  {
+   "title": "Riemann Hypothesis Proof Showed That AI Isn't Just Better Us, But Anything Is Possible With AI Now: Fields Medal Winner Jacob Tsimerman",
+   "site": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYno4VW5NWGtVZS15UlhOYklXanRzelRhcG5CWndGLWctcldrelBnbEJGRVo0MTl2MlowOXlVODR1S3ZRSWl1UWhFSC1pYm9Ja2YyMUVpWnFBci1IT2tjcHc5cWlOWFBiX3ZYT28yRHprZ2NDc2g3WVlvdDhxRjBoNzNtRzg5MWFibXBrNjh2alpwelN2WXdOMTdDSGVhZTRsWXhDMXZ0Nk9RREw2UHdmNUVxTTVOM2JxYUhGalpRYlN0cFlKd0JQalpMOUhNTV9BdGZRdWNTMmlwZk5SWGFYb0VNaEJHRzRfUU1Zejh5UGM?oc=5",
+   "date": "2026-12-04T20:06:57+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "جیکوب تسیمرمن",
+   "lang": "en",
+   "title": "Jacob Tsimerman",
+   "url": "https://en.wikipedia.org/wiki/Jacob_Tsimerman",
+   "text": "Jacob Tsimerman (born April 26, 1988) is a Canadian mathematician at the University of Toronto specialising in arithmetic geometry, algebraic geometry, and related areas."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-05T01:23:18+00:00",
+ "q": "Fields Medalist Jacob Tsimerman:",
+ "errors": [],
+ "brief": {
+  "background": "جیکوب تسیمرمن ریاضیدان کانادایی و برنده مدال فیلدز است که در دانشگاه تورنتو فعالیت می‌کند. اخیراً در مصاحبه‌ای اعلام کرد که با حل توالی مسائل دشوار ریاضی، احساس می‌کند دیگر جایگاه شغلی برای بازگشت به آن ندارد.",
+  "questions": [
+   {
+    "q": "هوش مصنوعی دقیقاً چه پیشرفتی در حل فرضیه ریمان داشته است؟",
+    "search": "AI progress on Riemann hypothesis"
+   },
+   {
+    "q": "مدل‌های فعلی هوش مصنوعی چگونه مسائل ناویر-استوکس را حل می‌کنند؟",
+    "search": "AI solving Navier-Stokes equations"
+   },
+   {
+    "q": "مرحله پنجم سوگواری گریزی در مورد چه چیزی است؟",
+    "search": "Kubler-Ross five stages of grief definition"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "749c9bf9f2eb"
+ }
+}

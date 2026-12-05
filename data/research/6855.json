@@ -7,16 +7,16 @@
   {
    "id": "Recension/Coatl-1",
    "url": "https://huggingface.co/Recension/Coatl-1",
-   "downloads": 102,
+   "downloads": 252,
    "likes": 13,
    "task": "text-generation"
   },
   {
-   "id": "mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
-   "url": "https://huggingface.co/mradermacher/SimpleChat-72B-V4-Apache2.0-i1-GGUF",
-   "downloads": 475,
-   "likes": 2,
-   "task": null
+   "id": "TehVenom/MPT-7b-storywriter-Apache-2.0",
+   "url": "https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0",
+   "downloads": 66,
+   "likes": 7,
+   "task": "text-generation"
   },
   {
    "id": "ItsnotAilabs/AlphaFold-Embed-8M",
@@ -43,7 +43,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:09+00:00",
+ "at": "2026-12-05T01:25:31+00:00",
  "q": "Introducing Coatl-1 our first biological foundation model",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آلفافولد، برنامه‌ای بر پایه هوش مصنوعی که توسط دیپ‌مایند توسعه یافته، پیش‌بینی ساختار پروتئین را انجام می‌دهد. مجوز آپاچی یکی از پروانه‌های نرم‌افزاری آسان‌گیر است که به صورت کپی آزاد منتشر می‌شود.",
+  "questions": [
+   {
+    "q": "مزایای آموزش یکپارچه مدل روی داده‌های متن و زیستی چیست؟",
+    "search": "benefits of multimodal biological foundation models"
+   },
+   {
+    "q": "چگونه مدل Coatl-1 در آزمون‌های تخصصی زیستی از مدل‌های بزرگتر پیشی گرفته است؟",
+    "search": "Coatl-1 benchmark performance vs specialized models"
+   },
+   {
+    "q": "آیا مدل Coatl-1 برای استفاده عمومی در دسترس است؟",
+    "search": "Coatl-1 Apache 2.0 availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e1425a182f55"
+ }
 }
