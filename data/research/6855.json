@@ -7,21 +7,21 @@
   {
    "id": "Recension/Coatl-1",
    "url": "https://huggingface.co/Recension/Coatl-1",
-   "downloads": 252,
-   "likes": 13,
+   "downloads": 318,
+   "likes": 14,
    "task": "text-generation"
   },
   {
    "id": "TehVenom/MPT-7b-storywriter-Apache-2.0",
    "url": "https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0",
-   "downloads": 66,
+   "downloads": 63,
    "likes": 7,
    "task": "text-generation"
   },
   {
    "id": "ItsnotAilabs/AlphaFold-Embed-8M",
    "url": "https://huggingface.co/ItsnotAilabs/AlphaFold-Embed-8M",
-   "downloads": 55,
+   "downloads": 51,
    "likes": 0,
    "task": "feature-extraction"
   }
@@ -43,7 +43,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-05T01:25:31+00:00",
+ "at": "2026-12-05T13:20:53+00:00",
  "q": "Introducing Coatl-1 our first biological foundation model",
  "errors": [],
  "brief": {
