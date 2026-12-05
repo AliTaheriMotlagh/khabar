@@ -1,0 +1,60 @@
+{
+ "id": 6894,
+ "url": "https://t.me/dlmehr/6894",
+ "date": "2026-12-05T04:53:05+00:00",
+ "text": "https://fxtwitter.com/googleresearch/status/2129001684601045416?a=iYkTRiPQkiXOENeRoYk&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "26edeb1c0060",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/googleresearch/status/2129001684601045416?a=iYkTRiPQkiXOENeRoYk&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Google Research (@GoogleResearch)",
+  "description": "We've published a deeper look at autonomous codebase optimization — built on our DuoDiscover research — for real-world systems where running a full benchmark takes tens of minutes, hours, or even a day.\nThe research breakthrough: Rather than editing blind…",
+  "image": "https://cdn4.telesco.pe/file/T4omhJs8iWDLF7Eo9Usm1hO18CpF8vOLTNn32aNut6rcQuXiBjzLc2AGAPm2-AG3HLoAGDbHK-XItM6zUSOu6cJWo67AQ5ZuYo9_fom5yOibGwpzwCvg1pPmbqWFfn4wn15osVB8hdYkPHDsHlUFhSiuvxFJHJiarYvDUajG8hVZsV0Rj8NEmSpOqdTdRqeh7-tgTN-4xTwUdGtArrTu2EM1M_3vpwW9lp_BYAQShJSVGRP8KIiOvwXrBMLda4Tn_gQASTC00hjVkp7YymPp0_dNneTcPHc0kE7vnhUYPiDpgyFvXoMJD396XPoB03VSTFv9UW90YsKsk5A1bAGBOQ.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، گوگل ریسرچ از روش تازه‌ای برای بهینه‌سازی خودکار کدها توی ابزار Antigravity (تحت قابلیت teamwork و بر پایه پژوهش DuoDiscover) رونمایی کرده که برای پروژه‌های سنگین ساخته شده؛ جاهایی که اجرای یه بنچمارک کامل از چند ده دقیقه تا بیش از یه روز طول می‌کشه. توی این روش، ایجنت‌های موازی به‌جای آزمون‌وخطای کور، هم‌زمان بخش‌های مناسب کد و «سنجه»های سریع محلی (yardstick) می‌سازن که ۲۰ تا ۵۰ برابر سریع‌تر نتیجه رو محک می‌زنن، اما برای اینکه گولِ این میان‌بُرها رو نخورن، همه‌چیز مدام از نظر آماری چک می‌شه و مراحل نهایی توی محیط ایزوله و با بنچمارک واقعی تایید می‌شه. ⚙️\n\nطبق گزارش گوگل و وبلاگ Antigravity، نتایج این سیستم توی بخش‌های مختلف این‌طوری بوده:\n• کرنل‌های TPU مدل DeepSeek-V4: تا ۲.۶۹ برابر افزایش سرعت نسبت به کرنل مرجع Pallas؛ جالب اینکه مدل سریع‌تر و ارزون‌ترِ Gemini Hydrogen با میانگین هندسی ۲.۱۰× از مدل قوی‌ترِ Gemini Carbon (۱.۹۷×) هم جلو زده، چون با هزینه کمتر تونسته نزدیک به ۵ برابر بیشتر جستجو و آزمایش انجام بده.\n• زمان‌بند کلاستر Borg: پیشنهاد تغییراتی در کدهای C++ برای کاهش ۵۵.۱ درصدی قطع شدنِ پردازش‌های TPU؛ البته گوگل تاکید کرده این عدد مربوط به شبیه‌سازی آفلاین روی داده‌های قبلیه و تغییرات هنوز در حال بررسی‌ان و توی محیط واقعی مستقر نشدن.\n• معماری پردازنده (بنچمارک DPC4): ۵.۰ درصد افزایش سرعت در طراحی پیش‌واخوانِ داده، که هم از بهترین طرح انسانی (+۳.۵٪) و هم هوش مصنوعی قبلی (+۳.۸٪) با کمتر از یک‌چهارم زمان و یک‌پنجم ارزیابی‌ها بهتر عمل کرده.\n\nاین آزمایش‌ها نشون می‌ده گاهی یه مدل ارزون‌تر و سریع‌تر، وقتی بتونه با کمک سنجه‌های دقیق تعداد آزمون‌وخطاهاش رو چند برابر کنه، می‌تونه از مدل قوی‌تر و گرون‌تر هم جلو بزنه.",
+  "date": "2026-12-05T04:53:42+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/GoogleResearch/status/2129001684601045416",
+   "domain": "x.com",
+   "author": {
+    "name": "Google Research",
+    "handle": "GoogleResearch",
+    "avatar": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_200x200.jpg"
+   },
+   "text": "We've published a deeper look at autonomous codebase optimization — built on our DuoDiscover research — for real-world systems where running a full benchmark takes tens of minutes, hours, or even a day.\n\nThe research breakthrough: Rather than editing blind against slow benchmarks, parallel agents co-discover high-headroom code targets alongside fast local proxy evaluators (\"yardsticks\") that score candidates 20–50× faster. Every milestone is verified by a clean-room evaluator, and yardsticks are continuously tested for statistical fidelity so proxy drift can never slip into the final result. (🧵⬇️ , 1/3)",
+   "date": 1796428531,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYu6jggaEAAxITZ.jpg?name=orig",
+     "ratio": 0.5625
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "گوگل ریسرچ از روش تازه‌ای برای بهینه‌سازی خودکار کدها توی ابزار Antigravity (تحت قابلیت teamwork و بر پایه پژوهش DuoDiscover) رونمایی کرده که برای پروژه‌های سنگین ساخته شده",
+  "source_title": "We've published a deeper look at autonomous codebase optimization — built on our DuoDiscover research — for real-world systems where…",
+  "body": [
+   "گوگل ریسرچ از روش تازه‌ای برای بهینه‌سازی خودکار کدها توی ابزار Antigravity (تحت قابلیت teamwork و بر پایه پژوهش DuoDiscover) رونمایی کرده که برای پروژه‌های سنگین ساخته شده؛ جاهایی که اجرای یه بنچمارک کامل از چند ده دقیقه تا بیش از یه روز طول می‌کشه. توی این روش، ایجنت‌های موازی به‌جای آزمون‌وخطای کور، هم‌زمان بخش‌های مناسب کد و «سنجه»های سریع محلی (yardstick) می‌سازن که ۲۰ تا ۵۰ برابر سریع‌تر نتیجه رو محک می‌زنن، اما برای اینکه گولِ این میان‌بُرها رو نخورن، همه‌چیز مدام از نظر آماری چک می‌شه و مراحل نهایی توی محیط ایزوله و با بنچمارک واقعی تایید می‌شه. ⚙️",
+   "طبق گزارش گوگل و وبلاگ Antigravity، نتایج این سیستم توی بخش‌های مختلف این‌طوری بوده:",
+   "• کرنل‌های TPU مدل DeepSeek-V4: تا ۲.۶۹ برابر افزایش سرعت نسبت به کرنل مرجع Pallas؛ جالب اینکه مدل سریع‌تر و ارزون‌ترِ Gemini Hydrogen با میانگین هندسی ۲.۱۰× از مدل قوی‌ترِ Gemini Carbon (۱.۹۷×) هم جلو زده، چون با هزینه کمتر تونسته نزدیک به ۵ برابر بیشتر جستجو و آزمایش انجام بده.",
+   "• زمان‌بند کلاستر Borg: پیشنهاد تغییراتی در کدهای C++ برای کاهش ۵۵.۱ درصدی قطع شدنِ پردازش‌های TPU؛ البته گوگل تاکید کرده این عدد مربوط به شبیه‌سازی آفلاین روی داده‌های قبلیه و تغییرات هنوز در حال بررسی‌ان و توی محیط واقعی مستقر نشدن.",
+   "• معماری پردازنده (بنچمارک DPC4): ۵.۰ درصد افزایش سرعت در طراحی پیش‌واخوانِ داده، که هم از بهترین طرح انسانی (+۳.۵٪) و هم هوش مصنوعی قبلی (+۳.۸٪) با کمتر از یک‌چهارم زمان و یک‌پنجم ارزیابی‌ها بهتر عمل کرده."
+  ],
+  "why": "این آزمایش‌ها نشون می‌ده گاهی یه مدل ارزون‌تر و سریع‌تر، وقتی بتونه با کمک سنجه‌های دقیق تعداد آزمون‌وخطاهاش رو چند برابر کنه، می‌تونه از مدل قوی‌تر و گرون‌تر هم جلو بزنه.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-05T04:57:25+00:00"
+}
