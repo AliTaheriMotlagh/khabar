@@ -58,5 +58,21 @@
   "why_label": "حرف آخر",
   "tags": []
  },
- "updated": "2026-12-05T16:46:10+00:00"
+ "updated": "2026-12-05T16:46:10+00:00",
+ "ai": {
+  "title": "سایت InstaXiv مقالات هوش مصنوعی را به اسلایدهای چنددقیقه‌ای تبدیل کرد",
+  "short": "InstaXiv: مقالات به اسلاید",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e922b99368fc",
+  "en": {
+   "title": "InstaXiv lets users read latest AI papers in minutes",
+   "short": "InstaXiv explains AI papers in 2-minute carousels",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "56fca0ab7470"
+  }
+ }
 }
