@@ -21,7 +21,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:28:08+00:00",
+ "at": "2026-12-05T00:09:25+00:00",
  "q": "Terence Tao urges Congress to rein in Silicon Valley AI rollout",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "ترنس تائو ریاضیدان برجسته‌ای است که در حال حاضر استاد دانشگاه کالیفرنیا، لس‌آنجلس (UCLA) می‌باشد و در حوزه‌هایی نظریه اعداد و معادلات دیفرانسیل فعالیت می‌کند.",
+  "questions": [
+   {
+    "q": "آیا هوش مصنوعی واقعاً توانایی حل مسائل ریاضی جدید و خلاقانه را دارد یا فقط الگوهای قدیمی را تکرار می‌کند؟",
+    "search": "AI capability solving new mathematical problems vs pattern matching"
+   },
+   {
+    "q": "آیا قوانین فعلی آزمون‌های ریاضی برای سنجش دانش واقعی دانشجوها کافی است؟",
+    "search": "current math exams insufficient for measuring student understanding"
+   },
+   {
+    "q": "آیا دولت آمریکا قبلاً اقدامی برای ایجاد دفتر ارزیابی فناوری هوش مصنوعی کرده است؟",
+    "search": "US government AI technology assessment office history"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e8306df2804e"
+ }
 }
