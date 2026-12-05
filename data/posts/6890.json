@@ -51,5 +51,23 @@
    "رمزارز"
   ]
  },
- "updated": "2026-12-05T00:49:22+00:00"
+ "updated": "2026-12-05T00:49:22+00:00",
+ "ai": {
+  "title": "بیت‌کوین زیر ۴۲ هزار دلار افت کرد و ۲۰ درصد از ارزشش را از دست داد",
+  "short": "ریزش بیت‌کوین زیر ۴۲ هزار دلار",
+  "topics": [
+   "رمزارز"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b4c15b6d9126",
+  "en": {
+   "title": "Bitcoin crashes below $42,000 as $2 billion in leveraged positions liquidated",
+   "short": "Bitcoin drops below $42,000 amid $2B liquidations",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "41395ee16796"
+  }
+ }
 }
