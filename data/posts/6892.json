@@ -62,5 +62,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-05T02:31:22+00:00"
+ "updated": "2026-12-05T02:31:22+00:00",
+ "ai": {
+  "title": "همه تولید می‌کنند ولی کسی مصرف نمی‌کند: جهش اپ‌ها و بازی‌ها بدون رشد واقعی",
+  "short": "همه تولید، کسی مصرف نمی‌کند",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e9b42681d157",
+  "en": {
+   "title": "Levelsio: Everyone creates but nobody consumes",
+   "short": "Levelsio: Everyone creates but nobody consumes",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2ce157495b91"
+  }
+ }
 }
