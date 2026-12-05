@@ -27,11 +27,9 @@
   }
  ],
  "v": 1,
- "at": "2026-12-05T18:49:36+00:00",
+ "at": "2026-12-05T22:57:43+00:00",
  "q": "BREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It",
- "errors": [
-  "coverage"
- ],
+ "errors": [],
  "brief": {
   "background": "OpenSSH ابزاری برای رمزنگاری ارتباطات در شبکه است که اخیراً پس از هشدار آژانس امنیت ملی آمریکا درباره تهدیدات کوانتومی، کلیدهای پیش‌فرض خود را از ۲۵۶ بیتی به ۳۸۴ بیتی ارتقا داده است.",
   "questions": [
@@ -51,5 +49,13 @@
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
   "src": "7536d3600c4c"
- }
+ },
+ "coverage": [
+  {
+   "title": "OpenSSH drops Ed25519 as default key, ECDSA P-384 arrives",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbm1sQmc0ZWZHeUtFSEJtZzJLRkVxcFJjMzZlV2Iyek50czlNaUM3WE1VRGV3bHY1QWcza2x3dWp6SjViNWxiRkVZc0VBMC1XMk8zRVAzT3NIV2ZtY2JaSzdBVTBZTURWWGQxU0QyQXhTVTRrekNWSHU0cEdMY1ZVaQ?oc=5",
+   "date": "2026-12-05T18:29:38+00:00"
+  }
+ ]
 }
