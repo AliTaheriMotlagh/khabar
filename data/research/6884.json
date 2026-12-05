@@ -17,8 +17,8 @@
   {
    "title": "Measuring model capabilities for pacing the frontier",
    "url": "https://news.ycombinator.com/item?id=50765700",
-   "points": 160,
-   "comments": 76
+   "points": 175,
+   "comments": 92
   }
  ],
  "papers": [],
@@ -27,14 +27,14 @@
   {
    "id": "PreTrainBench/fable-5.2-seed1-1120-133749-50e5",
    "url": "https://huggingface.co/PreTrainBench/fable-5.2-seed1-1120-133749-50e5",
-   "downloads": 232,
+   "downloads": 235,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
-   "downloads": 207,
+   "downloads": 208,
    "likes": 0,
    "task": "text-generation"
   }
@@ -63,7 +63,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-05T05:26:44+00:00",
+ "at": "2026-12-05T16:43:24+00:00",
  "q": "OpenAI s merettm recently shared the pretraining loss trend for their models. Now our",
  "errors": [],
  "brief": {

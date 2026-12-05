@@ -13,36 +13,36 @@
    "date": "2026-12-04T10:50:28+00:00"
   },
   {
+   "title": "Alibaba releases Qwen4-35B-A3B, its first open-weight Qwen4 model",
+   "site": "Online Tech Tips",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ORXBzWFQxdlpkb2JCanV1ZHIxY2J1ckhSa3M3eDhYOWl0d040QjZzTUtzV003QXJ2TlRWU0tPQW5lYUZHQ1FNaDJ0ZUhtT2VoeHZBa2NLTy0wMzV3bEFUazhpbWZzeEh3WGc0a19kRkZydDNFWEdqem80QmJOZw?oc=5",
+   "date": "2026-12-04T17:57:55+00:00"
+  },
+  {
    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
    "site": "The Decoder",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
    "date": "2026-12-04T10:17:36+00:00"
   },
   {
-   "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
-   "site": "Pandaily",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlN29xZkhFNUE4LTNxWGIyc0I0VjZOUHByTWVaVm1jRi0xUmhoNWFKSXJCaTd5Q0FFRE9VVl81WmFsQlg2eVNkTlVfLXlYendrTXphZm5QWmJJSEk?oc=5",
-   "date": "2026-12-04T07:43:06+00:00"
+   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+   "site": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
+   "date": "2026-12-04T23:33:36+00:00"
   },
   {
-   "title": "Qwen Releases Qwen4-35B-A3B",
-   "site": "App Developer Magazine",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haC16ZWFOVVRJZHJYSmpSTTZYd1dNbjc4V3ItVXVPekJCTVlVSGI5cGhoN25aa01NVnNueVUyTm5SakpTalJFX2xzZWxTLUhkWERZWE1kc3dRS0xYZU95a3dnNEwxb2ZTR1AxX0R3?oc=5",
-   "date": "2026-12-05T02:31:13+00:00"
-  },
-  {
-   "title": "Qwen4-35B-A3B Release: Apache 2.0 and a 1M-Token Window",
-   "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LOHJrOEV1QUJWck4yczNLNVBIRmJLUTBZZ2oySFd4VXI4Mm1FZFkwUEdSNDFZckRLNWV4c0RPOGdtSktzaTZtcThxY3IxVGJ4dlRUdnpiQTNaTXc4blhJZjFUbHh4VUREX2lnNTlZWk9JZDQ?oc=5",
-   "date": "2026-12-04T11:29:13+00:00"
+   "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory",
+   "site": "Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
+   "date": "2026-12-05T08:01:00+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
-   "points": 982,
-   "comments": 240
+   "points": 1001,
+   "comments": 246
   }
  ],
  "papers": [],
@@ -51,15 +51,15 @@
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "downloads": 33535,
-   "likes": 4544,
+   "downloads": 63617,
+   "likes": 4929,
    "task": "image-text-to-text"
   },
   {
    "id": "TehVenom/MPT-7b-storywriter-Apache-2.0",
    "url": "https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0",
    "downloads": 63,
-   "likes": 7,
+   "likes": 6,
    "task": "text-generation"
   }
  ],
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-05T07:35:08+00:00",
+ "at": "2026-12-05T16:43:28+00:00",
  "q": "Qwen4-35B-A3B Open-Weight Model Released Under Apache 2.0 License",
  "errors": [],
  "brief": {
