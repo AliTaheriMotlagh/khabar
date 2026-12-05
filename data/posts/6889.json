@@ -1,0 +1,53 @@
+{
+ "id": 6889,
+ "url": "https://t.me/dlmehr/6889",
+ "date": "2026-12-05T00:23:19+00:00",
+ "text": "https://fxtwitter.com/yuchenj_uw/status/2128970089114599533?a=KG7b9E_Nji-IL_BFN84&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "4a0831c92b0c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/yuchenj_uw/status/2128970089114599533?a=KG7b9E_Nji-IL_BFN84&s=52",
+  "site": "FxTwitter",
+  "title": "Yuchen Jin (@Yuchenj_UW)",
+  "description": "Anthropic disclosed that most Claude models released this year were trained with less compute than 1e26 FLOPs.\nAt 1e26 FLOPs, assuming:\n> GB300: $4/GPU/hr\n> (Pretrain+mid-train+SFT)/RL FLOPs split: 60/40\n> Pretrain MFU: 35%\n> RL MFU: 7.5%\nEstimated training…",
+  "image": "https://cdn4.telesco.pe/file/BwuUO_0ulq2zF4ThTA3-YheO125fI-flcVSKrhBuOlMP21PYpAsungzW_YLnSr2XxPmFEr3mdbY6lWiwlYVmvgjCHSurgDZWkr66MmHjHNhLxOTfNmdsk0CgSKMOZmY4neVXQ_TWHVrXNKISfPokM4FR4qDpYa_Ic2vblmfGIMKKABCWeyYPkT1TLCsUb5OTtqmaTedCBNe9HVuUgcD88Z_xquFpPotaC04dHuUe3aIuOX1gTnk-7BUje2jb-r5Mqx_3_mSNMsqb0ETODSWUyU7dDCVuWFyNqfeDH4AvGyFLfM65KVjJT1TYHWW3oPNet5v5vhk6LpfHYGTONJP2QQ.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفقا، یه حساب‌کتاب جالب درباره خرج و مخارج آموزش هوش مصنوعی منتشر شده. کاربر Yuchenj_UW تو پستی نوشته آنتروپیک اعلام کرده بیشتر مدل‌های Claude که امسال منتشر شدن، با توان محاسباتی کمتر از 1e26 FLOPs آموزش دیدن. خود این نویسنده هم با چند تا فرض مشخص (مثل ساعتی ۴ دلار برای هر پردازنده GB300 و تقسیم ۶۰ به ۴۰ توان بین مراحل Pretrain، mid-train و SFT در برابر RL) یه برآورد سرانگشتی زده:\n• هزینه تخمینی آموزش تو این مقیاس: حدود ۱۵۷ میلیون دلار\n• سهم یادگیری تقویتی (RL) از این خرج: ۷۶ درصد (با فرض بهره‌وری یا MFUِ ۷.۵ درصدی برای RL در برابر ۳۵ درصد برای پیش‌آموزش)\nبه گفته این نویسنده، آموزش مدل‌های پیشرفته‌ای مثل Opus 5.5 یا Fable خیلی ارزون‌تر از چیزی از آب درمیاد که خیلیا از جمله خودش فکرش رو می‌کردن؛ انگار جمع فاکتور از اون رقمی که تو ذهنمون بود سبک‌تر دراومده! 🤖",
+  "date": "2026-12-05T00:23:43+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Yuchenj_UW/status/2128970089114599533",
+   "domain": "x.com",
+   "author": {
+    "name": "Yuchen Jin",
+    "handle": "Yuchenj_UW",
+    "avatar": "https://pbs.twimg.com/profile_images/1319081238439751681/kCcqnwoF_200x200.jpg"
+   },
+   "text": "Anthropic disclosed that most Claude models released this year were trained with less compute than 1e26 FLOPs.\n\nAt 1e26 FLOPs, assuming:\n> GB300: $4/GPU/hr\n> (Pretrain+mid-train+SFT)/RL FLOPs split: 60/40\n> Pretrain MFU: 35%\n> RL MFU: 7.5%\n\nEstimated training cost: $157M, with 76% spent on RL.\n\nTraining frontier models like Opus 5.5 or Fable is much cheaper than many people including me thought.",
+   "date": 1796420998,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه حساب‌کتاب جالب درباره خرج و مخارج آموزش هوش مصنوعی منتشر شده",
+  "source_title": "Anthropic disclosed that most Claude models released this year were trained with less compute than 1e26 FLOPs.",
+  "body": [
+   "یه حساب‌کتاب جالب درباره خرج و مخارج آموزش هوش مصنوعی منتشر شده. کاربر Yuchenj_UW تو پستی نوشته آنتروپیک اعلام کرده بیشتر مدل‌های Claude که امسال منتشر شدن، با توان محاسباتی کمتر از 1e26 FLOPs آموزش دیدن. خود این نویسنده هم با چند تا فرض مشخص (مثل ساعتی ۴ دلار برای هر پردازنده GB300 و تقسیم ۶۰ به ۴۰ توان بین مراحل Pretrain، mid-train و SFT در برابر RL) یه برآورد سرانگشتی زده:",
+   "• هزینه تخمینی آموزش تو این مقیاس: حدود ۱۵۷ میلیون دلار",
+   "• سهم یادگیری تقویتی (RL) از این خرج: ۷۶ درصد (با فرض بهره‌وری یا MFUِ ۷.۵ درصدی برای RL در برابر ۳۵ درصد برای پیش‌آموزش)"
+  ],
+  "why": "به گفته این نویسنده، آموزش مدل‌های پیشرفته‌ای مثل Opus 5.5 یا Fable خیلی ارزون‌تر از چیزی از آب درمیاد که خیلیا از جمله خودش فکرش رو می‌کردن؛ انگار جمع فاکتور از اون رقمی که تو ذهنمون بود سبک‌تر دراومده! 🤖",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-05T00:25:31+00:00"
+}
