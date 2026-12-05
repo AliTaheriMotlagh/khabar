@@ -44,7 +44,7 @@
   {
    "id": "Jack123236/Cairn-9B",
    "url": "https://huggingface.co/Jack123236/Cairn-9B",
-   "downloads": 75,
+   "downloads": 76,
    "likes": 0,
    "task": null
   }
@@ -66,7 +66,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:59+00:00",
+ "at": "2026-12-05T02:44:29+00:00",
  "q": "Attacker runs autonomous AI agent against Perplexity to steal Amazon Bedrock credentials",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "پرپلکسیتی یک موتور جستجوی پژوهشی مبتنی بر هوش مصنوعی است که در سال ۲۰۲۲ راه‌اندازی شد و از منابع وب برای تولید پاسخ‌ها استفاده می‌کند. این سرویس همچنین به کاربران اجازه می‌دهد تا با استفاده از سرویس ابری آمازون بدراک (که در سال ۲۰۲۳ عرضه شد) به مدل‌های پایه هوش مصنوعی دسترسی پیدا کنند.",
+  "questions": [
+   {
+    "q": "ایجنت هوش مصنوعی Cairn دقیقاً چگونه برای نفوذ به سرورها طراحی شده است؟",
+    "search": "Cairn AI agent attack methodology"
+   },
+   {
+    "q": "چگونه می‌توان آسیب‌پذیری‌های ناشی از دسترسی‌های OAuth و محیط‌های دمو را در ابری پیشگیری کرد؟",
+    "search": "prevent OAuth misconfiguration cloud demo environment"
+   },
+   {
+    "q": "آیا ابزارهای هوش مصنوعی می‌توانند برای شناسایی نشت‌های امنیتی در سازمان‌ها استفاده شوند؟",
+    "search": "using AI agents for security vulnerability detection"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4a07e7bf0740"
+ }
 }

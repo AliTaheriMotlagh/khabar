@@ -25,16 +25,16 @@
  "repos": [],
  "models": [
   {
-   "id": "jm2787/GLM5.4-5B-1130",
-   "url": "https://huggingface.co/jm2787/GLM5.4-5B-1130",
-   "downloads": 143,
-   "likes": 2,
+   "id": "PreTrainBench/glm-5.4-seed3-1127-163437-24f4",
+   "url": "https://huggingface.co/PreTrainBench/glm-5.4-seed3-1127-163437-24f4",
+   "downloads": 520,
+   "likes": 0,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-04T09:30:50+00:00",
+ "at": "2026-12-05T02:46:30+00:00",
  "q": "GLM-5.4 API available with unchanged pricing and improved coding",
  "errors": []
 }
