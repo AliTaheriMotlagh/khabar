@@ -32,8 +32,8 @@
   {
    "id": "allenai/Molmo3-4B",
    "url": "https://huggingface.co/allenai/Molmo3-4B",
-   "downloads": 212,
-   "likes": 71,
+   "downloads": 1356,
+   "likes": 73,
    "task": "image-text-to-text"
   },
   {
@@ -46,14 +46,14 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 957902,
-   "likes": 578,
+   "downloads": 974183,
+   "likes": 579,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-04T22:05:44+00:00",
+ "at": "2026-12-05T07:35:16+00:00",
  "q": "AllenAI releases Molmo 3 vision-language model family with 3D perception",
  "errors": []
 }

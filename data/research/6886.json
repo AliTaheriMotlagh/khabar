@@ -7,14 +7,14 @@
   {
    "id": "Qwen/Qwen3.8-27B",
    "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "downloads": 4634656,
-   "likes": 20990,
+   "downloads": 4519554,
+   "likes": 20994,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-04T21:47:16+00:00",
+ "at": "2026-12-05T07:34:20+00:00",
  "q": "We post-trained Qwen3.8-27B from 35.7 - 92.4 accuracy on multi-year clinical EHR tasks.",
  "errors": []
 }

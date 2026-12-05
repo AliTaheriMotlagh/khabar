@@ -3,10 +3,56 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "Hack337/ChatGPT-5",
+   "url": "https://huggingface.co/Hack337/ChatGPT-5",
+   "downloads": 38195,
+   "likes": 34,
+   "task": null
+  },
+  {
+   "id": "diablomike20/Claude-Opus-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
+   "downloads": 5641,
+   "likes": 9,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "چت‌جی‌پی‌تی",
+   "lang": "fa",
+   "title": "چت‌جی‌پی‌تی",
+   "url": "https://fa.wikipedia.org/wiki/%DA%86%D8%AA%E2%80%8C%D8%AC%DB%8C%E2%80%8C%D9%BE%DB%8C%E2%80%8C%D8%AA%DB%8C",
+   "text": "چت‌جی‌پی‌تی (انگلیسی: ChatGPT) یک چت‌بات هوش مصنوعی مولد است که توسط شرکت اوپن‌ای‌آی (OpenAI) ساخته شده و در ۳۰ نوامبر ۲۰۲۲ منتشر شده است. این چت‌بات از نوعی ترنسفورمر تولیدگر از پیش آموزش‌دیده برای تولید متن، گفتار و تصاویر در پاسخ به درخواست‌های کاربران استفاده می‌کند."
+  },
+  {
+   "name": "کلاد آپوس ۵.۵",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-04T21:47:17+00:00",
+ "at": "2026-12-05T07:34:22+00:00",
  "q": "Today we're introducing Juice-1 the first design taste model.",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "Juice-1 مدلی تخصصی برای سلیقه طراحی است که توسط skirano معرفی شده و برخلاف مدل‌های زبانی معمولی، برای ساخت صفحات وب و اپلیکیشن مانند یک طراح تصمیم‌گیری می‌کند.",
+  "questions": [
+   {
+    "q": "شرکت skirano پیش از این چه دستاوردهایی در حوزه طراحی هوش مصنوعی داشته است؟",
+    "search": "skirano company background AI design"
+   },
+   {
+    "q": "معماری دقیق مدل Juice-1 و نحوه عملکرد آن در ارزیابی سلیقه طراحی چیست؟",
+    "search": "Juice-1 model architecture design taste evaluation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "247e93115d75"
+ }
 }
