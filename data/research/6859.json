@@ -26,14 +26,14 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 957902,
+   "downloads": 974183,
    "likes": 578,
    "task": "image-text-to-text"
   },
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 5597,
+   "downloads": 5641,
    "likes": 9,
    "task": "text-generation"
   }
@@ -44,7 +44,7 @@
    "lang": "fa",
    "title": "مایکروسافت",
    "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA",
-   "text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد. این شرکت که در سال ۱۹۷۵ بنیان‌نهاده شد، با توسعه سیستم‌عامل ویندوز و نرم‌افزارهای کاربردی مانند آفیس، پاورپوینت و اکسل در پیدایش و گسترش رایانه‌های شخصی تأثیرگذار بود و از آن زمان فعالیت این شرکت به خدمات اینترنتی، رایا"
+   "text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد."
   },
   {
    "name": "کلاد آپوس ۵.۵",
@@ -55,7 +55,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:28:44+00:00",
+ "at": "2026-12-05T01:03:35+00:00",
  "q": "Intriguing paper from Microsoft.",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "مایکروسافت شرکت فناوری آمریکایی است که اخیراً مقاله‌ای با عنوان «Freehand» منتشر کرده تا نشان دهد مدل‌های هوش مصنوعی قوی‌تر نیاز به دستورالعمل‌های سخت‌گیرانه و محدودیت‌های از پیش تعیین‌شده در بسترهای اجرایی ندارند.",
+  "questions": [
+   {
+    "q": "چرا این روش برای مدل‌های ضعیف‌تر هوش مصنوعی مناسب نیست؟",
+    "search": "Freehand method weak AI models performance"
+   },
+   {
+    "q": "مقایسه‌ی عملکرد Freehand با ابزارهای رسمی مثل Codex و Gemini CLI چیست؟",
+    "search": "Freehand vs Codex Claude Code Gemini CLI benchmark"
+   },
+   {
+    "q": "آیا این روش می‌تواند هزینه‌های اجرایی هوش مصنوعی را کاهش دهد؟",
+    "search": "Freehand agent harness cost reduction"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a7bdaa9c1481"
+ }
 }

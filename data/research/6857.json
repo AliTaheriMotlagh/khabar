@@ -7,7 +7,7 @@
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
-   "downloads": 226,
+   "downloads": 207,
    "likes": 0,
    "task": "text-generation"
   },
@@ -29,7 +29,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:28:56+00:00",
+ "at": "2026-12-05T01:05:28+00:00",
  "q": "Frontier LLMs Generate Speech via Spectrograms Without Code",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "گوگل دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سال ۲۰۱۰ تأسیس شد و در سال ۲۰۱۴ توسط گوگل خریداری گردید.",
+  "questions": [
+   {
+    "q": "آیا مدل‌های زبانی می‌توانند بدون تبدیل به صدا، مستقیماً از روی طیف‌نگاره پاسخ دهند؟",
+    "search": "LLM direct spectrogram understanding without TTS"
+   },
+   {
+    "q": "روش ریاضی گرiffin-لیم (Griffin-Lim) چگونه تصویر طیف‌نگاره را به صدای قابل پخش تبدیل می‌کند؟",
+    "search": "Griffin-Lim algorithm spectrogram to audio conversion"
+   },
+   {
+    "q": "چرا مدل Fable 5.2 در درک طیف‌نگاره‌های تولید شده توسط Astra عملکرد ضعیف‌تری نشان داد؟",
+    "search": "Fable 5.2 vs Mistral spectrogram comprehension failure"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "05e7a8b5a4d9"
+ }
 }
