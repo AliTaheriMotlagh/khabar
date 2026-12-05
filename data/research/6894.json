@@ -1,0 +1,32 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-05T05:14:32+00:00",
+ "q": "We've published a deeper look at autonomous codebase optimization built on our DuoDiscover research",
+ "errors": [],
+ "brief": {
+  "background": "گوگل شرکتی آمریکایی و چندملیتی در حوزه فناوری است که محصولات متنوعی از جمله جستجوی اینترنتی، سیستم‌عامل و رایانش ابری ارائه می‌دهد.",
+  "questions": [
+   {
+    "q": "آیا تغییرات پیشنهادی برای زمان‌بند کلاستر Borg در محیط واقعی پیاده‌سازی شده‌اند؟",
+    "search": "Google Borg cluster optimization TPU deployment status"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "b898aecf1cd0"
+ }
+}
