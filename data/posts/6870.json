@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Chubby ♨️ (@kimmonismus)",
   "description": "Full benchmarks for Minimax M4 look very solid and is one of the very best open weight models on the market but still falls short to US closed source.\nStill, good to see and really promising!\nQuoting Chubby\n♨️\n(@kimmonismus)\nThe most interesting part of…",
-  "image": "https://cdn4.telesco.pe/file/LqB_6GagJnkYNNL75hNvAIJRJJMsxdujfOTKjEOz3YqPmw_C0-JY0e1vuYfH0VZ59XtqZBh7YcTjgbuo2o9PFv7pKK599n9TVDVEAGN85M5H3mCXlm-3p8Z1JnV5lKk__cBjdLU6rQcmsutL_O_hN5WHmlaTSWTBeQNMhL6aEgxbK0T5q5cE8DKZORNTYSp5XTcQzc18YoQWjxnz3kGPHVc5G9--OhGZNdfokIpoihlah6Nxc9ZNzFgw9HLUFbAwtjTbOTd4qupIAA1FIDXwxbeRLNkgOkrz0mWTH981Pzif6XBP3PGJkgRlJBl2H_TC0DhuIPY0Fsas6mJ7ZJIjIA.jpg"
+  "image": "https://cdn4.telesco.pe/file/kFzjS8oPGs2vLnmHD9JAZQ1UcK02WXHwVwpCzvb6wNEyAoRBocrJ8jHcAPGihMYBdPspgu0_DOIMTFR_FdUH1L7z6QcGFAxEVWuOdcMUJsXJZHf9k3rZqmXDPiw5O4c93ywinH8AcBrgjviSEag8MwI5L8cTmiqISsHx7uawAlKL7eAcQhBLI4NykAVJo90avnJfofwjYPc3geW7YXhkpTofJQ45ZH8QF4CPpt5GYpUzi3MHnEujJ2u5Aok_PNCwCpJpQsGIDoj8PfTBE_yadDmw2M-sRPmK4ilYSyLzdb_trAEwopEAF4dZvinbUS6QXHUho4D5N145YCQBFa31Ng.jpg"
  },
  "gholam": {
   "text": "رفقا، یه خبر فنیِ جالب از دنیای هوش مصنوعی داریم؛ شرکت MiniMax گزارش مدل متن‌باز (open-weight) جدیدش یعنی MiniMax-M4 رو منتشر کرده و به گفته‌ی نویسنده‌ی این پست، هم بنچمارک‌هاش خیلی خوبه و هم سخت‌افزاری که روش اجرا می‌شه دیدنیه. انگار تونستن با امکانات کمتر، پا به پای رقبای پرزورتر تو جاده بدوئن!\n\n• بر اساس گزارش MiniMax، این مدل ۲.۷۴ تریلیون پارامتری تو ۲۷ تا از ۳۰ بنچمارک مختلف (از کدنویسی و پژوهش گرفته تا طراحی تراشه و مالی) بین مدل‌های متن‌باز اول شده، ولی در کل هنوز از مدل‌های بسته‌ی آمریکایی مثل کلود، جی‌پی‌تی و جمینای عقب‌تره.\n• نکته‌ی جالب ماجرا به گفته‌ی نویسنده‌ی پست اینه که M4 روی تراشه‌ی Ascend 950DT هواوی اجرا می‌شه؛ تراشه‌ای که حافظه‌ش نصف و توان محاسباتی FP4 اون یک‌هشتم Nvidia GB300 هست.\n• طبق آمار گزارش MiniMax، با وجود همین محدودیت سخت‌افزاری، سرعتش به ۱۵۸۹ توکن بر ثانیه به ازای هر تراشه (با سرعت ۱۰۰ توکن بر ثانیه برای هر کاربر) رسیده که با مدل‌های کوچک‌تر DeepSeek و GLM روی GB300 برابری می‌کنه.\n\nخلاصه با اینکه هنوز به پای مدل‌های بسته‌ی آمریکایی نرسیده، نویسنده‌ی پست این نتیجه رو برای دنیای متن‌باز خیلی امیدوارکننده می‌دونه. ⚡",
@@ -168,5 +168,5 @@
    "چین"
   ]
  },
- "updated": "2026-12-05T07:27:51+00:00"
+ "updated": "2026-12-05T16:36:54+00:00"
 }

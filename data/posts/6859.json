@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "DAIR.AI (@dair_ai)",
   "description": "Intriguing paper from Microsoft.\n(bookmark it)\nThey look closely at how much an agent harness should decide on the model's behalf. With frontier models, the answer is very little.\nDon't underestimate the power of a minimal agent harness.\nFreehand gives…",
-  "image": "https://cdn4.telesco.pe/file/JxC6QO3KlcPIQaca2X97TeuJIZNyaMgX2746ZzTDirTU435NWpvlFaK-0a_aonnx32gIBsf497esiKT-XvE4dUd8D7X0naO3RKYkCInPcciLyZHd9kVU9wrQ9j4A_nq6xN2XPOt0FHIkQ0lBI3qnkxjVFiG9aI_eNtjNXNB1XLJOrDypob-zsQLy8KOtqUrt8LHZNqu9NBoCKiBaQef_SIWa6GA3Wh7ABiQ9AvOnvB7-0udwfBatxBZiCIWUHlyJ7KRQvd0RAQTAkffUYZ0wPkrmZJgo5V4AZNP9Ud76Pvdwr0P5y4tdmlGnsxTnes6WJAfVmjTn-iHvSkuSzUrmTg.jpg"
+  "image": "https://cdn4.telesco.pe/file/BZCGech_1KqA31lhiTAL96EkdHrp25G95yDgDds_Pnu0b3oTsYvE7tgz0PkclncasFmC5wAVA--5aSrNV-C0sqYu0q8V9Cp1C7iwfiMR7dBdYGWOtGkAJnKwxGZSNNhUvAv7HU_srx5_EH1BdFCdFkFHufOve8zPxiWxUJS9RrW6Zu9PPrOvkiCKAcMiICXvsNDd2gVyKRs0SsRo-SgY6pF49DWgGLUcsQ7nXAX4edaGvMzS0z2n96K3nuJQHUTNbyHGkGM8p1heHqaDeXI5pNORVJyh2PqiG2rpOBDJe7eQPt96c9pke7nVhWRd7793iMw6gUyho2Hb8vB_3Bab_Q.jpg"
  },
  "gholam": {
   "text": "سلام رفقا! مایکروسافت همراه چند تا دانشگاه یه مقاله جدید به اسم «Freehand» منتشر کرده که می‌گه هرچی مدل‌های هوش مصنوعی قوی‌تر می‌شن، بسترهای اجرایی (Agent Harness) باید کمتر براشون تصمیم بگیرن. به گفته نویسنده‌ها، ابزارهای فعلی از قبل کلی دستورالعمل، محدودیت زمان و قواعد ثابت به مدل تحمیل می‌کنن؛ یه جورایی انگار به یه سرآشپز کاربلد بگی حق نداری از خودت ابتکار به خرج بدی و باید موبه‌مو طبق دستور روی بسته بپزی! توی روش Freehand فقط یه محیط خط فرمان (Shell)، حافظه شخصی و یه کنتور هزینه به مدل می‌دن و بقیه تصمیم‌ها، از مسیر کار گرفته تا زمان‌بندی و مدیریت حافظه، با خود مدله. 💡\n\n• طبق گزارش مقاله، روی سه خانواده مدل رده‌بالا (که در نمودارها نمونه‌های GPT-6-astra و Claude Opus 5.5 دیده می‌شن)، این روش توی هر ۱۱ حالت از ابزارهای رسمی یعنی Codex، Claude Code و Gemini CLI جلو زده؛ به‌طور میانگین ۵.۱ امتیاز بهتر با ۴۹ درصد هزینه کمتر، و توی تست مقایسه هم‌زمان هم ابزارهای رقیب ۱۷ تا ۶۲ درصد زمان بیشتری بردن.\n• البته نکته مهمش اینه که پژوهشگرها می‌گن روی مدل‌های ضعیف‌تر قضیه برعکسه و همون ابزارهای رسمی با چارچوب از پیش تعیین‌شده دوباره برنده می‌شن؛ پس میزان آزادی عمل کاملاً به توان خود مدل بستگی داره.",
@@ -180,5 +180,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-05T07:27:51+00:00"
+ "updated": "2026-12-05T16:36:54+00:00"
 }
