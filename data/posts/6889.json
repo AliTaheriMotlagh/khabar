@@ -49,5 +49,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-05T00:25:31+00:00"
+ "updated": "2026-12-05T00:25:31+00:00",
+ "ai": {
+  "title": "آنتروپیک هزینه آموزش مدل‌های Claude را زیر ۱۵۷ میلیون دلار اعلام کرد",
+  "short": "هزینه آموزش Claude",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1745157441a4",
+  "en": {
+   "title": "Anthropic Discloses Claude Models Trained With Less Than 1e26 FLOPs",
+   "short": "Anthropic: Claude models trained under 1e26 FLOPs",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b76c4db82c54"
+  }
+ }
 }
