@@ -1,0 +1,65 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI Proposes Caps on AI Training; Anthropic Pushes Back, Saying Pretraining Loss Alone Would Let More Dangerous Models Through",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dlRfX3RVWkE1UTlGR3E2YlZuYzI1bzJ6OW8zSUtyUUFXQmdKQy16YVp3U3QzUDJoendnSXdJcXMyendqNXYtQWtYTDEtN0ppSmZJVFlGZXhfNHZDbTdyaTFNc3FCY1V3OUxqLWFHU2ZtMkRlMnc?oc=5",
+   "date": "2026-12-04T23:55:00+00:00"
+  },
+  {
+   "title": "Anthropic shares pretraining loss curve, argues one metric can’t pace AI alone",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43dmx6V3ppWEZpTW5VTTB3SGgyZk9VNDlkWnI1TmNwYU9QeFpoSmxFSnFuWHFTdVJJOVZtSmEtS0dkdDZaVVlhMEJBaHpoRlNubEl3bnY3OExKUUtBNVFJRW9JTUhjWGFSZ0txZzZrV1lsQVFaV0dMcDhR?oc=5",
+   "date": "2026-12-04T19:31:34+00:00"
+  },
+  {
+   "title": "Anthropic CSO Shares Claude Loss Curve, Counters OpenAI Plan",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemVKY29yNmtsNFdreXZrX2UxNHRUUlloa3R1b2dHZE1sLTBGci15ZXU5aVliYlJKZ2tZNE90LVFkbmhWcHQ0NkZvQy05T3FNSU5FOXdQOHRlV2NUalB2dy1jQXdGVjAzRGliR0Q4RWV6N1ZYbTlzejNYYlQ5OHUzS3lJM0JxWUU?oc=5",
+   "date": "2026-12-04T20:02:11+00:00"
+  },
+  {
+   "title": "Preliminary Claude Code benchmark reports a bad bargain: longer sessions, fewer GPU wins",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xbWs3bnlCcWYxOU9pMjNMUDBNRFU1a1N5YnBiRDFDS2JjaFZHZlphRnUyUGVOWG9UYkJLQ1hUMkExZw?oc=5",
+   "date": "2026-12-04T19:57:18+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-05T00:42:28+00:00",
+ "q": "Anthropic Discloses Claude Models Trained With Less Than 1e26 FLOPs",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "توان محاسباتی 1e26 FLOPs دقیقاً معادل چند دلار هزینه است؟",
+    "search": "1e26 FLOPs cost in dollars"
+   },
+   {
+    "q": "مدل‌های Opus 5.5 و Fable چه ویژگی‌هایی دارند؟",
+    "search": "Anthropic Opus 5.5 Fable features"
+   },
+   {
+    "q": "آیا آنتروپیک رسماً هزینه آموزش مدل‌ها را اعلام کرده است؟",
+    "search": "Anthropic official training cost disclosure"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "bdcd76960633"
+ }
+}
