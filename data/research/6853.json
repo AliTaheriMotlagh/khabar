@@ -7,6 +7,12 @@
    "date": "2026-12-03T00:25:00+00:00"
   },
   {
+   "title": "Claude Invariant Subspace Proof: Claimed vs Verified",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40WnA3dk5PM2x4cTlYeENDYWp0N2VIMWF3LXdIUmVDLU5NRjNiZGtsaXJNaHRqQy0ybFFxQXpIdzAzMEV4enBKWVNjSjVpTWx6ckk3WVZCSUt4STlkNnoxc0cxZU1oRmpIaTRUMkVvdFd4UUN2TkoxMVBDLU0tZw?oc=5",
+   "date": "2026-12-04T11:16:02+00:00"
+  },
+  {
    "title": "Claude cracks decades-old math problem with new Hilbert space proof",
    "site": "Interesting Engineering",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGFQSldpZFNyR1N3Wjh0REd0UlE2ejlwcWttNTN6NEhQZi1jTDFzWGFGZS1DcWo1THZoVXg1SmJKS2VtRVdwTE81OFNMQURtYTFra1AzVDFQM01IeWZDNnNsMnV4RUFZSmh0ZGl3aHd3aG1fY2gzVFlnOW5VRExlM0lldWgzNDVQUTVValFmbS03dTRFSHV1VEFja3Npa0dlckpLNVBFTms?oc=5",
@@ -22,15 +28,7 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [
-  {
-   "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
-   "url": "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
-   "downloads": 137338,
-   "likes": 2966,
-   "task": "image-text-to-text"
-  }
- ],
+ "models": [],
  "wiki": [
   {
    "name": "آنتروپیک",
@@ -48,7 +46,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:21+00:00",
+ "at": "2026-12-05T01:35:35+00:00",
  "q": "Claude autonomously solves hyperinvariant subspaces problem after reading OpenAI paper",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکتی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی کلود را توسعه داده است. اوپن‌ای‌آی نیز مؤسسه‌ای پژوهشی است که تحقیقات خود را به‌صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مفهوم ریاضی «زیرفضای ناوردا» دقیقاً چیست؟",
+    "search": "invariant subspace problem definition"
+   },
+   {
+    "q": "آیا مدل‌های هوش مصنوعی واقعاً می‌توانند به‌صورت مستقل مقاله علمی بنویسند؟",
+    "search": "AI autonomous scientific paper writing capabilities"
+   },
+   {
+    "q": "چگونه کلود توانسته از اثبات اوپن‌ای‌آی الهام بگیرد؟",
+    "search": "Claude AI OpenAI proof inspiration mechanism"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "7eaf91a6563b"
+ }
 }

@@ -19,10 +19,10 @@
    "date": "2026-12-02T20:06:43+00:00"
   },
   {
-   "title": "Telegram Unveils New News Feed Feature for Premium Subscribers",
-   "site": "Storyboard18",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVjc0E2NXdudkMySWcwSG1rUVdUU2NnTGY4Uy00R3B4NVdsVmEwUWhHZ1JYbWJhMWJrUlU2cDlUOGVDaHQ4bzlJb1FtajJER0R5b0pVNmJFekZjNGhRRjA0OFp3NTEwbW4weWgyQXMxNmdyNmhLMnlLTDdLUlZybEtmYkNraFkxa19JTy1GeUFRZkxTMVdCeVpjUlFBWHhuTHhiT09XbTNNQmRGSkNHS2pMYmZWamlOT2dj0gG7AUFVX3lxTE8wNWNzQTY1d252QzJJZzBIbWtRV1RTY2dMZjhTLTRHcHg1V2xWYTBRaEdnUlhtYmExYmtSVTZwOVQ4ZUNodDhvOUlvUW1qMkRHRHlvSlU2YkV6RmM0aFFGMDQ4Wnc1MTBtbjB5aDJBczE2Z3I2aEsyeUtMN0tSVnJsS2ZiQ2toWTFrX0lPLUZ5QVFmTFMxV0J5WmNSUUFYeG5MeGJPT1dtM01CZEZKQ0dLakxiZlZqaU5PZ2M?oc=5",
-   "date": "2026-12-04T04:18:38+00:00"
+   "title": "Telegram's New News Feed Puts It on a Collision Course With Elon Musk's X",
+   "site": "Memeburn",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHp4Z0VBd1NuYzdWVGMyR2pfN3ZkbzQtQ3ZoZ2pTdmxRby1KZEhfRnh1c19VWTkxQjBlWUozdVgyNmtMOHhINEJ5NUZJTEJIdmV3TTl6Uy1hTFd4WGpJVUhsVnB2QmxpRDY1T0xRaXJicjI3YjdCb0xuT29nNDRrNVFZUDBBbkNEM19zTlFaTkY2ZGVWTlhBYg?oc=5",
+   "date": "2026-12-04T10:25:50+00:00"
   },
   {
    "title": "Telegram will launch news feed and speed up file downloads several times, its founder Pavel Durov says",
@@ -31,10 +31,10 @@
    "date": "2026-12-02T14:24:00+00:00"
   },
   {
-   "title": "Telegram unveils Dictation, a news feed and translation into over 100 languages",
-   "site": "Meteora Web",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaUg5WUxLTXUxaWl3ZHBGbHhHOExLWmZyUnVzU0ZKNTVLOW4xa0N4RXFVRDJLRWlXVmVsTDcxYVdOU3VaUVNmLTRpQi1zZ3BZVGlDMllOTGZxT1ZUYXRxazIzTmMtQ2NLNXpmM21nLUhVRl9iSjJ3QXQ3WldMamNDZjZMU3VkVC1yeEhEWklwMUFaakNGS25Kbw?oc=5",
-   "date": "2026-12-03T19:33:34+00:00"
+   "title": "Five key tech stories of the week: Nvidia, Telegram and AI",
+   "site": "Operativ Məlumat Mərkəzi",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnRTcnZMM1Mxd29SeWlxV0xVbUxoQU16RkZPOHE1b1o2MG5XWjR4dHRlUi1zNlFnaTJacHhvakpPTWs3NkNRMlNaZjRqRVItMndhV3hXSHBRWnh2NU9TQTZ1bHM2bnRUZlh6eTJuaDR4SVJILTBjYzJnemlHemtLLXl2UTE5OUpNc1VKaWlGdWhGQ0RPUWNF?oc=5",
+   "date": "2026-12-04T09:16:09+00:00"
   }
  ],
  "discuss": [],
@@ -51,7 +51,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:23+00:00",
+ "at": "2026-12-05T01:36:31+00:00",
  "q": "BREAKING: telegram CEO durov ANNOUNCES NEWS FEED INSIDE TELEGRAM - SHOWING POSTS FROM DIFFERENT",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "تلگرام پیام‌رسانی است که در حال حاضر برای نمایش محتوا عمدتاً بر اساس کانال‌ها و گروه‌ها کار می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این فید خبری با الگوریتم‌های پیشنهادی اینستاگرام یا توییتر مشابه است؟",
+    "search": "Telegram news feed algorithm comparison"
+   },
+   {
+    "q": "آیا این ویژگی جدید باعث می‌شود کانال‌ها دیگر به صورت جداگانه قابل جستجو نباشند؟",
+    "search": "Telegram news feed impact on channel discovery"
+   },
+   {
+    "q": "آیا دورف در این اعلامیه به جزئیات فنی یا زمان دقیق انتشار اشاره کرده است؟",
+    "search": "Telegram news feed launch date details"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5ee42308a497"
+ }
 }

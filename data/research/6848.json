@@ -1,18 +1,48 @@
 {
  "coverage": [
   {
-   "title": "@infoxiao joins Discovery Loop—and yes, that $1.2B round is a seed round",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5Kd3UwTmREZ1ctbURqYm1LWHRrVlQyU1Q2Tzh0dDFIOVhaSW1VX1JPa2dwUl9RUnJFMnYxOVFXTWluZw?oc=5",
-   "date": "2026-12-03T00:05:19+00:00"
+   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "site": "TechCrunch on MSN",
+   "url": "https://www.msn.com/en-us/news/other/jeff-dean-s-new-startup-discovery-loop-raises-whopping-12b-seed/ar-AA2iJKCZ",
+   "date": "2026-12-02T13:42:03+00:00"
+  },
+  {
+   "title": "Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures",
+   "site": "vcpost.com",
+   "url": "https://www.vcpost.com/articles/131217/20261204/jeff-deans-discovery-loop-raises-12-billion-seed-round-led-radical-ventures-khosla-ventures.htm",
+   "date": "2026-12-04T08:31:00+00:00"
+  },
+  {
+   "title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+   "site": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+   "date": "2026-12-02T16:10:00+00:00"
+  },
+  {
+   "title": "Former Google chief scientist Dean raises $1.2B for new AI-focused startup",
+   "site": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4679217-former-google-chief-scientist-dean-raises-1_2b-for-new-ai-focused-startup",
+   "date": "2026-12-03T08:16:00+00:00"
+  },
+  {
+   "title": "Discovery Loop raises $1.2B seed to accelerate science",
+   "site": "Blockchain News",
+   "url": "https://blockchain.news/ainews/discovery-loop-raises-1-2b-seed-to-accelerate-science",
+   "date": "2026-12-01T23:26:00+00:00"
+  },
+  {
+   "title": "Google’s ex-chief scientist raises billion dollars in just seed round",
+   "site": "CNBCTV18",
+   "url": "https://www.cnbctv18.com/business/startup/googles-ex-chief-scientist-raises-billion-dollars-in-just-seed-round-20047077.htm",
+   "date": "2026-12-02T20:31:00+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Jeff Dean's startup raises $1.2B",
    "url": "https://news.ycombinator.com/item?id=50740755",
-   "points": 109,
-   "comments": 73
+   "points": 110,
+   "comments": 76
   }
  ],
  "papers": [],
@@ -31,11 +61,27 @@
    "lang": "fa",
    "title": "گوگل",
    "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
-   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد. بنیان‌گذاران این شرکت دو فرد به نام‌های لری پیج و سرگئی برین بودند که هردوی آن‌ها در دانشگاه استنفورد به‌عنوان دانشجوی کارشناسی ارشد حضور "
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:40+00:00",
+ "at": "2026-12-05T01:38:27+00:00",
  "q": "DiscoLoopAI raises 1.2B seed round led by Radical Ventures",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "جف دین مهندس نرم‌افزار آمریکایی است که از سال ۱۹۹۹ در گوگل مشغول به کار بوده و گوگل یکی از شرکت‌های تابع گروه آلفابت است.",
+  "questions": [
+   {
+    "q": "دیسکاوری لوپ دقیقاً چگونه با استفاده از هوش مصنوعی سرعت حل مسائل علمی را افزایش می‌دهد؟",
+    "search": "Discovery Loop AI science acceleration methodology"
+   },
+   {
+    "q": "آیا نتایج اولیه حاصل از این سرمایه‌گذاری ۱.۲ میلیارد دلاری در حوزه‌های خاصی از علم تأیید شده است؟",
+    "search": "Discovery Loop AI initial scientific results"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "bdc6733eb2c2"
+ }
 }

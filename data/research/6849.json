@@ -13,10 +13,16 @@
    "date": "2026-12-02T14:00:05+00:00"
   },
   {
-   "title": "Anthropic & AWS: Running Claude on AWS AI Factories",
-   "site": "AI Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
-   "date": "2026-12-03T10:12:58+00:00"
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "site": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+   "date": "2026-12-02T14:00:00+00:00"
+  },
+  {
+   "title": "AWS and Anthropic bring frontier AI to customers’ on-premises environments",
+   "site": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmVKT19QVVBiNkgxWjVqU3Q5QmRuN3BTZGdYWDFUVzAzdVBFTUtiOEJJVXhZTVNPa3Q4MWtfd1JZcTgxUkhRaGQtTjh3WF9iUEpoRWUtRld6dzY0cE83eUtvaFhESzVBMUJNUDZTcTlzQVVGYk44VllwdFg4azdRaXhPb0pCd2JlLVdxdFZoekpOTlgyZ0tfSS1FMDc5ZkxwTThCQURvLU55b0NJc01B?oc=5",
+   "date": "2026-12-02T14:00:00+00:00"
   },
   {
    "title": "AWS and Anthropic bring Claude AI models to on-premises data centers",
@@ -25,16 +31,10 @@
    "date": "2026-12-02T20:22:33+00:00"
   },
   {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "site": "TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-   "date": "2026-12-02T14:00:00+00:00"
-  },
-  {
-   "title": "AWS and Anthropic Expand Partnership for Claude Inference Inside Customer Data Centers: how 8 outlets framed it",
-   "site": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUGp1NS1JLXR0TmFGMm1iU2RBQXZLY0FiX1JUaTg0QXlaYktUQWdWOWo4RVduWDdUcEtucGk0dkpPN2hieGx3LUd0cWtiZllMdUNuOG5mZkMxMkttREx4WUtXd0UzckxFUUhoQnBzSlFoaUxrVkJwQUFTaTF1bWtYVkRicGxXMUlIbXFJRXpaaHdzSWZOVnVmZ1FYYlJRbnR0dHRySjJldGltWTFhazNWakozenJpSTRnekNxX08zdVR6dy1yWlVxRk1vVDJuS3QxUmJGRXlDcEs2YXlNUHBoQWptWGI3X2h5SEE?oc=5",
-   "date": "2026-12-02T23:21:38+00:00"
+   "title": "Anthropic & AWS: Running Claude on AWS AI Factories",
+   "site": "AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
+   "date": "2026-12-03T10:12:58+00:00"
   }
  ],
  "discuss": [],
@@ -65,7 +65,27 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:35+00:00",
+ "at": "2026-12-05T01:37:35+00:00",
  "q": "Customers can now run our models inside their own data centers with AWS AI",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آمازون سرویس Amazon Bedrock را در سال ۲۰۲۳ راه‌اندازی کرد تا مدل‌های پایه هوش مصنوعی را از طریق یک رابط واحد ارائه دهد. اوپن‌ای‌آی نیز یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "محدودیت‌های امنیتی و فنی سرویس AWS AI Factories برای اجرای مدل‌ها در دیتاسنتر مشتری چیست؟",
+    "search": "AWS AI Factories security limitations"
+   },
+   {
+    "q": "شرایط دقیق دریافت ۲۵ میلیون دلاری اعتبار AWS برای سازمان‌ها چه است؟",
+    "search": "OpenAI AWS credit terms eligibility criteria"
+   },
+   {
+    "q": "مدل GPT-6.2 Cyber چه ویژگی‌های منحصر به فردی برای امنیت سایبری دارد؟",
+    "search": "GPT-6.2 Cyber cybersecurity features"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "8f3ed968e7a8"
+ }
 }

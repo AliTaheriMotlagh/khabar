@@ -23,12 +23,6 @@
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0dpSktFZUxDc1RCdkdNLXNHYXlxV3cxSHhNOEdRd0laRkxBbWpobTNhSXN6MEcyamxQeEc1Qzc4S3JwZVROSVh0QmFPWWUyT1lOOVViX0dwMWtxNzFKMWNJZTlRVUpCazllM0tlRXc0WWNkb3VUdjVCZXhtaWxYYmNrenczdTgwaE9V?oc=5",
    "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "Fish Audio S3 Pro vs Eleven v4: Two Elo Apart, Five Times the Price",
-   "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjWUdUUUc3bVNCYk9FUHhyS3Zadk8wZVlSU1NMWFpEVTNnRzdydjFGN1JZY1ZEQU90T214OHVzQ2lXR2JzOGJJcmJTb2hNTlR5V2ljQUtvNnFlYURlN0VaN3FYcGhheTItSUlXVC13?oc=5",
-   "date": "2026-12-04T06:16:02+00:00"
   }
  ],
  "discuss": [],
@@ -45,7 +39,23 @@
   }
  ],
  "v": 1,
- "at": "2026-12-04T09:29:28+00:00",
+ "at": "2026-12-05T01:37:01+00:00",
  "q": "Fish Audio launches S3 Pro and Transcribe Stream 2 for voice AI",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "شرکت فیش آدیو (Fish Audio) برای حل مشکل خطاهای تلفظی در دستیارهای صوتی، دو مدل جدید S3 Pro و Transcribe Stream 2 را عرضه کرده است.",
+  "questions": [
+   {
+    "q": "این مدل‌ها دقیقاً چه مزیتی نسبت به ElevenLabs دارند؟",
+    "search": "Fish Audio S3 Pro vs ElevenLabs comparison"
+   },
+   {
+    "q": "دقت ۱۰۰ درصدی خواندن اعداد و آدرس‌ها چگونه اندازه‌گیری شده است؟",
+    "search": "Fish Audio S3 Pro address number accuracy benchmark"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1e8d5239d69f"
+ }
 }
