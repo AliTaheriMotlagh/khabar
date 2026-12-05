@@ -1,0 +1,57 @@
+{
+ "id": 6901,
+ "url": "https://t.me/dlmehr/6901",
+ "date": "2026-12-05T18:31:36+00:00",
+ "text": "https://fxtwitter.com/dummerspast39/status/2129253063684702368?a=h-7moVLf6myTSz_kg0Y&s=46",
+ "forwarded_from": "Hossein Zakariaee",
+ "digest": false,
+ "hash": "f6bae880d3c0",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/dummerspast39/status/2129253063684702368?a=h-7moVLf6myTSz_kg0Y&s=46",
+  "site": "FxTwitter",
+  "title": "Binkg (@dummerspast39)",
+  "description": "🚨\nBREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It runs on tens of millions of servers, and they gave ZERO reason\nOpenSSH is how developers log into almost every Linux and cloud server. The commit landed one day after…",
+  "image": "https://cdn4.telesco.pe/file/tcOTHoEFMDET9HDdvpoJfRokepBga96K-ogMMGiCUYmBJh2jBBodhVmJLwTnJUySyfvfWREu8_w1P3xESUV7b3as98CY47UTSmD7p8o2M4MDwzLlyvNa1vW_XU2FumtkUBvO5FSkUjx5kMmo55PxsuYTcdP2ArQFU2ukTnCFjO35jmVGchRuujKV2f9CfEa1spDom6k7mVD8PkAqnfR5leYYK8aENja36V0OLhV9kSLoe2iclcKn7TMAxovE-OuZRsFqbB_6_UAQX1fsb8ZvJO_zr_Amyz9WN513ld3_vKorP_vLPXe6Girk2vf0sbv1ffeHUtyaKxot2-49EP4NwA.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، یه پست تو ایکس دست‌به‌دست می‌شه که اسکرین‌شاتی از یه تغییر تازه تو کدهای OpenSSH نشون می‌ده 🔐. تو تصویر می‌بینیم که تو تاریخ ۳ دسامبر ۲۰۲۶، توی فایل ssh-keygen.c نوع کلید پیش‌فرض از ed25519 به ecdsa تغییر کرده و مقدار بیت پیش‌فرضش هم از ۲۵۶ به ۳۸۴ بالا رفته، بدون اینکه تو پیام این تغییر دلیلی براش نوشته شده باشه. نویسنده این پست (dummerspast39) مدعیه این کار یه روز بعد از هشدار آژانس امنیت ملی آمریکا درباره تهدید هوش مصنوعی برای رمزنگاری‌های ۲۵۶ بیتی مثل HTTPS و بیت‌کوین انجام شده، گوگل هم یه روز بعدش اعلام کرده اون رو از کروم کنار می‌ذاره و OpenSSH بلافاصله پشتیبانی از کلیدهای مقاوم در برابر کوانتوم رو اضافه کرده. البته تو این پست غیر از همون عکس تغییر کد، سند دیگه‌ای برای این ادعاها و ربطشون به هم نذاشته؛ خلاصه حکایت همون قفلیه که صاحب‌خونه بی‌سروصدا بزرگ‌ترش کرده، ولی نگفته چرا!",
+  "date": "2026-12-05T18:32:03+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/dummerspast39/status/2129253063684702368",
+   "domain": "x.com",
+   "author": {
+    "name": "Binkg",
+    "handle": "dummerspast39",
+    "avatar": "https://pbs.twimg.com/profile_images/1954538487845203968/IxBPGAtt_200x200.jpg"
+   },
+   "text": "🚨 BREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It runs on tens of millions of servers, and they gave ZERO reason\n\nOpenSSH is how developers log into almost every Linux and cloud server. The commit landed one day after the NSA warned AI threatens the same type of 256-bit encryption behind HTTPS and Bitcoin. Google announced it's kicking it out of Chrome a day later. Right after this, OpenSSH also pushed support for quantum-proof keys. I don't feel safe anymore",
+   "date": 1796488464,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYygQycW0AEdD2z.png?name=orig",
+     "ratio": 0.9371
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه پست تو ایکس دست‌به‌دست می‌شه که اسکرین‌شاتی از یه تغییر تازه تو کدهای OpenSSH نشون می‌ده 🔐",
+  "source_title": "🚨 BREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It runs on tens of millions of servers, and they gave…",
+  "body": [
+   "یه پست تو ایکس دست‌به‌دست می‌شه که اسکرین‌شاتی از یه تغییر تازه تو کدهای OpenSSH نشون می‌ده 🔐. تو تصویر می‌بینیم که تو تاریخ ۳ دسامبر ۲۰۲۶، توی فایل ssh-keygen.c نوع کلید پیش‌فرض از ed25519 به ecdsa تغییر کرده و مقدار بیت پیش‌فرضش هم از ۲۵۶ به ۳۸۴ بالا رفته، بدون اینکه تو پیام این تغییر دلیلی براش نوشته شده باشه. نویسنده این پست (dummerspast39) مدعیه این کار یه روز بعد از هشدار آژانس امنیت ملی آمریکا درباره تهدید هوش مصنوعی برای رمزنگاری‌های ۲۵۶ بیتی مثل HTTPS و بیت‌کوین انجام شده، گوگل هم یه روز بعدش اعلام کرده اون رو از کروم کنار می‌ذاره و OpenSSH بلافاصله پشتیبانی از کلیدهای مقاوم در برابر کوانتوم رو اضافه کرده. البته تو این پست غیر از همون عکس تغییر کد، سند دیگه‌ای برای این ادعاها و ربطشون به هم نذاشته؛ خلاصه حکایت همون قفلیه که صاحب‌خونه بی‌سروصدا بزرگ‌ترش کرده، ولی نگفته چرا!"
+  ],
+  "why": null,
+  "tags": [
+   "گوگل",
+   "کوانتوم",
+   "رمزارز"
+  ]
+ },
+ "updated": "2026-12-05T18:35:30+00:00"
+}
