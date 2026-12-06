@@ -72,5 +72,24 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-06T00:51:27+00:00"
+ "updated": "2026-12-06T00:51:27+00:00",
+ "ai": {
+  "title": "ایجنت Gemini 4 Neon مدل ApexLM را از صفر ساخت و مقاله‌اش را هم نوشت",
+  "short": "Gemini ساخت مدل ApexLM",
+  "topics": [
+   "گوگل",
+   "ایجنت"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9db5b5f20aa9",
+  "en": {
+   "title": "Gemini 4 Neon trains 5.38B parameter ApexLM model in 24 hours",
+   "short": "Neon agent trains ApexLM model in 24 hours",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f33022653f40"
+  }
+ }
 }
