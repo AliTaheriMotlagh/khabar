@@ -126,6 +126,27 @@ def test_glossary_queue_hides_known_names_and_orders_by_use(monkeypatch):
     assert g["terms"][0]["hidden"] is True and example["توکن"].startswith("باز هم توکن")
 
 
+def test_glossary_run_fits_its_batch_to_the_budget(monkeypatch):
+    """The crawl's 160 s can't hold a batch of three (≤178 s): it does two instead of none."""
+    g = {"terms": [{"term": w, "def": "x"} for w in ("توکن", "بنچمارک", "استنتاج")]}
+    monkeypatch.setattr(glossary, "load", lambda: g)
+    monkeypatch.setattr(glossary, "save", lambda g: None)
+    monkeypatch.setattr(glossary, "names", lambda: set())
+    monkeypatch.setattr(glossary.ai, "load_posts", lambda: [{"id": 1, "article": {"body": ["توکن بنچمارک استنتاج"]}}])
+    sizes, clock = [], [0.0]
+    monkeypatch.setattr(glossary.time, "monotonic", lambda: clock[0])
+
+    def chat(http, system, examples, user, schema, **kw):
+        clock[0] += 90  # a batch on the runner
+        sizes.append(kw["max_tokens"])
+        return {"items": [{"n": i, "keep": False} for i in range(1, 4)]}
+
+    monkeypatch.setattr(glossary.ai, "chat", chat)
+    assert glossary.run(budget=160) == 2
+    assert sizes == [110 + 160 * 2]
+    assert [t.get("hidden") for t in g["terms"]].count(True) == 2
+
+
 def test_update_takes_whole_descriptions_from_the_feed(tmp_path, monkeypatch):
     """The list gives a shortened description; the feed the whole one: the whole one is kept, its link shown."""
     monkeypatch.setattr(videos, "VIDEOS", tmp_path / "videos.json")

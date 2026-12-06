@@ -174,20 +174,29 @@ def queue(g: dict, posts: list[dict]) -> tuple[list[dict], dict[str, str]]:
     return todo, example
 
 
+def batch_cost(n: int) -> float:
+    """Seconds a batch of n may take at most: the answer's token cap at ~0.25 s a token, plus the prompt."""
+    return 30 + 0.25 * (110 + 160 * n)
+
+
 def run(budget: float = GLOSSARY_BUDGET, limit: Optional[int] = None) -> int:
     g = load()
     todo, example = queue(g, ai.load_posts())
     if limit is not None:
         todo = todo[:limit]
     print(f"glossary: {len(todo)} entries to review")
-    start, done = time.monotonic(), 0
+    start, done, i = time.monotonic(), 0, 0
     with httpx.Client() as http:
-        for i in range(0, len(todo), BATCH):
-            # A batch takes ~110 s on the runner: start one only when it can finish.
-            if time.monotonic() - start + 30 + 0.25 * (110 + 160 * BATCH) > budget:
+        while i < len(todo):
+            # A batch of three takes ~110 s on the runner: start one only when it can finish, smaller when only a
+            # smaller one fits (the crawl's 160 s holds two).
+            left = budget - (time.monotonic() - start)
+            size = next((n for n in range(BATCH, 0, -1) if batch_cost(n) <= left), 0)
+            if not size:
                 print(f"glossary: budget of {budget:.0f}s used")
                 break
-            batch = todo[i : i + BATCH]
+            batch = todo[i : i + size]
+            i += size
             t0 = time.monotonic()
             answers: dict[int, dict] = {}
             for temperature in (0.0, 0.4):
@@ -195,7 +204,7 @@ def run(budget: float = GLOSSARY_BUDGET, limit: Optional[int] = None) -> int:
                     a = ai.chat(http, SYSTEM, EXAMPLES, "\n".join(_lines(batch, example)), SCHEMA, name="glossary",
                                 temperature=temperature, max_tokens=110 + 160 * len(batch))
                 except httpx.TransportError as exc:
-                    ai.server_gone("glossary", exc, len(todo) - i)
+                    ai.server_gone("glossary", exc, len(todo) - i + size)
                     save(g)
                     return done
                 except (httpx.HTTPError, ValueError, KeyError) as exc:

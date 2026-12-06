@@ -137,7 +137,7 @@ def from_posts() -> dict[str, dict]:
 
 
 def _yt_dlp(*args: str) -> Optional[dict]:
-    exe = shutil.which("yt-dlp")
+    exe = yt_dlp_exe()
     if not exe:
         return None
     try:
@@ -331,34 +331,42 @@ def transcript(vid: str) -> Optional[dict]:
         return None
 
 
+def yt_dlp_exe() -> Optional[str]:
+    """`YT_DLP` (a newer one than the venv's: YouTube keeps changing) or the one on PATH."""
+    return os.getenv("YT_DLP") or shutil.which("yt-dlp")
+
+
 def fetch_subtitles(vid: str) -> tuple[Optional[dict], Optional[str]]:
-    """(the transcript, None) or (None, why not)."""
-    exe = shutil.which("yt-dlp")
+    """(the transcript, None) or (None, why not). Persian first; English only when there's no Persian (each track is
+    a request, and YouTube answers too many with 429 — a refused English track must not lose the Persian one)."""
+    exe = yt_dlp_exe()
     if not exe:
         return None, "no yt-dlp"
     import shlex
     import tempfile
     from pathlib import Path
 
-    with tempfile.TemporaryDirectory() as tmp:
-        try:
-            subprocess.run([exe, "--no-warnings", "--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", "fa,fa-orig,en,en-orig",
-                            "--sub-format", "vtt", *shlex.split(os.getenv("YT_DLP_ARGS", "")), "-o", f"{tmp}/%(id)s.%(ext)s",
-                            f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=120, check=True)
-        except subprocess.CalledProcessError as exc:
-            # The command line says nothing; the last lines of what yt-dlp said are the reason.
-            return None, " ".join((exc.stderr or exc.stdout or "").strip().splitlines()[-2:])[:300] or f"exit {exc.returncode}"
-        except subprocess.SubprocessError as exc:
-            return None, str(exc)[:200]
-        # Uploaded subtitles before automatic ones, Persian before English.
-        files = sorted(Path(tmp).glob("*.vtt"), key=lambda f: (0 if ".fa" in f.name else 1, 1 if "-orig" in f.name else 0, f.name))
-        if not files:
-            return None, "no subtitles"
-        segs = vtt_segments(files[0].read_text("utf-8", errors="replace"))
-        if len(segs) < 5:
-            return None, "subtitles too short"
-        lang = "fa" if ".fa" in files[0].name else "en"
-        return {"id": vid, "lang": lang, "file": files[0].name.split(".", 1)[1], "segments": segs}, None
+    why = None
+    for langs in ("fa,fa-orig", "en,en-orig"):
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                out = subprocess.run([exe, "--no-warnings", "--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", langs,
+                                      "--sub-format", "vtt", *shlex.split(os.getenv("YT_DLP_ARGS", "")), "-o", f"{tmp}/%(id)s.%(ext)s",
+                                      f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=120)
+            except subprocess.SubprocessError as exc:
+                return None, str(exc)[:200]
+            # Uploaded subtitles before automatic ones (-orig is the automatic track).
+            files = sorted(Path(tmp).glob("*.vtt"), key=lambda f: (1 if "-orig" in f.name else 0, f.name))
+            if files:
+                segs = vtt_segments(files[0].read_text("utf-8", errors="replace"))
+                if len(segs) < 5:
+                    return None, "subtitles too short"
+                return {"id": vid, "lang": langs[:2], "file": files[0].name.split(".", 1)[1], "segments": segs}, None
+            if out.returncode:
+                # The command line says nothing; the last lines of what yt-dlp said are the reason.
+                return None, " ".join((out.stderr or out.stdout or "").strip().splitlines()[-2:])[:300] or f"exit {out.returncode}"
+            why = "no subtitles"
+    return None, why
 
 
 def subs_due(v: dict) -> bool:
@@ -784,13 +792,27 @@ def pending() -> int:
     return sum(1 for v in load()["videos"] if next_part(v))
 
 
-def fetch_transcripts() -> int:
-    """Subtitles for every episode without them, retry window ignored: for a machine YouTube answers."""
-    data, n = load(), 0
+def fetch_transcripts(pause: float = 4) -> int:
+    """Subtitles for every episode without them, retry window ignored: for a machine YouTube answers. Saved as it
+    goes; three refusals in a row (429, the bot check) end it, leaving the rest untouched for the next try."""
+    data, n, refused = load(), 0, 0
     for v in data["videos"]:
-        v.pop("subs", None)
+        if transcript(v["id"]):
+            continue
+        old = v.pop("subs", None)
         if get_transcript(v):
-            n += 1
+            n, refused = n + 1, 0
+        elif re.search(r"429|bot|Sign in|reloaded", (v.get("subs") or {}).get("error", "")):
+            refused += 1
+            if old:
+                v["subs"] = old
+            else:
+                v.pop("subs", None)
+            if refused >= 3:
+                print("  ! YouTube refuses: stopping here")
+                break
+        _save(data)
+        time.sleep(pause)
     _save(data)
     return n
 
