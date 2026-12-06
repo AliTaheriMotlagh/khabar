@@ -18,61 +18,6 @@
   "text": "رفیق، یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده؛ ماجرا اینه که به مدل Gemini 4 Neon به مدت ۲۴ ساعت، دسترسی اینترنت و ۱۶ تا کارت گرافیک H100 دادن تا از صفر تا صد یه مدل زبانی جدید بسازه. انگار کلید یه کارگاه مجهز رو بدی دست یه شاگرد زرنگ و بگی تا فردا هم مواد اولیه رو خودت جور کن، هم دستگاه رو بساز و هم دفترچه راهنماش رو بنویس!\n\n• طبق پست منتشرشده و مقاله خروجی، این ایجنت توی حدود ۲۳.۳ ساعت (با مصرف ۳۵۲ از ۳۸۴ GPU-ساعت)، خودش دیتای آموزشی رو انتخاب کرد، توکنایزر ساخت، ۲۵ تا آزمایش انجام داد و در نهایت مدل ۵.۳۸ میلیارد پارامتری ApexLM رو با معماری MoE (و ۱.۰۶ میلیارد پارامتر فعال) روی ۳۷ میلیارد توکن آموزش داد.\n• آخر کار هم خودش یه مقاله تحقیقی درباره روش‌های موفق و ناموفقش نوشت؛ طبق ارزیابی رسمی PreTrainBench روی این اجرا، مدل توی بنچمارک‌های few-shot امتیاز ۳۶.۳ و BPB تست ۰.۷۳۰ گرفت و توی نمودار میانگین سه اجرا هم بین ایجنت‌های آزمایش‌شده با امتیاز ۳۵.۶ جلوتر از رقیبایی مثل GPT-6.2 Astra و Claude Opus 5.5 قرار گرفت.\n• کل فایل‌های این پروژه شامل وزن‌های ۱۰.۸ گیگابایتی مدل روی هاگینگ‌فیس، متن مقاله و لاگ ۲۹۹ مرحله‌ای عملکرد ایجنت الان به‌صورت عمومی منتشر شده تا بقیه بتونن دقیق بررسیش کنن.\n\nنویسنده پست هم با دیدن این خروجی حسابی ذوق‌زده شده و پرسیده اگه به جای یک شبانه‌روز، یک ماه کامل به این مدل‌ها زمان می‌دادن چی می‌شد! 🤖",
   "date": "2026-12-06T00:48:55+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/fanofaliens/status/2129245166221598793",
-   "domain": "x.com",
-   "author": {
-    "name": "Tornado guy",
-    "handle": "fanofaliens",
-    "avatar": "https://pbs.twimg.com/profile_images/2119061482067689472/-5VYtcXI_200x200.jpg"
-   },
-   "text": "ok this is actually huge\n\nresearchers gave gemini 4 neon access to 16 H100 GPUs, internet access and 24 hours to train the best language model it could from scratch.\n\nhere's what neon did:\n>chose its own training data\n>trained its own tokenizer\n>ran 25 training experiments\n>designed its own mixture-of-experts architecture\n>trained a 5.38 billion parameter model using 37 billion tokens\n>wrote an entire research paper explaining what worked, what failed and why\n>named the model ApexLM\n\nresearchers have now made the model weights, research paper and the entire agent interaction logs publicly available.\n\nokay now imagine what these models could do if they were given an entire month.",
-   "date": 1796486581,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYyX5TDbgAADfGF.png?name=orig",
-     "ratio": 0.7829
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYyX6e2bEAAx2xC.jpg?name=orig",
-     "ratio": 0.4839
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYyX8BYbEAAeOni.jpg?name=orig",
-     "ratio": 0.4887
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HYyX8wta8AAxLue.jpg?name=orig",
-     "ratio": 0.458
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده",
-  "source_title": "ok this is actually huge",
-  "body": [
-   "یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده؛ ماجرا اینه که به مدل Gemini 4 Neon به مدت ۲۴ ساعت، دسترسی اینترنت و ۱۶ تا کارت گرافیک H100 دادن تا از صفر تا صد یه مدل زبانی جدید بسازه. انگار کلید یه کارگاه مجهز رو بدی دست یه شاگرد زرنگ و بگی تا فردا هم مواد اولیه رو خودت جور کن، هم دستگاه رو بساز و هم دفترچه راهنماش رو بنویس!",
-   "• طبق پست منتشرشده و مقاله خروجی، این ایجنت توی حدود ۲۳.۳ ساعت (با مصرف ۳۵۲ از ۳۸۴ GPU-ساعت)، خودش دیتای آموزشی رو انتخاب کرد، توکنایزر ساخت، ۲۵ تا آزمایش انجام داد و در نهایت مدل ۵.۳۸ میلیارد پارامتری ApexLM رو با معماری MoE (و ۱.۰۶ میلیارد پارامتر فعال) روی ۳۷ میلیارد توکن آموزش داد.",
-   "• آخر کار هم خودش یه مقاله تحقیقی درباره روش‌های موفق و ناموفقش نوشت؛ طبق ارزیابی رسمی PreTrainBench روی این اجرا، مدل توی بنچمارک‌های few-shot امتیاز ۳۶.۳ و BPB تست ۰.۷۳۰ گرفت و توی نمودار میانگین سه اجرا هم بین ایجنت‌های آزمایش‌شده با امتیاز ۳۵.۶ جلوتر از رقیبایی مثل GPT-6.2 Astra و Claude Opus 5.5 قرار گرفت.",
-   "• کل فایل‌های این پروژه شامل وزن‌های ۱۰.۸ گیگابایتی مدل روی هاگینگ‌فیس، متن مقاله و لاگ ۲۹۹ مرحله‌ای عملکرد ایجنت الان به‌صورت عمومی منتشر شده تا بقیه بتونن دقیق بررسیش کنن."
-  ],
-  "why": "نویسنده پست هم با دیدن این خروجی حسابی ذوق‌زده شده و پرسیده اگه به جای یک شبانه‌روز، یک ماه کامل به این مدل‌ها زمان می‌دادن چی می‌شد! 🤖",
-  "why_label": "حرف آخر",
-  "tags": [
-   "ایجنت",
-   "آنتروپیک",
-   "گوگل"
-  ]
- },
- "updated": "2026-12-06T00:51:27+00:00",
  "ai": {
   "title": "ایجنت Gemini 4 Neon مدل ApexLM را از صفر ساخت و مقاله‌اش را هم نوشت",
   "short": "Gemini ساخت مدل ApexLM",
@@ -167,5 +112,60 @@
    "src": "c456e2b3453a",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/fanofaliens/status/2129245166221598793",
+   "domain": "x.com",
+   "author": {
+    "name": "Tornado guy",
+    "handle": "fanofaliens",
+    "avatar": "https://pbs.twimg.com/profile_images/2119061482067689472/-5VYtcXI_200x200.jpg"
+   },
+   "text": "ok this is actually huge\n\nresearchers gave gemini 4 neon access to 16 H100 GPUs, internet access and 24 hours to train the best language model it could from scratch.\n\nhere's what neon did:\n>chose its own training data\n>trained its own tokenizer\n>ran 25 training experiments\n>designed its own mixture-of-experts architecture\n>trained a 5.38 billion parameter model using 37 billion tokens\n>wrote an entire research paper explaining what worked, what failed and why\n>named the model ApexLM\n\nresearchers have now made the model weights, research paper and the entire agent interaction logs publicly available.\n\nokay now imagine what these models could do if they were given an entire month.",
+   "date": 1796486581,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYyX5TDbgAADfGF.png?name=orig",
+     "ratio": 0.7829
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYyX6e2bEAAx2xC.jpg?name=orig",
+     "ratio": 0.4839
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYyX8BYbEAAeOni.jpg?name=orig",
+     "ratio": 0.4887
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HYyX8wta8AAxLue.jpg?name=orig",
+     "ratio": 0.458
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده",
+  "source_title": "ok this is actually huge",
+  "body": [
+   "یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده؛ ماجرا اینه که به مدل Gemini 4 Neon به مدت ۲۴ ساعت، دسترسی اینترنت و ۱۶ تا کارت گرافیک H100 دادن تا از صفر تا صد یه مدل زبانی جدید بسازه. انگار کلید یه کارگاه مجهز رو بدی دست یه شاگرد زرنگ و بگی تا فردا هم مواد اولیه رو خودت جور کن، هم دستگاه رو بساز و هم دفترچه راهنماش رو بنویس!",
+   "• طبق پست منتشرشده و مقاله خروجی، این ایجنت توی حدود ۲۳.۳ ساعت (با مصرف ۳۵۲ از ۳۸۴ GPU-ساعت)، خودش دیتای آموزشی رو انتخاب کرد، توکنایزر ساخت، ۲۵ تا آزمایش انجام داد و در نهایت مدل ۵.۳۸ میلیارد پارامتری ApexLM رو با معماری MoE (و ۱.۰۶ میلیارد پارامتر فعال) روی ۳۷ میلیارد توکن آموزش داد.",
+   "• آخر کار هم خودش یه مقاله تحقیقی درباره روش‌های موفق و ناموفقش نوشت؛ طبق ارزیابی رسمی PreTrainBench روی این اجرا، مدل توی بنچمارک‌های few-shot امتیاز ۳۶.۳ و BPB تست ۰.۷۳۰ گرفت و توی نمودار میانگین سه اجرا هم بین ایجنت‌های آزمایش‌شده با امتیاز ۳۵.۶ جلوتر از رقیبایی مثل GPT-6.2 Astra و Claude Opus 5.5 قرار گرفت.",
+   "• کل فایل‌های این پروژه شامل وزن‌های ۱۰.۸ گیگابایتی مدل روی هاگینگ‌فیس، متن مقاله و لاگ ۲۹۹ مرحله‌ای عملکرد ایجنت الان به‌صورت عمومی منتشر شده تا بقیه بتونن دقیق بررسیش کنن."
+  ],
+  "why": "نویسنده پست هم با دیدن این خروجی حسابی ذوق‌زده شده و پرسیده اگه به جای یک شبانه‌روز، یک ماه کامل به این مدل‌ها زمان می‌دادن چی می‌شد! 🤖",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایجنت",
+   "آنتروپیک",
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-06T05:10:37+00:00"
 }

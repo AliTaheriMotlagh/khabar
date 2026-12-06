@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Google Research (@GoogleResearch)",
   "description": "We've published a deeper look at autonomous codebase optimization — built on our DuoDiscover research — for real-world systems where running a full benchmark takes tens of minutes, hours, or even a day.\nThe research breakthrough: Rather than editing blind…",
-  "image": "https://cdn4.telesco.pe/file/T4omhJs8iWDLF7Eo9Usm1hO18CpF8vOLTNn32aNut6rcQuXiBjzLc2AGAPm2-AG3HLoAGDbHK-XItM6zUSOu6cJWo67AQ5ZuYo9_fom5yOibGwpzwCvg1pPmbqWFfn4wn15osVB8hdYkPHDsHlUFhSiuvxFJHJiarYvDUajG8hVZsV0Rj8NEmSpOqdTdRqeh7-tgTN-4xTwUdGtArrTu2EM1M_3vpwW9lp_BYAQShJSVGRP8KIiOvwXrBMLda4Tn_gQASTC00hjVkp7YymPp0_dNneTcPHc0kE7vnhUYPiDpgyFvXoMJD396XPoB03VSTFv9UW90YsKsk5A1bAGBOQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/QdmCHePTKLsym6WqZQg1odQEnLty5AlYZpgJzH6fd3Opy_44XtobELJUssCJ3UNYyWitN4AylHHQA5EwGz3C-OYmzXAM0vfMbbB4kNzhRv0Hk3KigQhcdsEc8p4q6CCYaiDrAd_wbH4NX7FY3EErkbs8m5PvMXMKuQvIWGW_E5fPEpjXf2aJbHbXUqlTNZkKZEkT43jqbKlYA-juQrKqkYsiqkbWGkmo80BVqH6e4rdj6vyuZxub1NzPQHDiOlFyROLWdLv9mnGGWz-eDAYsvNM9mQBbRb9H77DvRp0MZ9R101r7ogcjLI7oCfXXp9gIpkB1CkY3ITplmvVYJBrbFw.jpg"
  },
  "gholam": {
   "text": "رفیق، گوگل ریسرچ از روش تازه‌ای برای بهینه‌سازی خودکار کدها توی ابزار Antigravity (تحت قابلیت teamwork و بر پایه پژوهش DuoDiscover) رونمایی کرده که برای پروژه‌های سنگین ساخته شده؛ جاهایی که اجرای یه بنچمارک کامل از چند ده دقیقه تا بیش از یه روز طول می‌کشه. توی این روش، ایجنت‌های موازی به‌جای آزمون‌وخطای کور، هم‌زمان بخش‌های مناسب کد و «سنجه»های سریع محلی (yardstick) می‌سازن که ۲۰ تا ۵۰ برابر سریع‌تر نتیجه رو محک می‌زنن، اما برای اینکه گولِ این میان‌بُرها رو نخورن، همه‌چیز مدام از نظر آماری چک می‌شه و مراحل نهایی توی محیط ایزوله و با بنچمارک واقعی تایید می‌شه. ⚙️\n\nطبق گزارش گوگل و وبلاگ Antigravity، نتایج این سیستم توی بخش‌های مختلف این‌طوری بوده:\n• کرنل‌های TPU مدل DeepSeek-V4: تا ۲.۶۹ برابر افزایش سرعت نسبت به کرنل مرجع Pallas؛ جالب اینکه مدل سریع‌تر و ارزون‌ترِ Gemini Hydrogen با میانگین هندسی ۲.۱۰× از مدل قوی‌ترِ Gemini Carbon (۱.۹۷×) هم جلو زده، چون با هزینه کمتر تونسته نزدیک به ۵ برابر بیشتر جستجو و آزمایش انجام بده.\n• زمان‌بند کلاستر Borg: پیشنهاد تغییراتی در کدهای C++ برای کاهش ۵۵.۱ درصدی قطع شدنِ پردازش‌های TPU؛ البته گوگل تاکید کرده این عدد مربوط به شبیه‌سازی آفلاین روی داده‌های قبلیه و تغییرات هنوز در حال بررسی‌ان و توی محیط واقعی مستقر نشدن.\n• معماری پردازنده (بنچمارک DPC4): ۵.۰ درصد افزایش سرعت در طراحی پیش‌واخوانِ داده، که هم از بهترین طرح انسانی (+۳.۵٪) و هم هوش مصنوعی قبلی (+۳.۸٪) با کمتر از یک‌چهارم زمان و یک‌پنجم ارزیابی‌ها بهتر عمل کرده.\n\nاین آزمایش‌ها نشون می‌ده گاهی یه مدل ارزون‌تر و سریع‌تر، وقتی بتونه با کمک سنجه‌های دقیق تعداد آزمون‌وخطاهاش رو چند برابر کنه، می‌تونه از مدل قوی‌تر و گرون‌تر هم جلو بزنه.",
@@ -159,5 +159,5 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-05T22:51:21+00:00"
+ "updated": "2026-12-06T05:10:37+00:00"
 }
