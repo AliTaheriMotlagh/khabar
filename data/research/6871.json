@@ -7,6 +7,12 @@
    "date": "2026-12-03T16:57:44+00:00"
   },
   {
+   "title": "Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MDBIWkxQWldFRlRVSlR2QQ?oc=5",
+   "date": "2026-12-04T08:00:00+00:00"
+  },
+  {
    "title": "Molmo 3 Open Weights: 3D Grounding Explained",
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGdmMU9LazZ3VjlpRkpvaGZtYjFhLVVkQldqalpMNEZhSDhHMGVGeHVMWmJPV2U2SElXbkkyYmZBcW5OUnlCLW00eXlYLVVlcV9mdGFPZV9FMmUyZnNnTjcyeW9oNElYLXJVekJkYVNSVlJqd2lxY2cyM0RPY2l4YzJKZw?oc=5",
@@ -32,8 +38,8 @@
   {
    "id": "allenai/Molmo3-4B",
    "url": "https://huggingface.co/allenai/Molmo3-4B",
-   "downloads": 1931,
-   "likes": 76,
+   "downloads": 3341,
+   "likes": 83,
    "task": "image-text-to-text"
   },
   {
@@ -46,14 +52,14 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 966273,
+   "downloads": 977814,
    "likes": 579,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-06T01:11:37+00:00",
+ "at": "2026-12-06T13:21:10+00:00",
  "q": "AllenAI releases Molmo 3 vision-language model family with 3D perception",
  "errors": []
 }

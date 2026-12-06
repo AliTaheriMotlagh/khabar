@@ -25,16 +25,16 @@
    "date": "2026-12-04T10:49:00+00:00"
   },
   {
+   "title": "MedGemma 2: Google's 27B Open Medical AI Calls Tools",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzczX1dVTE9YeFlqT0h3YjhXWFRHbUFnNkl4bEQzX0hzRHJZanJBWm5DRUZJY2hpTFFnWldsYTdVbk1TQzFhVVd6M2NlYkJBeUFJTTN0T3A0UjJIWG5GejF6ZzltdFpNWldiX0FDbXJ1N25aWnpENXZSZU1BOEpsN1lDbGNsLWhXdnYwZC13?oc=5",
+   "date": "2026-12-06T01:50:36+00:00"
+  },
+  {
    "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI",
    "site": "SQ Magazine",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5",
    "date": "2026-12-03T17:49:27+00:00"
-  },
-  {
-   "title": "Google's MedGemma 2 Runs Medical AI Without the Cloud, as Healthcare Models Top 10 Million Downloads",
-   "site": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2N1d19ieGVlcm1wMkhUU1QwNGJpbDBUaUUxYkxOZ2E2anZzUExSb3ZGakwxOUNiTHFiQnhudnN0OWFzVjIteUp4ZlhZWTVudVozc3QtSmVwamRMYXFoQXlITUJ5ZGxFOTBrdzJsLUI1SkEyc1E?oc=5",
-   "date": "2026-12-04T01:05:00+00:00"
   }
  ],
  "discuss": [],
@@ -44,15 +44,15 @@
   {
    "id": "google/medgemma-27b-it",
    "url": "https://huggingface.co/google/medgemma-27b-it",
-   "downloads": 30467,
+   "downloads": 27846,
    "likes": 519,
    "task": "image-text-to-text"
   },
   {
    "id": "google/gemma-4-31B-it",
    "url": "https://huggingface.co/google/gemma-4-31B-it",
-   "downloads": 5210866,
-   "likes": 4439,
+   "downloads": 5219029,
+   "likes": 4442,
    "task": "image-text-to-text"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-06T01:11:33+00:00",
+ "at": "2026-12-06T13:21:05+00:00",
  "q": "Google releases MedGemma 2 most advanced open healthcare model",
  "errors": [],
  "brief": {
