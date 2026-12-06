@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "nmsofficial/NedoTranslator",
+   "url": "https://huggingface.co/nmsofficial/NedoTranslator",
+   "downloads": 126,
+   "likes": 0,
+   "task": "translation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-06T17:38:35+00:00",
+ "q": "Simulation is solved.",
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا کالیفرنیا قرار دارد.",
+  "questions": [
+   {
+    "q": "کاربردهای عملی شبیه‌سازی پارچه در صنعت مد چیست؟",
+    "search": "applications of fabric simulation in fashion industry"
+   },
+   {
+    "q": "چگونه مدل‌های عصبی کوچک می‌توانند جایگزین حل‌کننده‌های فیزیک سنتی شوند؟",
+    "search": "neural networks replacing physics solvers soft body"
+   },
+   {
+    "q": "آیا مدل NeDO برای شبیه‌سازی مواد غیرمتراکم مثل مایع هم مناسب است؟",
+    "search": "NeDO model simulation granular materials liquids"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0dd36a30ceea"
+ }
+}
