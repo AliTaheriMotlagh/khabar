@@ -1,0 +1,62 @@
+{
+ "id": 6906,
+ "url": "https://t.me/dlmehr/6906",
+ "date": "2026-12-06T16:31:08+00:00",
+ "text": "https://fxtwitter.com/superalesha/status/2129585487002124608?s=19",
+ "forwarded_from": "Parsa Razavi",
+ "digest": false,
+ "hash": "48271c8c9411",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/superalesha/status/2129585487002124608?s=19",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Alexey Fateev (@superalesha)",
+  "description": "Anyone who has ever looked at a gorgeous flat AI JPEG and thought \"I wish I could just move this soda can 2 pixels to the left\" only to find themselves re-painting the splash in Photoshop like it's 2014...\nI tested @AntLingAGI's brand new open-weight (MIT)…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، اگه تا حالا سر یه عکس هوش مصنوعی حرص خوردی که چرا نمی‌شه یه قوطی نوشابه رو دو پیکسل جابه‌جا کرد و مجبور شدی پشتش رو تو فتوشاپ از نو بکشی، این گزارش شاید به کارت بیاد. یه کاربر تو شبکه‌های اجتماعی رفته سراغ مدل متن‌باز Ming-Image-0.2-Design-Layer (با لایسنس MIT) که به جای یه عکس تخت، خروجی رو مستقیم به صورت لایه‌های جداگانه RGBA و فایل لایه‌باز PSD تحویل می‌ده. 🎨\n\n• طبق صفحه رسمی مدل تو هاگینگ‌فیس، این مدل ۶ میلیارد پارامتری دوتا قابلیت تازه نسبت به نسخه ۰.۱ آورده: یکی جداسازی هوشمند اجزای کاراکترهای دوبعدی به ترتیب لایه برای انیمیشن و ریگ کردن، و یکی هم بیرون کشیدن سوژه‌ها فقط با دادن مختصات کادر (bounding box) بدون نیاز به بازنویسی پرامپت.\n• تنظیمات پیشنهادی سازنده‌ها برای دقت BF16 روی کارت گرافیک ۸۰ گیگابایتی اعتبارسنجی شده، ولی این کاربر به جای دانلود وزن ۶۰.۷ گیگابایتی اصلی، نسخه فشرده ۲۱.۶ گیگابایتی (int8bf16mix) رو تو ComfyUI و روی یه کارت RTX 3090 با ۲۴ گیگابایت حافظه تو ۱۲ مرحله اجرا کرده.\n• به گفته خودش تو تست‌ها تونسته یه کاراکتر Live2D رو تو حدود ۲۰۵ ثانیه به ۱۲ لایه (طوری که حتی کله کچلِ زیر موهای جلوی سر رو هم کشیده!) و یه تبلیغ نوشابه رو تو ۱۰۹ ثانیه به ۷ لایه تقسیم کنه و متن پنهان‌شده پشت قوطی رو هم بازسازی کنه؛ البته اشاره کرده موقع کار با API باید کلید images.image1 رو به شکل ساده داد، وگرنه مدل شرطی‌سازی رو نادیده می‌گیره و انگار کور می‌شه.\n\nطبق توضیحات مخزن کمکی ComfyUI، برای این کار نیازی به نودهای جانبی نیست و با همون محیط استاندارد و یه اسکریپت ساده می‌شه فایل PSD گرفت؛ فقط حواست باشه تکس‌انکودر این نسخه اختصاصی خودشه و نباید فایل نسخه 0.2-Design رو به جاش استفاده کنی.",
+  "date": "2026-12-06T16:31:44+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/superalesha/status/2129585487002124608",
+   "domain": "x.com",
+   "author": {
+    "name": "Alexey Fateev",
+    "handle": "superalesha",
+    "avatar": "https://pbs.twimg.com/profile_images/2074424168179769344/pBJWRZvX_200x200.jpg"
+   },
+   "text": "Anyone who has ever looked at a gorgeous flat AI JPEG and thought \"I wish I could just move this soda can 2 pixels to the left\" only to find themselves re-painting the splash in Photoshop like it's 2014...\n\nI tested @AntLingAGI's brand new open-weight (MIT) model, Ming-Image-0.2-Design-Layer, which natively outputs editable RGBA layers and PSDs.\n\nI didn't even bother downloading the 60.7 GiB BF16 weights, instead just dropping the ~21.6 GB int8_bf16mix quant into ComfyUI 0.47.0 on a single RTX 3090 (24 GB VRAM) at 12 steps.\n\nI also encountered a small API gotcha, as TextEncodeMingImageEdit expects the flat Autogrow key \"images.image_1\" instead of a nested dict. Otherwise conditioning is silently dropped and the logs make it look like the model just went blind.\n\nAcross 8 verified PSDs, a 12-layer Live2D character sheet (~205s) actually painted a bald head under the bangs so I can animate the eyes, wings and cyber drone directly from the raw PNGs. It also carved a YUZU VOLT soda ad into 7 RGBA layers in 109.0s and reconstructed the hidden CITRUS SPARK headline behind the can, plus a 6-plane cyberpunk bridge (102.2s) for 3D parallax and zero-prompt 0-999 xyxy bbox desk extraction (68.3s).\n\n23s 1080p 60fps showcase attached.",
+   "date": 1796567720,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/ext_tw_video/2129585434149736449/pu/vid/avc1/1280x720/gAHhc_hQyVysUMUQ.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2129585434149736449/pu/img/hxPtyQeuOkNMghdF.jpg",
+     "ratio": 0.5625,
+     "duration": 23.5,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "اگه تا حالا سر یه عکس هوش مصنوعی حرص خوردی که چرا نمی‌شه یه قوطی نوشابه رو دو پیکسل جابه‌جا کرد و مجبور شدی پشتش رو تو فتوشاپ از نو بکشی، این گزارش شاید به کارت بیاد",
+  "source_title": "Anyone who has ever looked at a gorgeous flat AI JPEG and thought \"I wish I could just move this soda can 2 pixels to the left\" only to…",
+  "body": [
+   "اگه تا حالا سر یه عکس هوش مصنوعی حرص خوردی که چرا نمی‌شه یه قوطی نوشابه رو دو پیکسل جابه‌جا کرد و مجبور شدی پشتش رو تو فتوشاپ از نو بکشی، این گزارش شاید به کارت بیاد. یه کاربر تو شبکه‌های اجتماعی رفته سراغ مدل متن‌باز Ming-Image-0.2-Design-Layer (با لایسنس MIT) که به جای یه عکس تخت، خروجی رو مستقیم به صورت لایه‌های جداگانه RGBA و فایل لایه‌باز PSD تحویل می‌ده. 🎨",
+   "• طبق صفحه رسمی مدل تو هاگینگ‌فیس، این مدل ۶ میلیارد پارامتری دوتا قابلیت تازه نسبت به نسخه ۰.۱ آورده: یکی جداسازی هوشمند اجزای کاراکترهای دوبعدی به ترتیب لایه برای انیمیشن و ریگ کردن، و یکی هم بیرون کشیدن سوژه‌ها فقط با دادن مختصات کادر (bounding box) بدون نیاز به بازنویسی پرامپت.",
+   "• تنظیمات پیشنهادی سازنده‌ها برای دقت BF16 روی کارت گرافیک ۸۰ گیگابایتی اعتبارسنجی شده، ولی این کاربر به جای دانلود وزن ۶۰.۷ گیگابایتی اصلی، نسخه فشرده ۲۱.۶ گیگابایتی (int8bf16mix) رو تو ComfyUI و روی یه کارت RTX 3090 با ۲۴ گیگابایت حافظه تو ۱۲ مرحله اجرا کرده.",
+   "• به گفته خودش تو تست‌ها تونسته یه کاراکتر Live2D رو تو حدود ۲۰۵ ثانیه به ۱۲ لایه (طوری که حتی کله کچلِ زیر موهای جلوی سر رو هم کشیده!) و یه تبلیغ نوشابه رو تو ۱۰۹ ثانیه به ۷ لایه تقسیم کنه و متن پنهان‌شده پشت قوطی رو هم بازسازی کنه؛ البته اشاره کرده موقع کار با API باید کلید images.image1 رو به شکل ساده داد، وگرنه مدل شرطی‌سازی رو نادیده می‌گیره و انگار کور می‌شه."
+  ],
+  "why": "طبق توضیحات مخزن کمکی ComfyUI، برای این کار نیازی به نودهای جانبی نیست و با همون محیط استاندارد و یه اسکریپت ساده می‌شه فایل PSD گرفت؛ فقط حواست باشه تکس‌انکودر این نسخه اختصاصی خودشه و نباید فایل نسخه 0.2-Design رو به جاش استفاده کنی.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-06T16:35:36+00:00"
+}
