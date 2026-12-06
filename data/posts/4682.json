@@ -124,6 +124,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "ce8f7efc60a2"
+  },
+  "en": {
+   "title": "Computer-use agents score 85% on benchmark, surpassing humans",
+   "short": "Agents now score 85% on computer-use benchmark",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e2d64290f38a"
   }
  }
 }

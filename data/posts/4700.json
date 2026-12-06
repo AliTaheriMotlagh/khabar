@@ -148,6 +148,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "c640273d2b1b"
+  },
+  "en": {
+   "title": "Fable 5 reasoning tokens are distillation-proof",
+   "short": "Fable 5 tokens resist reconstruction",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d3eaa02142f8"
   }
  }
 }

@@ -157,6 +157,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "1a3c569c5314"
+  },
+  "en": {
+   "title": "Anthropic claims to have largely solved prompt injection threat in practice",
+   "short": "Anthropic largely solved prompt injection threat",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4056de6dcaf0"
   }
  }
 }
