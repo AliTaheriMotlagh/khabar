@@ -13,12 +13,6 @@
    "date": "2026-12-04T10:50:28+00:00"
   },
   {
-   "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory",
-   "site": "Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
-   "date": "2026-12-05T08:01:00+00:00"
-  },
-  {
    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
    "site": "The Decoder",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
@@ -35,13 +29,19 @@
    "site": "Pandaily",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlN29xZkhFNUE4LTNxWGIyc0I0VjZOUHByTWVaVm1jRi0xUmhoNWFKSXJCaTd5Q0FFRE9VVl81WmFsQlg2eVNkTlVfLXlYendrTXphZm5QWmJJSEk?oc=5",
    "date": "2026-12-04T07:43:06+00:00"
+  },
+  {
+   "title": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
+   "site": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjM0Y2RadE5EaHhUay1IQkRWN0VDTmdJTkdlYi1uNVBsUVBqMHlHUUgzaE05LVRyX3VQbmlzWk4tQ1ZST1JGX1ZNZjlod1JRNHBxQkktVGtMcWo0a0RJSUtNM2hhcjc2M3pLU1M4ZERONDBOZmM5TG5VRTVxYlNQOFFiQkEzaWpYV0dhLWhXM2ZfbTlNcnJjVDl1bw?oc=5",
+   "date": "2026-12-05T15:45:00+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Qwen4-35B-A3B",
    "url": "https://news.ycombinator.com/item?id=50755448",
-   "points": 1021,
+   "points": 1024,
    "comments": 247
   }
  ],
@@ -52,7 +52,7 @@
    "id": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "downloads": 102783,
-   "likes": 5538,
+   "likes": 5776,
    "task": "image-text-to-text"
   },
   {
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-06T13:21:02+00:00",
+ "at": "2026-12-06T21:31:34+00:00",
  "q": "Qwen4-35B-A3B Open-Weight Model Released Under Apache 2.0 License",
  "errors": [],
  "brief": {
