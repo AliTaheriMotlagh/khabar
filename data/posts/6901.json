@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Binkg (@dummerspast39)",
   "description": "🚨\nBREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It runs on tens of millions of servers, and they gave ZERO reason\nOpenSSH is how developers log into almost every Linux and cloud server. The commit landed one day after…",
-  "image": "https://cdn4.telesco.pe/file/tcOTHoEFMDET9HDdvpoJfRokepBga96K-ogMMGiCUYmBJh2jBBodhVmJLwTnJUySyfvfWREu8_w1P3xESUV7b3as98CY47UTSmD7p8o2M4MDwzLlyvNa1vW_XU2FumtkUBvO5FSkUjx5kMmo55PxsuYTcdP2ArQFU2ukTnCFjO35jmVGchRuujKV2f9CfEa1spDom6k7mVD8PkAqnfR5leYYK8aENja36V0OLhV9kSLoe2iclcKn7TMAxovE-OuZRsFqbB_6_UAQX1fsb8ZvJO_zr_Amyz9WN513ld3_vKorP_vLPXe6Girk2vf0sbv1ffeHUtyaKxot2-49EP4NwA.jpg"
+  "image": "https://cdn4.telesco.pe/file/gPiWJbRqC9jyi6fxBhTP25PSoFwrUoHt9c7pAN_LZz_TB29HgKqLPv3X3mqGmyA_uT6xw4H4MrWFwYm2uv_kv8hppfs3o_zyTbaLRdKhXf55GvSLsLHQJmkdU3G9tODTjqR63mBn85cDeire-h4mfKxjK6ffThakEH-YirVXD_Zy9ATLerF__OQpSepcGWMhKf4Vm7VsQqEpuCpO_3sAYxf--BLq6kB4_Shv37cGrdEs9aZsCpWQEUPSInkA128_sGfrXA3NaWJJauvKSFUeZvYfMTswlBCczE_VkALTy6L_Zxa2-FRApFUkxnmUuRqOtt3xQkdZdeKsN8l5GyZqCg.jpg"
  },
  "gholam": {
   "text": "رفقا، یه پست تو ایکس دست‌به‌دست می‌شه که اسکرین‌شاتی از یه تغییر تازه تو کدهای OpenSSH نشون می‌ده 🔐. تو تصویر می‌بینیم که تو تاریخ ۳ دسامبر ۲۰۲۶، توی فایل ssh-keygen.c نوع کلید پیش‌فرض از ed25519 به ecdsa تغییر کرده و مقدار بیت پیش‌فرضش هم از ۲۵۶ به ۳۸۴ بالا رفته، بدون اینکه تو پیام این تغییر دلیلی براش نوشته شده باشه. نویسنده این پست (dummerspast39) مدعیه این کار یه روز بعد از هشدار آژانس امنیت ملی آمریکا درباره تهدید هوش مصنوعی برای رمزنگاری‌های ۲۵۶ بیتی مثل HTTPS و بیت‌کوین انجام شده، گوگل هم یه روز بعدش اعلام کرده اون رو از کروم کنار می‌ذاره و OpenSSH بلافاصله پشتیبانی از کلیدهای مقاوم در برابر کوانتوم رو اضافه کرده. البته تو این پست غیر از همون عکس تغییر کد، سند دیگه‌ای برای این ادعاها و ربطشون به هم نذاشته؛ خلاصه حکایت همون قفلیه که صاحب‌خونه بی‌سروصدا بزرگ‌ترش کرده، ولی نگفته چرا!",
@@ -135,5 +135,5 @@
    "رمزارز"
   ]
  },
- "updated": "2026-12-06T13:14:19+00:00"
+ "updated": "2026-12-06T19:27:42+00:00"
 }

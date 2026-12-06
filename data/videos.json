@@ -187,9 +187,19 @@
     }
    ],
    "links": [
-    "https://github.com/mehrzads/toy-harness",
-    "https://code.claude.com/docs/en/how-c"
-   ]
+    "https://github.com/mehrzads/toy-harness"
+   ],
+   "linkinfo": {
+    "https://github.com/mehrzads/toy-harness": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/toy-harness",
+     "about": "",
+     "stars": 3,
+     "lang": "HTML"
+    }
+   }
   },
   {
    "id": "GaS7o7UdXeg",
@@ -381,6 +391,13 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://x.com/ashmrz10": {
+     "checked": "2026-12-06",
+     "ok": null,
+     "status": 403
+    }
    }
   },
   {
@@ -624,6 +641,17 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/mehrzads/RL": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/RL",
+     "about": "",
+     "stars": 5,
+     "lang": "HTML"
+    }
    }
   },
   {
@@ -714,6 +742,16 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://arxiv.org/abs/2610.12582": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "paper",
+     "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
+     "by": "Faisal Ladhak, Shantanu Acharya, Santiago Akle Serano …",
+     "about": "A latent recurrent language model applies a shared block of layers repeatedly, so one checkpoint can trade inference compute for accuracy by changing the loop count. At one loop, however, such models typically fall well short of a non-recurrent model of the same size, a one-loop tax that makes a sep"
+    }
    }
   },
   {
@@ -804,6 +842,14 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://tali.ai": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Tali AI | Canada's Leading Ambient AI Scribe for EMRs",
+     "about": "Tali AI is Canada's 100% Canadian AI Clinical Workflow Platform: ambient scribing, EMR integration, billing and forms. PHIPA/PIPEDA compliant. Save 15+ hrs/week."
+    }
    }
   },
   {
@@ -816,10 +862,6 @@
    "live": false,
    "duration": 1766,
    "description": "https://journals.biologists.com/jcs/a...\n\nhttps://unsloth.ai/docs/new/train-you...",
-   "links": [
-    "https://journals.biologists.com/jcs/a",
-    "https://unsloth.ai/docs/new/train-you"
-   ],
    "ai": {
     "title": "معمای سیستم یک: مدل‌های هوش مصنوعی با سرعت نور و یادگیری عمیق",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی مدل‌های نسل جدیدی از هوش مصنوعی به نام System One می‌پردازد که با هدف افزایش سرعت و کارایی طراحی شده‌اند. او تفاوت این مدل‌ها با روش‌های سنتی را توضیح می‌دهد و نحوه‌ی آموزش آن‌ها را با استفاده از ابزارهای پیشرفته مانند Unsloth و مقالات علمی مرتبط تحلیل می‌کند.",
@@ -910,9 +952,6 @@
    "live": false,
    "duration": 2282,
    "description": "http://ccr.sigcomm.org/online/files/p...",
-   "links": [
-    "http://ccr.sigcomm.org/online/files/p"
-   ],
    "ai": {
     "title": "چگونه یک مقاله علمی کامپیوتری را بخوانیم؟ راهنمای کامل مهرزاد صمدی",
     "summary": "در این ویدیو، مهرزاد صمدی روش‌های سیستماتیک و کاربردی برای خواندن و درک عمیق مقالات علمی حوزه کامپیوتر را آموزش می‌دهد. او با بررسی ساختار استاندارد مقالات و تکنیک‌های استخراج نکات کلیدی، مسیر یادگیری را برای مخاطبان هموار می‌کند.",
@@ -1257,6 +1296,13 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://mosayyar.com/": {
+     "checked": "2026-12-06",
+     "ok": null,
+     "status": 403
+    }
    }
   },
   {
@@ -1269,10 +1315,6 @@
    "live": false,
    "duration": 1793,
    "description": "https://openai.com/index/hugging-face...\nhttps://metr.org/blog/2026-08-26-open...\n   • Black Hat USA 2026 | The 'Breaking' News: ...  ",
-   "links": [
-    "https://openai.com/index/hugging-face",
-    "https://metr.org/blog/2026-08-26-open"
-   ],
    "ai": {
     "title": "حوادث امنیتی هافینگ‌فیس و تهدیدات مدل‌های زبانی در کنفرانس بلک‌هات ۲۰۲۶",
     "summary": "این ویدیو به بررسی دقیق حمله سایبری اخیر به پلتفرم هافینگ‌فیس و پیامدهای آن بر اکوسیستم هوش مصنوعی می‌پردازد. مهرزاد صمدی تحلیل می‌کند که چگونه این حمله نشان‌دهنده آسیب‌پذیری‌های جدی در مدل‌های زبانی عمومی و نیاز به بازنگری در استانداردهای امنیتی است.",
@@ -1702,9 +1744,6 @@
    "live": false,
    "duration": 1079,
    "description": "https://www.rejectiontherapy.com/100-...",
-   "links": [
-    "https://www.rejectiontherapy.com/100-"
-   ],
    "ai": {
     "title": "درمان طردشدگی: چگونه با ۱۰۰ رد شدن، زندگی‌تان را نجات دهید؟",
     "summary": "مهرزاد صمدی در این ویدیو روشی انقلابی به نام «درمان طردشدگی» (Rejection Therapy) را معرفی می‌کند که با هدف غلبه بر ترس از شکست طراحی شده است. او توضیح می‌دهد که چگونه با انجام ۱۰۰ درخواست و پذیرش تمام رد شدن‌ها، می‌توان ذهنیت خود را نسبت به ریسک و شکست تغییر داد.",
@@ -1793,8 +1832,7 @@
    "name": "لایه‌ی سلیقه‌ی هوش مصنوعی با گلناز عبداللهیان | meCore by Golnaz Abdollahian",
    "live": false,
    "links": [
-    "https://mecore.ai/download",
-    "https://www.tiktok.com/@mecore.ai?_r="
+    "https://mecore.ai/download"
    ],
    "ai": {
     "title": "معرفی meCore: لایه‌ی طعم‌دهی به هوش مصنوعی توسط گولناز عبداللهیان",
@@ -1875,6 +1913,14 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://mecore.ai/download": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Download meCore | Aesthetic AI for iOS & Android",
+     "about": "Get meCore on iPhone and Android. Scan the QR code or tap through to the App Store or Google Play to start building your aesthetic taste profile."
+    }
    }
   },
   {
@@ -1886,9 +1932,6 @@
    "n": 40,
    "name": "آگاهی مصنوعی | Artificial Consciousness",
    "live": false,
-   "links": [
-    "https://www.anthropic.com/research/gl"
-   ],
    "ai": {
     "title": "هوش مصنوعی و آگاهی: مرز میان شبیه‌سازی و واقعیت در مدل‌های جدید",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی عمیق مفهوم «آگاهی مصنوعی» می‌پردازد و تفاوت‌های بنیادین بین هوش مصنوعی فعلی و آگاهی واقعی را تحلیل می‌کند. او با استناد به تحقیقات شرکت Anthropic و مدل‌های پیشرفته، چالش‌های فلسفی و فنی درک ذهن ماشین را روشن می‌سازد.",
@@ -2186,9 +2229,6 @@
    "n": 38,
    "name": "فرمت باز دانش با امیر حرمتی | Open Knowledge Format by Amir Hormati",
    "live": false,
-   "links": [
-    "https://cloud.google.com/blog/product"
-   ],
    "ai": {
     "title": "فرمت دانش باز (Open Knowledge Format) و آینده داده‌های ساختاریافته با امیر هورماتی",
     "summary": "در این ویدیو، امیر هورماتی درباره‌ی چالش‌های فعلی در ذخیره‌سازی و اشتراک‌گذاری دانش در هوش مصنوعی صحبت می‌کند و راه‌حل جدیدی به نام Open Knowledge Format را معرفی می‌کند.",
@@ -2270,9 +2310,6 @@
    "description": "rubitech:   / rubitech.school  \n\nLinkedin:   / parsa-razavi  \nCode: https://github.com/parsarazaviam/self...",
    "name": "دمو ۳: نرم‌افزارهای تک‌کاربره | Demo 3: Single-User Software by Parsa Razavi [Persian]",
    "live": false,
-   "links": [
-    "https://github.com/parsarazaviam/self"
-   ],
    "ai": {
     "title": "انقلاب نرم‌افزار تک‌کاربره با هوش مصنوعی: دمو و بررسی مدل‌های جدید",
     "summary": "در این ویدیو، پارسا رضایی به بررسی عمیق و عملی انقلاب نرم‌افزارهای تک‌کاربره (Single-User Software) با استفاده از هوش مصنوعی می‌پردازد. او نحوه‌ی تعامل مستقیم کاربران با مدل‌های زبانی برای انجام وظایف پیچیده بدون نیاز به سرورهای مرکزی را به نمایش می‌گذارد.",
@@ -2565,12 +2602,6 @@
    "n": 36,
    "name": "مهندسی لوپ | Fable/Mythos, Loop Engineering",
    "live": false,
-   "links": [
-    "https://www.anthropic.com/institute/r",
-    "https://openai.com/index/built-to-ben",
-    "https://www.anthropic.com/news/claude",
-    "https://platform.claude.com/docs/en/b"
-   ],
    "ai": {
     "title": "فابل و مایثوس در هوش مصنوعی: چرخه مهندسی و آینده مدل‌ها",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی مفاهیم بنیادین «فابل» (داستان‌های آموزشی) و «مایثوس» (افسانه‌های فرهنگی) در دنیای هوش مصنوعی می‌پردازد. او توضیح می‌دهد که چگونه این مفاهیم با رویکرد «مهندسی حلقه» (Loop Engineering) ترکیب شده‌اند تا مدل‌های زبانی را از حالت ایستا به پویا و خودآگاه تبدیل کنند.",
@@ -3050,9 +3081,6 @@
    "description": "  / kderakhs  \nhttps://research.google/blog/titans-m...",
    "name": "دمو ۲: سگمنتیشن سه‌بعدی با SAM | Demo 2: SAM and 3D Segmentation by Kasra Derakhshandeh [Persian]",
    "live": false,
-   "links": [
-    "https://research.google/blog/titans-m"
-   ],
    "ai": {
     "title": "دموی سام و مدل‌های پایه هوش مصنوعی: تحلیل ۳ بعدی و سگمنتیشن",
     "summary": "در این ویدیو، کسرا درخشندهی گوگل به بررسی مدل‌های پایه هوش مصنوعی به نام SAM می‌پردازد و قابلیت‌های آن را در سگمنتیشن تصاویر دو و سه بعدی نمایش می‌دهد.",
@@ -3374,6 +3402,12 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://gemini.google.com/": {
+     "checked": "2026-12-06",
+     "ok": true
+    }
    }
   },
   {
@@ -3711,6 +3745,16 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://arxiv.org/pdf/2509.04664": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "paper",
+     "title": "Why Language Models Hallucinate",
+     "by": "Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala …",
+     "about": "Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such \"hallucinations\" persist even in state-of-the-art systems and undermine trust. We argue that language models hallucinate"
+    }
    }
   },
   {
@@ -3722,9 +3766,6 @@
    "n": 27,
    "name": "چرا مدل‌ها همیشه یه جواب نمیدن؟ | Defeating Nondeterminism in LLM Inference",
    "live": false,
-   "links": [
-    "https://thinkingmachines.ai/blog/defe"
-   ],
    "ai": {
     "title": "غلبه بر غیردeterminism در استنتاج مدل‌های زبانی بزرگ با مهرزاد صمدی",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی چالش‌های ناشی از غیردeterminism (تصادفی بودن) در استنتاج مدل‌های زبانی بزرگ می‌پردازد. او راهکارهای عملی برای ایجاد خروجی‌های پایدار و قابل اطمینان در سیستم‌های هوش مصنوعی را توضیح می‌دهد.",
@@ -4075,9 +4116,6 @@
    "n": 25,
    "name": "سریع‌تر ساختن با هوش مصنوعی | Overview of Building Faster with AI by Andrew Ng",
    "live": false,
-   "links": [
-    "https://www.ycombinator.com/library/M"
-   ],
    "ai": {
     "title": "نقشه راه ساخت سریع‌تر با هوش مصنوعی: خلاصه سخنرندی اندرو نگ",
     "summary": "این ویدیو خلاصه‌ای از سخنرانی اندرو نگ در کنفرانس Y Combinator است که در آن اصول کلیدی برای تسریع فرآیند توسعه نرم‌افزار با استفاده از هوش مصنوعی را بررسی می‌کند. وی بر اهمیت تغییر رویکرد از کدنویسی دستی به سمت استفاده از ابزارهای مولد کد و مدل‌های زبانی بزرگ تأکید دارد.",
@@ -4423,6 +4461,17 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/mehrzads/CUDA": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/CUDA",
+     "about": "CUDA programming examples",
+     "stars": 6,
+     "lang": "Cuda"
+    }
    }
   },
   {
@@ -4526,6 +4575,17 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/mehrzads/CUDA": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/CUDA",
+     "about": "CUDA programming examples",
+     "stars": 6,
+     "lang": "Cuda"
+    }
    }
   },
   {
@@ -4537,9 +4597,6 @@
    "n": 20,
    "name": "زیست‌شناسی یک مدل زبانی بزرگ | On the Biology of a Large Language Model",
    "live": false,
-   "links": [
-    "https://transformer-circuits.pub/2025"
-   ],
    "ai": {
     "title": "بیولوژی مدل‌های زبانی بزرگ: بررسی ساختار و عملکرد LLMها از دیدگاه زیست‌شناسی",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی عمیق ساختار درونی مدل‌های زبانی بزرگ (LLM) می‌پردازد و آن‌ها را با سیستم‌های زیستی مقایسه می‌کند.",
@@ -4628,11 +4685,6 @@
    "n": 19,
    "name": "MCP چیه؟ | What Is MCP? The Model Context Protocol Explained",
    "live": false,
-   "links": [
-    "https://modelcontextprotocol.io/quick",
-    "https://github.com/modelcontextprotoc",
-    "https://github.com/punkpeye/awesome-m"
-   ],
    "ai": {
     "title": "پروتکل زمینه مدل (MCP): انقلابی در اتصال هوش مصنوعی به داده‌ها و ابزارها",
     "summary": "این ویدیو به بررسی عمیق پروتکل زمینه مدل (MCP) می‌پردازد که استانداردی جدید برای اتصال هوش مصنوعی به منابع داده و ابزارهاست. مهرزاد صمدی توضیح می‌دهد که چگونه MCP با ایجاد یک زبان مشترک، محدودیت‌های مدل‌های زبانی را برطرف کرده و امکان تعامل واقعی با دنیای واقعی را فراهم می‌کند.",
@@ -4940,9 +4992,6 @@
    "n": 17,
    "name": "فیزیک مدل‌های زبانی: دانش | Physics of Language Models: Knowledge",
    "live": false,
-   "links": [
-    "https://physics.allen-zhu.com/part-3-"
-   ],
    "ai": {
     "title": "فیزیک مدل‌های زبانی: چگونه دانش در هوش مصنوعی شکل می‌گیرد؟",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی عمیق فیزیکی و ریاضیاتی مدل‌های زبانی می‌پردازد و توضیح می‌دهد که دانش چگونه در لایه‌های شبکه عصبی کدگذاری می‌شود.",
@@ -5052,7 +5101,6 @@
     }
    ],
    "links": [
-    "https://github.com/NirDiamant/GenAI_A",
     "https://github.com/mehrzads/agents"
    ],
    "ai": {
@@ -5138,6 +5186,17 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/mehrzads/agents": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/agents",
+     "about": "Provide examples for using deep learning agents",
+     "stars": 11,
+     "lang": "Jupyter Notebook"
+    }
    }
   },
   {
@@ -5149,17 +5208,6 @@
    "n": 15,
    "name": "دیپ‌سیک R1: افسانه‌ها و واقعیت‌ها | DeepSeek R1 Explained: Myths and Facts",
    "live": false,
-   "links": [
-    "https://lunar-joke-35b.notion.site/De",
-    "https://trite-song-d6a.notion.site/De",
-    "https://lifeinthesingularity.com/p/de",
-    "https://thelmbook.com/articles/#!./De",
-    "https://semianalysis.com/2025/01/31/d",
-    "https://www.latent.space/p/reasoning-",
-    "https://www.fibermall.com/blog/nvidia",
-    "https://github.com/deepseek-ai/DeepSe",
-    "https://www.wired.com/story/deepseek-"
-   ],
    "ai": {
     "title": "DeepSeek R1: افسانه‌ها و حقایق مدل هوش مصنوعی جدید دپ‌سیک",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی عمیق مدل DeepSeek R1 می‌پردازد و تفاوت‌های بنیادین آن با مدل‌های قبلی را تحلیل می‌کند. او افسانه‌های رایج درباره‌ی عملکرد این مدل را کنار می‌زند و حقایق فنی مربوط به معماری و استدلال آن را توضیح می‌دهد.",
@@ -5431,6 +5479,26 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/unslothai/unsloth": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "unslothai/unsloth",
+     "about": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+     "stars": 81587,
+     "lang": "Python"
+    },
+    "https://github.com/unslothai/notebooks": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "unslothai/notebooks",
+     "about": "250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.",
+     "stars": 5896,
+     "lang": "Jupyter Notebook"
+    }
    }
   },
   {
@@ -5932,6 +6000,17 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "linkinfo": {
+    "https://github.com/mehrzads/Rag": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "mehrzads/Rag",
+     "about": "Just a simple Rag example",
+     "stars": 28,
+     "lang": "Python"
+    }
    }
   },
   {

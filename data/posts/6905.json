@@ -16,6 +16,13 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "speech": {
+   "v": 1,
+   "src": "31a714964575",
+   "added": 2
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -45,12 +52,5 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-06T16:24:46+00:00",
- "ai": {
-  "speech": {
-   "v": 1,
-   "src": "31a714964575",
-   "added": 2
-  }
- }
+ "updated": "2026-12-06T19:27:42+00:00"
 }
