@@ -67,5 +67,23 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-06T16:53:39+00:00"
+ "updated": "2026-12-06T16:53:39+00:00",
+ "ai": {
+  "title": "پروفسور تام معماری مدل Qwen4 را با نمودار ByHand فاش کرد",
+  "short": "نمودار معماری Qwen4",
+  "topics": [
+   "چین"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "893a8eb6590a",
+  "en": {
+   "title": "Prof. Tom Yeh Explains AI by Hand Diagram",
+   "short": "Tom Yeh uses diagram to open AI black box",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "35c4fb9c1f6f"
+  }
+ }
 }

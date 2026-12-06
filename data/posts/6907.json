@@ -55,5 +55,23 @@
    "متا"
   ]
  },
- "updated": "2026-12-06T16:53:39+00:00"
+ "updated": "2026-12-06T16:53:39+00:00",
+ "ai": {
+  "title": "پژوهشگران متا: برای جستجوی کد، داشتن مدل قوی‌تر از پیچیده کردن الگوریتم مهم‌تر است",
+  "short": "مدل قوی برای جستجوی کد",
+  "topics": [
+   "متا"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ccd0c1a8d25f",
+  "en": {
+   "title": "New Meta paper finds stronger LLM model matters most for program search",
+   "short": "Stronger LLM model beats search machinery for code",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a8d43c7b25a7"
+  }
+ }
 }
