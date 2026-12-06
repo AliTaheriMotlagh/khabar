@@ -1,0 +1,71 @@
+{
+ "id": 6908,
+ "url": "https://t.me/dlmehr/6908",
+ "date": "2026-12-06T16:47:38+00:00",
+ "text": "https://fxtwitter.com/proftomyeh/status/2129252739485999276?a=GJQQXWs4keedaVrlJio&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "b69a579f33a3",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/proftomyeh/status/2129252739485999276?a=GJQQXWs4keedaVrlJio&s=52",
+  "site": "FxTwitter",
+  "title": "Tom Yeh (@ProfTomYeh)",
+  "description": "Qwen4 ~ Use the ByHand Diagram to open the black box\n👉\nhttps://byhand.ai/qwen4\n~ Prof. Tom Yeh",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، پروفسور تام یه یه پست گذاشته و لینک صفحهٔ ByHand رو برای «باز کردن جعبه سیاه» مدل Qwen4 معرفی کرده تا بشه زیر و بم معماریش رو دید. البته تصویرِ توییت در دسترس نبود و از صفحهٔ لینک‌شده هم به جای نمودار تصویری، فقط بخشی از کد پایتورچِ مدل متنی با عنوان «Qwen4 35B-A3B (Qwen, 2026)» قابل خوندنه که درست وسط تعریف بخش MoE ناتموم مونده. 🧩\n\nتو همین بخش از کد که در دسترسه، این اجزا دیده می‌شن:\n• ماژول‌های Hyper و Sublayer که ۴ مسیر موازی با بُعد ۲۰۴۸ و طول توالی ۴۰۹۶ رو نرمال‌سازی و ترکیب می‌کنن و خروجی DeltaNet رو دوباره با ورودی جمع می‌زنن.\n• لایهٔ DeltaNet که توی یه حلقهٔ ۴۰۹۶ مرحله‌ای با ماتریس وضعیت (state) به ابعاد ۱۶×۲×۱۲۸×۱۲۸ و کنترلِ میزان ماندگاری و گیت خروجی کار می‌کنه.\n• ماژول MoE با ۲۵۶ اکسپرت و یک لایهٔ MLP با بُعد میانی ۵۱۲ که به‌خاطر قطع شدن کد، بقیهٔ جزئیات و ساختار کامل مدل از همین منبع مشخص نیست.",
+  "date": "2026-12-06T16:48:25+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ProfTomYeh/status/2129252739485999276",
+   "domain": "x.com",
+   "author": {
+    "name": "Tom Yeh",
+    "handle": "ProfTomYeh",
+    "avatar": "https://pbs.twimg.com/profile_images/1787660049868800000/PfMkSQNQ_200x200.jpg"
+   },
+   "text": "Qwen4 ~ Use the ByHand Diagram to open the black box 👉 https://byhand.ai/qwen4\n\n~ Prof. Tom Yeh",
+   "date": 1796488387,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/ext_tw_video/2129252722041880576/pu/vid/avc1/720x900/axyy-LK0rH2DyfRU.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2129252722041880576/pu/img/5xZBUENwHu2RlWqp.jpg",
+     "ratio": 1.25,
+     "duration": 25.266,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://byhand.ai/qwen4"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://pro.byhand.ai/d/qwen4-35b-a3b?code=pytorch&einsum=no&fit=open",
+   "domain": "pro.byhand.ai",
+   "title": "AI by Hand",
+   "description": null,
+   "image": null,
+   "site": "pro.byhand.ai"
+  }
+ ],
+ "article": {
+  "title": "پروفسور تام یه یه پست گذاشته و لینک صفحهٔ ByHand رو برای «باز کردن جعبه سیاه» مدل Qwen4 معرفی کرده تا بشه زیر و بم معماریش رو دید",
+  "source_title": "Qwen4 ~ Use the ByHand Diagram to open the black box 👉",
+  "body": [
+   "پروفسور تام یه یه پست گذاشته و لینک صفحهٔ ByHand رو برای «باز کردن جعبه سیاه» مدل Qwen4 معرفی کرده تا بشه زیر و بم معماریش رو دید. البته تصویرِ توییت در دسترس نبود و از صفحهٔ لینک‌شده هم به جای نمودار تصویری، فقط بخشی از کد پایتورچِ مدل متنی با عنوان «Qwen4 35B-A3B (Qwen, 2026)» قابل خوندنه که درست وسط تعریف بخش MoE ناتموم مونده. 🧩",
+   "تو همین بخش از کد که در دسترسه، این اجزا دیده می‌شن:",
+   "• ماژول‌های Hyper و Sublayer که ۴ مسیر موازی با بُعد ۲۰۴۸ و طول توالی ۴۰۹۶ رو نرمال‌سازی و ترکیب می‌کنن و خروجی DeltaNet رو دوباره با ورودی جمع می‌زنن.",
+   "• لایهٔ DeltaNet که توی یه حلقهٔ ۴۰۹۶ مرحله‌ای با ماتریس وضعیت (state) به ابعاد ۱۶×۲×۱۲۸×۱۲۸ و کنترلِ میزان ماندگاری و گیت خروجی کار می‌کنه.",
+   "• ماژول MoE با ۲۵۶ اکسپرت و یک لایهٔ MLP با بُعد میانی ۵۱۲ که به‌خاطر قطع شدن کد، بقیهٔ جزئیات و ساختار کامل مدل از همین منبع مشخص نیست."
+  ],
+  "why": null,
+  "tags": []
+ },
+ "updated": "2026-12-06T16:53:39+00:00"
+}

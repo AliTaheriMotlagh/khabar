@@ -1,0 +1,59 @@
+{
+ "id": 6907,
+ "url": "https://t.me/dlmehr/6907",
+ "date": "2026-12-06T16:47:09+00:00",
+ "text": "https://fxtwitter.com/rohanpaul_ai/status/2129397106360357086?a=BYGkdjxvOr7eiEeebmw&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "2f4f86167b0a",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/rohanpaul_ai/status/2129397106360357086?a=BYGkdjxvOr7eiEeebmw&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Rohan Paul (@rohanpaul_ai)",
+  "description": "New Meta paper finds that for LLM program search, a stronger model matters most,\nSo upgrading the model helps more than adding search machinery, and a simple greedy loop is enough.\nIn AlphaEvolve-style search, an LLM proposes code changes, a scorer rates…",
+  "image": "https://cdn4.telesco.pe/file/KZS9kKrp2DwVhUzxRfAYzdkaQNIYVTizHWg_93VMLHu3isc-IwOqYTAlYQlk5pIOhiDONkjJbb23RFOWiDtPn1tbUkO-TkM2WINLe_C1gc2GiDM0sYVA0G2ZK-lZiHJINx5I3cmVO146U4Lf-Kgt7VndFYKWUpM2j0bPuG5SYE3FjomV7VqCm73gC13DN07eKcPN-NcpFVRdZT2E1LQ03pRywSMbDFpS-cJecJ7R3daDIR6JwwIdLj7IadcHaf4hjr90YvdK8GKk-MaKnFMcUZZdAkoCbn1niXnCM2L8p6U0bDaAGvX84j41UCgw-Rz5jm9GZW4rUnmhK_lfZJn3EQ.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، روهان پل یه مقاله تازه از پژوهشگران متا (دسامبر ۲۰۲۶) رو معرفی کرده که می‌گه تو پیدا کردن و بهینه‌سازی کد با هوش مصنوعی، خرج کردن برای یه مدل قوی‌تر از پیچیده کردن الگوریتم جست‌وجو خیلی به‌صرفه‌تره 💡 انگار وقتی یه سرآشپز کاربلد بالا سر دیگ باشه، دیگه نیازی به دنگ‌وفنگ اضافه نیست.\n\n• پژوهشگران متا ۹ مدل از خانواده‌های کلود، کدکس و کوئن رو با ۷ روش جست‌وجو روی ۲۰ تسک در یک محیط مشترک امتحان کردن؛ البته خودشون اشاره می‌کنن که نصف تسک‌ها آن‌قدر اشباع بودن که نمی‌شد روش‌ها رو رویشون رتبه‌بندی کرد.\n• روی تسک‌های باقی‌مونده، سیستم‌های تکاملی تا ۴.۳ برابر توکن بیشتر مصرف کردن و در هزینه برابر، برتری روشنی نسبت به جست‌وجوی حریصانه ساده (Greedy) نداشتن؛ به‌گفته روهان پل هم با مدل‌های کلود، قوی‌ترین مدل ۹۵ درصد مواقع ضعیف‌ترین رو شکست داده، در حالی که بهترین روش جست‌وجو ۸۲ درصد مواقع از نمونه‌گیری ساده بهتر بوده.\n• بالا بردن تعداد تلاش‌ها هم از یه جایی به بعد فقط خرج اضافه داشته؛ با مدل Sonnet روی ۳ تسک، رفتن از ۱۰۰۰ به ۳۰۰۰ تلاش هزینه رو سه برابر کرده بی‌اینکه پیشرفت واضحی دیده بشه.\n\nنویسنده‌های مقاله در ادامه روش SFPG رو پیشنهاد دادن که کار رو با یه مدل قوی شروع می‌کنه و بعد زنجیره رو می‌سپره به یه مدل ارزان‌تر، و روی تسک‌های آزمایشی با ۰.۱۶ تا ۰.۷۰ هزینه روش‌های دیگه همون کیفیت رو گرفته؛ توصیه‌شون هم اینه که اولویت رو بذارید رو مدل قوی، بعد یه حلقه حریصانه ساده، و آخر از همه سراغ بودجه بیشتر برید.",
+  "date": "2026-12-06T16:47:38+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2129397106360357086",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Meta paper finds that for LLM program search, a stronger model matters most, \n\nSo upgrading the model helps more than adding search machinery, and a simple greedy loop is enough.\n\nIn AlphaEvolve-style search, an LLM proposes code changes, a scorer rates them, and the best versions are built on. Teams must split a budget across model, search method and attempts.\n\nThey tested 9 models from Claude, Codex and Qwen with 7 search methods on 20 tasks, scored in 1 shared setup. Sonnet also ran up to 3,000 attempts on 3 tasks.\n\nEvolutionary systems used up to 4.3 times the median tokens, and at equal cost none clearly beat a simple greedy loop. With Claude, the strongest model beat the weakest 95% of the time, versus 82% for the best search method over plain sampling.\n\nPay for the strongest model first and run a simple greedy loop, since attempts beyond 1,000 tripled cost with no clear gain.",
+   "date": 1796522807,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HY0jWRcbUAABwfa.jpg?name=orig",
+     "ratio": 1.2184
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "روهان پل یه مقاله تازه از پژوهشگران متا (دسامبر ۲۰۲۶) رو معرفی کرده که می‌گه تو پیدا کردن و بهینه‌سازی کد با هوش مصنوعی، خرج کردن برای یه مدل قوی‌تر از پیچیده کردن الگوریتم جست‌وجو خیلی به‌صرفه‌تره 💡 انگار وقتی یه سرآشپز کاربلد بالا سر دیگ باشه، دیگه نیازی به دنگ‌وفنگ اضافه نیست",
+  "source_title": "New Meta paper finds that for LLM program search, a stronger model matters most,",
+  "body": [
+   "روهان پل یه مقاله تازه از پژوهشگران متا (دسامبر ۲۰۲۶) رو معرفی کرده که می‌گه تو پیدا کردن و بهینه‌سازی کد با هوش مصنوعی، خرج کردن برای یه مدل قوی‌تر از پیچیده کردن الگوریتم جست‌وجو خیلی به‌صرفه‌تره 💡 انگار وقتی یه سرآشپز کاربلد بالا سر دیگ باشه، دیگه نیازی به دنگ‌وفنگ اضافه نیست.",
+   "• پژوهشگران متا ۹ مدل از خانواده‌های کلود، کدکس و کوئن رو با ۷ روش جست‌وجو روی ۲۰ تسک در یک محیط مشترک امتحان کردن؛ البته خودشون اشاره می‌کنن که نصف تسک‌ها آن‌قدر اشباع بودن که نمی‌شد روش‌ها رو رویشون رتبه‌بندی کرد.",
+   "• روی تسک‌های باقی‌مونده، سیستم‌های تکاملی تا ۴.۳ برابر توکن بیشتر مصرف کردن و در هزینه برابر، برتری روشنی نسبت به جست‌وجوی حریصانه ساده (Greedy) نداشتن؛ به‌گفته روهان پل هم با مدل‌های کلود، قوی‌ترین مدل ۹۵ درصد مواقع ضعیف‌ترین رو شکست داده، در حالی که بهترین روش جست‌وجو ۸۲ درصد مواقع از نمونه‌گیری ساده بهتر بوده.",
+   "• بالا بردن تعداد تلاش‌ها هم از یه جایی به بعد فقط خرج اضافه داشته؛ با مدل Sonnet روی ۳ تسک، رفتن از ۱۰۰۰ به ۳۰۰۰ تلاش هزینه رو سه برابر کرده بی‌اینکه پیشرفت واضحی دیده بشه."
+  ],
+  "why": "نویسنده‌های مقاله در ادامه روش SFPG رو پیشنهاد دادن که کار رو با یه مدل قوی شروع می‌کنه و بعد زنجیره رو می‌سپره به یه مدل ارزان‌تر، و روی تسک‌های آزمایشی با ۰.۱۶ تا ۰.۷۰ هزینه روش‌های دیگه همون کیفیت رو گرفته؛ توصیه‌شون هم اینه که اولویت رو بذارید رو مدل قوی، بعد یه حلقه حریصانه ساده، و آخر از همه سراغ بودجه بیشتر برید.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "متا"
+  ]
+ },
+ "updated": "2026-12-06T16:53:39+00:00"
+}
