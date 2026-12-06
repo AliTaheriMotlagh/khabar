@@ -65,5 +65,23 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-06T19:38:24+00:00"
+ "updated": "2026-12-06T19:38:24+00:00",
+ "ai": {
+  "title": "یوتیوب حق‌الزحمه آثار صددرصد هوش مصنوعی را حذف کرد",
+  "short": "یوتیوب: پایان درآمد AI",
+  "topics": [
+   "صدا و موسیقی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "102e7c13140b",
+  "en": {
+   "title": "YouTube to stop paying royalties for fully AI-generated music",
+   "short": "YouTube excludes AI tracks from music payouts",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4dd7dbdef13b"
+  }
+ }
 }
