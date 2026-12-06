@@ -1,0 +1,36 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "قوان",
+   "lang": "fa",
+   "title": "کوئن",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A6%D9%86",
+   "text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-06T17:10:58+00:00",
+ "q": "Prof. Tom Yeh Explains AI by Hand Diagram",
+ "errors": [],
+ "brief": {
+  "background": "کوئن (Qwen) خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است.",
+  "questions": [
+   {
+    "q": "تکنولوژی DeltaNet دقیقاً چگونه حافظه و توجه را مدیریت می‌کند؟",
+    "search": "Qwen4 DeltaNet architecture mechanism"
+   },
+   {
+    "q": "چرا جزئیات کامل ساختار مدل در دسترس نیست؟",
+    "search": "Qwen4 35B-A3B MoE incomplete details"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "db05dea4e22d"
+ }
+}

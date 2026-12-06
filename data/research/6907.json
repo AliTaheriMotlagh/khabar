@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "Meta study finds stronger LLMs beat fancy search methods in code tasks",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LTUZwaWk4am84c1RGaWFGQ200eTlKLTc0SE9DbFluZUtobFV0ekpraXF5eW9Fa29tc2dodFktVDFOMFJIYnVVOGVDUFJIUXBjUzdWNGltUHU3aThWTHpzOExiaGgxVHVZd0hfZWNtcGppNTFLZmtsS1lqTHM?oc=5",
+   "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "title": "Study Finds Stronger Models Beat Complex Search Methods",
+   "site": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXV5ZDc0OXVlQ0xjLTc1dWVqbU5DTlJQYV9RLVFTc2ZOcHVYR1FDZm5XZEstMC1qX2pfNnIxc3pqR3lzbWZsWk1BV3ZEa2d3ZUlXc2JBRGhxSkp6SVJmdHFMS3BldnVvQUdrQVhJWXFqYjFHM2VqWG40QmR5NVNZTmNEeEFHOVNJVkNUNTZR?oc=5",
+   "date": "2026-12-06T02:39:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+   "downloads": 17165370,
+   "likes": 1059,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "متا",
+   "lang": "fa",
+   "title": "متا پلتفرمز",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AA%D8%A7_%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85%D8%B2",
+   "text": "مِتا پلتفرمز (به انگلیسی: Meta Platforms) با نام تجاری متا، شرکت فناوری خوشه‌ای چندملیتی آمریکایی مستقر در منلو پارک، در ایالت کالیفرنیا است. متا در سال ۲۰۰۴ توسط مارک زاکربرگ، ادواردو ساورین، داستین موسکوویتز و کریس هیوز بنیان‌گذاری شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-06T17:12:02+00:00",
+ "q": "New Meta paper finds stronger LLM model matters most for program search",
+ "errors": [],
+ "brief": {
+  "background": "متا پلتفرمز شرکت فناوری آمریکایی است که در سال ۲۰۰۴ توسط مارک زاکربرگ و همکارانش بنیان‌گذاری شد و اکنون در زمینه هوش مصنوعی فعال است.",
+  "questions": [
+   {
+    "q": "روش پیشنهادی SFPG دقیقاً چگونه بین مدل‌های قوی و ارزان تعادل برقرار می‌کند؟",
+    "search": "SFPG method strong model cheap model balance"
+   },
+   {
+    "q": "چرا روش‌های جستجوی تکاملی در این مطالعه به صرفه‌جویی هزینه منجر نشدند؟",
+    "search": "evolutionary search vs greedy search cost efficiency"
+   },
+   {
+    "q": "آیا این یافته‌ها برای همه زبان‌های برنامه‌نویسی صادق است؟",
+    "search": "LLM code search benchmark multiple languages"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "8eb6b9d470b0"
+ }
+}
