@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2-1123-192759-70e0",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2-1123-192759-70e0",
+   "downloads": 928,
+   "likes": 9,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-06T01:09:24+00:00",
+ "q": "Gemini 4 Neon trains 5.38B parameter ApexLM model in 24 hours",
+ "errors": [],
+ "brief": {
+  "background": "گوگل یک شرکت فناوری اطلاعات آمریکایی است که در حوزه‌های مختلفی از جمله جستجوی اینترنتی، رایانش ابری و توسعه سیستم‌عامل فعالیت می‌کند.",
+  "questions": [
+   {
+    "q": "معماری MoE در مدل‌های زبانی چگونه عملکرد را بهبود می‌بخشد؟",
+    "search": "MoE architecture benefits large language models"
+   },
+   {
+    "q": "امتیاز ۳۶.۳ در بنچمارک few-shot چه معنایی دارد؟",
+    "search": "few-shot learning benchmark score 36.3 meaning"
+   },
+   {
+    "q": "آیا مدل ApexLM برای استفاده عمومی آزاد شده است؟",
+    "search": "ApexLM model weights availability HuggingFace"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "affca5abc0ef"
+ }
+}
