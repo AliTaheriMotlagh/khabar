@@ -1,0 +1,62 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "inclusionAI/Ming-Image-0.2-Design-Layer",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+   "downloads": 765,
+   "likes": 214,
+   "task": "image-text-to-image"
+  },
+  {
+   "id": "inclusionAI/Ming-Image-0.2-Design",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+   "downloads": 3238,
+   "likes": 458,
+   "task": "text-to-image"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  },
+  {
+   "name": "کامفی‌آی‌آی",
+   "lang": "en",
+   "title": "ComfyUI",
+   "url": "https://en.wikipedia.org/wiki/ComfyUI",
+   "text": "ComfyUI is an open-source, node-based program that allows users to generate images from a series of text prompts."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-06T16:49:51+00:00",
+ "q": "Ming-Image-0.2-Design-Layer Outputs Editable RGBA Layers and PSDs",
+ "errors": [],
+ "brief": {
+  "background": "هاگینگ فیس یک شرکت آمریکایی است که ابزارهای محاسباتی برای یادگیری ماشین توسعه می‌دهد و ComfyUI یک نرم‌افزار متن‌باز مبتنی بر گره است که کاربران را قادر می‌سازد تصاویر را بر اساس پرامپت‌های متنی تولید کنند.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان فایل‌های PSD خروجی این مدل را در نرم‌افزارهای دیگر ویرایش کرد؟",
+    "search": "Ming-Image-0.2 PSD output editing workflow"
+   },
+   {
+    "q": "آیا این مدل برای تولید انیمیشن‌های دو بعدی مناسب است؟",
+    "search": "Ming-Image-0.2 2D animation rigging capabilities"
+   },
+   {
+    "q": "تفاوت نسخه فشرده int8bf16mix با نسخه اصلی مدل چیست؟",
+    "search": "Ming-Image-0.2 int8bf16mix vs full precision difference"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e81c225fbea0"
+ }
+}

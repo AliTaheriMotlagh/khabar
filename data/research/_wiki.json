@@ -189,6 +189,12 @@
   "at": "2026-12-04T09:29:09+00:00",
   "none": true
  },
+ "ComfyUI": {
+  "at": "2026-12-06T16:49:51+00:00",
+  "en": "ComfyUI",
+  "en_text": "ComfyUI is an open-source, node-based program that allows users to generate images from a series of text prompts. It uses free diffusion models such as Stable Diffusion as the base model for its image capabilities combined with other tools such as ControlNet and LCM low-rank adaptation, with each tool being represented by a node in the program.",
+  "none": false
+ },
  "Converge AI": {
   "at": "2026-12-04T09:30:14+00:00",
   "none": true
@@ -512,6 +518,10 @@
   "fa": "مایکروسافت",
   "fa_text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد. این شرکت که در سال ۱۹۷۵ بنیان‌نهاده شد، با توسعه سیستم‌عامل ویندوز و نرم‌افزارهای کاربردی مانند آفیس، پاورپوینت و اکسل در پیدایش و گسترش رایانه‌های شخصی تأثیرگذار بود و از آن زمان فعالیت این شرکت به خدمات اینترنتی، رایا",
   "none": false
+ },
+ "Ming-Image-0.2": {
+  "at": "2026-12-06T16:49:51+00:00",
+  "none": true
  },
  "MiniMax": {
   "at": "2026-12-04T09:27:52+00:00",
