@@ -1,0 +1,74 @@
+{
+ "id": 6909,
+ "url": "https://t.me/dlmehr/6909",
+ "date": "2026-12-06T17:19:38+00:00",
+ "text": "https://fxtwitter.com/ankahechen/status/2129458926328639587?a=1benTsX283y5Fp_rzf0&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "d3de2b534c7c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/ankahechen/status/2129458926328639587?a=1benTsX283y5Fp_rzf0&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Dr. Anka He Chen (@AnkaHeChen)",
+  "description": "Simulation is solved.\nWe announce Neural Deformable Optimizer (NeDO), a generic neural solver, trained only on single-layer garments, but generalizes to multi-layer garments, soft body, plasticity, stitching, fracture, etc. It's 100x faster than VBD and…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، یه خبر جالب از دنیای گرافیک و شبیه‌سازی فیزیک اومده؛ پژوهشگرهای دانشگاه صنعتی دالیان با همکاری انویدیا از یه حل‌کننده‌ی عصبی جدید به اسم NeDO رونمایی کردن که به گفته‌ی خودشون، شبیه‌سازی پارچه و اجسام نرم رو حسابی سریع و سبک کرده. انگار به جای یه کارگاه عظیم، با یه جعبه‌ابزار کوچیک و کاربلد همون کار رو با سرعت بالاتر درمیاره! 🧵\n\n• این شبکه فقط حدود ۱۱۰ هزار پارامتر داره و بدون نیاز به حل‌کننده‌ی معلم، ظرف ۹۸ دقیقه روی یه کارت گرافیک RTX 4090 آموزش دیده؛ کدها و دموی تعاملی تحت وبش هم منتشر شده.\n• طبق گزارش تیم سازنده، با اینکه مدل فقط روی لباس‌های تک‌لایه آموزش دیده، بدون آموزش مجدد روی لباس‌های چندلایه، اجسام نرم، دوخت و پارگی و حتی کارهای رباتیک هم جواب می‌ده و از تداخل لایه‌ها جلوگیری می‌کنه.\n• بر اساس نمودارها و تست‌های صفحه‌ی پروژه، NeDO توی زمان برابر به خطای خیلی کمتری نسبت به روش‌هایی مثل VBD و نیوتن می‌رسه و حتی روی لپ‌تاپ و گوشی (مثل آیفون ۱۶) هم اجرا می‌شه؛ البته توی یه تست خیلی پرشتاب با ۵ دور تکرار خطا داده ولی با ۲۰ دور تکرار کاملاً پایدار مونده.",
+  "date": "2026-12-06T17:20:14+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnkaHeChen/status/2129458926328639587",
+   "domain": "x.com",
+   "author": {
+    "name": "Dr. Anka He Chen",
+    "handle": "AnkaHeChen",
+    "avatar": "https://pbs.twimg.com/profile_images/2118866529383256064/vbO1rQY3_200x200.jpg"
+   },
+   "text": "Simulation is solved.\n\nWe announce Neural Deformable Optimizer (NeDO), a generic neural solver, trained only on single-layer garments, but generalizes to multi-layer garments, soft body, plasticity, stitching, fracture, etc. It's 100x faster than VBD and guarantees penetration-free contact. Training only takes 98 mins on a single commodity GPU.\n\nAll those are achieved with a network of only 110K parameters. That turns out to be all you need to solve deformable simulation.\n\nGradients are all you need: its sole inputs are analytically calculated gradients of the system thus new energy/force can be directly passed in through gradients without adjusting the network architecture or retraining.\n\nTrained once, works on everything: one shared weights works on all physics and materials shown in the video. Training is unsupervised and does not require a teacher solver.\n\nNeDO is not a surrogate model, but a generic solver and a physics foundation model: it works as an iterative optimizer to directly solve the implicit Euler equation defined by physics parameters, and is capable of converging to the ground truth.\n\nGradients are all you need: its sole inputs are gradients thus new energy/force can be directly passed in through gradients without adjusting the network architecture or retraining.\n\nIt converges orders of magnitude faster than state-of-the-art numerical solvers, so fast that it runs locally on a laptop, or even a phone (try the interactive WebGPU demo below yourself).\n\nFrom now on, physics solvers will evolve in days and hours, rather than years and months.\n\nThat's because NeDO democratizes simulation. It needs no industrial-level GPU cluster, only commodity hardware. Writing simulation code used to take graduate-level math and very high programming skills. But with NeDO, adding a new energy or force requires only its gradient. That derivation takes only minutes, and only undergraduate math.\n\nThis work is a collaboration between NVIDIA and my alumni from Dalian University of Technology (DUT).\nBy Jingyu Zhou @zhojyu, Chenyang Zhou and Junjie Cao,  @milesmacklin  and @AnkaHeChen (me).\n\nProject page: https://zhoujingyu.com/nedo/\nPaper: https://zhoujingyu.com/nedo.pdf\nInteractive WebGPU Demo: https://zhoujingyu.com/nedo/?fullscreen",
+   "date": 1796537546,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2129454999990362112/vid/avc1/1152x720/EgUzRhjNRIJ1alel.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129454999990362112/img/5B00nrbMmvx_gD3p.jpg",
+     "ratio": 0.625,
+     "duration": 96.4,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://zhoujingyu.com/nedo/",
+    "https://zhoujingyu.com/nedo.pdf",
+    "https://zhoujingyu.com/nedo/?fullscreen"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://zhoujingyu.com/nedo/",
+   "domain": "zhoujingyu.com",
+   "title": "Neural Deformable Optimizer — Zhou Jingyu",
+   "description": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as penetration truncation can be interleaved with the learned iterations to achieve robust and penetration-free simulation. NeDO is trained fully unsupervised, without a teacher solver or ",
+   "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+   "site": "zhoujingyu.com"
+  }
+ ],
+ "article": {
+  "title": "یه خبر جالب از دنیای گرافیک و شبیه‌سازی فیزیک اومده",
+  "source_title": "Simulation is solved.",
+  "body": [
+   "یه خبر جالب از دنیای گرافیک و شبیه‌سازی فیزیک اومده؛ پژوهشگرهای دانشگاه صنعتی دالیان با همکاری انویدیا از یه حل‌کننده‌ی عصبی جدید به اسم NeDO رونمایی کردن که به گفته‌ی خودشون، شبیه‌سازی پارچه و اجسام نرم رو حسابی سریع و سبک کرده. انگار به جای یه کارگاه عظیم، با یه جعبه‌ابزار کوچیک و کاربلد همون کار رو با سرعت بالاتر درمیاره! 🧵",
+   "• این شبکه فقط حدود ۱۱۰ هزار پارامتر داره و بدون نیاز به حل‌کننده‌ی معلم، ظرف ۹۸ دقیقه روی یه کارت گرافیک RTX 4090 آموزش دیده؛ کدها و دموی تعاملی تحت وبش هم منتشر شده.",
+   "• طبق گزارش تیم سازنده، با اینکه مدل فقط روی لباس‌های تک‌لایه آموزش دیده، بدون آموزش مجدد روی لباس‌های چندلایه، اجسام نرم، دوخت و پارگی و حتی کارهای رباتیک هم جواب می‌ده و از تداخل لایه‌ها جلوگیری می‌کنه.",
+   "• بر اساس نمودارها و تست‌های صفحه‌ی پروژه، NeDO توی زمان برابر به خطای خیلی کمتری نسبت به روش‌هایی مثل VBD و نیوتن می‌رسه و حتی روی لپ‌تاپ و گوشی (مثل آیفون ۱۶) هم اجرا می‌شه؛ البته توی یه تست خیلی پرشتاب با ۵ دور تکرار خطا داده ولی با ۲۰ دور تکرار کاملاً پایدار مونده."
+  ],
+  "why": null,
+  "tags": [
+   "علم"
+  ]
+ },
+ "updated": "2026-12-06T17:24:35+00:00"
+}
