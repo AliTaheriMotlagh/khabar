@@ -65,7 +65,7 @@ const tabs = [
   { id: 'sources', label: 'منابع', on: true },
   { id: 'notes', label: 'یادداشت', on: true },
 ].filter((t) => t.on);
-const AI_NOTE = 'این بخش را هوش مصنوعی سایت از روی توضیح ویدیو و خلاصه‌اش ساخته؛ ممکن است خطا داشته باشد. حرف اصلی، خود ویدیوست.';
+const AI_NOTE = `این بخش را هوش مصنوعی سایت از روی ${v.ai?.tr ? 'زیرنویس خود ویدیو' : 'توضیح ویدیو و خلاصه‌اش'} ساخته؛ ممکن است خطا داشته باشد. حرف اصلی، خود ویدیوست.`;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',

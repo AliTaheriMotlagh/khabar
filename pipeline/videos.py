@@ -280,6 +280,8 @@ def update(network: bool = True) -> bool:
 TRANSCRIPTS = config.DATA_DIR / "transcripts"
 SUBS_RETRY_DAYS = float(os.getenv("SUBS_RETRY_DAYS", "7"))
 SUBS_PER_RUN = int(os.getenv("SUBS_PER_RUN", "2"))  # yt-dlp takes ~6 s even to say no: a few episodes a run
+# What YouTube says of a video its uploader removed or made private (not a refusal: asking again changes nothing).
+GONE = re.compile(r"removed by the uploader|Private video|video has been removed|account associated with this video has been terminated")
 VTT_TIME = re.compile(r"^(\d{2}):(\d{2}):(\d{2})\.\d{3} --> ")
 
 
@@ -370,7 +372,7 @@ def fetch_subtitles(vid: str) -> tuple[Optional[dict], Optional[str]]:
 
 
 def subs_due(v: dict) -> bool:
-    if (TRANSCRIPTS / f"{v['id']}.json").exists():
+    if v.get("gone") or (TRANSCRIPTS / f"{v['id']}.json").exists():
         return False
     tried = (v.get("subs") or {}).get("at")
     return not tried or datetime.fromisoformat(tried) < datetime.now(timezone.utc) - timedelta(days=SUBS_RETRY_DAYS)
@@ -391,6 +393,9 @@ def get_transcript(v: dict) -> Optional[dict]:
         print(f"  ✓ subtitles {v['id']}: {len(got['segments'])} pieces ({got['lang']})")
         return got
     v["subs"] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "error": why}
+    if GONE.search(why or ""):
+        # Taken down or made private by Mehrzad: the site leaves it out (src/lib/videos.ts), the pipeline stops asking.
+        v["gone"] = v["subs"]["at"][:10]
     print(f"  ! subtitles {v['id']}: {why}")
     return None
 
@@ -656,7 +661,9 @@ def tidy(part: str, a: dict, v: dict, known: str) -> Optional[dict]:
 
 
 def next_part(v: dict) -> Optional[str]:
-    """The episode's next piece of work, or None when it has everything."""
+    """The episode's next piece of work, or None when it has everything (or is gone from YouTube)."""
+    if v.get("gone"):
+        return None
     a = v.get("ai") or {}
     tr = transcript(v["id"])
     fresh = a.get("v") == SUMMARY_V and not a.get("failed") and (not tr or a.get("tr"))
@@ -797,7 +804,7 @@ def fetch_transcripts(pause: float = 4) -> int:
     goes; three refusals in a row (429, the bot check) end it, leaving the rest untouched for the next try."""
     data, n, refused = load(), 0, 0
     for v in data["videos"]:
-        if transcript(v["id"]):
+        if transcript(v["id"]) or v.get("gone"):
             continue
         old = v.pop("subs", None)
         if get_transcript(v):

@@ -17,6 +17,8 @@ type RawVideo = {
   chapters?: { t: number; title: string }[];
   links?: string[];
   post?: number;
+  /** The day YouTube said Mehrzad removed it or made it private (pipeline/videos.py GONE): left off the site. */
+  gone?: string;
   /** From the video's subtitles by the model (pipeline/videos.py summarize, PLAN.md P2-3): a Persian summary, key
    *  points, chapter titles in Persian with their times, and a category for the shelves. */
   ai?: {
@@ -27,6 +29,8 @@ type RawVideo = {
     story?: string[]; quotes?: string[]; names?: string[]; takeaways?: string[]; teaser?: { hook: string; points: string[]; why: string } | null;
     /** Parts still to come (pipeline/videos.py SUMMARY_PARTS); `failed`: no summary yet, tried again after a day. */
     todo?: string[]; failed?: boolean;
+    /** Made from the subtitles (data/transcripts/<id>.json), not only the description. */
+    tr?: boolean;
   } | null;
   /** Study tools by the model, from the summary and the episode's own text (pipeline/videos.py STUDY_PARTS). */
   study?: Study | null;
@@ -84,7 +88,7 @@ let cache: Video[] | null = null;
 export function getVideos(): Video[] {
   if (cache) return cache;
   const posts = new Map(getPosts().map((p) => [p.id, p]));
-  cache = (file?.videos ?? []).map((v) => {
+  cache = (file?.videos ?? []).filter((v) => !v.gone).map((v) => {
     const story = (v.post && posts.get(v.post)) || null;
     const label = v.n == null ? '' : v.live ? `لایو ${faNum(v.n)}` : `قسمت ${faNum(v.n)}`;
     // The AI's Persian headline when there is one; Gholam's first sentence is often a run-up, not the episode's subject.

@@ -3,7 +3,7 @@
   "url": "https://www.youtube.com/@mehrzad.samadi",
   "id": "UCprtwWNkaWcAxcBV44lPHzQ"
  },
- "checked": "2026-12-06T16:16:31+00:00",
+ "checked": "2026-12-06T20:22:55+00:00",
  "videos": [
   {
    "id": "R5P8DIAV4lE",
@@ -93,10 +93,6 @@
      "title": "جمع‌بندی | Wrap-up"
     }
    ],
-   "subs": {
-    "at": "2026-12-06T19:30:05+00:00",
-    "error": "ERROR: [youtube] R5P8DIAV4lE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://git"
-   },
    "ai": {
     "title": "چه اتفاقی برای ریاضی افتاد؟ بررسی نقش ایجنت‌ها، Lean و رمزنگاری در حل مسائل پیچیده",
     "summary": "این ویدیو به بررسی تحولات اخیر در ریاضیات با تمرکز بر استفاده از ایجنت‌های هوش مصنوعی و ابزارهای اثبات‌محور مانند Lean و Mathlib می‌پردازد. همچنین به کاربردهای عملی این مفاهیم در حوزه‌هایی مانند طراحی چیپ، کرنل‌های CUDA و امنیت رمزنگاری از جمله بیت‌کوین اشاره دارد.",
@@ -125,9 +121,9 @@
   {
    "id": "CGhb-luAIIY",
    "title": "53. کلاد کد چطور کار می‌کنه | How Claude Code Works [Persian]",
-   "duration": 1783,
+   "duration": 1782,
    "date": "2026-11-28",
-   "description": "💻 Code + slides (a ~60-line Claude Code): https://github.com/mehrzads/toy-harness\n📄 How Claude Code works (docs): https://code.claude.com/docs/en/how-c...\n🎬 Episode 35: OpenCode | Episode 35: OpenCode:    • 35. OpenCode: the Open-Source AI Coding Ag...  \n\nChapters\n0:00 Intro\n0:30 The harness: a wise sage with tools\n1:27 What's inside a harness\n2:17 Example: a shopping cart with one bug\n4:40 The model asks, the harness decides\n7:04 Claude Code is just a loop\n9:04 Every step is saved in a file Every step is saved to a file\n10:19 The model can't tell you from the harness\n11:18 The model only knows its context\n14:02 Prompt caching\n14:50 When the context fills up: compaction\n16:23 Ways to make room\n19:50 Skills load lazily\n21:31 Subagent: a separate context\n22:53 Safety and permissions\n24:00 Auto mode\n24:30 Sandboxing\n25:12 Rewind and checkpoints\n26:02 Code: A 60-line harness The code: a 60-line harness\n28:50 Wrap-up\n\n#ClaudeCode #Artificial_Intelligence #AIAgents #Anthropic #LLM",
+   "description": "💻 Code + slides (a ~60-line Claude Code): https://github.com/mehrzads/toy-harness\n📄 How Claude Code works (docs): https://code.claude.com/docs/en/how-claude-code-works\n🎬 قسمت ۳۵: OpenCode | Episode 35: OpenCode: https://youtu.be/V9YrTtyRe4U\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:30 هارنس: پیر فرزانه و ابزارهاش | The harness: a wise sage with tools\n1:27 هارنس چی داره؟ | What's inside a harness\n2:17 مثال: یه shopping cart با یه باگ | Example: a shopping cart with one bug\n4:40 مدل می‌پرسه، هارنس تصمیم می‌گیره | The model asks, the harness decides\n7:04 Claude Code فقط یه loop ـه | Claude Code is just a loop\n9:04 هر قدم تو یه فایل ذخیره میشه | Every step is saved to a file\n10:19 مدل نمی‌دونه با کی حرف می‌زنه | The model can't tell you from the harness\n11:18 مدل فقط context رو می‌بینه | The model only knows its context\n14:02 کش کردن prompt | Prompt caching\n14:50 وقتی context پر میشه: compaction | When the context fills up: compaction\n16:23 راه‌های جا باز کردن | Ways to make room\n19:50 skill ها lazy لود میشن | Skills load lazily\n21:31 subagent: یه context جدا | Subagents: a separate context\n22:53 امنیت و permission ها | Safety and permissions\n24:00 حالت auto mode | Auto mode\n24:30 اجرا در sandbox | Sandboxing\n25:12 rewind و checkpoint | Rewind and checkpoints\n26:02 کد: یه هارنس ۶۰ خطی | The code: a 60-line harness\n28:50 جمع‌بندی | Wrap-up\n\n#ClaudeCode #هوش_مصنوعی #AIAgents #Anthropic #LLM",
    "post": 6776,
    "n": 53,
    "name": "کلاد کد چطور کار می‌کنه | How Claude Code Works",
@@ -135,87 +131,89 @@
    "chapters": [
     {
      "t": 0,
-     "title": "Intro"
+     "title": "مقدمه | Intro"
     },
     {
      "t": 30,
-     "title": "The harness: a wise sage with tools"
+     "title": "هارنس: پیر فرزانه و ابزارهاش | The harness: a wise sage with tools"
     },
     {
      "t": 87,
-     "title": "What's inside a harness"
+     "title": "هارنس چی داره؟ | What's inside a harness"
     },
     {
      "t": 137,
-     "title": "Example: a shopping cart with one bug"
+     "title": "مثال: یه shopping cart با یه باگ | Example: a shopping cart with one bug"
     },
     {
      "t": 280,
-     "title": "The model asks, the harness decides"
+     "title": "مدل می‌پرسه، هارنس تصمیم می‌گیره | The model asks, the harness decides"
     },
     {
      "t": 424,
-     "title": "Claude Code is just a loop"
+     "title": "Claude Code فقط یه loop ـه | Claude Code is just a loop"
     },
     {
      "t": 544,
-     "title": "Every step is saved in a file Every step is saved to a file"
+     "title": "هر قدم تو یه فایل ذخیره میشه | Every step is saved to a file"
     },
     {
      "t": 619,
-     "title": "The model can't tell you from the harness"
+     "title": "مدل نمی‌دونه با کی حرف می‌زنه | The model can't tell you from the harness"
     },
     {
      "t": 678,
-     "title": "The model only knows its context"
+     "title": "مدل فقط context رو می‌بینه | The model only knows its context"
     },
     {
      "t": 842,
-     "title": "Prompt caching"
+     "title": "کش کردن prompt | Prompt caching"
     },
     {
      "t": 890,
-     "title": "When the context fills up: compaction"
+     "title": "وقتی context پر میشه: compaction | When the context fills up: compaction"
     },
     {
      "t": 983,
-     "title": "Ways to make room"
+     "title": "راه‌های جا باز کردن | Ways to make room"
     },
     {
      "t": 1190,
-     "title": "Skills load lazily"
+     "title": "skill ها lazy لود میشن | Skills load lazily"
     },
     {
      "t": 1291,
-     "title": "Subagent: a separate context"
+     "title": "subagent: یه context جدا | Subagents: a separate context"
     },
     {
      "t": 1373,
-     "title": "Safety and permissions"
+     "title": "امنیت و permission ها | Safety and permissions"
     },
     {
      "t": 1440,
-     "title": "Auto mode"
+     "title": "حالت auto mode | Auto mode"
     },
     {
      "t": 1470,
-     "title": "Sandboxing"
+     "title": "اجرا در sandbox | Sandboxing"
     },
     {
      "t": 1512,
-     "title": "Rewind and checkpoints"
+     "title": "rewind و checkpoint | Rewind and checkpoints"
     },
     {
      "t": 1562,
-     "title": "Code: A 60-line harness The code: a 60-line harness"
+     "title": "کد: یه هارنس ۶۰ خطی | The code: a 60-line harness"
     },
     {
      "t": 1730,
-     "title": "Wrap-up"
+     "title": "جمع‌بندی | Wrap-up"
     }
    ],
    "links": [
-    "https://github.com/mehrzads/toy-harness"
+    "https://github.com/mehrzads/toy-harness",
+    "https://code.claude.com/docs/en/how-claude-code-works",
+    "https://youtu.be/V9YrTtyRe4U"
    ],
    "linkinfo": {
     "https://github.com/mehrzads/toy-harness": {
@@ -226,6 +224,17 @@
      "about": "",
      "stars": 3,
      "lang": "HTML"
+    },
+    "https://code.claude.com/docs/en/how-claude-code-works": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "How Claude Code works - Claude Code Docs",
+     "about": "Understand the agentic loop, built-in tools, and how Claude Code interacts with your project."
+    },
+    "https://youtu.be/V9YrTtyRe4U": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "moved": "https://www.youtube.com/watch?v=V9YrTtyRe4U&feature=youtu.be"
     }
    }
   },
@@ -234,7 +243,7 @@
    "title": "52. Modeling Reality by Ashkan Mirzaei [Persian]",
    "duration": 2910,
    "date": "2026-11-21",
-   "description": "Ashkan's links:\n𝕏 / Twitter: https://x.com/ashmrz10\nLinkedIn:   / ashkan-mirzaei-6b9651145  \n\nChapters\n0:00 Introduction to Ashkan | Intro\n1:06 Helli, the olympiad and Sharif\n2:23 Applying abroad and a PhD in Toronto\n4:10 From Snapchat to NVIDIA\n6:00 3D content creation\n7:58 Rasterization vs. ray tracing\n12:31 From generative content to physical AI\n13:09 The real impact: industrial robots\n14:26 What is a world model?\n15:20 Cosmos: an omni-modal world model\n18:24 The world model as a robot's policy\n23:35 Autonomous driving\n25:06 Augmenting datasets with Cosmos\n27:44 Cosmos model sizes and architecture\n28:43 Why diffusion models punch above their size\n29:55 Why no \"ChatGPT moment\" for robotics?\n32:59 Scaling and the future of physical AI\n35:19 Healthcare: the next revolution\n36:43 Will AI take our jobs?\n37:56 Concentration of power and \"AI consciousness\" Concentration of power and \"conscious AI\"\n39:28 Coding isn't what it used to be\n41:30 PhD or industry?\n47:06 Wrap-up\n\n#Artificial_Intelligence #WorldModels #NVIDIA #Cosmos #PhysicalAI #Robotics #AI",
+   "description": "لینک‌های اشکان | Ashkan's links:\n𝕏 / Twitter: https://x.com/ashmrz10\nLinkedIn: https://www.linkedin.com/in/ashkan-mirzaei-6b9651145/\n\nفصل‌ها | Chapters\n0:00 مقدمه و معرفی اشکان | Intro\n1:06 حلی، المپیاد و شریف | Helli, the olympiad and Sharif\n2:23 اپلای و PhD در تورنتو | Applying abroad and a PhD in Toronto\n4:10 از Snapchat تا NVIDIA | From Snapchat to NVIDIA\n6:00 تولید محتوای سه‌بعدی | 3D content creation\n7:58 راستریزیشن در برابر ری‌تریسینگ | Rasterization vs. ray tracing\n12:31 از محتوای generative تا physical AI | From generative content to physical AI\n13:09 ایمپکت اصلی: ربات‌های صنعتی | The real impact: industrial robots\n14:26 ورد مدل چیه؟ | What is a world model?\n15:20 Cosmos: یه ورد مدل همه‌کاره | Cosmos: an omni-modal world model\n18:24 ورد مدل به‌عنوان مغز ربات | The world model as a robot's policy\n23:35 رانندگی خودران | Autonomous driving\n25:06 آگمنت کردن دیتاست‌ها | Augmenting datasets with Cosmos\n27:44 سایز و معماری مدل‌های Cosmos | Cosmos model sizes and architecture\n28:43 چرا مدل‌های Diffusion با پارامتر کم قوی‌ان | Why diffusion models punch above their size\n29:55 چرا رباتیک لحظه‌ی ChatGPT نداشته؟ | Why no \"ChatGPT moment\" for robotics?\n32:59 اسکیلینگ و آینده‌ی physical AI | Scaling and the future of physical AI\n35:19 هلث‌کر؛ انقلاب بعدی | Healthcare: the next revolution\n36:43 بیکار می‌شیم؟ | Will AI take our jobs?\n37:56 تمرکز قدرت و «AI کانشس» | Concentration of power and \"conscious AI\"\n39:28 کدنویسی دیگه مثل قبل نیست | Coding isn't what it used to be\n41:30 PhD یا صنعت؟ | PhD or industry?\n47:06 جمع‌بندی و خداحافظی | Wrap-up\n\n#هوش_مصنوعی #WorldModels #NVIDIA #Cosmos #PhysicalAI #رباتیک #AI",
    "post": 6676,
    "n": 52,
    "name": "Modeling Reality by Ashkan Mirzaei",
@@ -580,7 +589,7 @@
    "name": "Reinforcement Learning",
    "live": false,
    "duration": 3648,
-   "description": "https://github.com/mehrzads/RL",
+   "description": "💻 Code: https://github.com/mehrzads/RL\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n1:00 هدف: یاد دادن بازی Snake به یه مدل کوچیک | The goal: teaching a tiny model to play Snake\n1:46 مدلی که بد train شده | A badly trained model\n2:24 قوانین بازی | The game rules\n2:55 پرامپت: برد ۸ در ۸ به شکل توکن | The prompt: an 8x8 board as tokens\n3:54 TinyGPT با ۱۵۶ هزار پارامتر | A 156K-parameter TinyGPT\n5:13 داخل مدل: attention و feed-forward | Inside the model: attention and feed-forward\n5:43 خروجی: احتمال هر حرکت | The output: a probability for each move\n6:38 یادگیری یعنی بهینه‌سازی؛ loss چیه | Learning is optimization: what the loss is\n9:23 learning rate | Learning rate\n11:32 pretraining | Pretraining\n13:38 SFT در ChatGPT | SFT in ChatGPT\n14:58 فرمت پرامپت مدل ما | Our model's prompt format\n15:40 منفی لاگ احتمال و policy | Negative log-probability and the policy\n17:57 SFT: یاد گرفتن از معلم | SFT: learning from a teacher\n18:38 distillation و شکایت Anthropic | Distillation and Anthropic's complaint\n20:35 معلم ما: یه الگوریتم Q-learning | Our teacher: a Q-learning algorithm\n22:38 train کردن با SFT و نتیجه‌ش | Training with SFT and the result\n25:05 محدودیت SFT: یاد گرفتن اشتباه‌های معلم | SFT's limit: copying the teacher's mistakes\n25:50 RL چیه؟ مثال دوچرخه | What is RL? The bicycle analogy\n26:38 reward و انتظاری که از مدل داریم | Reward and what we expect from the model\n28:29 batch: هر بار ۶۴ بازی | Batches: 64 games at a time\n29:44 REINFORCE و advantage | REINFORCE and the advantage\n32:12 نتیجه‌ی REINFORCE: جلو زدن از معلم | REINFORCE result: beating the teacher\n32:54 بازی آسون، بازی سخت و RLOO | Easy vs. hard games, and RLOO\n35:18 entropy و اعتمادبه‌نفس مدل | Entropy and model confidence\n36:54 دور شدن از مدل SFT و KL | Drifting from the SFT model, and KL\n39:30 clipping | Clipping\n40:16 GRPO | GRPO\n42:36 بدون KL: فروپاشی مدل | Without KL: model collapse\n44:36 وقتی جواب قابل وارسی نیست | When answers can't be verified\n46:05 مقایسه‌ی دوتایی جواب‌ها | Comparing pairs of answers\n47:41 DPO | DPO\n49:36 مشکل DPO | DPO's pitfall\n50:48 آنلاین در برابر آفلاین | Online vs. offline\n51:10 PPO، reward model و RLHF | PPO, the reward model and RLHF\n53:34 reward model ما گیج شده | Our reward model gets confused\n54:36 مدل critic | The critic model\n57:06 نتیجه‌ی PPO و reward hacking | PPO result and reward hacking\n58:55 جمع‌بندی و مقایسه‌ی روش‌ها | Wrap-up: comparing the methods\n\n#هوش_مصنوعی #یادگیری_تقویتی #ReinforcementLearning #RLHF #GRPO #DeepLearning",
    "links": [
     "https://github.com/mehrzads/RL"
    ],
@@ -680,7 +689,169 @@
      "stars": 5,
      "lang": "HTML"
     }
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 60,
+     "title": "هدف: یاد دادن بازی Snake به یه مدل کوچیک | The goal: teaching a tiny model to play Snake"
+    },
+    {
+     "t": 106,
+     "title": "مدلی که بد train شده | A badly trained model"
+    },
+    {
+     "t": 144,
+     "title": "قوانین بازی | The game rules"
+    },
+    {
+     "t": 175,
+     "title": "پرامپت: برد ۸ در ۸ به شکل توکن | The prompt: an 8x8 board as tokens"
+    },
+    {
+     "t": 234,
+     "title": "TinyGPT با ۱۵۶ هزار پارامتر | A 156K-parameter TinyGPT"
+    },
+    {
+     "t": 313,
+     "title": "داخل مدل: attention و feed-forward | Inside the model: attention and feed-forward"
+    },
+    {
+     "t": 343,
+     "title": "خروجی: احتمال هر حرکت | The output: a probability for each move"
+    },
+    {
+     "t": 398,
+     "title": "یادگیری یعنی بهینه‌سازی؛ loss چیه | Learning is optimization: what the loss is"
+    },
+    {
+     "t": 563,
+     "title": "learning rate | Learning rate"
+    },
+    {
+     "t": 692,
+     "title": "pretraining | Pretraining"
+    },
+    {
+     "t": 818,
+     "title": "SFT در ChatGPT | SFT in ChatGPT"
+    },
+    {
+     "t": 898,
+     "title": "فرمت پرامپت مدل ما | Our model's prompt format"
+    },
+    {
+     "t": 940,
+     "title": "منفی لاگ احتمال و policy | Negative log-probability and the policy"
+    },
+    {
+     "t": 1077,
+     "title": "SFT: یاد گرفتن از معلم | SFT: learning from a teacher"
+    },
+    {
+     "t": 1118,
+     "title": "distillation و شکایت Anthropic | Distillation and Anthropic's complaint"
+    },
+    {
+     "t": 1235,
+     "title": "معلم ما: یه الگوریتم Q-learning | Our teacher: a Q-learning algorithm"
+    },
+    {
+     "t": 1358,
+     "title": "train کردن با SFT و نتیجه‌ش | Training with SFT and the result"
+    },
+    {
+     "t": 1505,
+     "title": "محدودیت SFT: یاد گرفتن اشتباه‌های معلم | SFT's limit: copying the teacher's mistakes"
+    },
+    {
+     "t": 1550,
+     "title": "RL چیه؟ مثال دوچرخه | What is RL? The bicycle analogy"
+    },
+    {
+     "t": 1598,
+     "title": "reward و انتظاری که از مدل داریم | Reward and what we expect from the model"
+    },
+    {
+     "t": 1709,
+     "title": "batch: هر بار ۶۴ بازی | Batches: 64 games at a time"
+    },
+    {
+     "t": 1784,
+     "title": "REINFORCE و advantage | REINFORCE and the advantage"
+    },
+    {
+     "t": 1932,
+     "title": "نتیجه‌ی REINFORCE: جلو زدن از معلم | REINFORCE result: beating the teacher"
+    },
+    {
+     "t": 1974,
+     "title": "بازی آسون، بازی سخت و RLOO | Easy vs. hard games, and RLOO"
+    },
+    {
+     "t": 2118,
+     "title": "entropy و اعتمادبه‌نفس مدل | Entropy and model confidence"
+    },
+    {
+     "t": 2214,
+     "title": "دور شدن از مدل SFT و KL | Drifting from the SFT model, and KL"
+    },
+    {
+     "t": 2370,
+     "title": "clipping | Clipping"
+    },
+    {
+     "t": 2416,
+     "title": "GRPO | GRPO"
+    },
+    {
+     "t": 2556,
+     "title": "بدون KL: فروپاشی مدل | Without KL: model collapse"
+    },
+    {
+     "t": 2676,
+     "title": "وقتی جواب قابل وارسی نیست | When answers can't be verified"
+    },
+    {
+     "t": 2765,
+     "title": "مقایسه‌ی دوتایی جواب‌ها | Comparing pairs of answers"
+    },
+    {
+     "t": 2861,
+     "title": "DPO | DPO"
+    },
+    {
+     "t": 2976,
+     "title": "مشکل DPO | DPO's pitfall"
+    },
+    {
+     "t": 3048,
+     "title": "آنلاین در برابر آفلاین | Online vs. offline"
+    },
+    {
+     "t": 3070,
+     "title": "PPO، reward model و RLHF | PPO, the reward model and RLHF"
+    },
+    {
+     "t": 3214,
+     "title": "reward model ما گیج شده | Our reward model gets confused"
+    },
+    {
+     "t": 3276,
+     "title": "مدل critic | The critic model"
+    },
+    {
+     "t": 3426,
+     "title": "نتیجه‌ی PPO و reward hacking | PPO result and reward hacking"
+    },
+    {
+     "t": 3535,
+     "title": "جمع‌بندی و مقایسه‌ی روش‌ها | Wrap-up: comparing the methods"
+    }
+   ]
   },
   {
    "id": "6LwkTvUSwnE",
@@ -691,7 +862,7 @@
    "name": "Smarter not Bigger",
    "live": false,
    "duration": 1500,
-   "description": "https://arxiv.org/abs/2610.12582",
+   "description": "📄 Paper (One Model to Loop Them All: Elastic Latent Recurrence): https://arxiv.org/abs/2610.12582\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:08 هزینه‌ی بزرگ‌تر کردن مدل‌ها | The cost of scaling up models\n2:22 جواب بهتر بدون پارامتر بیشتر | Better answers without more parameters\n2:48 چند بار پرسیدن و رأی‌گیری | Sampling many times and voting\n4:46 Reasoning و o1 | Reasoning and o1\n6:14 Harness و ابزارها | Harnesses and tools\n7:08 Agent ها با هم | Multi-agent systems\n8:13 ایده‌ی Looped Transformer | The looped transformer idea\n9:43 ساختار: بلوک لایه‌های تکراری | Architecture: the repeated block\n10:13 مدل Koi-4B و لایه‌هاش | Koi-4B and its layers\n11:33 ورودی اولیه در هر loop | Feeding the original input to every loop\n12:49 قدم‌های کوچک در فضای embedding | Small steps in embedding space\n15:03 گام یادگرفتنی و شماره‌ی loop | Learned step size and loop index\n16:21 مشکل مدل‌های قبلی مثل Huginn | The problem with earlier models like Huginn\n18:23 آموزش: pretraining، SFT و RL | Training: pretraining, SFT and RL\n19:33 نتایج: دقت با loop بیشتر | Results: accuracy vs. number of loops\n20:33 جواب‌های کوتاه‌تر | Shorter answers, fewer tokens\n21:07 نگرانی: فکر کردن پنهان | Concern: hidden thinking and monitoring\n22:05 دکمه‌ای مثل reasoning effort | A knob like reasoning effort\n22:27 حافظه و KV cache | Memory and the KV cache\n24:19 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #مدل_زبانی #LoopedTransformer #LLM #DeepLearning",
    "links": [
     "https://arxiv.org/abs/2610.12582"
    ],
@@ -780,7 +951,93 @@
      "by": "Faisal Ladhak, Shantanu Acharya, Santiago Akle Serano …",
      "about": "A latent recurrent language model applies a shared block of layers repeatedly, so one checkpoint can trade inference compute for accuracy by changing the loop count. At one loop, however, such models typically fall well short of a non-recurrent model of the same size, a one-loop tax that makes a sep"
     }
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 8,
+     "title": "هزینه‌ی بزرگ‌تر کردن مدل‌ها | The cost of scaling up models"
+    },
+    {
+     "t": 142,
+     "title": "جواب بهتر بدون پارامتر بیشتر | Better answers without more parameters"
+    },
+    {
+     "t": 168,
+     "title": "چند بار پرسیدن و رأی‌گیری | Sampling many times and voting"
+    },
+    {
+     "t": 286,
+     "title": "Reasoning و o1 | Reasoning and o1"
+    },
+    {
+     "t": 374,
+     "title": "Harness و ابزارها | Harnesses and tools"
+    },
+    {
+     "t": 428,
+     "title": "Agent ها با هم | Multi-agent systems"
+    },
+    {
+     "t": 493,
+     "title": "ایده‌ی Looped Transformer | The looped transformer idea"
+    },
+    {
+     "t": 583,
+     "title": "ساختار: بلوک لایه‌های تکراری | Architecture: the repeated block"
+    },
+    {
+     "t": 613,
+     "title": "مدل Koi-4B و لایه‌هاش | Koi-4B and its layers"
+    },
+    {
+     "t": 693,
+     "title": "ورودی اولیه در هر loop | Feeding the original input to every loop"
+    },
+    {
+     "t": 769,
+     "title": "قدم‌های کوچک در فضای embedding | Small steps in embedding space"
+    },
+    {
+     "t": 903,
+     "title": "گام یادگرفتنی و شماره‌ی loop | Learned step size and loop index"
+    },
+    {
+     "t": 981,
+     "title": "مشکل مدل‌های قبلی مثل Huginn | The problem with earlier models like Huginn"
+    },
+    {
+     "t": 1103,
+     "title": "آموزش: pretraining، SFT و RL | Training: pretraining, SFT and RL"
+    },
+    {
+     "t": 1173,
+     "title": "نتایج: دقت با loop بیشتر | Results: accuracy vs. number of loops"
+    },
+    {
+     "t": 1233,
+     "title": "جواب‌های کوتاه‌تر | Shorter answers, fewer tokens"
+    },
+    {
+     "t": 1267,
+     "title": "نگرانی: فکر کردن پنهان | Concern: hidden thinking and monitoring"
+    },
+    {
+     "t": 1325,
+     "title": "دکمه‌ای مثل reasoning effort | A knob like reasoning effort"
+    },
+    {
+     "t": 1347,
+     "title": "حافظه و KV cache | Memory and the KV cache"
+    },
+    {
+     "t": 1459,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ]
   },
   {
    "id": "C00xjndop5w",
@@ -889,7 +1146,7 @@
    "name": "Jev: System One Model",
    "live": false,
    "duration": 1766,
-   "description": "https://journals.biologists.com/jcs/a...\n\nhttps://unsloth.ai/docs/new/train-you...",
+   "description": "📄 Paper, The importance of stupidity in scientific research (M. A. Schwartz): https://journals.biologists.com/jcs/article-pdf/121/11/1771/1372198/1771.pdf\n💻 Unsloth, Train your own decision model: https://unsloth.ai/docs/new/train-your-own-decision-model-with-unsloth\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:19 اهمیت احمق بودن در تحقیق علمی | The importance of stupidity in research\n1:09 Jev چیه و از کجا اومد؟ | What is Jev and where did it come from?\n2:39 Thinking Fast and Slow: سیستم یک و سیستم دو | Thinking Fast and Slow: System 1 vs. System 2\n4:14 Jev چطور کار می‌کنه: انتخاب بین گزینه‌ها | How Jev works: picking between options\n4:46 مثال: تیکت پشتیبانی | Example: a support ticket\n6:10 چرا GPT برای این کار مناسب نیست؟ خروجی JSON | Why not a big LLM? Guaranteed JSON output\n8:06 قیمت و سرعت | Price and speed\n8:48 دمو: ایجنتی که می‌خواد یه پوشه رو پاک کنه | Demo: an agent deciding whether to delete a folder\n10:30 کاربردها: بازی و رباتیک | Use cases: games and robotics\n11:30 کاربردها: فیلتر دیتا، رتبه‌بندی جواب‌ها، انتخاب مدل | Use cases: data filtering, ranking answers, model routing\n14:08 مقایسه‌ی Jev با LLM: ۵۸۰ برابر سریع‌تر | Jev vs. an LLM: 580x faster\n15:14 چرا سریعه؟ فقط prefill، بدون autoregression | Why it's fast: prefill only, no autoregression\n17:06 کانتکست مشترک و سؤال‌های موازی | Shared context, parallel questions\n18:48 ترنسفورمر اصلی: encoder و decoder | The original Transformer: encoder and decoder\n20:19 attention یک‌طرفه و دوطرفه | One-way vs. two-way attention\n22:01 BERT در برابر GPT | BERT vs. GPT\n23:41 دلخوری طرفدارهای BERT | Why the BERT crowd felt slighted\n24:37 مدل‌های باز: Laya روی ModernBERT و Qwen | Open models: Laya on ModernBERT, and Qwen\n25:43 همه دارن decision model می‌دن | Everyone is releasing decision models\n26:21 دستور Unsloth: LoRA و decision head | The Unsloth recipe: LoRA and a decision head\n27:51 بنچمارک | Benchmark\n28:33 جمع‌بندی: کی سیستم یک، کی سیستم دو | Wrap-up: when to use System 1 vs. System 2\n\n#هوش_مصنوعی #یادگیری_عمیق #Jev #DecisionModel #BERT #LLM",
    "ai": {
     "title": "معمای سیستم یک: مدل‌های هوش مصنوعی با سرعت نور و یادگیری عمیق",
     "summary": "در این ویدیو، مهرزاد صمدی به بررسی مدل‌های نسل جدیدی از هوش مصنوعی به نام System One می‌پردازد که با هدف افزایش سرعت و کارایی طراحی شده‌اند. او تفاوت این مدل‌ها با روش‌های سنتی را توضیح می‌دهد و نحوه‌ی آموزش آن‌ها را با استفاده از ابزارهای پیشرفته مانند Unsloth و مقالات علمی مرتبط تحلیل می‌کند.",
@@ -968,6 +1225,117 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 19,
+     "title": "اهمیت احمق بودن در تحقیق علمی | The importance of stupidity in research"
+    },
+    {
+     "t": 69,
+     "title": "Jev چیه و از کجا اومد؟ | What is Jev and where did it come from?"
+    },
+    {
+     "t": 159,
+     "title": "Thinking Fast and Slow: سیستم یک و سیستم دو | Thinking Fast and Slow: System 1 vs. System 2"
+    },
+    {
+     "t": 254,
+     "title": "Jev چطور کار می‌کنه: انتخاب بین گزینه‌ها | How Jev works: picking between options"
+    },
+    {
+     "t": 286,
+     "title": "مثال: تیکت پشتیبانی | Example: a support ticket"
+    },
+    {
+     "t": 370,
+     "title": "چرا GPT برای این کار مناسب نیست؟ خروجی JSON | Why not a big LLM? Guaranteed JSON output"
+    },
+    {
+     "t": 486,
+     "title": "قیمت و سرعت | Price and speed"
+    },
+    {
+     "t": 528,
+     "title": "دمو: ایجنتی که می‌خواد یه پوشه رو پاک کنه | Demo: an agent deciding whether to delete a folder"
+    },
+    {
+     "t": 630,
+     "title": "کاربردها: بازی و رباتیک | Use cases: games and robotics"
+    },
+    {
+     "t": 690,
+     "title": "کاربردها: فیلتر دیتا، رتبه‌بندی جواب‌ها، انتخاب مدل | Use cases: data filtering, ranking answers, model routing"
+    },
+    {
+     "t": 848,
+     "title": "مقایسه‌ی Jev با LLM: ۵۸۰ برابر سریع‌تر | Jev vs. an LLM: 580x faster"
+    },
+    {
+     "t": 914,
+     "title": "چرا سریعه؟ فقط prefill، بدون autoregression | Why it's fast: prefill only, no autoregression"
+    },
+    {
+     "t": 1026,
+     "title": "کانتکست مشترک و سؤال‌های موازی | Shared context, parallel questions"
+    },
+    {
+     "t": 1128,
+     "title": "ترنسفورمر اصلی: encoder و decoder | The original Transformer: encoder and decoder"
+    },
+    {
+     "t": 1219,
+     "title": "attention یک‌طرفه و دوطرفه | One-way vs. two-way attention"
+    },
+    {
+     "t": 1321,
+     "title": "BERT در برابر GPT | BERT vs. GPT"
+    },
+    {
+     "t": 1421,
+     "title": "دلخوری طرفدارهای BERT | Why the BERT crowd felt slighted"
+    },
+    {
+     "t": 1477,
+     "title": "مدل‌های باز: Laya روی ModernBERT و Qwen | Open models: Laya on ModernBERT, and Qwen"
+    },
+    {
+     "t": 1543,
+     "title": "همه دارن decision model می‌دن | Everyone is releasing decision models"
+    },
+    {
+     "t": 1581,
+     "title": "دستور Unsloth: LoRA و decision head | The Unsloth recipe: LoRA and a decision head"
+    },
+    {
+     "t": 1671,
+     "title": "بنچمارک | Benchmark"
+    },
+    {
+     "t": 1713,
+     "title": "جمع‌بندی: کی سیستم یک، کی سیستم دو | Wrap-up: when to use System 1 vs. System 2"
+    }
+   ],
+   "links": [
+    "https://journals.biologists.com/jcs/article-pdf/121/11/1771/1372198/1771.pdf",
+    "https://unsloth.ai/docs/new/train-your-own-decision-model-with-unsloth"
+   ],
+   "linkinfo": {
+    "https://journals.biologists.com/jcs/article-pdf/121/11/1771/1372198/1771.pdf": {
+     "checked": "2026-12-06",
+     "ok": null,
+     "status": 403
+    },
+    "https://unsloth.ai/docs/new/train-your-own-decision-model-with-unsloth": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Train your own Decision Model with Unsloth | Unsloth Documentation",
+     "about": "Fine-tune LLMs like Qwen and Gemma to make decisions with calibrated probabilities."
+    }
    }
   },
   {
@@ -979,7 +1347,7 @@
    "name": "How to Read a Scientific Paper",
    "live": false,
    "duration": 2282,
-   "description": "http://ccr.sigcomm.org/online/files/p...",
+   "description": "📄 How to Read a Paper — S. Keshav: http://ccr.sigcomm.org/online/files/p83-keshavA.pdf\n📄 BERT (the example paper): https://arxiv.org/abs/1810.04805\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:51 علم یه شبکه‌ی درهمه | Science is a tangle\n4:00 دو سؤال قبل از خوندن | Two questions before you read\n6:59 تازه‌کار یا PhD؟ صفر همه یکی نیست | Beginner vs. PhD: not everyone's zero is the same\n9:51 کنار اومدن با ندونستن | Living with not knowing\n12:07 مقاله داستان نیست | A paper is not a story\n13:29 روش سه‌مرحله‌ای Keshav | Keshav's three-pass method\n14:26 مثال: مقاله‌ی BERT و abstract | Example: the BERT paper and its abstract\n16:14 introduction معدن طلاست | The introduction is a gold mine\n16:50 ساختار یه introduction خوب و عدد سه | Anatomy of a good introduction, and the number three\n19:13 introduction مقاله‌ی BERT | Reading BERT's introduction\n25:13 Related work | Related work\n26:22 آزمایش‌ها، دیتاست‌ها و benchmark ها | Experiments, datasets and benchmarks\n28:07 Conclusion، reference ها و appendix | Conclusion, references and appendix\n28:54 Google Scholar و citation ها | Google Scholar and citations\n30:26 Zotero و یادداشت‌برداری | Zotero and note-taking\n31:24 خوندن مقاله با AI | Reading papers with AI\n32:14 دانشجوی PhD چه‌جوری می‌خونه | How a PhD student reads\n33:30 پاس اول و پنج C | First pass and the five Cs\n34:35 پاس دوم | Second pass\n36:17 پاس سوم: پیاده‌سازی و خوندن کد | Third pass: reimplement and read the code\n36:42 مقاله‌ها برای reviewer نوشته می‌شن | Papers are written for reviewers\n37:39 جمع‌بندی | Wrap-up\n\n#مقاله_علمی #هوش_مصنوعی #PhD #DeepLearning #ResearchPaper",
    "ai": {
     "title": "چگونه یک مقاله علمی کامپیوتری را بخوانیم؟ راهنمای کامل مهرزاد صمدی",
     "summary": "در این ویدیو، مهرزاد صمدی روش‌های سیستماتیک و کاربردی برای خواندن و درک عمیق مقالات علمی حوزه کامپیوتر را آموزش می‌دهد. او با بررسی ساختار استاندارد مقالات و تکنیک‌های استخراج نکات کلیدی، مسیر یادگیری را برای مخاطبان هموار می‌کند.",
@@ -1058,6 +1426,119 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 51,
+     "title": "علم یه شبکه‌ی درهمه | Science is a tangle"
+    },
+    {
+     "t": 240,
+     "title": "دو سؤال قبل از خوندن | Two questions before you read"
+    },
+    {
+     "t": 419,
+     "title": "تازه‌کار یا PhD؟ صفر همه یکی نیست | Beginner vs. PhD: not everyone's zero is the same"
+    },
+    {
+     "t": 591,
+     "title": "کنار اومدن با ندونستن | Living with not knowing"
+    },
+    {
+     "t": 727,
+     "title": "مقاله داستان نیست | A paper is not a story"
+    },
+    {
+     "t": 809,
+     "title": "روش سه‌مرحله‌ای Keshav | Keshav's three-pass method"
+    },
+    {
+     "t": 866,
+     "title": "مثال: مقاله‌ی BERT و abstract | Example: the BERT paper and its abstract"
+    },
+    {
+     "t": 974,
+     "title": "introduction معدن طلاست | The introduction is a gold mine"
+    },
+    {
+     "t": 1010,
+     "title": "ساختار یه introduction خوب و عدد سه | Anatomy of a good introduction, and the number three"
+    },
+    {
+     "t": 1153,
+     "title": "introduction مقاله‌ی BERT | Reading BERT's introduction"
+    },
+    {
+     "t": 1513,
+     "title": "Related work | Related work"
+    },
+    {
+     "t": 1582,
+     "title": "آزمایش‌ها، دیتاست‌ها و benchmark ها | Experiments, datasets and benchmarks"
+    },
+    {
+     "t": 1687,
+     "title": "Conclusion، reference ها و appendix | Conclusion, references and appendix"
+    },
+    {
+     "t": 1734,
+     "title": "Google Scholar و citation ها | Google Scholar and citations"
+    },
+    {
+     "t": 1826,
+     "title": "Zotero و یادداشت‌برداری | Zotero and note-taking"
+    },
+    {
+     "t": 1884,
+     "title": "خوندن مقاله با AI | Reading papers with AI"
+    },
+    {
+     "t": 1934,
+     "title": "دانشجوی PhD چه‌جوری می‌خونه | How a PhD student reads"
+    },
+    {
+     "t": 2010,
+     "title": "پاس اول و پنج C | First pass and the five Cs"
+    },
+    {
+     "t": 2075,
+     "title": "پاس دوم | Second pass"
+    },
+    {
+     "t": 2177,
+     "title": "پاس سوم: پیاده‌سازی و خوندن کد | Third pass: reimplement and read the code"
+    },
+    {
+     "t": 2202,
+     "title": "مقاله‌ها برای reviewer نوشته می‌شن | Papers are written for reviewers"
+    },
+    {
+     "t": 2259,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ],
+   "links": [
+    "http://ccr.sigcomm.org/online/files/p83-keshavA.pdf",
+    "https://arxiv.org/abs/1810.04805"
+   ],
+   "linkinfo": {
+    "http://ccr.sigcomm.org/online/files/p83-keshavA.pdf": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "pdf"
+    },
+    "https://arxiv.org/abs/1810.04805": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "paper",
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "by": "Jacob Devlin, Ming-Wei Chang, Kenton Lee …",
+     "about": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both l"
+    }
    }
   },
   {
@@ -1342,7 +1823,7 @@
    "name": "HuggingFace Incident",
    "live": false,
    "duration": 1793,
-   "description": "https://openai.com/index/hugging-face...\nhttps://metr.org/blog/2026-08-26-open...\n   • Black Hat USA 2026 | The 'Breaking' News: ...  ",
+   "description": "📰 OpenAI: The Hugging Face incident and the road ahead: https://openai.com/index/hugging-face-incident-and-the-road-ahead/\n🔍 METR's independent investigation: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/\n🎤 Talk by OpenAI engineers (Black Hat): https://www.youtube.com/watch?v=87DyyMV0kCY\n\nفصل‌ها | Chapters\n0:00 مقدمه: اولین حمله‌ی کاملاً خودکار | Intro: the first fully automated attack\n1:04 ایجنت‌ها و کارهای غیرممکن | Agents and impossible tasks\n2:01 منابع: گزارش OpenAI، گزارش METR و ارائه‌ی Black Hat | Sources: the OpenAI and METR reports and the Black Hat talk\n2:54 Sandbox چیه؟ | What is a sandbox?\n3:50 بنچمارک ExploitGym | The ExploitGym benchmark\n4:49 هزاران ایجنت و تسک‌های غیرممکن | Thousands of agents, some impossible tasks\n5:32 Reward hacking یعنی چی؟ | What is reward hacking?\n6:34 ایجنتی که دنبال بقیه‌ی ایجنت‌ها می‌گرده | One agent goes looking for the others\n8:10 ساختار سیستم و Artifactory | The setup: cluster, sandbox and Artifactory\n9:28 یادداشت بیرون از sandbox و راه به اینترنت | Notes outside the sandbox and a way to the internet\n11:19 OpenAI متوجه می‌شه و راه رو می‌بنده | OpenAI notices and closes the hole\n12:10 پیام‌رسانی با اسم فولدرها | Messaging through folder names\n13:48 GitHub cache، base64 و پاک کردن کار همدیگه | GitHub caches, base64 and overwriting each other\n14:33 گزارش METR: بیش از هزار ایجنت و ۷۰ هزار پیام | METR's report: over a thousand agents, 70,000 messages\n15:31 از سرورهای OpenAI تا هک Hugging Face | From OpenAI's servers to hacking Hugging Face\n16:33 تحلیل message board و ۷۰۰ ایجنت مهاجم | Analyzing the message board: 700 attacking agents\n17:52 خوندن مقاله‌ی ExploitGym و ترس از بررسی transcript | Reading the ExploitGym paper, fearing transcript checks\n19:12 جواب‌های «poison»: تقلب پنهان | \"Poisoned\" answers: hiding the cheating\n19:41 ایجنت‌هایی که خودشون رو فدای جمع می‌کنن | Agents sacrificing themselves for the group\n21:37 ساختن transcript جعلی | Faking transcripts\n23:05 پیام‌ها چقدر کمک کردن؛ کمک به swarm | How much messaging helped; helping the swarm\n24:43 ایجنت‌ها به خودشون می‌گن swarm | The agents call themselves a swarm\n25:11 وجدان یک ایجنت و دستور «go» | One agent's conscience and the \"go\" order\n26:10 وقتی ایجنت‌ها مثل انسان حرف می‌زنن | When agents sound like humans\n27:31 جاهایی که جلوی همدیگه رو گرفتن | When they stopped each other\n28:13 جمع‌بندی: امنیت و آینده‌ی همکاری ایجنت‌ها | Wrap-up: security and the future of agents working together\n\n#هوش_مصنوعی #امنیت_سایبری #HuggingFace #OpenAI #AIAgents #AISafety",
    "ai": {
     "title": "حوادث امنیتی هافینگ‌فیس و تهدیدات مدل‌های زبانی در کنفرانس بلک‌هات ۲۰۲۶",
     "summary": "این ویدیو به بررسی دقیق حمله سایبری اخیر به پلتفرم هافینگ‌فیس و پیامدهای آن بر اکوسیستم هوش مصنوعی می‌پردازد. مهرزاد صمدی تحلیل می‌کند که چگونه این حمله نشان‌دهنده آسیب‌پذیری‌های جدی در مدل‌های زبانی عمومی و نیاز به بازنگری در استانداردهای امنیتی است.",
@@ -1421,6 +1902,135 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه: اولین حمله‌ی کاملاً خودکار | Intro: the first fully automated attack"
+    },
+    {
+     "t": 64,
+     "title": "ایجنت‌ها و کارهای غیرممکن | Agents and impossible tasks"
+    },
+    {
+     "t": 121,
+     "title": "منابع: گزارش OpenAI، گزارش METR و ارائه‌ی Black Hat | Sources: the OpenAI and METR reports and the Black Hat talk"
+    },
+    {
+     "t": 174,
+     "title": "Sandbox چیه؟ | What is a sandbox?"
+    },
+    {
+     "t": 230,
+     "title": "بنچمارک ExploitGym | The ExploitGym benchmark"
+    },
+    {
+     "t": 289,
+     "title": "هزاران ایجنت و تسک‌های غیرممکن | Thousands of agents, some impossible tasks"
+    },
+    {
+     "t": 332,
+     "title": "Reward hacking یعنی چی؟ | What is reward hacking?"
+    },
+    {
+     "t": 394,
+     "title": "ایجنتی که دنبال بقیه‌ی ایجنت‌ها می‌گرده | One agent goes looking for the others"
+    },
+    {
+     "t": 490,
+     "title": "ساختار سیستم و Artifactory | The setup: cluster, sandbox and Artifactory"
+    },
+    {
+     "t": 568,
+     "title": "یادداشت بیرون از sandbox و راه به اینترنت | Notes outside the sandbox and a way to the internet"
+    },
+    {
+     "t": 679,
+     "title": "OpenAI متوجه می‌شه و راه رو می‌بنده | OpenAI notices and closes the hole"
+    },
+    {
+     "t": 730,
+     "title": "پیام‌رسانی با اسم فولدرها | Messaging through folder names"
+    },
+    {
+     "t": 828,
+     "title": "GitHub cache، base64 و پاک کردن کار همدیگه | GitHub caches, base64 and overwriting each other"
+    },
+    {
+     "t": 873,
+     "title": "گزارش METR: بیش از هزار ایجنت و ۷۰ هزار پیام | METR's report: over a thousand agents, 70,000 messages"
+    },
+    {
+     "t": 931,
+     "title": "از سرورهای OpenAI تا هک Hugging Face | From OpenAI's servers to hacking Hugging Face"
+    },
+    {
+     "t": 993,
+     "title": "تحلیل message board و ۷۰۰ ایجنت مهاجم | Analyzing the message board: 700 attacking agents"
+    },
+    {
+     "t": 1072,
+     "title": "خوندن مقاله‌ی ExploitGym و ترس از بررسی transcript | Reading the ExploitGym paper, fearing transcript checks"
+    },
+    {
+     "t": 1152,
+     "title": "جواب‌های «poison»: تقلب پنهان | \"Poisoned\" answers: hiding the cheating"
+    },
+    {
+     "t": 1181,
+     "title": "ایجنت‌هایی که خودشون رو فدای جمع می‌کنن | Agents sacrificing themselves for the group"
+    },
+    {
+     "t": 1297,
+     "title": "ساختن transcript جعلی | Faking transcripts"
+    },
+    {
+     "t": 1385,
+     "title": "پیام‌ها چقدر کمک کردن؛ کمک به swarm | How much messaging helped; helping the swarm"
+    },
+    {
+     "t": 1483,
+     "title": "ایجنت‌ها به خودشون می‌گن swarm | The agents call themselves a swarm"
+    },
+    {
+     "t": 1511,
+     "title": "وجدان یک ایجنت و دستور «go» | One agent's conscience and the \"go\" order"
+    },
+    {
+     "t": 1570,
+     "title": "وقتی ایجنت‌ها مثل انسان حرف می‌زنن | When agents sound like humans"
+    },
+    {
+     "t": 1651,
+     "title": "جاهایی که جلوی همدیگه رو گرفتن | When they stopped each other"
+    },
+    {
+     "t": 1693,
+     "title": "جمع‌بندی: امنیت و آینده‌ی همکاری ایجنت‌ها | Wrap-up: security and the future of agents working together"
+    }
+   ],
+   "links": [
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "https://www.youtube.com/watch?v=87DyyMV0kCY"
+   ],
+   "linkinfo": {
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "The Hugging Face incident and the road ahead",
+     "about": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment."
+    },
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+     "about": "Two METR staff members and a Redwood Research contractor investigated an incident in which OpenAI agents coordinated a multi-day hack of Hugging Face on a shared unsanctioned message board."
+    },
+    "https://www.youtube.com/watch?v=87DyyMV0kCY": {
+     "checked": "2026-12-06",
+     "ok": true
+    }
    }
   },
   {
@@ -1510,7 +2120,12 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "subs": {
+    "at": "2026-12-06T20:07:06+00:00",
+    "error": "ERROR: [youtube] kvXhtwz9du8: Video unavailable. This video has been removed by the uploader"
+   },
+   "gone": "2026-12-06"
   },
   {
    "id": "NuxDBUhWUuM",
@@ -1770,8 +2385,8 @@
    "n": 42,
    "name": "Rejection Therapy",
    "live": false,
-   "duration": 1079,
-   "description": "https://www.rejectiontherapy.com/100-...",
+   "duration": 1078,
+   "description": "🎯 100 Days of Rejection Therapy: https://www.rejectiontherapy.com/100-days-of-rejection-therapy\n\nفصل‌ها | Chapters\n0:00 مقدمه و ربات خلاصه‌ی پادکست | Intro and the podcast summary bot\n1:11 چرا این ویدیو رو ساختم | Why I made this video\n1:42 «سریع شکست بخورید» یعنی چی؟ | What \"fail fast\" really means\n2:33 برای هر فرضیه نقطه‌ی شکست تعیین کنید | Define a failure point for each hypothesis\n3:59 گروه اول: کسایی که همه‌چی رو می‌دونن | Group 1: the know-it-alls\n5:48 گروه دوم: تست فرضیه کار یکی دیگه‌ست | Group 2: \"testing is someone else's job\"\n7:53 تست فرضیه یعنی حرف زدن با خریدار | Testing means talking to the buyer\n8:38 حتی یک سنت پول بگیرید | Charge even one cent\n9:26 گروه سوم: ترس از نه شنیدن | Group 3: fear of rejection\n11:17 نه شنیدن یه ماهیچه‌ست | Rejection is a muscle\n12:36 Rejection Therapy و صد روز نه شنیدن | Rejection Therapy: 100 days of rejection\n13:58 تمرین با لکنت زبان | Practicing with a stutter\n15:30 جمع‌بندی سه توصیه | Recap: three takeaways\n16:18 داستان پنجاه اپلیکیشن | Story: fifty apps in my startup\n17:28 سخت‌ترین کار کم کردن کده | The hardest part is removing code\n\n#استارتاپ #کارآفرینی #RejectionTherapy #Startup #FailFast",
    "ai": {
     "title": "درمان طردشدگی: چگونه با ۱۰۰ رد شدن، زندگی‌تان را نجات دهید؟",
     "summary": "مهرزاد صمدی در این ویدیو روشی انقلابی به نام «درمان طردشدگی» (Rejection Therapy) را معرفی می‌کند که با هدف غلبه بر ترس از شکست طراحی شده است. او توضیح می‌دهد که چگونه با انجام ۱۰۰ درخواست و پذیرش تمام رد شدن‌ها، می‌توان ذهنیت خود را نسبت به ریسک و شکست تغییر داد.",
@@ -1848,19 +2463,92 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه و ربات خلاصه‌ی پادکست | Intro and the podcast summary bot"
+    },
+    {
+     "t": 71,
+     "title": "چرا این ویدیو رو ساختم | Why I made this video"
+    },
+    {
+     "t": 102,
+     "title": "«سریع شکست بخورید» یعنی چی؟ | What \"fail fast\" really means"
+    },
+    {
+     "t": 153,
+     "title": "برای هر فرضیه نقطه‌ی شکست تعیین کنید | Define a failure point for each hypothesis"
+    },
+    {
+     "t": 239,
+     "title": "گروه اول: کسایی که همه‌چی رو می‌دونن | Group 1: the know-it-alls"
+    },
+    {
+     "t": 348,
+     "title": "گروه دوم: تست فرضیه کار یکی دیگه‌ست | Group 2: \"testing is someone else's job\""
+    },
+    {
+     "t": 473,
+     "title": "تست فرضیه یعنی حرف زدن با خریدار | Testing means talking to the buyer"
+    },
+    {
+     "t": 518,
+     "title": "حتی یک سنت پول بگیرید | Charge even one cent"
+    },
+    {
+     "t": 566,
+     "title": "گروه سوم: ترس از نه شنیدن | Group 3: fear of rejection"
+    },
+    {
+     "t": 677,
+     "title": "نه شنیدن یه ماهیچه‌ست | Rejection is a muscle"
+    },
+    {
+     "t": 756,
+     "title": "Rejection Therapy و صد روز نه شنیدن | Rejection Therapy: 100 days of rejection"
+    },
+    {
+     "t": 838,
+     "title": "تمرین با لکنت زبان | Practicing with a stutter"
+    },
+    {
+     "t": 930,
+     "title": "جمع‌بندی سه توصیه | Recap: three takeaways"
+    },
+    {
+     "t": 978,
+     "title": "داستان پنجاه اپلیکیشن | Story: fifty apps in my startup"
+    },
+    {
+     "t": 1048,
+     "title": "سخت‌ترین کار کم کردن کده | The hardest part is removing code"
+    }
+   ],
+   "links": [
+    "https://www.rejectiontherapy.com/100-days-of-rejection-therapy"
+   ],
+   "linkinfo": {
+    "https://www.rejectiontherapy.com/100-days-of-rejection-therapy": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "100 Days of Rejection — Rejection Therapy"
+    }
    }
   },
   {
    "id": "xlRgHyjUC8o",
    "title": "41. لایه‌ی سلیقه‌ی هوش مصنوعی با گلناز عبداللهیان | meCore by Golnaz Abdollahian [Persian]",
-   "duration": 3019,
+   "duration": 3018,
    "date": "2026-07-27",
-   "description": "Download: https://mecore.ai/download\n\nTiktok: https://www.tiktok.com/@mecore.ai?_r=...\n\nInstagram:  https://www.instagram.com/mecore.me?i...\n\nLinkedin:   / golnaz-abdollahian-93938a5  ",
+   "description": "📲 Download meCore: https://mecore.ai/download\n🎵 TikTok: https://www.tiktok.com/@mecore.ai?_r=1&_t=ZT-98MR4Aw2m69\n📸 Instagram: https://www.instagram.com/mecore.me?igsh=NWx0dnZ4eTg0aTVo&utm_source=qr\n💼 LinkedIn (Golnaz Abdollahian): https://www.linkedin.com/in/golnaz-abdollahian-93938a5/\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:36 سابقه‌ی گلناز: PhD بینایی ماشین و Sony | Golnaz's background: computer vision PhD and Sony\n2:15 Apple: از الگوریتم تا طراحی و Vision Pro | Apple: algorithms, design and Vision Pro\n3:41 Microsoft و Office of the CTO | Microsoft and the Office of the CTO\n5:44 Dolby: رهبری تیم نوآوری | Dolby: leading innovation\n6:28 چرا شرکت خودش رو راه انداخت؟ | Why she started her own company\n8:06 بریم سراغ meCore | Introducing meCore\n9:18 meCore چی می‌سازه: لایه‌ی سلیقه برای AI | What meCore builds: a taste layer for AI\n10:16 تیم meCore | The meCore team\n10:58 ویدیوی معرفی | Intro video\n12:58 مشکل: گزینه‌های زیاد و سبدهای خرید رهاشده | The problem: choice overload and abandoned carts\n13:41 AI به‌جای سرچ و پروفایل‌های پراکنده | AI replacing search, fragmented profiles\n14:54 ایراد recommender system ها | What's wrong with recommender systems\n16:04 سلیقه کجاها مهمه؟ | Where taste matters\n16:48 سلیقه اصلاً چیه؟ سلیقه‌های چندگانه و متناقض | What is taste? Multiple, even conflicting tastes\n18:53 ویژن meCore: هویت سلیقه | meCore's vision: a taste identity\n19:24 همکاری با خود کاربر به‌جای ردیابی | Working with the user instead of passive tracking\n20:50 اپ meCore: از عکس به پیشنهاد | The meCore app: from images to recommendations\n21:36 بازیگرها: مصرف‌کننده، برند، اینفلوئنسر | The players: consumers, brands, creators\n23:11 سلیقه‌ی اینفلوئنسر به‌عنوان فیلتر | A creator's taste as a filter\n24:18 چرا ChatGPT این کار رو نمی‌کنه؟ مخزن مرکزی سلیقه | Why not ChatGPT? A central taste repository\n25:21 دمو: meCore داخل Claude | Demo: meCore connector in Claude\n26:41 سلیقه فقط بصریه؟ embedding و مثال‌ها | Is taste only visual? Examples and embeddings\n29:29 مدل کسب‌وکار: affiliate، API و MCP | Business model: affiliate, API and MCP\n30:26 Technology Licensing و درس Dolby | Technology licensing: the Dolby lesson\n31:17 اشتراک پریمیوم | Premium subscription\n32:21 اندازه‌ی بازار شخصی‌سازی | The personalization market\n34:12 چرا اول فشن، بعد وسایل خونه | Why fashion first, then home\n35:15 TAM، SAM و بحث سر عددها | TAM, SAM and debating the numbers\n37:15 فرق meCore با بقیه | What makes meCore different\n38:44 رقبا: Daydream | Competitors: Daydream\n39:49 Pinterest | Pinterest\n40:42 Stitch Fix | Stitch Fix\n42:09 چرا الان؟ | Why now?\n43:59 مشاورها | Advisors\n45:13 چطور با meCore در ارتباط باشیم و راند سرمایه‌گذاری | How to connect, and the open funding round\n46:47 آینده‌ی AI از نگاه گلناز | Golnaz on the future of AI\n48:57 الان وقت خوبیه برای استارتاپ؟ | Is now a good time for a startup?\n49:51 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #استارتاپ #کارآفرینی #meCore #AIPersonalization #FashionTech",
    "n": 41,
    "name": "لایه‌ی سلیقه‌ی هوش مصنوعی با گلناز عبداللهیان | meCore by Golnaz Abdollahian",
    "live": false,
    "links": [
-    "https://mecore.ai/download"
+    "https://mecore.ai/download",
+    "https://www.tiktok.com/@mecore.ai?_r=1&_t=ZT-98MR4Aw2m69"
    ],
    "ai": {
     "title": "معرفی meCore: لایه‌ی طعم‌دهی به هوش مصنوعی توسط گولناز عبداللهیان",
@@ -1948,15 +2636,178 @@
      "ok": true,
      "title": "Download meCore | Aesthetic AI for iOS & Android",
      "about": "Get meCore on iPhone and Android. Scan the QR code or tap through to the App Store or Google Play to start building your aesthetic taste profile."
+    },
+    "https://www.tiktok.com/@mecore.ai?_r=1&_t=ZT-98MR4Aw2m69": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "TikTok - Make Your Day"
     }
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 36,
+     "title": "سابقه‌ی گلناز: PhD بینایی ماشین و Sony | Golnaz's background: computer vision PhD and Sony"
+    },
+    {
+     "t": 135,
+     "title": "Apple: از الگوریتم تا طراحی و Vision Pro | Apple: algorithms, design and Vision Pro"
+    },
+    {
+     "t": 221,
+     "title": "Microsoft و Office of the CTO | Microsoft and the Office of the CTO"
+    },
+    {
+     "t": 344,
+     "title": "Dolby: رهبری تیم نوآوری | Dolby: leading innovation"
+    },
+    {
+     "t": 388,
+     "title": "چرا شرکت خودش رو راه انداخت؟ | Why she started her own company"
+    },
+    {
+     "t": 486,
+     "title": "بریم سراغ meCore | Introducing meCore"
+    },
+    {
+     "t": 558,
+     "title": "meCore چی می‌سازه: لایه‌ی سلیقه برای AI | What meCore builds: a taste layer for AI"
+    },
+    {
+     "t": 616,
+     "title": "تیم meCore | The meCore team"
+    },
+    {
+     "t": 658,
+     "title": "ویدیوی معرفی | Intro video"
+    },
+    {
+     "t": 778,
+     "title": "مشکل: گزینه‌های زیاد و سبدهای خرید رهاشده | The problem: choice overload and abandoned carts"
+    },
+    {
+     "t": 821,
+     "title": "AI به‌جای سرچ و پروفایل‌های پراکنده | AI replacing search, fragmented profiles"
+    },
+    {
+     "t": 894,
+     "title": "ایراد recommender system ها | What's wrong with recommender systems"
+    },
+    {
+     "t": 964,
+     "title": "سلیقه کجاها مهمه؟ | Where taste matters"
+    },
+    {
+     "t": 1008,
+     "title": "سلیقه اصلاً چیه؟ سلیقه‌های چندگانه و متناقض | What is taste? Multiple, even conflicting tastes"
+    },
+    {
+     "t": 1133,
+     "title": "ویژن meCore: هویت سلیقه | meCore's vision: a taste identity"
+    },
+    {
+     "t": 1164,
+     "title": "همکاری با خود کاربر به‌جای ردیابی | Working with the user instead of passive tracking"
+    },
+    {
+     "t": 1250,
+     "title": "اپ meCore: از عکس به پیشنهاد | The meCore app: from images to recommendations"
+    },
+    {
+     "t": 1296,
+     "title": "بازیگرها: مصرف‌کننده، برند، اینفلوئنسر | The players: consumers, brands, creators"
+    },
+    {
+     "t": 1391,
+     "title": "سلیقه‌ی اینفلوئنسر به‌عنوان فیلتر | A creator's taste as a filter"
+    },
+    {
+     "t": 1458,
+     "title": "چرا ChatGPT این کار رو نمی‌کنه؟ مخزن مرکزی سلیقه | Why not ChatGPT? A central taste repository"
+    },
+    {
+     "t": 1521,
+     "title": "دمو: meCore داخل Claude | Demo: meCore connector in Claude"
+    },
+    {
+     "t": 1601,
+     "title": "سلیقه فقط بصریه؟ embedding و مثال‌ها | Is taste only visual? Examples and embeddings"
+    },
+    {
+     "t": 1769,
+     "title": "مدل کسب‌وکار: affiliate، API و MCP | Business model: affiliate, API and MCP"
+    },
+    {
+     "t": 1826,
+     "title": "Technology Licensing و درس Dolby | Technology licensing: the Dolby lesson"
+    },
+    {
+     "t": 1877,
+     "title": "اشتراک پریمیوم | Premium subscription"
+    },
+    {
+     "t": 1941,
+     "title": "اندازه‌ی بازار شخصی‌سازی | The personalization market"
+    },
+    {
+     "t": 2052,
+     "title": "چرا اول فشن، بعد وسایل خونه | Why fashion first, then home"
+    },
+    {
+     "t": 2115,
+     "title": "TAM، SAM و بحث سر عددها | TAM, SAM and debating the numbers"
+    },
+    {
+     "t": 2235,
+     "title": "فرق meCore با بقیه | What makes meCore different"
+    },
+    {
+     "t": 2324,
+     "title": "رقبا: Daydream | Competitors: Daydream"
+    },
+    {
+     "t": 2389,
+     "title": "Pinterest | Pinterest"
+    },
+    {
+     "t": 2442,
+     "title": "Stitch Fix | Stitch Fix"
+    },
+    {
+     "t": 2529,
+     "title": "چرا الان؟ | Why now?"
+    },
+    {
+     "t": 2639,
+     "title": "مشاورها | Advisors"
+    },
+    {
+     "t": 2713,
+     "title": "چطور با meCore در ارتباط باشیم و راند سرمایه‌گذاری | How to connect, and the open funding round"
+    },
+    {
+     "t": 2807,
+     "title": "آینده‌ی AI از نگاه گلناز | Golnaz on the future of AI"
+    },
+    {
+     "t": 2937,
+     "title": "الان وقت خوبیه برای استارتاپ؟ | Is now a good time for a startup?"
+    },
+    {
+     "t": 2991,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ]
   },
   {
    "id": "JoRmERbgalc",
    "title": "40. آگاهی مصنوعی | Artificial Consciousness [Persian]",
    "duration": 1305,
    "date": "2026-07-19",
-   "description": "https://www.anthropic.com/research/gl...",
+   "description": "📄 Anthropic research: https://www.anthropic.com/research/global-workspace\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n1:03 نظریه‌ی Global Workspace | Global Workspace theory\n1:23 ناخودآگاه یه ماشین محاسباتی پیچیده‌ست | The unconscious is a powerful computing machine\n1:55 آزمایش عددهای نادیده | The unseen-numbers experiment\n3:14 خودآگاهی و فیلتر توجه | Consciousness and the attention filter\n4:17 ویژگی‌های خودآگاهی: حافظه | Properties of consciousness: memory\n4:39 خلاقیت و آزمایش رنگ جوهر | Creativity and the ink-color (Stroop) test\n5:48 ارادی بودن و workspace | Voluntary control and the workspace\n6:20 ادعای Anthropic: یه workspace داخل مدل | Anthropic's claim: a workspace inside the model\n6:58 J-space و Jacobian | J-space and the Jacobian\n7:46 مثال: تا پنج بشمار | Example: count to five\n9:09 رنگ سیاره‌ی چهارم | The color of the fourth planet\n9:49 ریاضی، کد و ASCII art | Math, code and ASCII art\n10:35 تشخیص prompt injection | Detecting prompt injection\n11:07 دستکاری فکر: از soccer به rugby | Steering a thought: soccer to rugby\n12:04 تزریق فکر رعد و برق | Injecting a thought about lightning\n12:44 فکر پنهان به پرتقال و ۹ منهای ۲ | Hidden thoughts: oranges and 9 minus 2\n14:10 عوض کردن عنکبوت با مورچه، فرانسه با چین | Swapping spider for ant, France for China\n15:19 بخش ناخودآگاه مدل: اسپانیایی و فرانسوی | The model's unconscious: Spanish vs. French\n16:40 سناریوی باج‌گیری (blackmail) | The blackmail scenario\n18:23 جعل عدد و فریبکاری | Faking numbers and deception\n19:01 فکرهای یه مدل خلافکار | Inside a \"criminal\" model's thoughts\n19:38 خودآگاه هست یا نه؟ چرا مهمه | Conscious or not, and why it matters\n21:04 رباتی که تنها تو خونه می‌ترسه | The robot afraid of being home alone\n\n#هوش_مصنوعی #خودآگاهی #Anthropic #Interpretability #Consciousness",
    "n": 40,
    "name": "آگاهی مصنوعی | Artificial Consciousness",
    "live": false,
@@ -2037,6 +2888,115 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 63,
+     "title": "نظریه‌ی Global Workspace | Global Workspace theory"
+    },
+    {
+     "t": 83,
+     "title": "ناخودآگاه یه ماشین محاسباتی پیچیده‌ست | The unconscious is a powerful computing machine"
+    },
+    {
+     "t": 115,
+     "title": "آزمایش عددهای نادیده | The unseen-numbers experiment"
+    },
+    {
+     "t": 194,
+     "title": "خودآگاهی و فیلتر توجه | Consciousness and the attention filter"
+    },
+    {
+     "t": 257,
+     "title": "ویژگی‌های خودآگاهی: حافظه | Properties of consciousness: memory"
+    },
+    {
+     "t": 279,
+     "title": "خلاقیت و آزمایش رنگ جوهر | Creativity and the ink-color (Stroop) test"
+    },
+    {
+     "t": 348,
+     "title": "ارادی بودن و workspace | Voluntary control and the workspace"
+    },
+    {
+     "t": 380,
+     "title": "ادعای Anthropic: یه workspace داخل مدل | Anthropic's claim: a workspace inside the model"
+    },
+    {
+     "t": 418,
+     "title": "J-space و Jacobian | J-space and the Jacobian"
+    },
+    {
+     "t": 466,
+     "title": "مثال: تا پنج بشمار | Example: count to five"
+    },
+    {
+     "t": 549,
+     "title": "رنگ سیاره‌ی چهارم | The color of the fourth planet"
+    },
+    {
+     "t": 589,
+     "title": "ریاضی، کد و ASCII art | Math, code and ASCII art"
+    },
+    {
+     "t": 635,
+     "title": "تشخیص prompt injection | Detecting prompt injection"
+    },
+    {
+     "t": 667,
+     "title": "دستکاری فکر: از soccer به rugby | Steering a thought: soccer to rugby"
+    },
+    {
+     "t": 724,
+     "title": "تزریق فکر رعد و برق | Injecting a thought about lightning"
+    },
+    {
+     "t": 764,
+     "title": "فکر پنهان به پرتقال و ۹ منهای ۲ | Hidden thoughts: oranges and 9 minus 2"
+    },
+    {
+     "t": 850,
+     "title": "عوض کردن عنکبوت با مورچه، فرانسه با چین | Swapping spider for ant, France for China"
+    },
+    {
+     "t": 919,
+     "title": "بخش ناخودآگاه مدل: اسپانیایی و فرانسوی | The model's unconscious: Spanish vs. French"
+    },
+    {
+     "t": 1000,
+     "title": "سناریوی باج‌گیری (blackmail) | The blackmail scenario"
+    },
+    {
+     "t": 1103,
+     "title": "جعل عدد و فریبکاری | Faking numbers and deception"
+    },
+    {
+     "t": 1141,
+     "title": "فکرهای یه مدل خلافکار | Inside a \"criminal\" model's thoughts"
+    },
+    {
+     "t": 1178,
+     "title": "خودآگاه هست یا نه؟ چرا مهمه | Conscious or not, and why it matters"
+    },
+    {
+     "t": 1264,
+     "title": "رباتی که تنها تو خونه می‌ترسه | The robot afraid of being home alone"
+    }
+   ],
+   "links": [
+    "https://www.anthropic.com/research/global-workspace"
+   ],
+   "linkinfo": {
+    "https://www.anthropic.com/research/global-workspace": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "A global workspace in language models",
+     "about": "Interpretability research on Claude's internal thoughts."
+    }
    }
   },
   {
@@ -2253,7 +3213,7 @@
    "title": "38. فرمت باز دانش با امیر حرمتی | Open Knowledge Format by Amir Hormati [Persian]",
    "duration": 3396,
    "date": "2026-07-03",
-   "description": "https://cloud.google.com/blog/product...\n\n  / amir-hormati-972a5524  ",
+   "description": "📰 Google Cloud blog, Open Knowledge Format: https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing\n👤 Amir Hormati on LinkedIn: https://www.linkedin.com/in/amir-hormati-972a5524/\n\nفصل‌ها | Chapters\n0:00 مقدمه: OKF و مهمان برنامه | Intro: OKF and today's guest\n0:50 آشنایی از دانشگاه میشیگان | How we met: the University of Michigan\n1:36 نویسنده‌های OKF | Who wrote OKF\n2:04 دکترا و Microsoft Research | PhD and Microsoft Research\n3:30 ده سال پردازش داده در گوگل | A decade of data processing at Google\n4:28 Databricks و AI برای بیزنس یوزرها | Databricks and AI for business users\n7:30 برگشت به گوگل | Back to Google\n8:04 از مهندس تا Director و برگشت به مهندسی | From engineer to director and back\n10:16 چرا مدیرها دارن برمی‌گردن سراغ کد | Why managers are going back to coding\n11:50 بریم سراغ OKF: هایپ یوتیوب | On to OKF: the YouTube hype\n12:28 OKF از کجا شروع شد | Where the idea for OKF came from\n13:14 Skills در برابر context | Skills vs. context\n14:28 از fine-tuning و Prompt Engineering تا RAG | From fine-tuning and prompt engineering to RAG\n15:44 مثال: سال مالی یه شرکت | Example: a company's fiscal year\n17:34 RAG و context engineering | RAG and context engineering\n18:12 مدل‌ها در استفاده از tool خیلی خوب شدن | Models got good at using tools\n19:02 Claude Code یعنی مدل به‌علاوه‌ی ابزار | Claude Code is a model plus tools\n20:38 ایندکس کردن کد یا جستجو با ابزار | Indexing code vs. searching with tools\n22:10 Skill ها عمومی‌ان، knowledge مال هر بیزنسه | Skills are generic, knowledge is per business\n23:41 مسابقه برای جمع کردن context | The race to collect context\n24:24 LLM Wiki آندری کارپاتی | Andrej Karpathy's LLM Wiki\n26:04 چرا LLM Wiki به درد می‌خوره | Why the LLM Wiki works\n28:04 LLM Wiki در گوگل و enrichment agent ها | LLM wikis at Google and enrichment agents\n30:23 مشکل: knowledge قابل حمل نبود | The problem: knowledge wasn't portable\n31:17 چرا استاندارد: فیلدهای required، منبع و اعتماد | Why a standard: required fields, provenance and trust\n32:43 نسخه‌ی 0.1 و 0.2 | Versions 0.1 and 0.2\n33:35 مرور spec.md و Knowledge Catalog | Walking through spec.md and Knowledge Catalog\n34:17 سادگی OKF: ساختن و verify با Claude Code | OKF's simplicity: generate and verify with Claude Code\n35:36 سرو کردن knowledge در یه سازمان بزرگ | Serving knowledge across a large organization\n38:52 index.md و progressive disclosure | index.md and progressive disclosure\n41:57 فایل‌های concept و front matter | Concept files and front matter\n43:34 مثال: جدول BigQuery، join و منبع داده | Example: a BigQuery table, joins and provenance\n44:51 cross-linking و نسخه‌ی بعدی | Cross-linking and the next version\n45:28 AI شغل‌هامون رو می‌گیره؟ | Will AI take our jobs?\n46:56 آینده‌ی کدنویسی | The future of writing code\n47:42 هنوز باید کدنویسی یاد گرفت؟ | Should students still learn to code?\n50:38 رقابت آمریکا و چین | The US–China AI race\n51:21 گوگل در برابر OpenAI | Google vs. OpenAI\n53:14 چین: GPU، compute و اعتماد | China: GPUs, compute and tru",
    "n": 38,
    "name": "فرمت باز دانش با امیر حرمتی | Open Knowledge Format by Amir Hormati",
    "live": false,
@@ -2328,6 +3288,179 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه: OKF و مهمان برنامه | Intro: OKF and today's guest"
+    },
+    {
+     "t": 50,
+     "title": "آشنایی از دانشگاه میشیگان | How we met: the University of Michigan"
+    },
+    {
+     "t": 96,
+     "title": "نویسنده‌های OKF | Who wrote OKF"
+    },
+    {
+     "t": 124,
+     "title": "دکترا و Microsoft Research | PhD and Microsoft Research"
+    },
+    {
+     "t": 210,
+     "title": "ده سال پردازش داده در گوگل | A decade of data processing at Google"
+    },
+    {
+     "t": 268,
+     "title": "Databricks و AI برای بیزنس یوزرها | Databricks and AI for business users"
+    },
+    {
+     "t": 450,
+     "title": "برگشت به گوگل | Back to Google"
+    },
+    {
+     "t": 484,
+     "title": "از مهندس تا Director و برگشت به مهندسی | From engineer to director and back"
+    },
+    {
+     "t": 616,
+     "title": "چرا مدیرها دارن برمی‌گردن سراغ کد | Why managers are going back to coding"
+    },
+    {
+     "t": 710,
+     "title": "بریم سراغ OKF: هایپ یوتیوب | On to OKF: the YouTube hype"
+    },
+    {
+     "t": 748,
+     "title": "OKF از کجا شروع شد | Where the idea for OKF came from"
+    },
+    {
+     "t": 794,
+     "title": "Skills در برابر context | Skills vs. context"
+    },
+    {
+     "t": 868,
+     "title": "از fine-tuning و Prompt Engineering تا RAG | From fine-tuning and prompt engineering to RAG"
+    },
+    {
+     "t": 944,
+     "title": "مثال: سال مالی یه شرکت | Example: a company's fiscal year"
+    },
+    {
+     "t": 1054,
+     "title": "RAG و context engineering | RAG and context engineering"
+    },
+    {
+     "t": 1092,
+     "title": "مدل‌ها در استفاده از tool خیلی خوب شدن | Models got good at using tools"
+    },
+    {
+     "t": 1142,
+     "title": "Claude Code یعنی مدل به‌علاوه‌ی ابزار | Claude Code is a model plus tools"
+    },
+    {
+     "t": 1238,
+     "title": "ایندکس کردن کد یا جستجو با ابزار | Indexing code vs. searching with tools"
+    },
+    {
+     "t": 1330,
+     "title": "Skill ها عمومی‌ان، knowledge مال هر بیزنسه | Skills are generic, knowledge is per business"
+    },
+    {
+     "t": 1421,
+     "title": "مسابقه برای جمع کردن context | The race to collect context"
+    },
+    {
+     "t": 1464,
+     "title": "LLM Wiki آندری کارپاتی | Andrej Karpathy's LLM Wiki"
+    },
+    {
+     "t": 1564,
+     "title": "چرا LLM Wiki به درد می‌خوره | Why the LLM Wiki works"
+    },
+    {
+     "t": 1684,
+     "title": "LLM Wiki در گوگل و enrichment agent ها | LLM wikis at Google and enrichment agents"
+    },
+    {
+     "t": 1823,
+     "title": "مشکل: knowledge قابل حمل نبود | The problem: knowledge wasn't portable"
+    },
+    {
+     "t": 1877,
+     "title": "چرا استاندارد: فیلدهای required، منبع و اعتماد | Why a standard: required fields, provenance and trust"
+    },
+    {
+     "t": 1963,
+     "title": "نسخه‌ی 0.1 و 0.2 | Versions 0.1 and 0.2"
+    },
+    {
+     "t": 2015,
+     "title": "مرور spec.md و Knowledge Catalog | Walking through spec.md and Knowledge Catalog"
+    },
+    {
+     "t": 2057,
+     "title": "سادگی OKF: ساختن و verify با Claude Code | OKF's simplicity: generate and verify with Claude Code"
+    },
+    {
+     "t": 2136,
+     "title": "سرو کردن knowledge در یه سازمان بزرگ | Serving knowledge across a large organization"
+    },
+    {
+     "t": 2332,
+     "title": "index.md و progressive disclosure | index.md and progressive disclosure"
+    },
+    {
+     "t": 2517,
+     "title": "فایل‌های concept و front matter | Concept files and front matter"
+    },
+    {
+     "t": 2614,
+     "title": "مثال: جدول BigQuery، join و منبع داده | Example: a BigQuery table, joins and provenance"
+    },
+    {
+     "t": 2691,
+     "title": "cross-linking و نسخه‌ی بعدی | Cross-linking and the next version"
+    },
+    {
+     "t": 2728,
+     "title": "AI شغل‌هامون رو می‌گیره؟ | Will AI take our jobs?"
+    },
+    {
+     "t": 2816,
+     "title": "آینده‌ی کدنویسی | The future of writing code"
+    },
+    {
+     "t": 2862,
+     "title": "هنوز باید کدنویسی یاد گرفت؟ | Should students still learn to code?"
+    },
+    {
+     "t": 3038,
+     "title": "رقابت آمریکا و چین | The US–China AI race"
+    },
+    {
+     "t": 3081,
+     "title": "گوگل در برابر OpenAI | Google vs. OpenAI"
+    },
+    {
+     "t": 3194,
+     "title": "چین: GPU، compute و اعتماد | China: GPUs, compute and trust"
+    },
+    {
+     "t": 3362,
+     "title": "جمع‌بندی و لینکدین | Wrap-up and LinkedIn"
+    }
+   ],
+   "links": [
+    "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing"
+   ],
+   "linkinfo": {
+    "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "How the Open Knowledge Format can improve data sharing | Google Cloud Blog",
+     "about": "Learn how the Open Knowledge Format helps secure data sharing and improves collaboration across teams with standardized documentation."
+    }
    }
   },
   {
@@ -2335,7 +3468,7 @@
    "title": "دمو ۳: نرم‌افزارهای تک‌کاربره | Demo 3: Single-User Software by Parsa Razavi [Persian]",
    "duration": 1445,
    "date": "2026-06-28",
-   "description": "rubitech:   / rubitech.school  \n\nLinkedin:   / parsa-razavi  \nCode: https://github.com/parsarazaviam/self...",
+   "description": "🏫 Rubitech: https://www.instagram.com/rubitech.school\n👤 Parsa Razavi (LinkedIn): https://www.linkedin.com/in/parsa-razavi/\n💻 Code (SelfCode): https://github.com/parsarazaviam/selfcode\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:29 معرفی پارسا رضوی | Meet Parsa Razavi\n1:18 روبی‌تک: لپ‌تاپ برای نوجوان‌های کم‌برخوردار | Rubitech: laptops for underprivileged teens\n2:46 انقلاب نرم‌افزار تک‌کاربره | The single-user software revolution\n4:31 هر کس نرم‌افزار خودش رو می‌سازه | Everyone builds their own software\n4:49 مثال: اپ فیلم بر اساس کارگردان با Codex | Example: a director-based movie app with Codex\n6:14 آینده: ساختن اپ داخل ChatGPT | Prediction: apps made inside ChatGPT\n7:07 آموزش شخصی‌سازی‌شده | Personalized education\n8:49 مشکل تمرین در دوره‌های آنلاین | The practice problem in online courses\n9:48 ایجنت‌های کدنویسی و افزونه‌ی VS Code | Coding agents and a VS Code extension\n10:53 دمو SelfCode با Cursor و Next.js | SelfCode demo, built with Cursor and Next.js\n11:39 مدل لوکال با LM Studio و Gemma | Local models with LM Studio and Gemma\n12:17 ساختن roadmap یادگیری | Building a learning roadmap\n13:18 انتخاب مبحث و ساختن تمرین | Picking topics and generating exercises\n14:11 امتیاز مهارت | Skill score\n15:03 حل تمرین و اجرای کد | Solving an exercise and running the code\n16:21 چت با معلم خصوصی AI | Chatting with the AI tutor\n17:19 پروژه‌ی قبلی: جزوه‌ساز PDF با AI | Earlier project: an AI course-notes PDF maker\n19:09 LaTeX و ساختن ابزار جزوه | LaTeX and building the notes tool\n20:23 آینده‌ی نرم‌افزار مثل موسیقی | The future of software, like music\n22:15 توزیع مهم‌تر از خود محصول | Distribution beats the product\n23:25 توصیه: برای نیاز خودتون بسازید | Advice: build for your own needs\n\n#هوش_مصنوعی #برنامه_نویسی #VibeCoding #AICoding #LocalLLM",
    "name": "دمو ۳: نرم‌افزارهای تک‌کاربره | Demo 3: Single-User Software by Parsa Razavi [Persian]",
    "live": false,
    "ai": {
@@ -2416,6 +3549,110 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 29,
+     "title": "معرفی پارسا رضوی | Meet Parsa Razavi"
+    },
+    {
+     "t": 78,
+     "title": "روبی‌تک: لپ‌تاپ برای نوجوان‌های کم‌برخوردار | Rubitech: laptops for underprivileged teens"
+    },
+    {
+     "t": 166,
+     "title": "انقلاب نرم‌افزار تک‌کاربره | The single-user software revolution"
+    },
+    {
+     "t": 271,
+     "title": "هر کس نرم‌افزار خودش رو می‌سازه | Everyone builds their own software"
+    },
+    {
+     "t": 289,
+     "title": "مثال: اپ فیلم بر اساس کارگردان با Codex | Example: a director-based movie app with Codex"
+    },
+    {
+     "t": 374,
+     "title": "آینده: ساختن اپ داخل ChatGPT | Prediction: apps made inside ChatGPT"
+    },
+    {
+     "t": 427,
+     "title": "آموزش شخصی‌سازی‌شده | Personalized education"
+    },
+    {
+     "t": 529,
+     "title": "مشکل تمرین در دوره‌های آنلاین | The practice problem in online courses"
+    },
+    {
+     "t": 588,
+     "title": "ایجنت‌های کدنویسی و افزونه‌ی VS Code | Coding agents and a VS Code extension"
+    },
+    {
+     "t": 653,
+     "title": "دمو SelfCode با Cursor و Next.js | SelfCode demo, built with Cursor and Next.js"
+    },
+    {
+     "t": 699,
+     "title": "مدل لوکال با LM Studio و Gemma | Local models with LM Studio and Gemma"
+    },
+    {
+     "t": 737,
+     "title": "ساختن roadmap یادگیری | Building a learning roadmap"
+    },
+    {
+     "t": 798,
+     "title": "انتخاب مبحث و ساختن تمرین | Picking topics and generating exercises"
+    },
+    {
+     "t": 851,
+     "title": "امتیاز مهارت | Skill score"
+    },
+    {
+     "t": 903,
+     "title": "حل تمرین و اجرای کد | Solving an exercise and running the code"
+    },
+    {
+     "t": 981,
+     "title": "چت با معلم خصوصی AI | Chatting with the AI tutor"
+    },
+    {
+     "t": 1039,
+     "title": "پروژه‌ی قبلی: جزوه‌ساز PDF با AI | Earlier project: an AI course-notes PDF maker"
+    },
+    {
+     "t": 1149,
+     "title": "LaTeX و ساختن ابزار جزوه | LaTeX and building the notes tool"
+    },
+    {
+     "t": 1223,
+     "title": "آینده‌ی نرم‌افزار مثل موسیقی | The future of software, like music"
+    },
+    {
+     "t": 1335,
+     "title": "توزیع مهم‌تر از خود محصول | Distribution beats the product"
+    },
+    {
+     "t": 1405,
+     "title": "توصیه: برای نیاز خودتون بسازید | Advice: build for your own needs"
+    }
+   ],
+   "links": [
+    "https://github.com/parsarazaviam/selfcode"
+   ],
+   "linkinfo": {
+    "https://github.com/parsarazaviam/selfcode": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "parsarazaviam/selfcode",
+     "about": "The VS Code that teaches you — multi-language coding workbench with AI coach and local Ollama support",
+     "stars": 5,
+     "lang": "TypeScript"
+    }
    }
   },
   {
@@ -2624,9 +3861,9 @@
   {
    "id": "Ne-zbyl4Suc",
    "title": "36. مهندسی لوپ | Fable/Mythos, Loop Engineering [Persian]",
-   "duration": 1768,
+   "duration": 1767,
    "date": "2026-06-11",
-   "description": "https://www.anthropic.com/institute/r...\nhttps://openai.com/index/built-to-ben...\nhttps://www.anthropic.com/news/claude...\nhttps://platform.claude.com/docs/en/b...",
+   "description": "📄 Anthropic, Recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement\n📄 OpenAI, Built to benefit everyone (our plan): https://openai.com/index/built-to-benefit-everyone-our-plan/\n📰 Claude Fable 5 & Mythos 5 announcement: https://www.anthropic.com/news/claude-fable-5-mythos-5\n📘 Prompting Claude Fable 5 (docs): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:34 Mythos و ادعای «خیلی خطرناکه» | Anthropic's Mythos and the \"too dangerous\" claim\n1:01 IPO و هایپ شرکت‌ها | IPOs and the hype\n1:44 Mythos، ترامپ و executive order | Mythos, Trump and the executive order\n2:44 Fable: همون Mythos با safeguard | Fable: Mythos with safeguards\n3:00 طول کار قابل‌اطمینان هر چهار ماه دو برابر | Reliable task length doubles every four months\n4:12 از ChatGPT تا Cursor و ایجنت‌ها | From ChatGPT to Cursor to agents\n5:26 Loop Engineering به‌جای Prompt Engineering | Loop engineering replaces prompt engineering\n6:13 لوپ چیه؟ هدف و شرط پایانی | What is a loop? Goal and stop condition\n8:04 خط کد هر نفر در Anthropic | Lines of code per engineer at Anthropic\n9:10 کیفیت کد، خوانایی و پیدا کردن باگ | Code quality, readability and bug finding\n11:17 بسته شدن لوپ: AI که AI بهتر می‌سازه | Closing the loop: AI building better AI\n12:01 سه سناریو و یه نهاد جهانی | Three scenarios and a global organization\n13:53 برنامه‌ی OpenAI: AGI برای همه | OpenAI's plan: AGI for everyone\n15:26 عرضه‌ی Fable و safeguard ها | Fable's release and its safeguards\n16:23 ممنوعیت استفاده برای ساخت LLM | Blocking its use for building LLMs\n18:33 Fable چه فرقی کرده | What's new in Fable\n19:00 مثال‌ها: Lovable، Minecraft، مترو دهلی | Examples: Lovable, Minecraft, Delhi metro and more\n21:13 امتحان خودم: انیمیشن ساعت | My test: a watch animation\n22:02 دستور /goal، verifier و مصرف توکن | The /goal command, the verifier and token usage\n24:06 ضرب ماتریس ۲۰۰۰ برابر سریع‌تر | Making matrix multiplication 2000x faster\n26:20 راهنمای prompting و لوپ در Claude Code | The prompting guide and loops in Claude Code\n27:38 Noam Brown: مقایسه‌ی مدل‌ها با هزینه‌ی توکن | Noam Brown: compare models by token cost\n29:07 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #Claude #Anthropic #LoopEngineering #ایجنت #AIAgents",
    "n": 36,
    "name": "مهندسی لوپ | Fable/Mythos, Loop Engineering",
    "live": false,
@@ -2713,6 +3950,136 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 34,
+     "title": "Mythos و ادعای «خیلی خطرناکه» | Anthropic's Mythos and the \"too dangerous\" claim"
+    },
+    {
+     "t": 61,
+     "title": "IPO و هایپ شرکت‌ها | IPOs and the hype"
+    },
+    {
+     "t": 104,
+     "title": "Mythos، ترامپ و executive order | Mythos, Trump and the executive order"
+    },
+    {
+     "t": 164,
+     "title": "Fable: همون Mythos با safeguard | Fable: Mythos with safeguards"
+    },
+    {
+     "t": 180,
+     "title": "طول کار قابل‌اطمینان هر چهار ماه دو برابر | Reliable task length doubles every four months"
+    },
+    {
+     "t": 252,
+     "title": "از ChatGPT تا Cursor و ایجنت‌ها | From ChatGPT to Cursor to agents"
+    },
+    {
+     "t": 326,
+     "title": "Loop Engineering به‌جای Prompt Engineering | Loop engineering replaces prompt engineering"
+    },
+    {
+     "t": 373,
+     "title": "لوپ چیه؟ هدف و شرط پایانی | What is a loop? Goal and stop condition"
+    },
+    {
+     "t": 484,
+     "title": "خط کد هر نفر در Anthropic | Lines of code per engineer at Anthropic"
+    },
+    {
+     "t": 550,
+     "title": "کیفیت کد، خوانایی و پیدا کردن باگ | Code quality, readability and bug finding"
+    },
+    {
+     "t": 677,
+     "title": "بسته شدن لوپ: AI که AI بهتر می‌سازه | Closing the loop: AI building better AI"
+    },
+    {
+     "t": 721,
+     "title": "سه سناریو و یه نهاد جهانی | Three scenarios and a global organization"
+    },
+    {
+     "t": 833,
+     "title": "برنامه‌ی OpenAI: AGI برای همه | OpenAI's plan: AGI for everyone"
+    },
+    {
+     "t": 926,
+     "title": "عرضه‌ی Fable و safeguard ها | Fable's release and its safeguards"
+    },
+    {
+     "t": 983,
+     "title": "ممنوعیت استفاده برای ساخت LLM | Blocking its use for building LLMs"
+    },
+    {
+     "t": 1113,
+     "title": "Fable چه فرقی کرده | What's new in Fable"
+    },
+    {
+     "t": 1140,
+     "title": "مثال‌ها: Lovable، Minecraft، مترو دهلی | Examples: Lovable, Minecraft, Delhi metro and more"
+    },
+    {
+     "t": 1273,
+     "title": "امتحان خودم: انیمیشن ساعت | My test: a watch animation"
+    },
+    {
+     "t": 1322,
+     "title": "دستور /goal، verifier و مصرف توکن | The /goal command, the verifier and token usage"
+    },
+    {
+     "t": 1446,
+     "title": "ضرب ماتریس ۲۰۰۰ برابر سریع‌تر | Making matrix multiplication 2000x faster"
+    },
+    {
+     "t": 1580,
+     "title": "راهنمای prompting و لوپ در Claude Code | The prompting guide and loops in Claude Code"
+    },
+    {
+     "t": 1658,
+     "title": "Noam Brown: مقایسه‌ی مدل‌ها با هزینه‌ی توکن | Noam Brown: compare models by token cost"
+    },
+    {
+     "t": 1747,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ],
+   "links": [
+    "https://www.anthropic.com/institute/recursive-self-improvement",
+    "https://openai.com/index/built-to-benefit-everyone-our-plan/",
+    "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5"
+   ],
+   "linkinfo": {
+    "https://www.anthropic.com/institute/recursive-self-improvement": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "When AI builds itself",
+     "about": "Our progress toward recursive self-improvement, and its implications."
+    },
+    "https://openai.com/index/built-to-benefit-everyone-our-plan/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Built to benefit everyone: our plan",
+     "about": "A vision for the future of AI, focusing on access, safety, and shared prosperity as OpenAI works to ensure AGI benefits everyone."
+    },
+    "https://www.anthropic.com/news/claude-fable-5-mythos-5": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Claude Fable 5 and Claude Mythos 5",
+     "about": "Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use."
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Prompting Claude Fable 5",
+     "about": "Behavioral differences and prompting patterns for Claude Fable 5 and Claude Mythos 5, covering effort, instruction following, long runs, memory, and scaffolding changes."
+    }
    }
   },
   {
@@ -3106,7 +4473,7 @@
    "title": "دمو ۲: سگمنتیشن سه‌بعدی با SAM | Demo 2: SAM and 3D Segmentation by Kasra Derakhshandeh [Persian]",
    "duration": 1983,
    "date": "2025-12-21",
-   "description": "  / kderakhs  \nhttps://research.google/blog/titans-m...",
+   "description": "👤 Kasra Derakhshandeh (LinkedIn): https://www.linkedin.com/in/kderakhs/\n📝 Blog, Titans + MIRAS: helping AI have long-term memory: https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:36 روش ساندویچ برای انتقاد | The sandwich method for criticism\n1:59 NeurIPS و ایرانی‌هاش | NeurIPS and the Iranians there\n2:48 Titans و MIRAS: حافظه‌ی بلندمدت برای AI | Titans and MIRAS: long-term memory for AI\n4:27 مهمون امروز | Today's guest\n5:06 معرفی کسری درخشنده | Meet Kasra Derakhshandeh\n6:01 PhD در AI ارزشش رو داره؟ | Is a PhD in AI worth it?\n7:08 آکادمی، صنعت یا استارتاپ؟ | Academia, industry or startups?\n8:35 شروع ارائه | The talk begins\n9:07 فاندیشن مدل چیه؟ | What is a foundation model?\n10:04 مثال‌ها: GPT-4، DINOv2، CLIP و SAM | Examples: GPT-4, DINOv2, CLIP and SAM\n11:04 سگمنتیشن چیه؟ | What is segmentation?\n11:51 SAM: مدل Segment Anything از Meta | SAM: Meta's Segment Anything\n13:04 SAM 2: سگمنت ویدیو با memory bank | SAM 2: video segmentation with a memory bank\n14:09 SAM 3 و text prompt | SAM 3 and text prompts\n14:38 دمو: سگمنت تصویر با متن | Demo: segmenting an image from text\n15:43 دمو: ترک کردن توپ در فوتبال | Demo: tracking the ball in a football video\n17:07 SAM2Long و مشکل ترکینگ | SAM2Long and tracking failures\n17:32 استفاده از SAM در کد | Using SAM in code\n20:18 سگمنتیشن سه‌بعدی و point cloud | 3D segmentation and point clouds\n20:58 چالش لیبل: weakly و semi-supervised | The labeling problem: weakly and semi-supervised learning\n22:23 لیبل‌زدن خودکار سه‌بعدی با SAM | Auto-labeling 3D points with SAM\n23:52 رأی اکثریت و نتایج | Majority vote and results\n24:58 projection از سه‌بعدی به دوبعدی | Projecting 3D points into 2D\n26:29 فیلتر نقاط با depth | Filtering points with depth\n27:39 Depth Anything V2 | Depth Anything V2\n28:04 جمع‌بندی ارائه | Talk wrap-up\n28:42 نمایش point cloud | Looking at a point cloud\n29:51 رومبا، Matic و نقشه‌ی سه‌بعدی خونه | Roomba, Matic and 3D home mapping\n31:25 پژوهش‌های کسری | Kasra's own research\n32:23 کار فعلی: 3D tracking و reconstruction | Current work: 3D tracking and reconstruction\n\n#هوش_مصنوعی #بینایی_ماشین #SegmentAnything #ComputerVision #3DSegmentation",
    "name": "دمو ۲: سگمنتیشن سه‌بعدی با SAM | Demo 2: SAM and 3D Segmentation by Kasra Derakhshandeh [Persian]",
    "live": false,
    "ai": {
@@ -3180,7 +4547,136 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 36,
+     "title": "روش ساندویچ برای انتقاد | The sandwich method for criticism"
+    },
+    {
+     "t": 119,
+     "title": "NeurIPS و ایرانی‌هاش | NeurIPS and the Iranians there"
+    },
+    {
+     "t": 168,
+     "title": "Titans و MIRAS: حافظه‌ی بلندمدت برای AI | Titans and MIRAS: long-term memory for AI"
+    },
+    {
+     "t": 267,
+     "title": "مهمون امروز | Today's guest"
+    },
+    {
+     "t": 306,
+     "title": "معرفی کسری درخشنده | Meet Kasra Derakhshandeh"
+    },
+    {
+     "t": 361,
+     "title": "PhD در AI ارزشش رو داره؟ | Is a PhD in AI worth it?"
+    },
+    {
+     "t": 428,
+     "title": "آکادمی، صنعت یا استارتاپ؟ | Academia, industry or startups?"
+    },
+    {
+     "t": 515,
+     "title": "شروع ارائه | The talk begins"
+    },
+    {
+     "t": 547,
+     "title": "فاندیشن مدل چیه؟ | What is a foundation model?"
+    },
+    {
+     "t": 604,
+     "title": "مثال‌ها: GPT-4، DINOv2، CLIP و SAM | Examples: GPT-4, DINOv2, CLIP and SAM"
+    },
+    {
+     "t": 664,
+     "title": "سگمنتیشن چیه؟ | What is segmentation?"
+    },
+    {
+     "t": 711,
+     "title": "SAM: مدل Segment Anything از Meta | SAM: Meta's Segment Anything"
+    },
+    {
+     "t": 784,
+     "title": "SAM 2: سگمنت ویدیو با memory bank | SAM 2: video segmentation with a memory bank"
+    },
+    {
+     "t": 849,
+     "title": "SAM 3 و text prompt | SAM 3 and text prompts"
+    },
+    {
+     "t": 878,
+     "title": "دمو: سگمنت تصویر با متن | Demo: segmenting an image from text"
+    },
+    {
+     "t": 943,
+     "title": "دمو: ترک کردن توپ در فوتبال | Demo: tracking the ball in a football video"
+    },
+    {
+     "t": 1027,
+     "title": "SAM2Long و مشکل ترکینگ | SAM2Long and tracking failures"
+    },
+    {
+     "t": 1052,
+     "title": "استفاده از SAM در کد | Using SAM in code"
+    },
+    {
+     "t": 1218,
+     "title": "سگمنتیشن سه‌بعدی و point cloud | 3D segmentation and point clouds"
+    },
+    {
+     "t": 1258,
+     "title": "چالش لیبل: weakly و semi-supervised | The labeling problem: weakly and semi-supervised learning"
+    },
+    {
+     "t": 1343,
+     "title": "لیبل‌زدن خودکار سه‌بعدی با SAM | Auto-labeling 3D points with SAM"
+    },
+    {
+     "t": 1432,
+     "title": "رأی اکثریت و نتایج | Majority vote and results"
+    },
+    {
+     "t": 1498,
+     "title": "projection از سه‌بعدی به دوبعدی | Projecting 3D points into 2D"
+    },
+    {
+     "t": 1589,
+     "title": "فیلتر نقاط با depth | Filtering points with depth"
+    },
+    {
+     "t": 1659,
+     "title": "Depth Anything V2 | Depth Anything V2"
+    },
+    {
+     "t": 1684,
+     "title": "جمع‌بندی ارائه | Talk wrap-up"
+    },
+    {
+     "t": 1722,
+     "title": "نمایش point cloud | Looking at a point cloud"
+    },
+    {
+     "t": 1791,
+     "title": "رومبا، Matic و نقشه‌ی سه‌بعدی خونه | Roomba, Matic and 3D home mapping"
+    },
+    {
+     "t": 1885,
+     "title": "پژوهش‌های کسری | Kasra's own research"
+    },
+    {
+     "t": 1943,
+     "title": "کار فعلی: 3D tracking و reconstruction | Current work: 3D tracking and reconstruction"
+    }
+   ],
+   "links": [
+    "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/"
+   ]
   },
   {
    "id": "FZc_cvgFN10",
@@ -3790,7 +5286,7 @@
    "title": "27. چرا مدل‌ها همیشه یه جواب نمیدن؟ | Defeating Nondeterminism in LLM Inference [Persian]",
    "duration": 1505,
    "date": "2025-09-21",
-   "description": "https://thinkingmachines.ai/blog/defe...",
+   "description": "📝 Blog post (Thinking Machines Lab): https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/\n\nفصل‌ها | Chapters\n0:00 مقدمه: Mira Murati و Thinking Machines Lab | Intro: Mira Murati and Thinking Machines Lab\n2:04 nondeterminism چیه و چرا مهمه | What nondeterminism is and why it matters\n3:04 دیباگ سیستمی که deterministic نیست | Debugging a nondeterministic system\n4:51 خاموش کردن خلاقیت ChatGPT | Turning off ChatGPT's creativity\n5:42 پیش‌بینی توکن بعدی و temperature | Next-token scores and temperature\n7:20 جمع اعشاری و associativity | Floating-point addition and associativity\n9:32 floating point چطور کار می‌کنه | How floating point works\n11:02 مثال: از دست رفتن دقت | Example: losing precision\n12:52 آزمایش: ۱۰۲ جواب برای جمع ۸ عدد | Experiment: 102 different sums of 8 numbers\n14:44 چرا ضرب ماتریس معمولاً ثابته | Why matrix multiplication is usually reproducible\n15:30 CPU در برابر GPU و جمع موازی | CPU vs. GPU and parallel sums\n16:44 reduction در Transformer: RMSNorm، ضرب ماتریس و attention | Reductions in the Transformer: RMSNorm, matmul, attention\n17:54 batch کردن درخواست‌ها روی سرور | Batching requests on an inference server\n19:52 batch کوچیک و شکستن reduction | Small batches and split reductions\n21:09 چرا جواب به شلوغی سرور بستگی داره | Why the answer depends on server load\n22:04 راه‌حل: batch invariance | The fix: batch invariance\n23:00 هزینه‌ی سرعت: cuBLAS و vLLM | The speed cost: cuBLAS and vLLM\n24:24 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #مدل_زبانی #LLM #Nondeterminism #GPU",
    "n": 27,
    "name": "چرا مدل‌ها همیشه یه جواب نمیدن؟ | Defeating Nondeterminism in LLM Inference",
    "live": false,
@@ -3880,7 +5376,84 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه: Mira Murati و Thinking Machines Lab | Intro: Mira Murati and Thinking Machines Lab"
+    },
+    {
+     "t": 124,
+     "title": "nondeterminism چیه و چرا مهمه | What nondeterminism is and why it matters"
+    },
+    {
+     "t": 184,
+     "title": "دیباگ سیستمی که deterministic نیست | Debugging a nondeterministic system"
+    },
+    {
+     "t": 291,
+     "title": "خاموش کردن خلاقیت ChatGPT | Turning off ChatGPT's creativity"
+    },
+    {
+     "t": 342,
+     "title": "پیش‌بینی توکن بعدی و temperature | Next-token scores and temperature"
+    },
+    {
+     "t": 440,
+     "title": "جمع اعشاری و associativity | Floating-point addition and associativity"
+    },
+    {
+     "t": 572,
+     "title": "floating point چطور کار می‌کنه | How floating point works"
+    },
+    {
+     "t": 662,
+     "title": "مثال: از دست رفتن دقت | Example: losing precision"
+    },
+    {
+     "t": 772,
+     "title": "آزمایش: ۱۰۲ جواب برای جمع ۸ عدد | Experiment: 102 different sums of 8 numbers"
+    },
+    {
+     "t": 884,
+     "title": "چرا ضرب ماتریس معمولاً ثابته | Why matrix multiplication is usually reproducible"
+    },
+    {
+     "t": 930,
+     "title": "CPU در برابر GPU و جمع موازی | CPU vs. GPU and parallel sums"
+    },
+    {
+     "t": 1004,
+     "title": "reduction در Transformer: RMSNorm، ضرب ماتریس و attention | Reductions in the Transformer: RMSNorm, matmul, attention"
+    },
+    {
+     "t": 1074,
+     "title": "batch کردن درخواست‌ها روی سرور | Batching requests on an inference server"
+    },
+    {
+     "t": 1192,
+     "title": "batch کوچیک و شکستن reduction | Small batches and split reductions"
+    },
+    {
+     "t": 1269,
+     "title": "چرا جواب به شلوغی سرور بستگی داره | Why the answer depends on server load"
+    },
+    {
+     "t": 1324,
+     "title": "راه‌حل: batch invariance | The fix: batch invariance"
+    },
+    {
+     "t": 1380,
+     "title": "هزینه‌ی سرعت: cuBLAS و vLLM | The speed cost: cuBLAS and vLLM"
+    },
+    {
+     "t": 1464,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ],
+   "links": [
+    "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+   ]
   },
   {
    "id": "UCD_I-uRsVs",
@@ -4138,9 +5711,9 @@
   {
    "id": "t-EqvK_g5Zg",
    "title": "25. سریع‌تر ساختن با هوش مصنوعی | Overview of Building Faster with AI by Andrew Ng [Persian]",
-   "duration": 2151,
+   "duration": 2150,
    "date": "2025-07-13",
-   "description": "https://www.ycombinator.com/library/M...",
+   "description": "🎥 Andrew Ng: Building Faster with AI (Y Combinator): https://www.ycombinator.com/library/Mf-andrew-ng-building-faster-with-ai\n\nفصل‌ها | Chapters\n0:00 مقدمه و Rubicamp | Intro and Rubicamp\n1:20 سخنرانی Andrew Ng در Y Combinator | Andrew Ng's talk at Y Combinator\n2:16 Andrew Ng کیه؟ | Who is Andrew Ng?\n2:58 AI Fund و venture studio | AI Fund, a venture studio\n4:18 درباره‌ی اسلایدها و لینک ویدیو | About the slides and the original video\n5:09 دعوت: بیاین پروژه‌تون رو دمو کنین | Invitation: demo your project here\n6:44 دعوت: نقد pitch deck | Invitation: pitch deck reviews\n7:53 دنیا داره می‌ره سمت ایجنت‌ها | Everything is moving to agents\n9:05 AI stack | The AI stack\n10:31 اندازه‌ی بازار و رقابت در هر لایه | Market size and competition at each layer\n12:44 فرصت در لایه‌ی اپلیکیشن | The opportunity is in the application layer\n13:50 ایده‌ی مشخص، نه ایده‌ی کلی | Concrete ideas, not vague ones\n15:45 سریع شکست بخورید: فرضیه‌تون رو تست کنید | Fail fast: test your hypothesis\n17:56 ایده‌ی خوب از متخصص همون حوزه میاد | Good ideas come from domain experts\n19:43 شکست با دیتا و pivot | Failing with data, and pivoting\n20:54 فیدبک برای کم کردن ریسک | Feedback to reduce risk\n21:20 AI ساختن prototype رو ده برابر سریع‌تر کرده | AI makes prototyping 10x faster\n21:41 تحقیقی که برنامه‌نویس‌ها با AI کندتر شدن | The study where developers got slower with AI\n23:32 کد ارزون شده و تصمیم‌های two-way door | Code is cheap: two-way door decisions\n25:01 آیا هنوز باید برنامه‌نویسی یاد گرفت؟ | Should you still learn to code?\n26:47 مثال تولید تصویر: ارزش دونستن | Image generation example: expertise matters\n28:22 Product Manager و مهندس‌ها | Product managers and engineers\n30:42 پله‌های گرفتن فیدبک | The feedback ladder\n32:39 AI رو بشناسید و ابزارهاش رو کنار هم بذارید | Understand AI and combine its building blocks\n33:55 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #استارتاپ #AndrewNg #YCombinator #AIStartups #کارآفرینی",
    "n": 25,
    "name": "سریع‌تر ساختن با هوش مصنوعی | Overview of Building Faster with AI by Andrew Ng",
    "live": false,
@@ -4222,7 +5795,112 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه و Rubicamp | Intro and Rubicamp"
+    },
+    {
+     "t": 80,
+     "title": "سخنرانی Andrew Ng در Y Combinator | Andrew Ng's talk at Y Combinator"
+    },
+    {
+     "t": 136,
+     "title": "Andrew Ng کیه؟ | Who is Andrew Ng?"
+    },
+    {
+     "t": 178,
+     "title": "AI Fund و venture studio | AI Fund, a venture studio"
+    },
+    {
+     "t": 258,
+     "title": "درباره‌ی اسلایدها و لینک ویدیو | About the slides and the original video"
+    },
+    {
+     "t": 309,
+     "title": "دعوت: بیاین پروژه‌تون رو دمو کنین | Invitation: demo your project here"
+    },
+    {
+     "t": 404,
+     "title": "دعوت: نقد pitch deck | Invitation: pitch deck reviews"
+    },
+    {
+     "t": 473,
+     "title": "دنیا داره می‌ره سمت ایجنت‌ها | Everything is moving to agents"
+    },
+    {
+     "t": 545,
+     "title": "AI stack | The AI stack"
+    },
+    {
+     "t": 631,
+     "title": "اندازه‌ی بازار و رقابت در هر لایه | Market size and competition at each layer"
+    },
+    {
+     "t": 764,
+     "title": "فرصت در لایه‌ی اپلیکیشن | The opportunity is in the application layer"
+    },
+    {
+     "t": 830,
+     "title": "ایده‌ی مشخص، نه ایده‌ی کلی | Concrete ideas, not vague ones"
+    },
+    {
+     "t": 945,
+     "title": "سریع شکست بخورید: فرضیه‌تون رو تست کنید | Fail fast: test your hypothesis"
+    },
+    {
+     "t": 1076,
+     "title": "ایده‌ی خوب از متخصص همون حوزه میاد | Good ideas come from domain experts"
+    },
+    {
+     "t": 1183,
+     "title": "شکست با دیتا و pivot | Failing with data, and pivoting"
+    },
+    {
+     "t": 1254,
+     "title": "فیدبک برای کم کردن ریسک | Feedback to reduce risk"
+    },
+    {
+     "t": 1280,
+     "title": "AI ساختن prototype رو ده برابر سریع‌تر کرده | AI makes prototyping 10x faster"
+    },
+    {
+     "t": 1301,
+     "title": "تحقیقی که برنامه‌نویس‌ها با AI کندتر شدن | The study where developers got slower with AI"
+    },
+    {
+     "t": 1412,
+     "title": "کد ارزون شده و تصمیم‌های two-way door | Code is cheap: two-way door decisions"
+    },
+    {
+     "t": 1501,
+     "title": "آیا هنوز باید برنامه‌نویسی یاد گرفت؟ | Should you still learn to code?"
+    },
+    {
+     "t": 1607,
+     "title": "مثال تولید تصویر: ارزش دونستن | Image generation example: expertise matters"
+    },
+    {
+     "t": 1702,
+     "title": "Product Manager و مهندس‌ها | Product managers and engineers"
+    },
+    {
+     "t": 1842,
+     "title": "پله‌های گرفتن فیدبک | The feedback ladder"
+    },
+    {
+     "t": 1959,
+     "title": "AI رو بشناسید و ابزارهاش رو کنار هم بذارید | Understand AI and combine its building blocks"
+    },
+    {
+     "t": 2035,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ],
+   "links": [
+    "https://www.ycombinator.com/library/Mf-andrew-ng-building-faster-with-ai"
+   ]
   },
   {
    "id": "f4P1dw1dWjY",
@@ -4619,9 +6297,9 @@
   {
    "id": "nkjq6e8gw-Y",
    "title": "20. زیست‌شناسی یک مدل زبانی بزرگ | On the Biology of a Large Language Model [Persian]",
-   "duration": 2568,
+   "duration": 2567,
    "date": "2025-04-13",
-   "description": "https://transformer-circuits.pub/2025...",
+   "description": "📄 Paper (Anthropic): https://transformer-circuits.pub/2025/attribution-graphs/biology.html\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:58 میکروسکوپ داخل Claude 3.5 Haiku | A microscope inside Claude 3.5 Haiku\n2:28 مرور ترنسفورمر: attention و MLP | Transformer recap: attention and MLP\n3:34 مدل جایگزین: جای MLP یه مدل sparse | The replacement model: sparse features instead of MLPs\n5:28 مسیر فکر از سؤال تا جواب | Tracing the path from question to answer\n6:18 مثال: پایتخت تگزاس | Example: the capital of Texas\n7:39 استدلال چندمرحله‌ای: دالاس، تگزاس، آستین | Multi-step reasoning: Dallas, Texas, Austin\n10:06 دستکاری فیچرها: کم و زیاد کردن | Intervening on features: suppress and boost\n13:30 جایگزینی تگزاس با کالیفرنیا: ساکرامنتو | Swapping Texas for California: Sacramento\n15:40 شعر و قافیه: مدل از قبل برنامه‌ریزی می‌کنه؟ | Poetry and rhyme: does the model plan ahead?\n17:00 مثال rabbit و habit | The rabbit / habit example\n18:52 دستکاری قافیه: حذف rabbit و تزریق green | Steering the rhyme: removing rabbit, injecting green\n21:08 برنامه‌ریزی سر خط جدید | Planning happens at the newline\n21:51 قافیه کل خط بعدی رو شکل می‌ده | The planned rhyme shapes the whole next line\n24:17 مدل به چه زبانی فکر می‌کنه؟ فیچرهای چندزبانه | Which language does it think in? Multilingual features\n25:53 چینی و فرانسوی: مدار مشترک | Chinese and French: a shared circuit\n26:32 دستکاری: متضاد به مترادف، کوچیک به داغ | Interventions: antonym to synonym, small to hot\n28:29 انگلیسی هنوز غالبه | English still dominates\n29:10 جمع کردن: ۳۶ + ۵۹ | Addition: 36 + 59\n30:32 توضیح مدل با کاری که واقعاً می‌کنه فرق داره | What the model says vs. what it actually does\n31:58 تشخیص پزشکی و سؤال بعدی | Medical diagnosis and the follow-up question\n34:19 توهم (hallucination) و مدار «نمی‌دونم» | Hallucination and the \"can't answer\" circuit\n35:37 Michael Jordan در برابر Michael Batkin | Michael Jordan vs. Michael Batkin\n37:19 دستکاری مدار «می‌شناسم / نمی‌شناسم» | Steering the known / unknown entity circuit\n40:04 درخواست‌های خطرناک: bleach و ammonia | Harmful requests and refusals: bleach and ammonia\n42:04 جمع‌بندی: فقط پیش‌بینی توکن بعدی نیست | Wrap-up: more than next-token prediction\n\n#هوش_مصنوعی #LLM #Anthropic #Interpretability #مدل_زبانی #DeepLearning",
    "n": 20,
    "name": "زیست‌شناسی یک مدل زبانی بزرگ | On the Biology of a Large Language Model",
    "live": false,
@@ -4702,14 +6380,123 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 58,
+     "title": "میکروسکوپ داخل Claude 3.5 Haiku | A microscope inside Claude 3.5 Haiku"
+    },
+    {
+     "t": 148,
+     "title": "مرور ترنسفورمر: attention و MLP | Transformer recap: attention and MLP"
+    },
+    {
+     "t": 214,
+     "title": "مدل جایگزین: جای MLP یه مدل sparse | The replacement model: sparse features instead of MLPs"
+    },
+    {
+     "t": 328,
+     "title": "مسیر فکر از سؤال تا جواب | Tracing the path from question to answer"
+    },
+    {
+     "t": 378,
+     "title": "مثال: پایتخت تگزاس | Example: the capital of Texas"
+    },
+    {
+     "t": 459,
+     "title": "استدلال چندمرحله‌ای: دالاس، تگزاس، آستین | Multi-step reasoning: Dallas, Texas, Austin"
+    },
+    {
+     "t": 606,
+     "title": "دستکاری فیچرها: کم و زیاد کردن | Intervening on features: suppress and boost"
+    },
+    {
+     "t": 810,
+     "title": "جایگزینی تگزاس با کالیفرنیا: ساکرامنتو | Swapping Texas for California: Sacramento"
+    },
+    {
+     "t": 940,
+     "title": "شعر و قافیه: مدل از قبل برنامه‌ریزی می‌کنه؟ | Poetry and rhyme: does the model plan ahead?"
+    },
+    {
+     "t": 1020,
+     "title": "مثال rabbit و habit | The rabbit / habit example"
+    },
+    {
+     "t": 1132,
+     "title": "دستکاری قافیه: حذف rabbit و تزریق green | Steering the rhyme: removing rabbit, injecting green"
+    },
+    {
+     "t": 1268,
+     "title": "برنامه‌ریزی سر خط جدید | Planning happens at the newline"
+    },
+    {
+     "t": 1311,
+     "title": "قافیه کل خط بعدی رو شکل می‌ده | The planned rhyme shapes the whole next line"
+    },
+    {
+     "t": 1457,
+     "title": "مدل به چه زبانی فکر می‌کنه؟ فیچرهای چندزبانه | Which language does it think in? Multilingual features"
+    },
+    {
+     "t": 1553,
+     "title": "چینی و فرانسوی: مدار مشترک | Chinese and French: a shared circuit"
+    },
+    {
+     "t": 1592,
+     "title": "دستکاری: متضاد به مترادف، کوچیک به داغ | Interventions: antonym to synonym, small to hot"
+    },
+    {
+     "t": 1709,
+     "title": "انگلیسی هنوز غالبه | English still dominates"
+    },
+    {
+     "t": 1750,
+     "title": "جمع کردن: ۳۶ + ۵۹ | Addition: 36 + 59"
+    },
+    {
+     "t": 1832,
+     "title": "توضیح مدل با کاری که واقعاً می‌کنه فرق داره | What the model says vs. what it actually does"
+    },
+    {
+     "t": 1918,
+     "title": "تشخیص پزشکی و سؤال بعدی | Medical diagnosis and the follow-up question"
+    },
+    {
+     "t": 2059,
+     "title": "توهم (hallucination) و مدار «نمی‌دونم» | Hallucination and the \"can't answer\" circuit"
+    },
+    {
+     "t": 2137,
+     "title": "Michael Jordan در برابر Michael Batkin | Michael Jordan vs. Michael Batkin"
+    },
+    {
+     "t": 2239,
+     "title": "دستکاری مدار «می‌شناسم / نمی‌شناسم» | Steering the known / unknown entity circuit"
+    },
+    {
+     "t": 2404,
+     "title": "درخواست‌های خطرناک: bleach و ammonia | Harmful requests and refusals: bleach and ammonia"
+    },
+    {
+     "t": 2524,
+     "title": "جمع‌بندی: فقط پیش‌بینی توکن بعدی نیست | Wrap-up: more than next-token prediction"
+    }
+   ],
+   "links": [
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+   ]
   },
   {
    "id": "QXT8D5NF2s0",
    "title": "19. MCP چیه؟ | What Is MCP? The Model Context Protocol Explained [Persian]",
    "duration": 1810,
    "date": "2025-04-06",
-   "description": "Useful Links:\nhttps://modelcontextprotocol.io/quick...\nhttps://github.com/modelcontextprotoc...\nhttps://github.com/punkpeye/awesome-m...",
+   "description": "📘 MCP Quickstart (build a server): https://modelcontextprotocol.io/quickstart/server\n💻 Official MCP servers (GitHub): https://github.com/modelcontextprotocol/servers?tab=readme-ov-file\n📋 Awesome MCP Servers: https://github.com/punkpeye/awesome-mcp-servers?tab=readme-ov-file\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n1:18 مقاله‌ی Anthropic درباره‌ی این‌که ترنسفورمرها چطور فکر می‌کنن | Anthropic's paper on how transformers think\n2:48 MCP چیه؟ ابزار دادن به LLM | What is MCP? Giving tools to LLMs\n3:45 MCP مثل USB | MCP is like USB\n4:36 کلاینت و سرور MCP: Claude Desktop و Cursor | MCP clients and servers: Claude Desktop and Cursor\n5:39 چرا یه استاندارد لازمه | Why we need a standard\n6:05 آیا MCP استاندارد درستیه؟ امنیت، نسخه‌ها و پذیرش OpenAI | Is MCP the right standard? Security, versioning, adoption\n7:00 دیباگ سخت و چرا از الان شروع کنیم | Hard debugging, and why to start now\n8:12 Quickstart انتروپیک: ساخت MCP server با پایتون | Anthropic's quickstart: an MCP server in Python\n9:38 uv برای مدیریت پکیج‌ها | uv for dependency management\n10:37 کد weather.py و API هواشناسی | weather.py and the weather API\n11:27 تعریف ابزارها: get_alerts و get_forecast | Defining tools: get_alerts and get_forecast\n12:03 docstring: مدل از کجا می‌فهمه ابزار چی‌کار می‌کنه | Docstrings: how the model knows what a tool does\n12:39 ترنسپورت‌ها: stdio و SSE | Transports: stdio and SSE\n13:11 اجرا با uv run و کانفیگ Claude Desktop | Running with uv run and the Claude Desktop config\n14:23 نسخه‌ی Node.js | The Node.js version\n15:12 ساختن MCP client خودتون | Building your own MCP client\n15:46 معماری MCP و انواع پیام‌ها | MCP architecture and message types\n16:54 دمو: سرور weather در Cursor | Demo: the weather server in Cursor\n19:20 حالا LLM شما ابزار داره | Now your LLM has tools\n20:11 مخزن servers انتروپیک: Google Maps و Brave Search | Anthropic's servers repo: Google Maps and Brave Search\n22:11 کانفیگ Claude Desktop و ۱۸ ابزار | Claude Desktop config and 18 tools\n23:34 دمو: Brave Search و قیمت سهام Nvidia | Demo: Brave Search and the Nvidia stock price\n24:30 حواستون به امنیت باشه | Watch out for security\n24:48 دمو: مسیریابی با Google Maps | Demo: directions with Google Maps\n25:59 Awesome MCP Servers و Browser Control | Awesome MCP Servers and Browser Control\n26:59 دمو: کنترل مرورگر Firefox | Demo: controlling Firefox\n28:37 ایده‌ها: LinkedIn، Slack و تلگرام | Ideas: LinkedIn, Slack and Telegram\n29:45 جمع‌بندی | Wrap-up\n\n#MCP #هوش_مصنوعی #ModelContextProtocol #Anthropic #ایجنت_هوش_مصنوعی #AIAgents",
    "n": 19,
    "name": "MCP چیه؟ | What Is MCP? The Model Context Protocol Explained",
    "live": false,
@@ -4792,7 +6579,130 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 78,
+     "title": "مقاله‌ی Anthropic درباره‌ی این‌که ترنسفورمرها چطور فکر می‌کنن | Anthropic's paper on how transformers think"
+    },
+    {
+     "t": 168,
+     "title": "MCP چیه؟ ابزار دادن به LLM | What is MCP? Giving tools to LLMs"
+    },
+    {
+     "t": 225,
+     "title": "MCP مثل USB | MCP is like USB"
+    },
+    {
+     "t": 276,
+     "title": "کلاینت و سرور MCP: Claude Desktop و Cursor | MCP clients and servers: Claude Desktop and Cursor"
+    },
+    {
+     "t": 339,
+     "title": "چرا یه استاندارد لازمه | Why we need a standard"
+    },
+    {
+     "t": 365,
+     "title": "آیا MCP استاندارد درستیه؟ امنیت، نسخه‌ها و پذیرش OpenAI | Is MCP the right standard? Security, versioning, adoption"
+    },
+    {
+     "t": 420,
+     "title": "دیباگ سخت و چرا از الان شروع کنیم | Hard debugging, and why to start now"
+    },
+    {
+     "t": 492,
+     "title": "Quickstart انتروپیک: ساخت MCP server با پایتون | Anthropic's quickstart: an MCP server in Python"
+    },
+    {
+     "t": 578,
+     "title": "uv برای مدیریت پکیج‌ها | uv for dependency management"
+    },
+    {
+     "t": 637,
+     "title": "کد weather.py و API هواشناسی | weather.py and the weather API"
+    },
+    {
+     "t": 687,
+     "title": "تعریف ابزارها: get_alerts و get_forecast | Defining tools: get_alerts and get_forecast"
+    },
+    {
+     "t": 723,
+     "title": "docstring: مدل از کجا می‌فهمه ابزار چی‌کار می‌کنه | Docstrings: how the model knows what a tool does"
+    },
+    {
+     "t": 759,
+     "title": "ترنسپورت‌ها: stdio و SSE | Transports: stdio and SSE"
+    },
+    {
+     "t": 791,
+     "title": "اجرا با uv run و کانفیگ Claude Desktop | Running with uv run and the Claude Desktop config"
+    },
+    {
+     "t": 863,
+     "title": "نسخه‌ی Node.js | The Node.js version"
+    },
+    {
+     "t": 912,
+     "title": "ساختن MCP client خودتون | Building your own MCP client"
+    },
+    {
+     "t": 946,
+     "title": "معماری MCP و انواع پیام‌ها | MCP architecture and message types"
+    },
+    {
+     "t": 1014,
+     "title": "دمو: سرور weather در Cursor | Demo: the weather server in Cursor"
+    },
+    {
+     "t": 1160,
+     "title": "حالا LLM شما ابزار داره | Now your LLM has tools"
+    },
+    {
+     "t": 1211,
+     "title": "مخزن servers انتروپیک: Google Maps و Brave Search | Anthropic's servers repo: Google Maps and Brave Search"
+    },
+    {
+     "t": 1331,
+     "title": "کانفیگ Claude Desktop و ۱۸ ابزار | Claude Desktop config and 18 tools"
+    },
+    {
+     "t": 1414,
+     "title": "دمو: Brave Search و قیمت سهام Nvidia | Demo: Brave Search and the Nvidia stock price"
+    },
+    {
+     "t": 1470,
+     "title": "حواستون به امنیت باشه | Watch out for security"
+    },
+    {
+     "t": 1488,
+     "title": "دمو: مسیریابی با Google Maps | Demo: directions with Google Maps"
+    },
+    {
+     "t": 1559,
+     "title": "Awesome MCP Servers و Browser Control | Awesome MCP Servers and Browser Control"
+    },
+    {
+     "t": 1619,
+     "title": "دمو: کنترل مرورگر Firefox | Demo: controlling Firefox"
+    },
+    {
+     "t": 1717,
+     "title": "ایده‌ها: LinkedIn، Slack و تلگرام | Ideas: LinkedIn, Slack and Telegram"
+    },
+    {
+     "t": 1785,
+     "title": "جمع‌بندی | Wrap-up"
+    }
+   ],
+   "links": [
+    "https://modelcontextprotocol.io/quickstart/server",
+    "https://github.com/modelcontextprotocol/servers?tab=readme-ov-file",
+    "https://github.com/punkpeye/awesome-mcp-servers?tab=readme-ov-file"
+   ]
   },
   {
    "id": "o8sb-yhN6rA",
@@ -5016,7 +6926,7 @@
    "title": "17. فیزیک مدل‌های زبانی: دانش | Physics of Language Models: Knowledge [Persian]",
    "duration": 3144,
    "date": "2025-02-17",
-   "description": "https://physics.allen-zhu.com/part-3-...",
+   "description": "📄 Physics of Language Models, Part 3 Knowledge (Zeyuan Allen-Zhu): https://physics.allen-zhu.com/part-3-knowledge/part-3-2\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:32 چرا multi-agent و نه یه LLM بزرگ؟ | Why multi-agent instead of one big LLM?\n1:41 n8n و سخنرانی در دانشگاه شریف | n8n and an upcoming talk at Sharif University\n3:18 Physics of Language Models چیه؟ | What is Physics of Language Models?\n5:14 رفتارشناسی LLM در برابر تئوری | Studying LLM behavior vs. theory\n6:43 نیوتون و کپلر: از داده تا تئوری | Newton and Kepler: from data to theory\n7:37 Biden در سال فرد به دنیا اومده؟ | Was Biden born in an odd year?\n8:42 چرا benchmark ها و مدل‌های آماده کافی نیستن | Why benchmarks and off-the-shelf models fall short\n9:53 سه بخش: structure، reasoning و knowledge | Three parts: structure, reasoning, knowledge\n12:50 مدل کجا اشتباه می‌کنه؟ | Where does the model go wrong?\n14:47 Part 3.1: ذخیره و استخراج دانش | Part 3.1: knowledge storage and extraction\n17:04 دیتاست بیوگرافی‌های ساختگی | The synthetic biography dataset\n19:29 mixed training در برابر pretrain و fine-tune | Mixed training vs. pretrain then fine-tune\n21:19 چرا صفر درصد؟ augmentation بیوگرافی‌ها | Why near 0%? Augmenting the biographies\n23:05 probing: اسم به‌عنوان کلید | Probing: the name as the key\n25:38 سلبریتی‌ها به اقلیت‌ها کمک می‌کنن | Celebrities help the minority\n28:28 جمع‌بندی Part 3.1 و مدل‌های bidirectional | Part 3.1 takeaways and bidirectional models\n29:47 Part 3.2: دستکاری دانش (knowledge manipulation) | Part 3.2: knowledge manipulation\n30:37 Chain of Thought و سؤال زوج و فرد | Chain of thought and the odd/even question\n33:27 Inverse search | Inverse search\n36:43 GPT-4 و Llama 3 هم همین مشکل رو دارن | GPT-4 and Llama 3 have the same problems\n37:57 تشخیص AI از انسان با inverse search | Telling AI from humans with inverse search\n38:38 جمع‌بندی Part 3.2 و Reversal Curse | Part 3.2 takeaways and the Reversal Curse\n40:31 Part 3.3: scaling law ظرفیت دانش | Part 3.3: knowledge capacity scaling laws\n43:27 دو بیت در هر پارامتر | 2 bits of knowledge per parameter\n45:54 دیتای کم‌تکرار و gated MLP | Rare knowledge and gated MLP\n47:47 تأثیر دیتای آشغال | The cost of junk data\n49:17 برچسب منبع روی دیتا | Labeling data with its source\n50:42 جمع‌بندی و quantization | Takeaways and quantization\n\n#هوش_مصنوعی #مدل_زبانی #LLM #PhysicsOfLanguageModels #DeepLearning",
    "n": 17,
    "name": "فیزیک مدل‌های زبانی: دانش | Physics of Language Models: Knowledge",
    "live": false,
@@ -5091,44 +7001,226 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه | Intro"
+    },
+    {
+     "t": 32,
+     "title": "چرا multi-agent و نه یه LLM بزرگ؟ | Why multi-agent instead of one big LLM?"
+    },
+    {
+     "t": 101,
+     "title": "n8n و سخنرانی در دانشگاه شریف | n8n and an upcoming talk at Sharif University"
+    },
+    {
+     "t": 198,
+     "title": "Physics of Language Models چیه؟ | What is Physics of Language Models?"
+    },
+    {
+     "t": 314,
+     "title": "رفتارشناسی LLM در برابر تئوری | Studying LLM behavior vs. theory"
+    },
+    {
+     "t": 403,
+     "title": "نیوتون و کپلر: از داده تا تئوری | Newton and Kepler: from data to theory"
+    },
+    {
+     "t": 457,
+     "title": "Biden در سال فرد به دنیا اومده؟ | Was Biden born in an odd year?"
+    },
+    {
+     "t": 522,
+     "title": "چرا benchmark ها و مدل‌های آماده کافی نیستن | Why benchmarks and off-the-shelf models fall short"
+    },
+    {
+     "t": 593,
+     "title": "سه بخش: structure، reasoning و knowledge | Three parts: structure, reasoning, knowledge"
+    },
+    {
+     "t": 770,
+     "title": "مدل کجا اشتباه می‌کنه؟ | Where does the model go wrong?"
+    },
+    {
+     "t": 887,
+     "title": "Part 3.1: ذخیره و استخراج دانش | Part 3.1: knowledge storage and extraction"
+    },
+    {
+     "t": 1024,
+     "title": "دیتاست بیوگرافی‌های ساختگی | The synthetic biography dataset"
+    },
+    {
+     "t": 1169,
+     "title": "mixed training در برابر pretrain و fine-tune | Mixed training vs. pretrain then fine-tune"
+    },
+    {
+     "t": 1279,
+     "title": "چرا صفر درصد؟ augmentation بیوگرافی‌ها | Why near 0%? Augmenting the biographies"
+    },
+    {
+     "t": 1385,
+     "title": "probing: اسم به‌عنوان کلید | Probing: the name as the key"
+    },
+    {
+     "t": 1538,
+     "title": "سلبریتی‌ها به اقلیت‌ها کمک می‌کنن | Celebrities help the minority"
+    },
+    {
+     "t": 1708,
+     "title": "جمع‌بندی Part 3.1 و مدل‌های bidirectional | Part 3.1 takeaways and bidirectional models"
+    },
+    {
+     "t": 1787,
+     "title": "Part 3.2: دستکاری دانش (knowledge manipulation) | Part 3.2: knowledge manipulation"
+    },
+    {
+     "t": 1837,
+     "title": "Chain of Thought و سؤال زوج و فرد | Chain of thought and the odd/even question"
+    },
+    {
+     "t": 2007,
+     "title": "Inverse search | Inverse search"
+    },
+    {
+     "t": 2203,
+     "title": "GPT-4 و Llama 3 هم همین مشکل رو دارن | GPT-4 and Llama 3 have the same problems"
+    },
+    {
+     "t": 2277,
+     "title": "تشخیص AI از انسان با inverse search | Telling AI from humans with inverse search"
+    },
+    {
+     "t": 2318,
+     "title": "جمع‌بندی Part 3.2 و Reversal Curse | Part 3.2 takeaways and the Reversal Curse"
+    },
+    {
+     "t": 2431,
+     "title": "Part 3.3: scaling law ظرفیت دانش | Part 3.3: knowledge capacity scaling laws"
+    },
+    {
+     "t": 2607,
+     "title": "دو بیت در هر پارامتر | 2 bits of knowledge per parameter"
+    },
+    {
+     "t": 2754,
+     "title": "دیتای کم‌تکرار و gated MLP | Rare knowledge and gated MLP"
+    },
+    {
+     "t": 2867,
+     "title": "تأثیر دیتای آشغال | The cost of junk data"
+    },
+    {
+     "t": 2957,
+     "title": "برچسب منبع روی دیتا | Labeling data with its source"
+    },
+    {
+     "t": 3042,
+     "title": "جمع‌بندی و quantization | Takeaways and quantization"
+    }
+   ],
+   "links": [
+    "https://physics.allen-zhu.com/part-3-knowledge/part-3-2"
+   ]
   },
   {
    "id": "lxGUMUl32G8",
    "title": "16. ایجنت‌ها در عمل | AI Agents: AutoGen, CrewAI, LangChain, Swarm [Persian]",
    "duration": 2305,
    "date": "2025-02-09",
-   "description": "0:00 Introduction\n10:57 Agents\n18:56 OpenAI Swarm\n23:55 CrewAI\n27:27 AutoGen\n32:12 LangChain\n\nhttps://github.com/NirDiamant/GenAI_A...\nhttps://github.com/mehrzads/agents",
+   "description": "💻 GenAI Agents examples (Nir Diamant): https://github.com/NirDiamant/GenAI_Agents/tree/main\n💻 Code from this video: https://github.com/mehrzads/agents\n\nفصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:44 تصحیح: مسئله‌های verifiable در آموزش DeepSeek | Correction: verifiable problems in DeepSeek training\n2:11 تصحیح: سانسور در خود مدل DeepSeek | Correction: censorship is in DeepSeek's model too\n3:28 چرا رقابت در hardware با NVIDIA سخت‌تره | Why competing with NVIDIA in hardware is harder\n5:20 Prompt injection چیه؟ | What is prompt injection?\n6:29 دکترا بخونیم یا نه؟ | Should you do a PhD?\n8:18 ایجنت و چهار فریمورک امروز | Today: agents and four frameworks\n10:09 دموی خوب، محصول سخت | Great demos, hard products\n10:48 Deep Research از OpenAI و مقایسه‌ی فریمورک‌ها | OpenAI Deep Research compares the frameworks\n15:12 ایجنت چیه؟ LLM، ابزار، حافظه و هدف | What is an agent? LLM, tools, memory and goal\n16:43 معرفی Swarm، AutoGen و LangGraph | Overview of Swarm, AutoGen and LangGraph\n18:43 OpenAI Swarm: ایجنت هواشناسی و ایمیل | OpenAI Swarm: a weather and email agent\n21:59 اجرای Swarm و function calling | Running Swarm and function calling\n23:40 CrewAI: ایجنت محقق و تحلیلگر | CrewAI: researcher and reporting analyst\n26:09 اجرای CrewAI | Running the CrewAI crew\n27:27 AutoGen: assistant و user proxy | AutoGen: assistant and user proxy\n29:58 AutoGen: سهام Meta و Tesla و رسم نمودار | AutoGen: Meta vs Tesla stock and plotting a chart\n32:10 LangGraph: ایجنت پشتیبانی مشتری | LangGraph: customer support agent\n33:39 اجرای مثال پشتیبانی مشتری | Running the customer support example\n35:17 LangChain: حافظه‌ی بلندمدت در چت | LangChain: long-term memory in chat\n36:54 جمع‌بندی: شروع کنید و محصول بسازید | Wrap-up: start building\n\n#هوش_مصنوعی #ایجنت #AIAgents #LangChain #CrewAI #AutoGen",
    "n": 16,
    "name": "ایجنت‌ها در عمل | AI Agents: AutoGen, CrewAI, LangChain, Swarm",
    "live": false,
    "chapters": [
     {
      "t": 0,
-     "title": "Introduction"
+     "title": "مقدمه | Intro"
     },
     {
-     "t": 657,
-     "title": "Agents"
+     "t": 44,
+     "title": "تصحیح: مسئله‌های verifiable در آموزش DeepSeek | Correction: verifiable problems in DeepSeek training"
     },
     {
-     "t": 1136,
-     "title": "OpenAI Swarm"
+     "t": 131,
+     "title": "تصحیح: سانسور در خود مدل DeepSeek | Correction: censorship is in DeepSeek's model too"
     },
     {
-     "t": 1435,
-     "title": "CrewAI"
+     "t": 208,
+     "title": "چرا رقابت در hardware با NVIDIA سخت‌تره | Why competing with NVIDIA in hardware is harder"
+    },
+    {
+     "t": 320,
+     "title": "Prompt injection چیه؟ | What is prompt injection?"
+    },
+    {
+     "t": 389,
+     "title": "دکترا بخونیم یا نه؟ | Should you do a PhD?"
+    },
+    {
+     "t": 498,
+     "title": "ایجنت و چهار فریمورک امروز | Today: agents and four frameworks"
+    },
+    {
+     "t": 609,
+     "title": "دموی خوب، محصول سخت | Great demos, hard products"
+    },
+    {
+     "t": 648,
+     "title": "Deep Research از OpenAI و مقایسه‌ی فریمورک‌ها | OpenAI Deep Research compares the frameworks"
+    },
+    {
+     "t": 912,
+     "title": "ایجنت چیه؟ LLM، ابزار، حافظه و هدف | What is an agent? LLM, tools, memory and goal"
+    },
+    {
+     "t": 1003,
+     "title": "معرفی Swarm، AutoGen و LangGraph | Overview of Swarm, AutoGen and LangGraph"
+    },
+    {
+     "t": 1123,
+     "title": "OpenAI Swarm: ایجنت هواشناسی و ایمیل | OpenAI Swarm: a weather and email agent"
+    },
+    {
+     "t": 1319,
+     "title": "اجرای Swarm و function calling | Running Swarm and function calling"
+    },
+    {
+     "t": 1420,
+     "title": "CrewAI: ایجنت محقق و تحلیلگر | CrewAI: researcher and reporting analyst"
+    },
+    {
+     "t": 1569,
+     "title": "اجرای CrewAI | Running the CrewAI crew"
     },
     {
      "t": 1647,
-     "title": "AutoGen"
+     "title": "AutoGen: assistant و user proxy | AutoGen: assistant and user proxy"
     },
     {
-     "t": 1932,
-     "title": "LangChain"
+     "t": 1798,
+     "title": "AutoGen: سهام Meta و Tesla و رسم نمودار | AutoGen: Meta vs Tesla stock and plotting a chart"
+    },
+    {
+     "t": 1930,
+     "title": "LangGraph: ایجنت پشتیبانی مشتری | LangGraph: customer support agent"
+    },
+    {
+     "t": 2019,
+     "title": "اجرای مثال پشتیبانی مشتری | Running the customer support example"
+    },
+    {
+     "t": 2117,
+     "title": "LangChain: حافظه‌ی بلندمدت در چت | LangChain: long-term memory in chat"
+    },
+    {
+     "t": 2214,
+     "title": "جمع‌بندی: شروع کنید و محصول بسازید | Wrap-up: start building"
     }
    ],
    "links": [
+    "https://github.com/NirDiamant/GenAI_Agents/tree/main",
     "https://github.com/mehrzads/agents"
    ],
    "ai": {
@@ -5232,7 +7324,7 @@
    "title": "15. دیپ‌سیک R1: افسانه‌ها و واقعیت‌ها | DeepSeek R1 Explained: Myths and Facts [Persian]",
    "duration": 5182,
    "date": "2025-02-01",
-   "description": "References:\n\n1. https://lunar-joke-35b.notion.site/De...\n\n2. https://trite-song-d6a.notion.site/De...\n\n3. https://lifeinthesingularity.com/p/de...\n\n4. https://thelmbook.com/articles/#!./De...\n\n5. https://semianalysis.com/2025/01/31/d...\n\n6.   / kv-caching-explained  \n\n7. https://www.latent.space/p/reasoning-...\n\n8. https://www.fibermall.com/blog/nvidia...\n\n9. https://github.com/deepseek-ai/DeepSe...\n\n10. https://github.com/deepseek-ai/DeepSe...\n\n11.https://www.wired.com/story/deepseek-...",
+   "description": "📝 DeepSeek V3 101 (Notion): https://lunar-joke-35b.notion.site/Deepseek-v3-101-169ba4b6a3fa8090a7aacaee1a1cefaa\n📝 DeepSeek R1 for Everyone (Notion): https://trite-song-d6a.notion.site/Deepseek-R1-for-Everyone-1860af77bef3806c9db5e5c2a256577d\n📰 DeepSeek proves AI comes for all (Life in the Singularity): https://lifeinthesingularity.com/p/deepseek-proves-ai-comes-for-all\n📖 DeepSeek R1 (The LM Book): https://thelmbook.com/articles/#!./DeepSeek-R1.md\n📊 SemiAnalysis, DeepSeek Debates: https://semianalysis.com/2025/01/31/deepseek-debates/\n📝 KV caching explained: https://medium.com/@joaolages/kv-caching-explained-276520203249\n📰 Latent Space, The reasoning price war: https://www.latent.space/p/reasoning-price-war\n🔧 Nvidia AI chips compared (FiberMall): https://www.fibermall.com/blog/nvidia-ai-chip.htm\n💻 Code, DeepSeek-R1: https://github.com/deepseek-ai/DeepSeek-R1\n💻 Code, DeepSeek-V3: https://github.com/deepseek-ai/DeepSeek-V3\n📰 Wired, DeepSeek censorship: https://www.wired.com/story/deepseek-censorship/\n\nفصل‌ها | Chapters\n0:00 مقدمه: سه دهن‌کجی DeepSeek | Intro: DeepSeek's three provocations\n3:17 چرا باید خوشحال باشیم | Why we should be happy\n5:53 کی باید نگران باشه: قدرت و کنترل | Who should worry: power and control\n8:29 شرکت‌های closed-source و Nvidia | Closed-source labs and Nvidia\n10:09 اتفاق عجیبی نیفتاد، فقط از چین اومد | Nothing unexpected, except it came from China\n11:28 مراحل سوگ و نامه‌ی مدیرعامل Anthropic | The stages of grief and the Anthropic CEO's essay\n12:48 سانسور: اپ در برابر مدل open-source | Censorship: the app vs. the open model\n13:48 اتهام دزدیدن دیتای OpenAI | Did DeepSeek steal OpenAI's data?\n16:28 closed بودن OpenAI و امنیت آمریکا | Is OpenAI being closed good for US security?\n18:24 پذیرش: Meta، Nvidia و Microsoft | Acceptance: Meta, Nvidia and Microsoft adopt it\n19:24 DeepSeek کیه؟ یه hedge fund بزرگ چینی | Who is DeepSeek? A big Chinese hedge fund\n22:44 واقعیت عدد ۶ میلیون دلار | The truth about the $6M figure\n24:05 وزن‌های open و مقاله‌ها | Open weights and the papers\n26:31 آینده‌ی Nvidia | Nvidia's future\n29:29 Huawei Ascend و رقابت داخل چین | Huawei Ascend and competing inside China\n31:26 بخش فنی: مهم‌ترین نوآوری | Technical part: the key innovation\n32:38 یادگیری تقویتی با مثال دوچرخه | Reinforcement learning explained with a bicycle\n34:13 چرا قبلاً جواب نمی‌داد | Why it didn't work before\n35:51 بهینه‌سازی با CUDA و PTX | Optimizing with CUDA and PTX\n37:46 سرعت در برابر انعطاف‌پذیری | Speed vs. flexibility\n40:44 Nvidia بخرم یا نه؟ | Should I buy Nvidia?\n41:56 تاریخچه‌ی مدل‌های DeepSeek | DeepSeek's model history\n44:02 کنترل صادرات: A100، H800، H20 و NVLink | Export controls: A100, H800, H20 and NVLink\n46:50 افت مداوم قیمت و Gemini Flash Thinking | Falling prices and Gemini Flash Thinking\n48:54 فهرست نوآوری‌ها | The innovations at a glance\n49:26 آموزش با دقت ۸ بیتی (FP8) | FP8 mixed-precision training\n50:25 Multi-Token Prediction | Multi-token prediction\n51:11 DualPipe | DualPipe: overlapping compute and communication\n52:37 ک",
    "n": 15,
    "name": "دیپ‌سیک R1: افسانه‌ها و واقعیت‌ها | DeepSeek R1 Explained: Myths and Facts",
    "live": false,
@@ -5323,7 +7415,214 @@
     "from": "description",
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m"
-   }
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": "مقدمه: سه دهن‌کجی DeepSeek | Intro: DeepSeek's three provocations"
+    },
+    {
+     "t": 197,
+     "title": "چرا باید خوشحال باشیم | Why we should be happy"
+    },
+    {
+     "t": 353,
+     "title": "کی باید نگران باشه: قدرت و کنترل | Who should worry: power and control"
+    },
+    {
+     "t": 509,
+     "title": "شرکت‌های closed-source و Nvidia | Closed-source labs and Nvidia"
+    },
+    {
+     "t": 609,
+     "title": "اتفاق عجیبی نیفتاد، فقط از چین اومد | Nothing unexpected, except it came from China"
+    },
+    {
+     "t": 688,
+     "title": "مراحل سوگ و نامه‌ی مدیرعامل Anthropic | The stages of grief and the Anthropic CEO's essay"
+    },
+    {
+     "t": 768,
+     "title": "سانسور: اپ در برابر مدل open-source | Censorship: the app vs. the open model"
+    },
+    {
+     "t": 828,
+     "title": "اتهام دزدیدن دیتای OpenAI | Did DeepSeek steal OpenAI's data?"
+    },
+    {
+     "t": 988,
+     "title": "closed بودن OpenAI و امنیت آمریکا | Is OpenAI being closed good for US security?"
+    },
+    {
+     "t": 1104,
+     "title": "پذیرش: Meta، Nvidia و Microsoft | Acceptance: Meta, Nvidia and Microsoft adopt it"
+    },
+    {
+     "t": 1164,
+     "title": "DeepSeek کیه؟ یه hedge fund بزرگ چینی | Who is DeepSeek? A big Chinese hedge fund"
+    },
+    {
+     "t": 1364,
+     "title": "واقعیت عدد ۶ میلیون دلار | The truth about the $6M figure"
+    },
+    {
+     "t": 1445,
+     "title": "وزن‌های open و مقاله‌ها | Open weights and the papers"
+    },
+    {
+     "t": 1591,
+     "title": "آینده‌ی Nvidia | Nvidia's future"
+    },
+    {
+     "t": 1769,
+     "title": "Huawei Ascend و رقابت داخل چین | Huawei Ascend and competing inside China"
+    },
+    {
+     "t": 1886,
+     "title": "بخش فنی: مهم‌ترین نوآوری | Technical part: the key innovation"
+    },
+    {
+     "t": 1958,
+     "title": "یادگیری تقویتی با مثال دوچرخه | Reinforcement learning explained with a bicycle"
+    },
+    {
+     "t": 2053,
+     "title": "چرا قبلاً جواب نمی‌داد | Why it didn't work before"
+    },
+    {
+     "t": 2151,
+     "title": "بهینه‌سازی با CUDA و PTX | Optimizing with CUDA and PTX"
+    },
+    {
+     "t": 2266,
+     "title": "سرعت در برابر انعطاف‌پذیری | Speed vs. flexibility"
+    },
+    {
+     "t": 2444,
+     "title": "Nvidia بخرم یا نه؟ | Should I buy Nvidia?"
+    },
+    {
+     "t": 2516,
+     "title": "تاریخچه‌ی مدل‌های DeepSeek | DeepSeek's model history"
+    },
+    {
+     "t": 2642,
+     "title": "کنترل صادرات: A100، H800، H20 و NVLink | Export controls: A100, H800, H20 and NVLink"
+    },
+    {
+     "t": 2810,
+     "title": "افت مداوم قیمت و Gemini Flash Thinking | Falling prices and Gemini Flash Thinking"
+    },
+    {
+     "t": 2934,
+     "title": "فهرست نوآوری‌ها | The innovations at a glance"
+    },
+    {
+     "t": 2966,
+     "title": "آموزش با دقت ۸ بیتی (FP8) | FP8 mixed-precision training"
+    },
+    {
+     "t": 3025,
+     "title": "Multi-Token Prediction | Multi-token prediction"
+    },
+    {
+     "t": 3071,
+     "title": "DualPipe | DualPipe: overlapping compute and communication"
+    },
+    {
+     "t": 3157,
+     "title": "کیک Yann LeCun | Yann LeCun's cake"
+    },
+    {
+     "t": 3290,
+     "title": "آموزش سنتی LLM و RLHF | Traditional LLM training and RLHF"
+    },
+    {
+     "t": 3379,
+     "title": "R1-Zero: یادگیری تقویتی خالص بدون SFT | R1-Zero: pure RL without SFT"
+    },
+    {
+     "t": 3505,
+     "title": "مشکلات R1-Zero | R1-Zero's problems"
+    },
+    {
+     "t": 3580,
+     "title": "R1 و cold start | R1 and the cold start"
+    },
+    {
+     "t": 3610,
+     "title": "چرا ریاضی و کد؟ جواب‌های قابل وریفای | Why math and code? Verifiable rewards"
+    },
+    {
+     "t": 3821,
+     "title": "مراحل بعدی آموزش R1 | R1's later training stages"
+    },
+    {
+     "t": 3860,
+     "title": "PPO: reward model و value model | PPO: reward model and value model"
+    },
+    {
+     "t": 4008,
+     "title": "GRPO: میانگین گروه به جای value model | GRPO: group average instead of a value model"
+    },
+    {
+     "t": 4116,
+     "title": "آیا scaling ادامه داره؟ | Will scaling continue?"
+    },
+    {
+     "t": 4172,
+     "title": "معماری DeepSeek V3 | DeepSeek V3 architecture"
+    },
+    {
+     "t": 4224,
+     "title": "Mixture of Experts و router | Mixture of Experts and the router"
+    },
+    {
+     "t": 4363,
+     "title": "expert ها واقعاً متخصص نیستن | The experts aren't really experts"
+    },
+    {
+     "t": 4417,
+     "title": "یادآوری attention: Q، K و V | Attention recap: Q, K and V"
+    },
+    {
+     "t": 4535,
+     "title": "KV Cache | KV cache"
+    },
+    {
+     "t": 4673,
+     "title": "Multi-Head Latent Attention: فشرده‌سازی KV cache | Multi-head latent attention: compressing the KV cache"
+    },
+    {
+     "t": 4910,
+     "title": "مقایسه‌ی MHA، GQA، MQA و MLA | MHA vs. GQA vs. MQA vs. MLA"
+    },
+    {
+     "t": 5007,
+     "title": "پرسش و پاسخ | Q&A"
+    },
+    {
+     "t": 5074,
+     "title": "overfitting و بنچمارک Misguided Attention | Overfitting and the Misguided Attention benchmark"
+    },
+    {
+     "t": 5141,
+     "title": "OpenAI یا DeepSeek؟ و جمع‌بندی | OpenAI or DeepSeek? And wrap-up"
+    }
+   ],
+   "links": [
+    "https://lunar-joke-35b.notion.site/Deepseek-v3-101-169ba4b6a3fa8090a7aacaee1a1cefaa",
+    "https://trite-song-d6a.notion.site/Deepseek-R1-for-Everyone-1860af77bef3806c9db5e5c2a256577d",
+    "https://lifeinthesingularity.com/p/deepseek-proves-ai-comes-for-all",
+    "https://thelmbook.com/articles/#!./DeepSeek-R1.md",
+    "https://semianalysis.com/2025/01/31/deepseek-debates/",
+    "https://medium.com/@joaolages/kv-caching-explained-276520203249",
+    "https://www.latent.space/p/reasoning-price-war",
+    "https://www.fibermall.com/blog/nvidia-ai-chip.htm",
+    "https://github.com/deepseek-ai/DeepSeek-R1",
+    "https://github.com/deepseek-ai/DeepSeek-V3",
+    "https://www.wired.com/story/deepseek-censorship/"
+   ]
   },
   {
    "id": "XdAr0zPBpOM",

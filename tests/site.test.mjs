@@ -285,7 +285,10 @@ test('rss: every post on the timeline, newest first; the news, the daily summari
 test('videos: a page per video of data/videos.json, newest first, and a feed whose pictures come through the relay', { skip }, () => {
   const file = path.resolve('data/videos.json');
   if (!fs.existsSync(file)) return;
-  const videos = JSON.parse(fs.readFileSync(file, 'utf8')).videos;
+  // An episode Mehrzad took down (`gone`, pipeline/videos.py GONE) is left off the site.
+  const all = JSON.parse(fs.readFileSync(file, 'utf8')).videos;
+  const videos = all.filter((v) => !v.gone);
+  for (const v of all.filter((v) => v.gone)) assert.ok(!fs.existsSync(path.join(dist, `videos/${v.id}/`)), `${v.id}: gone, no page`);
   const index = fs.readFileSync(path.join(dist, 'videos/index.html'), 'utf8');
   const ids = (html) => [...html.matchAll(/href="[^"]*\/videos\/([\w-]{11})\/"/g)].map((m) => m[1]);
   // The newest on top, then every episode and then the lives, each newest first (the grids). The category shelves
@@ -306,7 +309,7 @@ test('videos: a page per video of data/videos.json, newest first, and a feed who
 });
 
 test('videos: every episode has a teaser (card.json with lines to say) and its button, summarized or not', { skip }, () => {
-  const { videos } = JSON.parse(fs.readFileSync('data/videos.json', 'utf8'));
+  const videos = JSON.parse(fs.readFileSync('data/videos.json', 'utf8')).videos.filter((v) => !v.gone);
   for (const v of videos) {
     const card = JSON.parse(html(`videos/${v.id}/card.json`));
     assert.equal(card.vid, v.id);

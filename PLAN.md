@@ -22,11 +22,17 @@ teaches); checking sources and links; subtitles; a news video made by a free LLM
 - [x] A news video by a free LLM on GitHub: already running — `films.yml` every 3 h (Qwen's script from the crawl, the
   site's film renderer in headless Chrome, ffmpeg → R2 → `/cinema/`, `youtube.yml` daily). Generated footage (text to
   video) needs a GPU, which free runners don't have, and it would break the rule «real material, never fabricated».
-- [ ] Watch the first runs: the second pass with the glossary step (+≤3 min), `videos --summarize` finishing episode 54
-  in parts; dispatch `ai-backfill` once (chain) for the glossary and the 58 episodes' study tools.
-- [ ] Read `subs.error` in data/videos.json after the next runs: if it's YouTube's bot check, transcripts need a Mac
-  (`python -m pipeline.videos --transcripts`, with a VPN) or cookies (`YT_DLP_ARGS`).
-- [ ] Episodes whose shortened links can't be completed lost them on the site until the feed or a refetch gives them whole.
+- [x] First runs watched: the episode's core summary on the runner (145 s); YouTube's bot check on the runner confirmed.
+  The crawl's glossary step reviewed nothing (a batch of three, ≤178 s, never fit its 160 s): now fitted (two).
+- [x] Subtitles from a Mac on a VPN (2026-12-06): 58 of 59 episodes, Persian auto-captions (current yt-dlp via `uv`;
+  the venv's was too old). The summaries are now redone from them (notes, then core) by the backfill and the crawl.
+  The 59th (Live 1, kvXhtwz9du8) was removed by Mehrzad: `gone`, off the site.
+- [x] Shortened description links: all 18 episodes refetched whole from the Mac and their links checked.
+- [ ] YouTube uploads (`youtube.yml`): skipped every day — the secrets YT_CLIENT_ID / YT_CLIENT_SECRET /
+  YT_REFRESH_TOKEN were never set (needs the owner's Google login: Google Cloud OAuth "Desktop app" client, then
+  `node scripts/youtube.mjs auth`).
+- [ ] New episodes: their subtitles need the Mac again (`YT_DLP=~/.local/bin/yt-dlp python -m pipeline.videos
+  --transcripts` on the VPN), or cookies for the runner (`YT_DLP_ARGS`).
 
 ## Progress (2026-12-03): Search Console's index report — robots, canonicals, duplicates, thin pages
 
