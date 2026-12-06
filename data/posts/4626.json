@@ -130,6 +130,13 @@
    "v": 1,
    "src": "3657cc43f61f",
    "added": 3
+  },
+  "en": {
+   "title": "Cloudflare introduces Kitesurf, a Rust browser for agents running on Workers",
+   "short": "Cloudflare launches Kitesurf browser for agents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b4f2690bb41f"
   }
  }
 }

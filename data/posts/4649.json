@@ -137,6 +137,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "e64d35cca646"
+  },
+  "en": {
+   "title": "Claude Code rolls out auto mode as default permission system",
+   "short": "Auto mode now default for Pro, Max and Team users",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b5aae9570d4a"
   }
  }
 }

@@ -169,6 +169,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "dc354d11b5a1"
+  },
+  "en": {
+   "title": "OpenCode Go Integrates DeepSeek and Qwen-3.8-max Models",
+   "short": "OpenCode Go adds DeepSeek and Qwen-3.8-max",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c2d8d04f7daa"
   }
  }
 }

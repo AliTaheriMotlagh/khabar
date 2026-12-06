@@ -115,6 +115,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "8414d222bc27"
+  },
+  "en": {
+   "title": "Math papers uploaded to arxiv per month from Jan 1992 to Jul 2026",
+   "short": "Math papers on arxiv from 1992 to 2026",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "46eaa0ec0d0f"
   }
  }
 }

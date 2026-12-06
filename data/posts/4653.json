@@ -137,6 +137,13 @@
    "v": 1,
    "src": "fd394256ec9f",
    "added": 2
+  },
+  "en": {
+   "title": "AI agent improves SQLite performance by 59% in under eight hours",
+   "short": "AI boosts SQLite speed by 59% in 8 hours",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "033d6d2048c7"
   }
  }
 }

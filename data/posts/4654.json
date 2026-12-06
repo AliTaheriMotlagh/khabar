@@ -149,6 +149,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "4d6532608c9f"
+  },
+  "en": {
+   "title": "NVIDIA researchers make KV cache transferable between models",
+   "short": "NVIDIA enables KV cache transfer between models",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6064b45b7d1a"
   }
  }
 }

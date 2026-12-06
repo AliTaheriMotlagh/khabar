@@ -114,6 +114,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "30d258404968"
+  },
+  "en": {
+   "title": "Claude Code Session Cache Expires After 60 Minutes",
+   "short": "Claude Code session cache expires after 60 minutes",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0130f8011533"
   }
  }
 }
