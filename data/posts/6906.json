@@ -58,5 +58,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-06T16:35:36+00:00"
+ "updated": "2026-12-06T16:35:36+00:00",
+ "ai": {
+  "title": "مدل متن‌باز Ming-Image-0.2 خروجی لایه‌باز PSD و RGBA می‌دهد",
+  "short": "Ming-Image لایه‌باز",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ec086b7eaa4e",
+  "en": {
+   "title": "Ming-Image-0.2-Design-Layer Outputs Editable RGBA Layers and PSDs",
+   "short": "New AI model outputs editable layers and PSDs",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "463abc09066d"
+  }
+ }
 }
