@@ -92,7 +92,35 @@
      "t": 1989,
      "title": "جمع‌بندی | Wrap-up"
     }
-   ]
+   ],
+   "subs": {
+    "at": "2026-12-06T19:30:05+00:00",
+    "error": "ERROR: [youtube] R5P8DIAV4lE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://git"
+   },
+   "ai": {
+    "title": "چه اتفاقی برای ریاضی افتاد؟ بررسی نقش ایجنت‌ها، Lean و رمزنگاری در حل مسائل پیچیده",
+    "summary": "این ویدیو به بررسی تحولات اخیر در ریاضیات با تمرکز بر استفاده از ایجنت‌های هوش مصنوعی و ابزارهای اثبات‌محور مانند Lean و Mathlib می‌پردازد. همچنین به کاربردهای عملی این مفاهیم در حوزه‌هایی مانند طراحی چیپ، کرنل‌های CUDA و امنیت رمزنگاری از جمله بیت‌کوین اشاره دارد.",
+    "points": [
+     "تغییر پارادایم در ریاضیات از روش‌های سنتی به استفاده از ایجنت‌های سرسخت و سیستم‌های اثبات‌محور.",
+     "معرفی نقش ابزارهای Lean و Mathlib در تسهیل فرآیند اثبات ریاضی.",
+     "نمایش یک نمونه اثبات ریاضی انجام شده در محیط Lean.",
+     "کاربرد ایجنت‌ها در بهینه‌سازی کرنل‌های CUDA و طراحی چیپ.",
+     "آسیب‌پذیری‌های کشف شده در مقاله TensorLean شامل ۶۶ باگ.",
+     "توضیح مفاهیم پایه رمزنگاری شامل کلیدهای عمومی و خصوصی.",
+     "بررسی چالش‌های رمزنگاری در عصر کوانتوم و روش‌های post-quantum.",
+     "تحلیل آسیب‌پذیری‌های موجود در پروتکل‌های رمزنگاری بیت‌کوین.",
+     "معرفی پروژه Left to Solve و تلاش ۱۲۰ هزار ایجنت برای حل مسئله P = NP."
+    ],
+    "category": "تکنیک‌های مدل",
+    "from": "description",
+    "v": 2,
+    "model": "qwen3.5-9b-q4_k_m",
+    "todo": [
+     "chapters",
+     "story",
+     "extras"
+    ]
+   }
   },
   {
    "id": "CGhb-luAIIY",
