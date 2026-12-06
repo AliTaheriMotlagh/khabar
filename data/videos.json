@@ -4676,7 +4676,14 @@
    ],
    "links": [
     "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/"
-   ]
+   ],
+   "linkinfo": {
+    "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Titans + MIRAS: Helping AI have long-term memory"
+    }
+   }
   },
   {
    "id": "FZc_cvgFN10",
@@ -5453,7 +5460,15 @@
    ],
    "links": [
     "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
-   ]
+   ],
+   "linkinfo": {
+    "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Defeating Nondeterminism in LLM Inference",
+     "about": "Reproducibility is a bedrock of scientific progress. However, it’s remarkably difficult to get reproducible results out of large language models. For example, you might observe that asking ChatGPT the same question multiple times provides different results. This by itself is not surprising, since ge"
+    }
+   }
   },
   {
    "id": "UCD_I-uRsVs",
@@ -5900,7 +5915,15 @@
    ],
    "links": [
     "https://www.ycombinator.com/library/Mf-andrew-ng-building-faster-with-ai"
-   ]
+   ],
+   "linkinfo": {
+    "https://www.ycombinator.com/library/Mf-andrew-ng-building-faster-with-ai": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Andrew Ng: Building Faster with AI : YC Startup Library | Y Combinator",
+     "about": "AI Startup School: Andrew Ng has helped shape some of the most influential movements in modern AI—from online education to deep learning to AI entrepreneurship. In this talk, he shares what he’s learning now: why execution speed matters more than ever, how agentic workflows are changing what startup"
+    }
+   }
   },
   {
    "id": "f4P1dw1dWjY",
@@ -6489,7 +6512,15 @@
    ],
    "links": [
     "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
-   ]
+   ],
+   "linkinfo": {
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "On the Biology of a Large Language Model",
+     "about": "We investigate the internal mechanisms used by Claude 3.5 Haiku — Anthropic"
+    }
+   }
   },
   {
    "id": "QXT8D5NF2s0",
@@ -6702,7 +6733,32 @@
     "https://modelcontextprotocol.io/quickstart/server",
     "https://github.com/modelcontextprotocol/servers?tab=readme-ov-file",
     "https://github.com/punkpeye/awesome-mcp-servers?tab=readme-ov-file"
-   ]
+   ],
+   "linkinfo": {
+    "https://modelcontextprotocol.io/quickstart/server": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Build an MCP server - Model Context Protocol",
+     "about": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    "https://github.com/modelcontextprotocol/servers?tab=readme-ov-file": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "modelcontextprotocol/servers",
+     "about": "Model Context Protocol Reference Servers",
+     "stars": 92604,
+     "lang": "TypeScript"
+    },
+    "https://github.com/punkpeye/awesome-mcp-servers?tab=readme-ov-file": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "punkpeye/awesome-mcp-servers",
+     "about": "A collection of MCP servers.",
+     "stars": 98883
+    }
+   }
   },
   {
    "id": "o8sb-yhN6rA",
@@ -7122,7 +7178,15 @@
    ],
    "links": [
     "https://physics.allen-zhu.com/part-3-knowledge/part-3-2"
-   ]
+   ],
+   "linkinfo": {
+    "https://physics.allen-zhu.com/part-3-knowledge/part-3-2": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Physics of Language Models - Part 3.2: Knowledge Manipulation",
+     "about": "SSRN paper: https://ssrn.com/abstract=5250621 (last updated July 2024) (arxiv link is deprecated) Authors: Zeyuan Allen-Zhu and Yuanzhi Li"
+    }
+   }
   },
   {
    "id": "lxGUMUl32G8",
@@ -7315,6 +7379,15 @@
      "title": "mehrzads/agents",
      "about": "Provide examples for using deep learning agents",
      "stars": 11,
+     "lang": "Jupyter Notebook"
+    },
+    "https://github.com/NirDiamant/GenAI_Agents/tree/main": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "NirDiamant/GenAI_Agents",
+     "about": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+     "stars": 25223,
      "lang": "Jupyter Notebook"
     }
    }
@@ -7622,7 +7695,80 @@
     "https://github.com/deepseek-ai/DeepSeek-R1",
     "https://github.com/deepseek-ai/DeepSeek-V3",
     "https://www.wired.com/story/deepseek-censorship/"
-   ]
+   ],
+   "linkinfo": {
+    "https://lunar-joke-35b.notion.site/Deepseek-v3-101-169ba4b6a3fa8090a7aacaee1a1cefaa": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Notion | Where teams and agents work together",
+     "about": "Made in Notion, the connected workspace where AI agents and teams organize docs, projects and knowledge together."
+    },
+    "https://trite-song-d6a.notion.site/Deepseek-R1-for-Everyone-1860af77bef3806c9db5e5c2a256577d": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Notion | Where teams and agents work together",
+     "about": "Made in Notion, the connected workspace where AI agents and teams organize docs, projects and knowledge together."
+    },
+    "https://lifeinthesingularity.com/p/deepseek-proves-ai-comes-for-all": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "DeepSeek Proves AI Comes for All Jobs - Even AI Jobs",
+     "about": "The Path to AGI Becomes Obvious in Hindsight"
+    },
+    "https://thelmbook.com/articles/#!./DeepSeek-R1.md": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Artificial Intelligence Articles"
+    },
+    "https://semianalysis.com/2025/01/31/deepseek-debates/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "moved": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "title": "DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts",
+     "about": "H100 Pricing Soaring, Subsidized Inference Pricing, Export Controls, MLA"
+    },
+    "https://medium.com/@joaolages/kv-caching-explained-276520203249": {
+     "checked": "2026-12-06",
+     "ok": null,
+     "status": 403
+    },
+    "https://www.latent.space/p/reasoning-price-war": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "moved": "https://latent.space/p/reasoning-price-war/",
+     "title": "Why o3-mini *had* to be free: the coming DeepSeek R1, 2.0 Flash, and Sky-T1 Price War — Latent Space",
+     "about": "2025's biggest surprise so far: Reasoning is less of a moat than anyone thought."
+    },
+    "https://www.fibermall.com/blog/nvidia-ai-chip.htm": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Nvidia AI Chips: A100 A800 H100 H800 B200",
+     "about": "NVIDIA released Blackwell B200 in March of this year, which is known as the world's most powerful AI chip. How is it different from the previous A100, A800, H10"
+    },
+    "https://github.com/deepseek-ai/DeepSeek-R1": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "deepseek-ai/DeepSeek-R1",
+     "about": "",
+     "stars": 92068
+    },
+    "https://github.com/deepseek-ai/DeepSeek-V3": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "kind": "code",
+     "title": "deepseek-ai/DeepSeek-V3",
+     "about": "",
+     "stars": 104979,
+     "lang": "Python"
+    },
+    "https://www.wired.com/story/deepseek-censorship/": {
+     "checked": "2026-12-06",
+     "ok": true,
+     "title": "Here’s How DeepSeek Censorship Actually Works—and How to Get Around It",
+     "about": "A WIRED investigation shows that the popular Chinese AI model is censored on both the application and training level."
+    }
+   }
   },
   {
    "id": "XdAr0zPBpOM",
