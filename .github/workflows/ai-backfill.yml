@@ -66,8 +66,10 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898283+github-actions[bot]@users.noreply.github.com'
-          # Episodes without a summary of the current version (pipeline/videos.py SUMMARY_V).
-          videos_left() { python -c "import json; from pipeline.videos import SUMMARY_V; print(sum(1 for v in json.load(open('data/videos.json'))['videos'] if (v.get('ai') or {}).get('v') != SUMMARY_V))" 2>/dev/null || echo 0; }
+          # Episodes with work left: a summary part or a study tool (pipeline/videos.py next_part).
+          videos_left() { python -m pipeline.videos --pending 2>/dev/null || echo 0; }
+          # Glossary entries the model hasn't reviewed yet (pipeline/glossary.py).
+          gloss_left() { python -m pipeline.glossary --pending 2>/dev/null || echo 0; }
           # No new post started after 290 minutes (the job is killed at 340, one post takes ≤ 2 × AI_TIMEOUT = 6 min).
           deadline=$((SECONDS + 290 * 60))
           # Each step gets at most STEP seconds, then commits: what's done is never more than one step from being kept,
@@ -96,12 +98,12 @@ jobs:
             n=$(( left < CHUNK ? left : CHUNK ))
             # Start from main as it is now: the crawl commits in between.
             git pull -q --rebase origin main
-            core=0; more=0; vids=0
+            core=0; more=0; vids=0; gloss=0
             [ "$WHAT" != more ] && core=$(python -m pipeline.ai --pending --all)
-            [ "$WHAT" != headlines ] && more=$(python -m pipeline.ai_more --pending --all --total) && vids=$(videos_left)
+            [ "$WHAT" != headlines ] && more=$(python -m pipeline.ai_more --pending --all --total) && vids=$(videos_left) && gloss=$(gloss_left)
             [ "$WHAT" != headlines ] && more=$((more + $(python -m pipeline.ai_en --pending --all)))
-            echo "::notice::left: $core headlines, $more extras, $vids video summaries; $(( $(budget) / 60 )) min for this step"
-            [ $((core + more + vids)) -gt 0 ] || { echo 'every post has its answers'; break; }
+            echo "::notice::left: $core headlines, $more extras, $vids episodes, $gloss glossary entries; $(( $(budget) / 60 )) min for this step"
+            [ $((core + more + vids + gloss)) -gt 0 ] || { echo 'every post has its answers'; break; }
             changed=
             if [ "$core" -gt 0 ]; then
               # Headlines first, for every post: they're what every page shows (~28 s a post, extras take ~2 min).
@@ -111,8 +113,10 @@ jobs:
               # The English edition's headlines: a few seconds a post, ≤15 minutes a chunk until every post has one.
               [ "$(python -m pipeline.ai_en --pending --all)" -gt 0 ] && AI_EN_BUDGET=900 run_step python -m pipeline.ai_en --all && commit "English headlines" && changed=1
               AI_MORE_BUDGET=$(budget) run_step python -m pipeline.ai_more --all --limit=$n
-              # Mehrzad's older episodes: a Persian summary each, from their subtitles, a few per chunk.
-              [ "$vids" -gt 0 ] && [ "$(budget)" -gt 600 ] && run_step python -m pipeline.videos --summarize --limit=3
+              # Mehrzad's episodes: summary parts and study tools (words, quiz, cards, concept map), ≤20 min a chunk.
+              [ "$vids" -gt 0 ] && [ "$(budget)" -gt 600 ] && VIDEOS_BUDGET=$(( $(budget) < 1200 ? $(budget) - 300 : 1200 )) run_step python -m pipeline.videos --summarize --limit=6
+              # The glossary reviewed, the most used terms first (~110 s for three), with what's left of the step.
+              [ "$gloss" -gt 0 ] && [ "$(budget)" -gt 600 ] && GLOSSARY_BUDGET=$(( $(budget) - 420 )) run_step python -m pipeline.glossary
               # The threads' names and backgrounds (pipeline/threads.py), a few minutes per chunk.
               [ "$(budget)" -gt 600 ] && THREADS_BUDGET=300 run_step python -m pipeline.threads
               commit "extras" && changed=1
@@ -125,10 +129,10 @@ jobs:
           core=0; more=0
           [ "$WHAT" != more ] && core=$(python -m pipeline.ai --pending --all)
           [ "$WHAT" != headlines ] && more=$(python -m pipeline.ai_more --pending --all --total)
-          videos=$(videos_left)
-          echo "left: $core headlines, $more extras, $videos video summaries" | tee -a "$GITHUB_STEP_SUMMARY"
-          [ "$WHAT" = headlines ] && videos=0
-          echo "pending=$((core + more + videos))" >> "$GITHUB_OUTPUT"
+          videos=$(videos_left); gloss=$(gloss_left)
+          echo "left: $core headlines, $more extras, $videos episodes, $gloss glossary entries" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$WHAT" = headlines ] && videos=0 && gloss=0
+          echo "pending=$((core + more + videos + gloss))" >> "$GITHUB_OUTPUT"
       - name: Next run
         if: inputs.chain && steps.work.outputs.progress == '1' && steps.work.outputs.pending != '0'
         env:

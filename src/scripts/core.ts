@@ -34,7 +34,7 @@ export function tapAudio(): AudioContext | null {
 // ---------- usage counts for the owner's page (server/live.js `ev:<day>`) ----------
 // What readers use (listen, share, make a video…): counted here and sent with the next presence beat, so counting never
 // costs a request of its own. No ids, no text: a name from a fixed list and a number.
-export const EVENTS = ['listen', 'playlist', 'share', 'save', 'video-made-v', 'video-made-h', 'video-made-s', 'video-shared', 'quiz-right', 'quiz-wrong', 'push-on', 'install', 'term', 'simple', 'today', 'week-listen', 'brief60', 'ad-view', 'ad-click', 'lang-en', 'investigate', 'calendar', 'film-published', 'cinema'] as const;
+export const EVENTS = ['listen', 'playlist', 'share', 'save', 'video-made-v', 'video-made-h', 'video-made-s', 'video-shared', 'quiz-right', 'quiz-wrong', 'push-on', 'install', 'term', 'simple', 'today', 'week-listen', 'brief60', 'ad-view', 'ad-click', 'lang-en', 'investigate', 'calendar', 'film-published', 'cinema', 'lesson'] as const;
 export type EventName = (typeof EVENTS)[number];
 export function track(name: EventName) {
   const ev = store.get<Record<string, number>>('ev', {});
@@ -58,7 +58,8 @@ export function putBack(ev: Record<string, number> | undefined) {
 // ---------- a story's card.json, fetched once per page ----------
 // The glossary underlines and the voices' spoken names read it (src/scripts/extras.ts, reader.ts). `cardNow` is what a
 // tap can use without waiting (iOS starts audio only inside the tap).
-type CardJson = { terms?: [string, string][]; lex?: Record<string, string>; [k: string]: unknown };
+/** `terms`: [the words as the text has them, explanation, simple explanation, English form, basic 0|1] (src/lib/knowledge.ts CardTerm). */
+type CardJson = { terms?: [string, string, string?, string?, (0 | 1)?][]; lex?: Record<string, string>; [k: string]: unknown };
 const cards = new Map<number, { p: Promise<CardJson | null>; v?: CardJson | null }>();
 export function card(id: number): Promise<CardJson | null> {
   let c = cards.get(id);

@@ -7,10 +7,14 @@ import Icon from '../../components/Icon.astro';
 import { SITE } from '../../site';
 import { abs, getFeed, type Post } from '../../lib/posts';
 import { breadcrumbs } from '../../lib/seo';
-import { glossary, type Term } from '../../lib/knowledge';
+import { glossary, reviewedIn, type Term } from '../../lib/knowledge';
 
+// The stories that use each term: where the model picked it, and wherever a reviewed term appears in the text.
 const uses = new Map<string, Post[]>();
-for (const p of getFeed()) for (const t of p.terms) uses.set(t.term, [...(uses.get(t.term) ?? []), p]);
+for (const p of getFeed()) {
+  if (p.kind === 'digest') continue;
+  for (const name of new Set([...p.terms.map((t) => t.term), ...reviewedIn(p.article.body.join('\n'))])) uses.set(name, [...(uses.get(name) ?? []), p]);
+}
 // The glossary's terms, plus any a story has that isn't in the file yet.
 const byTerm = new Map<string, Term>(glossary().map((t) => [t.term, t]));
 for (const p of getFeed()) for (const t of p.terms) if (!byTerm.has(t.term)) byTerm.set(t.term, t);
@@ -29,14 +33,19 @@ const jsonLd = [
     name: `واژه‌نامه‌ی هوش مصنوعی ${SITE.name}`,
     url: abs('glossary/'),
     inLanguage: 'fa-IR',
-    hasDefinedTerm: terms.slice(0, 300).map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.def, url: `${abs('glossary/')}#${encodeURIComponent(t.term)}` })),
+    hasDefinedTerm: terms.slice(0, 300).map((t) => ({ '@type': 'DefinedTerm', name: t.term, ...(t.en && { alternateName: t.en }), description: t.def, url: `${abs('glossary/')}#${encodeURIComponent(t.term)}` })),
   },
   breadcrumbs([{ name: 'واژه‌نامه', path: 'glossary/' }]),
 ];
 ---
 <Base title="واژه‌نامه‌ی هوش مصنوعی" description={`اصطلاح‌های هوش مصنوعی و فناوری به زبان ساده: ${terms.slice(0, 8).map((t) => t.term).join('، ')} و ${terms.length} اصطلاح دیگر، هر کدام با خبرهایش.`} jsonLd={jsonLd}>
   <div class="container narrow">
-    <header class="page-head"><div><h1><Icon name="book" /> واژه‌نامه‌ی هوش مصنوعی</h1><p>اصطلاح‌هایی که در خبرها آمده، هر کدام در یک جمله‌ی ساده.</p></div></header>
+    <header class="page-head"><div><h1><Icon name="book" /> واژه‌نامه‌ی هوش مصنوعی</h1><p>اصطلاح‌هایی که در خبرها آمده، هر کدام در یک جمله، و بیشترشان یک بار هم به زبان خیلی ساده با مثال.</p></div></header>
+    <form class="gl-search" role="search" data-gl-search hidden onsubmit="return false">
+      <label class="sr-only" for="gl-q">جست‌وجو در واژه‌نامه</label>
+      <input id="gl-q" type="search" name="q" placeholder={`جست‌وجو در ${terms.length.toLocaleString('fa-IR')} واژه… (فارسی یا انگلیسی)`} autocomplete="off" enterkeyhint="search" />
+      <output class="muted" data-gl-count aria-live="polite"></output>
+    </form>
     {terms.length === 0 && <p class="muted">هنوز اصطلاحی نیست؛ با خبرهای تازه پر می‌شود.</p>}
     {groups.length > 1 && <nav class="gl-letters" aria-label="حرف‌ها">{groups.map((g) => <a href={`#l-${encodeURIComponent(g.letter)}`}>{g.letter}</a>)}</nav>}
     {
@@ -46,9 +55,10 @@ const jsonLd = [
           <dl class="gl-list">
             {g.items.map((t) => (
               <div id={t.term}>
-                <dt dir="auto">{t.term}{t.fa && <small> · {t.fa}</small>}</dt>
+                <dt dir="auto">{t.term}{t.fa && <small> · {t.fa}</small>}{t.en && <small> · <span dir="ltr" lang="en">{t.en}</span></small>}</dt>
                 <dd>
                   {t.def}
+                  {t.simple && <span class="gl-simple"><b>به زبان ساده:</b> {t.simple}</span>}
                   {(uses.get(t.term) ?? []).length > 0 && (
                     <span class="gl-uses">{(uses.get(t.term) ?? []).slice(0, 3).map((p) => <a href={p.href}>{p.short}</a>)}</span>
                   )}

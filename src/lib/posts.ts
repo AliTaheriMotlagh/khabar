@@ -3,7 +3,7 @@ import path from 'node:path';
 import { SITE } from '../site';
 import { dropCompanions, lastDays, tehranDay } from './time';
 import { settleStatus } from './source';
-import { findEntity, findTerm, relatedFile, slugify, threadText, type EntityKind } from './knowledge';
+import { findEntity, ownTerm, relatedFile, slugify, threadText, type EntityKind } from './knowledge';
 
 // ---- data written by the crawler (pipeline/run.py) ----
 export type Media = {
@@ -374,7 +374,7 @@ function shape(raw: RawPost, ids: Set<number>): Post {
       if (known?.hidden || GENERIC_NAME.test(e.name_en.trim())) return { ...e, slug: '' };
       return known ? { slug: known.slug, name_en: known.name_en, name_fa: known.name_fa, kind: known.kind } : { ...e, slug: slugify(e.name_en) };
     }).filter((e, i, all) => e.slug && all.findIndex((o) => o.slug === e.slug) === i),
-    terms: (x?.terms ?? []).map((t) => findTerm(t.term) ?? t).filter((t, i, all) => all.findIndex((o) => o.term === t.term) === i),
+    terms: (x?.terms ?? []).map(ownTerm).filter((t, i, all) => all.findIndex((o) => o.term === t.term) === i),
     simple: x?.simple || null,
     quiz: x?.quiz && x.quiz.options?.length === 3 && x.quiz.answer >= 0 && x.quiz.answer < 3 ? x.quiz : null,
     share: x?.share || null,

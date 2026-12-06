@@ -25,8 +25,31 @@ type RawVideo = {
     /** v2: the whole episode told in a few paragraphs, quotes said in it, the names it mentions, what to take away, and
      *  a script for its teaser (src/pages/videos/[id]/card.json.ts). */
     story?: string[]; quotes?: string[]; names?: string[]; takeaways?: string[]; teaser?: { hook: string; points: string[]; why: string } | null;
+    /** Parts still to come (pipeline/videos.py SUMMARY_PARTS); `failed`: no summary yet, tried again after a day. */
+    todo?: string[]; failed?: boolean;
   } | null;
+  /** Study tools by the model, from the summary and the episode's own text (pipeline/videos.py STUDY_PARTS). */
+  study?: Study | null;
+  /** Each description link checked on the runner: ok true (opens) / false (gone: 404, 410, no such site) / null (the
+   *  site turns robots away: unknown); a paper's or repository's title, the page's own description. */
+  linkinfo?: Record<string, LinkInfo>;
 };
+export type Study = {
+  v: number;
+  terms?: { term: string; def: string; simple?: string }[];
+  prereq?: string[];
+  level?: 'مبتدی' | 'متوسط' | 'پیشرفته';
+  quiz?: { q: string; options: string[]; answer: number; why?: string }[];
+  cards?: { q: string; a: string }[];
+  map?: { center: string; branches: { name: string; leaves: string[] }[] };
+  ask?: string[];
+  todo?: string[];
+};
+export type LinkInfo = {
+  checked: string; ok?: boolean | null; status?: number; kind?: 'paper' | 'code' | 'pdf'; title?: string; about?: string; by?: string; stars?: number; lang?: string; moved?: string;
+};
+/** The episode's subtitles, when YouTube gave them (pipeline/videos.py → data/transcripts/<id>.json): [second, text]. */
+export type Transcript = { id: string; lang: 'fa' | 'en'; file?: string; segments: [number, string][] };
 type VideosFile = { channel: { url: string; id: string | null }; checked: string | null; videos: RawVideo[] };
 
 export type Video = RawVideo & {
@@ -43,6 +66,17 @@ export type Video = RawVideo & {
 };
 
 const file = Object.values(import.meta.glob<VideosFile>('../../data/videos.json', { eager: true, import: 'default' }))[0];
+const TRANSCRIPTS = import.meta.glob<Transcript>('../../data/transcripts/*.json', { eager: true, import: 'default' });
+export const transcriptOf = (id: string): Transcript | null => TRANSCRIPTS[`../../data/transcripts/${id}.json`] ?? null;
+/** WebVTT for a transcript (a download for players that take subtitles): each piece until the next one starts. */
+export function vtt(t: Transcript, duration?: number): string {
+  const stamp = (s: number) => `${String(Math.floor(s / 3600)).padStart(2, '0')}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}.000`;
+  const cues = t.segments.map(([at, text], i) => {
+    const end = Math.max(at + 1, Math.min(t.segments[i + 1]?.[0] ?? duration ?? at + 6, at + 12));
+    return `${i + 1}\n${stamp(at)} --> ${stamp(end)}\n${text}`;
+  });
+  return `WEBVTT\n\n${cues.join('\n\n')}\n`;
+}
 export const channelUrl = () => file?.channel.url ?? 'https://www.youtube.com/@mehrzad.samadi';
 
 let cache: Video[] | null = null;

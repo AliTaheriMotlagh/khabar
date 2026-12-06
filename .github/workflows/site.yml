@@ -216,8 +216,11 @@ jobs:
           # Each thread's name and «ماجرا تا اینجا» (pipeline/threads.py): only threads that grew.
           step 180 python -m pipeline.threads
           step 420 python -m pipeline.daily
-          step 240 python -m pipeline.videos --summarize --limit=1
+          # Mehrzad's newest episode: one part of its summary or study tools at a time (each saved as it's done).
+          VIDEOS_BUDGET=270 step 300 python -m pipeline.videos --summarize --limit=1
           step 120 python -m pipeline.comments
+          # The glossary reviewed by the model (pipeline/glossary.py): a batch of three, the most used terms first.
+          GLOSSARY_BUDGET=160 step 190 python -m pipeline.glossary
           # Last: the web around each story and the model's background for it (free sources, no keys but GitHub's).
           step 300 python -m pipeline.research
       - name: Commit the extras

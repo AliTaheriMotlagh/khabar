@@ -2,7 +2,10 @@
 // story's video (src/scripts/video.ts: `video`, by index into the spoken lines).
 import type { APIRoute } from 'astro';
 import { faNum, filmPlan, getPosts, picture, videoPlan, whyLabel, type Post } from '../../../lib/posts';
-import { lexFor } from '../../../lib/knowledge';
+import { lexFor, termsIn } from '../../../lib/knowledge';
+
+// Every story's text, for how common each glossary term is (computed once per build).
+const texts = () => getPosts().map((p) => p.article.body.join('\n'));
 
 export function getStaticPaths() {
   return getPosts().map((post) => ({ params: { id: String(post.id) }, props: { post } }));
@@ -13,6 +16,7 @@ export const GET: APIRoute = ({ props }) => {
   const a = p.article;
   const plan = videoPlan(p);
   const film = filmPlan(p);
+  const terms = p.kind === 'digest' ? [] : termsIn(a.body.join('\n'), p.terms, texts);
   // Each picture's addresses, best first (src, then the fallbacks).
   const addrs = (s: string, size: 'small' | 'large' = 'large') => {
     const x = picture(s, size);
@@ -37,8 +41,9 @@ export const GET: APIRoute = ({ props }) => {
     whyLabel: whyLabel(a),
     // How the voices say its Latin names (server/_say.js); absent when it has none.
     ...(Object.keys(lex).length && { lex }),
-    // The technical terms explained (src/scripts/glossary.ts underlines them on the page) and the AI's extras.
-    ...(p.terms.length && { terms: p.terms.map((t) => [t.term, t.def]) }),
+    // The words explained (src/scripts/extras.ts underlines them in the text and lists them under it): the model's
+    // picks for this story, then every reviewed glossary term the text uses (src/lib/knowledge.ts termsIn).
+    ...(terms.length && { terms }),
     ...(p.short !== a.title && { short: p.short }),
     // 1–5 by the model (the cinema's and YouTube's order: the most important first).
     ...(p.importance && { importance: p.importance }),

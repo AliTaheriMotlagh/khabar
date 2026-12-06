@@ -3,6 +3,31 @@
 One place for everything unfinished. Last checked 2026-11-25 (data through post 6725).
 Tick items off here; move anything that becomes a lasting rule into CLAUDE.md.
 
+## Progress (2026-12-06): words explained for every reader; Mehrzad's videos as lessons
+
+Asked: more meanings of hard words for readers of every level; tools to read and understand Mehrzad's videos (he
+teaches); checking sources and links; subtitles; a news video made by a free LLM on GitHub.
+- [x] Glossary review by the model (`pipeline/glossary.py`): 2,756 entries, 142 names hidden on the spot; the rest ~110 s
+  per three on the runner (≈ 27 h of runner time in all, most used first — the crawl does one batch per second pass, the
+  backfill the bulk). Tried on the local 4B: hides «ابزار», «گزارش», «تست», «مدل»; general definitions + «مثل …».
+- [x] Every reviewed term underlined in every story (was: the model's ≤4), plurals/ezafe folded, common words only on
+  «بیشتر»; «واژه‌های این خبر» under the story; setting «توضیح واژه‌های سخت»; /glossary/ search and «به زبان ساده».
+- [x] Episodes: the newest (54) never got a summary — the whole summary (≤3,200 tokens) never fit the crawl's 240 s and
+  started over every run. Now in parts that fit, each saved. Study tools: words, prerequisites, level, quiz, flashcards,
+  concept map, questions; tested end to end on the local 4B (8 parts, 6 min on a Mac).
+- [x] Links: YouTube's descriptions held links shortened for display («…/how-c...»): 33 links on 18 episodes were shown
+  broken. Completed from the channel's post or left out; RSS descriptions and a refetch to get them whole. Each link checked.
+- [x] Subtitles: every yt-dlp call on the runner fails (its reason was never printed: now stored in `subs` and logged),
+  retried weekly instead of every crawl. `--transcripts` for a Mac on a VPN; the page shows them with a search and VTT.
+- [x] A news video by a free LLM on GitHub: already running — `films.yml` every 3 h (Qwen's script from the crawl, the
+  site's film renderer in headless Chrome, ffmpeg → R2 → `/cinema/`, `youtube.yml` daily). Generated footage (text to
+  video) needs a GPU, which free runners don't have, and it would break the rule «real material, never fabricated».
+- [ ] Watch the first runs: the second pass with the glossary step (+≤3 min), `videos --summarize` finishing episode 54
+  in parts; dispatch `ai-backfill` once (chain) for the glossary and the 58 episodes' study tools.
+- [ ] Read `subs.error` in data/videos.json after the next runs: if it's YouTube's bot check, transcripts need a Mac
+  (`python -m pipeline.videos --transcripts`, with a VPN) or cookies (`YT_DLP_ARGS`).
+- [ ] Episodes whose shortened links can't be completed lost them on the site until the feed or a refetch gives them whole.
+
 ## Progress (2026-12-03): Search Console's index report — robots, canonicals, duplicates, thin pages
 
 From the report of 2026-11-27 (3,922 indexed; 754 blocked by robots, 663 alternate canonical, 481 404, 1,105 discovered

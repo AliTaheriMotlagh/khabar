@@ -1,12 +1,19 @@
 ---
-// One of Mehrzad's videos: its Persian summary (Gholam's, from the channel's post about it), chapters that open YouTube
-// at their time, the links from its description, and related news. No embed: YouTube is filtered in Iran.
+// One of Mehrzad's videos as a lesson (he teaches): its Persian summary, chapters that open YouTube at their time (with
+// «دیده‌ام» on this device), the episode's words explained, a concept map, flashcards and a quiz, its subtitles when
+// YouTube gave them, the description's links checked, an AI assistant ready with a question, and the reader's own
+// notes. One tab at a time (src/scripts/lesson.ts); without JS every section shows, one under another. The study tools
+// are written by the site's model (pipeline/videos.py) and say so. No embed: YouTube is filtered in Iran.
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
-import { abs, faDate, pic, related, url, whyLabel } from '../../lib/posts';
+import { abs, faDate, faNum, getPosts, pic, related, url, whyLabel } from '../../lib/posts';
+import { termsIn } from '../../lib/knowledge';
 import { breadcrumbs } from '../../lib/seo';
+import { hostOf, publisherOf } from '../../lib/source';
+import { ASSISTANTS, assistantUrl } from '../../lib/research';
 import { SITE } from '../../site';
-import { clock, getVideos, videoTitle, VIDEOS_TITLE, ytTime, type Video } from '../../lib/videos';
+import { clock, getVideos, transcriptOf, videoTitle, VIDEOS_TITLE, ytTime, type LinkInfo, type Video } from '../../lib/videos';
+import { LESSON_ASKS, lessonPrompt } from '../../lib/lesson';
 
 export function getStaticPaths() {
   const all = getVideos();
@@ -16,8 +23,49 @@ const { video: v, newer, older } = Astro.props as { video: Video; newer: Video |
 const story = v.story?.kind === 'story' ? v.story : null;
 const more = v.story ? related(v.story, 4) : [];
 const title = videoTitle(v);
+const s = v.study ?? null;
 // The model's Persian chapter titles when it made them (same times as the video's own), else the video's own.
 const chapters = v.ai?.chapters?.length ? v.ai.chapters : (v.chapters ?? []);
+// The episode's words: the model's picks for it, then every reviewed glossary term its Persian text uses (not the
+// most common ones: «هوش مصنوعی» on a lesson about AI explains nothing).
+const lessonText = [v.ai?.summary, ...(v.ai?.story ?? []), ...(v.ai?.points ?? []), ...chapters.map((c) => `${c.title}. ${'about' in c ? (c.about ?? '') : ''}`)].filter(Boolean).join('\n');
+const words = termsIn(lessonText, s?.terms ?? [], () => getPosts().map((p) => p.article.body.join('\n')), 14).filter((t) => !t[4]);
+const transcript = transcriptOf(v.id);
+// The transcript in paragraphs of about a minute, each starting at its time.
+const paras: { t: number; text: string }[] = [];
+for (const [t, text] of transcript?.segments ?? []) {
+  const last = paras.at(-1);
+  if (last && t - last.t < 60) last.text += ` ${text}`;
+  else paras.push({ t, text });
+}
+const KIND: Record<string, string> = { paper: 'مقاله', code: 'کد', pdf: 'PDF', model: 'مدل', docs: 'راهنما', post: 'پست', video: 'ویدیو', site: 'سایت' };
+const kindOf = (u: string, i?: LinkInfo) => {
+  if (i?.kind) return i.kind;
+  const h = hostOf(u);
+  if (/arxiv\.org|openreview|aclanthology|doi\.org|journals?\./.test(h + u)) return 'paper';
+  if (/github\.com|gitlab\.com/.test(h)) return 'code';
+  if (/huggingface\.co/.test(h)) return 'model';
+  if (/^(x|twitter)\.com$|threads\.net|bsky\.app/.test(h)) return 'post';
+  if (/youtube\.com|youtu\.be/.test(h)) return 'video';
+  if (/^docs?\.|\/docs?\//.test(h + new URL(u).pathname)) return 'docs';
+  return 'site';
+};
+const sources = (v.links ?? []).map((u) => {
+  const i = v.linkinfo?.[u];
+  return { url: u, info: i, kind: kindOf(u, i), publisher: publisherOf(u) || hostOf(u) };
+});
+const prompt = lessonPrompt(LESSON_ASKS[0].ask, { title: v.title, fa: v.headline, summary: v.ai?.summary, youtube: v.youtube, href: abs(`videos/${v.id}/`) });
+const tabs = [
+  { id: 'summary', label: 'خلاصه', on: true },
+  { id: 'chapters', label: 'فصل‌ها', on: chapters.length > 0 },
+  { id: 'words', label: 'واژه‌ها', on: words.length > 0 },
+  { id: 'map', label: 'نقشه', on: !!s?.map },
+  { id: 'review', label: 'مرور', on: !!(s?.cards?.length || s?.quiz?.length || s?.ask?.length) },
+  { id: 'text', label: 'متن کامل', on: paras.length > 0 },
+  { id: 'sources', label: 'منابع', on: true },
+  { id: 'notes', label: 'یادداشت', on: true },
+].filter((t) => t.on);
+const AI_NOTE = 'این بخش را هوش مصنوعی سایت از روی توضیح ویدیو و خلاصه‌اش ساخته؛ ممکن است خطا داشته باشد. حرف اصلی، خود ویدیوست.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
@@ -32,6 +80,9 @@ const jsonLd = {
   isFamilyFriendly: true,
   author: { '@type': 'Person', name: SITE.owner.nameLatin, alternateName: SITE.owner.name, url: SITE.owner.url },
   publisher: { '@id': `${SITE.url}/#org` },
+  ...(s?.level && { educationalLevel: s.level }),
+  ...(words.length && { teaches: words.slice(0, 8).map((w) => w[0]) }),
+  ...(transcript && { transcript: transcript.segments.map((x) => x[1]).join(' ').slice(0, 5000) }),
   // Chapters as key moments ("Clip"): Google shows them under the video in results.
   ...(chapters.length && {
     hasPart: chapters.map((c, i) => ({ '@type': 'Clip', name: c.title, startOffset: c.t, ...(chapters[i + 1] && { endOffset: chapters[i + 1].t }), url: ytTime(v, c.t) })),
@@ -40,85 +91,230 @@ const jsonLd = {
 const crumbs = breadcrumbs([{ name: VIDEOS_TITLE, path: 'videos/' }, { name: title.slice(0, 80), path: `videos/${v.id}/` }]);
 ---
 <Base title={title} alternates={{ en: url(`en/videos/${v.id}/`) }} description={(v.ai?.summary || story?.excerpt || v.description || v.title).slice(0, 300)} image={v.thumb} imageAlt={v.title} jsonLd={[jsonLd, crumbs]}>
-  <article class="container narrow vd-page" data-video-page={v.id}>
+  <article class="container narrow vd-page" data-video-page={v.id} data-lesson={v.id} data-yt={v.youtube} data-title={v.headline}>
     <a class="vd-back" href={url("videos/")}><Icon name="arrow-r" /> {VIDEOS_TITLE}</a>
     <header class="article-head">
       {v.label && <span class="vd-label">{v.label}</span>}
       <h1 dir="auto">{v.headline}</h1>
       <p class="muted" dir="ltr" lang="en">{v.title}</p>
-      <p class="vd-meta">{[v.date && faDate(v.date), v.duration && `${clock(v.duration)} دقیقه`].filter(Boolean).join(' · ')}</p>
+      <p class="vd-meta">
+        {[v.date && faDate(v.date), v.duration && `${clock(v.duration)} دقیقه`].filter(Boolean).join(' · ')}
+        {s?.level && <span class="ls-level" data-level={s.level} title="سطح این قسمت برای بیننده، به تشخیص هوش مصنوعی سایت">{s.level}</span>}
+      </p>
     </header>
     <a class="vd-watch" href={v.youtube} target="_blank" rel="noopener">
       <span class="vd-thumb"><img {...pic(v.thumb, 'large')} alt={v.title} decoding="async" referrerpolicy="no-referrer" /><span class="vd-play"><Icon name="youtube" /></span></span>
     </a>
-    <p class="row"><a class="btn primary" href={v.youtube} target="_blank" rel="noopener"><Icon name="youtube" /> تماشا در یوتیوب</a><button class="btn" type="button" data-make-video={v.href} data-video-mode="full" title="ویدیوی کوتاه معرفی این قسمت، ساخته روی همین دستگاه" hidden><Icon name="film" /> تیزر این قسمت</button>{v.ai?.summary && <a class="btn" href="#summary"><Icon name="list" /> خلاصه</a>}</p>
+    <p class="row"><a class="btn primary" href={v.youtube} target="_blank" rel="noopener"><Icon name="youtube" /> تماشا در یوتیوب</a><a class="btn" href={v.youtube} target="_blank" rel="noopener" data-ls-resume hidden><Icon name="play" /> <span>ادامه</span></a><button class="btn" type="button" data-make-video={v.href} data-video-mode="full" title="ویدیوی کوتاه معرفی این قسمت، ساخته روی همین دستگاه" hidden><Icon name="film" /> تیزر این قسمت</button></p>
+
+    {tabs.length > 2 && (
+      <nav class="ls-tabs" role="tablist" aria-label="بخش‌های این قسمت" data-ls-tabs hidden>
+        {tabs.map((t, i) => <button type="button" role="tab" id={`tab-${t.id}`} aria-controls={`t-${t.id}`} aria-selected={i === 0 ? 'true' : 'false'} data-tab={t.id}>{t.label}</button>)}
+      </nav>
+    )}
+
+    <section class="ls-panel" id="t-summary" role="tabpanel" aria-labelledby="tab-summary">
+      <span id="summary"></span>
+      {s?.prereq && s.prereq.length > 0 && (
+        <aside class="ls-prereq"><b>پیش از دیدن، خوب است بدانید</b><ul>{s.prereq.map((p) => <li>{p}</li>)}</ul></aside>
+      )}
+      {
+        v.ai?.summary && (
+          <>
+            <h2 class="section-title">این قسمت درباره‌ی چیست</h2>
+            <p class="prose vd-lede">{v.ai.summary}</p>
+            {v.ai.story && v.ai.story.length > 0 && <div class="prose">{v.ai.story.map((p) => <p>{p}</p>)}</div>}
+            {v.ai.points && v.ai.points.length > 0 && (<><h3 class="vd-h3">نکته‌های اصلی</h3><ul class="vd-points">{v.ai.points.map((p) => <li>{p}</li>)}</ul></>)}
+            {v.ai.quotes && v.ai.quotes.length > 0 && <div class="vd-quotes">{v.ai.quotes.map((q) => <blockquote><p>«{q}»</p></blockquote>)}</div>}
+            {v.ai.takeaways && v.ai.takeaways.length > 0 && (
+              <aside class="why"><b>با خودتان ببرید</b><ul class="vd-takeaways">{v.ai.takeaways.map((t) => <li>{t}</li>)}</ul></aside>
+            )}
+            {v.ai.names && v.ai.names.length > 0 && (
+              <nav class="who-chips" aria-label="نام‌هایی که در این قسمت آمده">{v.ai.names.map((n) => <a href={url(`investigate/?q=${encodeURIComponent(n)}`)} rel="nofollow" title="این نام در خبرهای سایت" dir="auto">{n}</a>)}</nav>
+            )}
+            {v.ai.category && <p class="muted">دسته: {v.ai.category} · خلاصه از {v.ai.from === 'subtitles' ? 'زیرنویس ویدیو' : 'توضیح ویدیو'}، با هوش مصنوعی سایت</p>}
+          </>
+        )
+      }
+      {
+        story && (
+          <>
+            <h2 class="section-title">خلاصه‌ی غلام</h2>
+            <div class="prose" dir="auto">{story.article.body.map((p) => <p>{p}</p>)}</div>
+            {story.article.why && <p class="prose"><strong>{whyLabel(story.article)}</strong> {story.article.why}</p>}
+            <p class="muted"><a href={story.href}>این ویدیو در خبرهای سایت</a></p>
+          </>
+        )
+      }
+      {!v.ai?.summary && !story && <p class="muted">خلاصه‌ی این قسمت هنوز آماده نیست؛ هوش مصنوعی سایت در چند ساعت آینده آن را می‌نویسد.</p>}
+    </section>
 
     {
-      v.ai?.summary && (
-        <section id="summary">
-          <h2 class="section-title">این قسمت درباره‌ی چیست</h2>
-          <p class="prose vd-lede">{v.ai.summary}</p>
-          {v.ai.story && v.ai.story.length > 0 && <div class="prose">{v.ai.story.map((p) => <p>{p}</p>)}</div>}
-          {v.ai.points && v.ai.points.length > 0 && (<><h3 class="vd-h3">نکته‌های اصلی</h3><ul class="vd-points">{v.ai.points.map((p) => <li>{p}</li>)}</ul></>)}
-          {v.ai.quotes && v.ai.quotes.length > 0 && <div class="vd-quotes">{v.ai.quotes.map((q) => <blockquote><p>«{q}»</p></blockquote>)}</div>}
-          {v.ai.takeaways && v.ai.takeaways.length > 0 && (
-            <aside class="why"><b>با خودتان ببرید</b><ul class="vd-takeaways">{v.ai.takeaways.map((t) => <li>{t}</li>)}</ul></aside>
-          )}
-          {v.ai.names && v.ai.names.length > 0 && (
-            <nav class="who-chips" aria-label="نام‌هایی که در این قسمت آمده">{v.ai.names.map((n) => <a href={url(`investigate/?q=${encodeURIComponent(n)}`)} rel="nofollow" title="این نام در خبرهای سایت" dir="auto">{n}</a>)}</nav>
-          )}
-          {v.ai.category && <p class="muted">دسته: {v.ai.category} · خلاصه از {v.ai.from === 'subtitles' ? 'زیرنویس ویدیو' : 'توضیح ویدیو'}، با هوش مصنوعی سایت</p>}
-        </section>
-      )
-    }
-    {
-      story && (
-        <section>
-          <h2 class="section-title">خلاصه‌ی فارسی</h2>
-          <div class="prose" dir="auto">{story.article.body.map((p) => <p>{p}</p>)}</div>
-          {story.article.why && <p class="prose"><strong>{whyLabel(story.article)}</strong> {story.article.why}</p>}
-          <p class="muted"><a href={story.href}>این ویدیو در خبرهای سایت</a></p>
-        </section>
-      )
-    }
-    {
       chapters.length > 0 && (
-        <section>
+        <section class="ls-panel" id="t-chapters" role="tabpanel" aria-labelledby="tab-chapters">
           <h2 class="section-title">فصل‌ها</h2>
+          <p class="ls-progress" data-ls-progress hidden><span><b data-ls-done>۰</b> از {faNum(chapters.length)} فصل را دیده‌اید</span><progress max={chapters.length} value="0"></progress></p>
           {
             v.duration && (
               <div class="vd-map" role="list" aria-label="نقشه‌ی فصل‌ها: هر بخش به اندازه‌ی طولش">
                 {chapters.map((c, i) => {
                   const end = chapters[i + 1]?.t ?? v.duration!;
-                  return <a role="listitem" href={ytTime(v, c.t)} target="_blank" rel="noopener" style={`flex:${Math.max(1, end - c.t)}`} title={`${clock(c.t)} — ${c.title}`}><span>{i + 1}</span></a>;
+                  return <a role="listitem" href={ytTime(v, c.t)} target="_blank" rel="noopener" style={`flex:${Math.max(1, end - c.t)}`} title={`${clock(c.t)} — ${c.title}`} data-map-ch={c.t}><span>{i + 1}</span></a>;
                 })}
               </div>
             )
           }
           <ol class="vd-chapters">
             {chapters.map((c) => (
-              <li><a href={ytTime(v, c.t)} target="_blank" rel="noopener"><time>{clock(c.t)}</time> <span dir="auto">{c.title}</span></a>{'about' in c && c.about && <p class="vd-about">{c.about}</p>}</li>
+              <li data-ch={c.t}>
+                <label class="ch-done" hidden><input type="checkbox" value={c.t} /><span class="sr-only">این فصل را دیده‌ام</span></label>
+                <div><a href={ytTime(v, c.t)} target="_blank" rel="noopener"><time>{clock(c.t)}</time> <span dir="auto">{c.title}</span></a>{'about' in c && c.about && <p class="vd-about">{c.about}</p>}</div>
+              </li>
             ))}
           </ol>
+          <p class="muted ls-hint" data-ls-hint hidden>تیک هر فصل یعنی «دیده‌ام»؛ فقط روی همین دستگاه می‌ماند و دکمه‌ی «ادامه» بالای صفحه از اولین فصل ندیده باز می‌شود.</p>
         </section>
       )
     }
+
     {
-      v.links && v.links.length > 0 && (
-        <section>
-          <h2 class="section-title">پیوندهای ویدیو</h2>
-          <ul class="vd-links" dir="ltr">{v.links.map((l) => <li><a href={l} target="_blank" rel="noopener">{l.replace(/^https?:\/\/(www\.)?/, '')}</a></li>)}</ul>
+      words.length > 0 && (
+        <section class="ls-panel" id="t-words" role="tabpanel" aria-labelledby="tab-words">
+          <h2 class="section-title">واژه‌های این قسمت</h2>
+          {(
+            <dl class="ls-words">
+              {words.map(([term, def, simple, en]) => (
+                <div>
+                  <dt dir="auto">{term}{en && <small dir="ltr" lang="en">{en}</small>}</dt>
+                  <dd>{def}{simple && <span class="ls-simple"><b>به زبان ساده:</b> {simple}</span>}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          <p class="ls-ai">{AI_NOTE} <a href={url('glossary/')}>واژه‌نامه‌ی کامل</a></p>
         </section>
       )
     }
+
     {
-      v.description && (
+      s?.map && (
+        <section class="ls-panel" id="t-map" role="tabpanel" aria-labelledby="tab-map">
+          <h2 class="section-title">نقشه‌ی مفهومی</h2>
+          <figure class="cmap" aria-label={`نقشه‌ی مفهومی: ${s.map.center}`}>
+            <div class="cmap-center">{s.map.center}</div>
+            <ol class="cmap-branches">
+              {s.map.branches.map((b, i) => (
+                <li style={`--h:${(i * 57 + 200) % 360}`}><b>{b.name}</b><ul>{b.leaves.map((l) => <li>{l}</li>)}</ul></li>
+              ))}
+            </ol>
+          </figure>
+          <p class="ls-ai">{AI_NOTE}</p>
+        </section>
+      )
+    }
+
+    {
+      (s?.cards?.length || s?.quiz?.length || s?.ask?.length) && (
+        <section class="ls-panel" id="t-review" role="tabpanel" aria-labelledby="tab-review">
+          {s?.cards && s.cards.length > 0 && (
+            <>
+              <h2 class="section-title">کارت‌های مرور</h2>
+              <div class="fc" data-fc>
+                <ol class="fc-list">{s.cards.map((c) => <li><details><summary>{c.q}</summary><p>{c.a}</p></details></li>)}</ol>
+              </div>
+            </>
+          )}
+          {s?.quiz && s.quiz.length > 0 && (
+            <>
+              <h2 class="section-title">خودتان را بسنجید</h2>
+              <ol class="vq" data-vquiz={v.id}>
+                {s.quiz.map((q, i) => (
+                  <li data-q={i} data-answer={q.answer}>
+                    <p class="vq-q">{q.q}</p>
+                    <div class="quiz-opts">{q.options.map((o, k) => <button type="button" data-opt={k}>{o}</button>)}</div>
+                    {q.why && <p class="vq-why" hidden>{q.why}</p>}
+                  </li>
+                ))}
+              </ol>
+              <p class="vq-score" data-vq-score aria-live="polite"></p>
+            </>
+          )}
+          {s?.ask && s.ask.length > 0 && (
+            <>
+              <h2 class="section-title">برای فکر کردن</h2>
+              <ul class="ls-ask">{s.ask.map((q) => <li>{q}</li>)}</ul>
+            </>
+          )}
+          <p class="ls-ai">{AI_NOTE}</p>
+        </section>
+      )
+    }
+
+    {
+      paras.length > 0 && (
+        <section class="ls-panel" id="t-text" role="tabpanel" aria-labelledby="tab-text">
+          <h2 class="section-title">متن کامل {transcript!.lang === 'en' ? '(زیرنویس انگلیسی یوتیوب)' : '(زیرنویس یوتیوب)'}</h2>
+          <div class="ls-find" data-ls-find hidden>
+            <input type="search" placeholder="جست‌وجو در متن ویدیو…" aria-label="جست‌وجو در متن ویدیو" />
+            <output class="muted" aria-live="polite"></output>
+          </div>
+          <div class="ls-text" dir="auto">
+            {paras.map((p) => <p data-t={p.t}><a href={ytTime(v, p.t)} target="_blank" rel="noopener"><time>{clock(p.t)}</time></a> {p.text}</p>)}
+          </div>
+          <p class="row"><a class="btn sm" href={url(`videos/${v.id}/subtitles.vtt`)} download={`${v.id}.vtt`}><Icon name="download" /> زیرنویس (VTT)</a></p>
+          <p class="ls-ai">زیرنویس خودکار یوتیوب است و ممکن است کلمه‌هایی را اشتباه شنیده باشد.</p>
+        </section>
+      )
+    }
+
+    <section class="ls-panel" id="t-sources" role="tabpanel" aria-labelledby="tab-sources">
+      {sources.length > 0 && (
+        <>
+          <h2 class="section-title">پیوندهای این قسمت</h2>
+          <ul class="src-list">
+            {sources.map(({ url: u, info, kind, publisher }) => (
+              <li class="src-item" data-ok={info ? String(info.ok ?? 'unknown') : 'unchecked'}>
+                <a href={info?.moved ?? u} target="_blank" rel="noopener">
+                  <span class="src-kind">{KIND[kind] ?? 'سایت'}</span>
+                  <b dir="auto">{info?.title || publisher}</b>
+                </a>
+                <small>
+                  <span dir="ltr">{publisher}</span>
+                  {info?.by && <> · <span dir="ltr">{info.by}</span></>}
+                  {info?.stars ? <> · ★ {faNum(info.stars)}</> : null}
+                  {info && (
+                    <> · <span class="src-state">{info.ok === true ? '✓ باز می‌شود' : info.ok === false ? '✗ دیگر در دسترس نیست' : '؟ بررسی نشد'}</span>
+                    <time datetime={info.checked}> ({faDate(info.checked, { day: 'numeric', month: 'long' })})</time></>
+                  )}
+                </small>
+                {info?.about && <p dir="auto">{info.about}</p>}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <h2 class="section-title">از یک دستیار هوش مصنوعی بپرسید</h2>
+      <p class="muted">پرسش آماده است، با پیوند همین قسمت؛ در حساب خودتان باز می‌شود.</p>
+      <div class="seg ls-asks" role="radiogroup" aria-label="چه بپرسید" data-ls-asks hidden>
+        {LESSON_ASKS.map((a, i) => <label><input type="radio" name="ls-ask" value={a.id} checked={i === 0} /><span>{a.label}</span></label>)}
+      </div>
+      <p class="ls-assist" data-ls-assist data-summary={v.ai?.summary ?? ''}>
+        {ASSISTANTS.map((a) => <a class="btn sm" href={assistantUrl(a, prompt)} target="_blank" rel="noopener nofollow" data-assistant={a.id}>{a.label}</a>)}
+      </p>
+      {v.description && (
         <details class="vd-desc">
           <summary>توضیح ویدیو در یوتیوب</summary>
           <p dir="auto">{v.description}</p>
         </details>
-      )
-    }
+      )}
+    </section>
+
+    <section class="ls-panel" id="t-notes" role="tabpanel" aria-labelledby="tab-notes" data-ls-notes hidden>
+      <h2 class="section-title">یادداشت‌های من</h2>
+      <textarea rows="8" placeholder="هر چه از این قسمت می‌خواهید یادتان بماند… (فقط روی همین دستگاه ذخیره می‌شود)" aria-label="یادداشت‌های من درباره‌ی این قسمت"></textarea>
+      <p class="row"><button class="btn sm" type="button" data-notes-copy>کپی</button><button class="btn sm" type="button" data-notes-save><Icon name="download" /> ذخیره در فایل</button><small class="muted" data-notes-state aria-live="polite"></small></p>
+    </section>
+
     {
       more.length > 0 && (
         <section>

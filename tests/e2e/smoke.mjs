@@ -124,6 +124,26 @@ await check('video: made in the background — the floating frame, then «ready�
 });
 
 if (videos[0]) {
+  await check('videos: an episode is a lesson — one tab at a time, a chapter ticked and notes kept on the device', async () => {
+    const { p, errors } = await page(`/videos/${videos[0]}/`);
+    await p.waitForSelector('[data-ls-tabs]:not([hidden])');
+    const shown = () => p.locator('.ls-panel').evaluateAll((els) => els.filter((e) => !e.hidden).map((e) => e.id));
+    assert.deepEqual(await shown(), ['t-summary']);
+    if (await p.locator('[data-tab="chapters"]').count()) {
+      await p.click('[data-tab="chapters"]');
+      await p.check('#t-chapters .ch-done input >> nth=0');
+      assert.equal(await p.locator('[data-ls-resume]').isVisible(), true);
+    }
+    await p.click('[data-tab="notes"]');
+    assert.deepEqual(await shown(), ['t-notes']);
+    await p.fill('[data-ls-notes] textarea', 'یادداشت');
+    await p.waitForTimeout(700);
+    await p.reload();
+    await p.waitForSelector('[data-ls-tabs]:not([hidden])');
+    assert.equal(await p.inputValue('[data-ls-notes] textarea'), 'یادداشت');
+    assert.deepEqual(errors, []);
+    await p.close();
+  });
   await check('videos: every episode has a teaser button, and a teaser is made', async () => {
     const { p, errors } = await page(`/videos/${videos.at(-1)}/`);
     assert.equal(await p.locator('[data-make-video]').count(), 1);

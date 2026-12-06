@@ -19,8 +19,8 @@ export { getSaved, getHistory, rowHtml, store } from './core';
 const root = document.documentElement;
 
 // ---------- display settings ----------
-type Settings = { theme: string; size: string; spacing: string; focus: string; view: string; media: string; words: string; listen: string; story: StoryShow; order: StoryOrder };
-const DEFAULTS: Settings = { theme: 'auto', size: 'm', spacing: 'm', focus: 'off', view: 'cards', media: 'show', words: 'on', listen: 'all', story: 'unseen', order: 'new' };
+type Settings = { theme: string; size: string; spacing: string; focus: string; view: string; media: string; words: string; listen: string; terms: string; story: StoryShow; order: StoryOrder };
+const DEFAULTS: Settings = { theme: 'auto', size: 'm', spacing: 'm', focus: 'off', view: 'cards', media: 'show', words: 'on', listen: 'all', terms: 'normal', story: 'unseen', order: 'new' };
 let settings: Settings = { ...DEFAULTS, ...store.get<Partial<Settings>>('settings', {}) };
 const darkQuery = matchMedia('(prefers-color-scheme: dark)');
 const resolvedTheme = () => (settings.theme === 'auto' ? (darkQuery.matches ? 'dark' : 'light') : settings.theme);
@@ -71,6 +71,7 @@ form?.addEventListener('input', (e) => {
   saveSettings({ [t.name]: t.type === 'checkbox' ? (t.checked ? t.dataset.on : t.dataset.off) : t.value });
   if (t.name === 'story' || t.name === 'order') storiesChanged();
   if (t.name === 'listen') document.dispatchEvent(new Event('listen-part'));
+  if (t.name === 'terms') document.dispatchEvent(new Event('terms-level'));
 });
 $('[data-reset]')?.addEventListener('click', () => {
   settings = { ...DEFAULTS };
@@ -441,6 +442,8 @@ if ($('[data-ad]')) import('./ads').then((m) => m.initAds());
 if ($('[data-cinema]')) import('./cinema').then((m) => m.initCinema());
 if ($('[data-research]')) import('./research').then((m) => m.initResearch());
 if ($('[data-podcast]')) import('./podcast').then((m) => m.initPodcast());
+if ($('[data-lesson]')) import('./lesson').then((m) => m.initLesson());
+if ($('[data-vid]')) import('./lesson').then((m) => m.markEpisodes());
 // From «سینمای خبر»'s «ساختن فیلم»: the video sheet's setup, on the film (no sound starts before its «ساختن», a tap on
 // this page: iOS records sound only then).
 if (location.hash === '#film') {
