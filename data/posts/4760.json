@@ -160,6 +160,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "58bb4bff9be3"
+  },
+  "en": {
+   "title": "Open-weights Qwen 3.8 27B beats Claude Opus 4.6 in rendering test",
+   "short": "Qwen 3.8 27B beats Claude Opus 4.6",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "958ce3ad6bba"
   }
  }
 }

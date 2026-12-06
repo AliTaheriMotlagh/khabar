@@ -132,6 +132,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "00ca2802783a"
+  },
+  "en": {
+   "title": "OpenAI cyber model cracks encrypted hardware by writing own firmware update",
+   "short": "OpenAI model cracks hardware encryption",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "38938272a422"
   }
  }
 }

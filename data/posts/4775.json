@@ -117,6 +117,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "2af4f3048d68"
+  },
+  "en": {
+   "title": "Users learn to enable 1M-token context window in Codex for GPT-5.6 Sol",
+   "short": "Enable 1M-token context in Codex for GPT-5.6 Sol",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6330d9ce17ce"
   }
  }
 }

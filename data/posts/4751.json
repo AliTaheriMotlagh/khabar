@@ -165,6 +165,13 @@
    "v": 1,
    "src": "8b7249873f0b",
    "added": 1
+  },
+  "en": {
+   "title": "Anthropic Model 2 beats Mythos 5 on CoBench V2 benchmark",
+   "short": "Anthropic Model 2 beats Mythos 5",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8ed3777078f6"
   }
  }
 }

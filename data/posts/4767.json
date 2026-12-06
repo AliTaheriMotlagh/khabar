@@ -115,6 +115,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "b18730cc3b3b"
+  },
+  "en": {
+   "title": "OpenAI Token Not Standardized Like Kilowatt-Hour",
+   "short": "OpenAI tokens vary by model, affecting pricing",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b4182caf158f"
   }
  }
 }

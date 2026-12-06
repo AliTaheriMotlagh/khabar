@@ -142,6 +142,13 @@
    "v": 1,
    "src": "949661eb08a5",
    "added": 2
+  },
+  "en": {
+   "title": "Grok 4.6 beats DeepSeek-V4-Pro on 30 hard agentic tasks",
+   "short": "Grok 4.6 beats DeepSeek-V4-Pro on 30 tasks",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d50293e9d891"
   }
  }
 }

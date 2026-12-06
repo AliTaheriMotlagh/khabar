@@ -144,6 +144,13 @@
    "v": 1,
    "src": "6d31f93246ef",
    "added": 3
+  },
+  "en": {
+   "title": "Qwen3.8-27b outperforms Grok-4.6 and Muse Spark-1.2 in real-world tasks",
+   "short": "Qwen3.8-27b beats Grok-4.6 and Muse Spark-1.2",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "747f3504f67c"
   }
  }
 }
