@@ -28,9 +28,10 @@ teaches); checking sources and links; subtitles; a news video made by a free LLM
   the venv's was too old). The summaries are now redone from them (notes, then core) by the backfill and the crawl.
   The 59th (Live 1, kvXhtwz9du8) was removed by Mehrzad: `gone`, off the site.
 - [x] Shortened description links: all 18 episodes refetched whole from the Mac and their links checked.
-- [ ] YouTube uploads (`youtube.yml`): skipped every day — the secrets YT_CLIENT_ID / YT_CLIENT_SECRET /
-  YT_REFRESH_TOKEN were never set (needs the owner's Google login: Google Cloud OAuth "Desktop app" client, then
-  `node scripts/youtube.mjs auth`).
+- [ ] YouTube uploads (`youtube.yml`): skipped every day — no secrets. YT_CLIENT_ID / YT_CLIENT_SECRET are set
+  (2026-12-06, also in .env.local); YT_REFRESH_TOKEN still needs the owner's Google sign-in, which Google refused from
+  Iran (403 access_denied; the OAuth app must also be «In production», not Testing: tokens expire in 7 days). On a VPN:
+  `node scripts/youtube.mjs auth` (reads .env.local, sets the secret with `gh`), then dispatch youtube.yml.
 - [ ] New episodes: their subtitles need the Mac again (`YT_DLP=~/.local/bin/yt-dlp python -m pipeline.videos
   --transcripts` on the VPN), or cookies for the runner (`YT_DLP_ARGS`).
 

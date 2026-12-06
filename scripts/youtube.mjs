@@ -3,7 +3,8 @@
 // between them trimmed). Uploads cost 1,600 of the free 10,000 daily API units, so at most SHORTS + 1 a day. What went
 // up is kept in data/youtube.json (story → video id), so nothing is uploaded twice and the site can link to it.
 //
-//   node scripts/youtube.mjs auth                       once, on your computer: prints the refresh token for the secret
+//   node scripts/youtube.mjs auth                       once, on your computer (YT_CLIENT_ID/SECRET from .env.local):
+//                                                       signs in and sets the secret YT_REFRESH_TOKEN with `gh`
 //   node scripts/youtube.mjs daily [--day YYYY-MM-DD] [--dry]
 //
 // Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET (a Google Cloud "Desktop app" OAuth client with the YouTube Data API v3 on),
@@ -13,6 +14,8 @@ import path from 'node:path';
 import http from 'node:http';
 import { execFileSync } from 'node:child_process';
 
+// On your computer the client's id and secret can sit in .env.local (git-ignored): `auth` reads it.
+if (process.argv[2] === 'auth' && !process.env.YT_CLIENT_ID && fs.existsSync('.env.local')) process.loadEnvFile('.env.local');
 const SITE = (process.env.SITE || 'https://blog.remixt.app').replace(/\/$/, '');
 const { YT_CLIENT_ID: ID = '', YT_CLIENT_SECRET: SECRET = '', YT_REFRESH_TOKEN: REFRESH = '' } = process.env;
 const SHORTS = Number(process.env.YT_SHORTS || 4);
@@ -37,7 +40,13 @@ async function auth() {
   });
   const tok = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ code, client_id: ID, client_secret: SECRET, redirect_uri: redirect, grant_type: 'authorization_code' }) })).json();
   if (!tok.refresh_token) throw new Error(JSON.stringify(tok));
-  console.log(`\nRefresh token (keep it secret):\n\n${tok.refresh_token}\n\nThen: gh secret set YT_REFRESH_TOKEN  (paste it)`);
+  // Straight into the repository's secrets when the GitHub CLI is signed in; else shown to paste by hand.
+  try {
+    execFileSync('gh', ['secret', 'set', 'YT_REFRESH_TOKEN'], { input: tok.refresh_token, stdio: ['pipe', 'inherit', 'inherit'] });
+    console.log('\nDone: YT_REFRESH_TOKEN is set on GitHub. The next youtube.yml run uploads.');
+  } catch {
+    console.log(`\nRefresh token (keep it secret):\n\n${tok.refresh_token}\n\nThen: gh secret set YT_REFRESH_TOKEN  (paste it)`);
+  }
 }
 
 async function token() {
