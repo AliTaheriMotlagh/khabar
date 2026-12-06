@@ -114,6 +114,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "b24a831394b0"
+  },
+  "en": {
+   "title": "Codex GPT-5.6 cleanup bug risk reduced after investigation",
+   "short": "Codex GPT-5.6 cleanup bug risk reduced",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0d22523268a2"
   }
  }
 }

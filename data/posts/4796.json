@@ -164,6 +164,13 @@
    "v": 1,
    "src": "830b3822449d",
    "added": 1
+  },
+  "en": {
+   "title": "DeepSeek V4 Flash beats Claude Fable 5 on Terminal-Bench 2.1",
+   "short": "DeepSeek V4 Flash beats Claude Fable 5",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "11cc3eab3039"
   }
  }
 }

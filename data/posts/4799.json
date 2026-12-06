@@ -138,6 +138,13 @@
    "v": 1,
    "src": "f7f5cf51e172",
    "added": 2
+  },
+  "en": {
+   "title": "Qwen3.8-27B runs at 80 tokens per second on dual RTX 4090 GPUs",
+   "short": "Qwen3.8-27B achieves 80 tok/s on 2x4090s",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7c3d4e65fc37"
   }
  }
 }

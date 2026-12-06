@@ -170,6 +170,13 @@
    "v": 1,
    "src": "fef9bee5796f",
    "added": 2
+  },
+  "en": {
+   "title": "Claude orchestrates open-source models to design novel protein binders",
+   "short": "Claude uses open-source tools for protein design",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1517f29ed151"
   }
  }
 }

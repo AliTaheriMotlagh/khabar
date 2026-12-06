@@ -106,6 +106,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "e980490422ed"
+  },
+  "en": {
+   "title": "OpenAI pauses frontier RL training to harden research environments",
+   "short": "OpenAI halts RL training for safety checks",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "931e112aab16"
   }
  }
 }

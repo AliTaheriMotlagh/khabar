@@ -121,6 +121,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "d44e1ba6f114"
+  },
+  "en": {
+   "title": "OpenAI pauses frontier training to address AI model misalignment",
+   "short": "OpenAI halts training for AI safety",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "198a5332db7d"
   }
  }
 }

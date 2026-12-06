@@ -135,6 +135,13 @@
    "v": 1,
    "src": "9a969cf93c6a",
    "added": 1
+  },
+  "en": {
+   "title": "MCDMA Enables Direct RDMA Path Between CUDA and Metal Memory",
+   "short": "MCDMA links CUDA and Metal memory via USB-C",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c34d43bf65fc"
   }
  }
 }
