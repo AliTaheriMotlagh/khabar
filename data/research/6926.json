@@ -1,0 +1,71 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI launches role-specific plugins for Codex",
+   "site": "MSN",
+   "url": "https://www.msn.com/en-us/money/other/openai-launches-role-specific-plugins-for-codex/ar-AA24Fapx",
+   "date": "2026-06-02T10:32:00+00:00"
+  },
+  {
+   "title": "OpenAI launches Codex plugins for finance pros",
+   "site": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/47846/openai-launches-codex-plugins-for-finance-pros",
+   "date": "2026-06-02T10:59:00+00:00"
+  },
+  {
+   "title": "OpenAI: Codex Introduces Role-Specific Plugins, Sites, And Annotations To Expand Beyond Software Development",
+   "site": "Pulse 2.0",
+   "url": "https://pulse2.com/openai-codex-introduces-role-specific-plugins-sites-and-annotations-to-expand-beyond-software-development/",
+   "date": "2026-06-05T04:32:00+00:00"
+  },
+  {
+   "title": "OpenAI is turning Codex from a coding tool into an enterprise work platform, and non-developers are adopting it 3x faster than engineers",
+   "site": "thenextweb.com",
+   "url": "https://thenextweb.com/news/openai-codex-enterprise-plugins-sites-non-developers",
+   "date": "2026-06-02T11:25:00+00:00"
+  },
+  {
+   "title": "OpenAI putting Codex inside ChatGPT, 6 new business plugins now available",
+   "site": "9to5Mac",
+   "url": "https://9to5mac.com/2026/06/02/openai-putting-codex-inside-chatgpt-app-everywhere-releasing-6-business-plugins/",
+   "date": "2026-06-02T10:22:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T21:38:15+00:00",
+ "q": "OpenAI Codex Capture Plugin Creates Video Walkthroughs for PRs",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌اِی‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این افزونه فقط برای پروژه‌های شخصی قابل استفاده است یا در محیط‌های سازمانی هم کاربرد دارد؟",
+    "search": "OpenAI Capture Enterprise use cases"
+   },
+   {
+    "q": "آیا این قابلیت دمو گرفتن از کد در نسخه‌های دیگر مدل‌های کدینگ OpenAI مثل Codex یا GPT-4o هم موجود است؟",
+    "search": "OpenAI Codex GPT-4o demo recording feature availability"
+   },
+   {
+    "q": "آیا این افزونه امکان تولید گزارش متنی همراه با ویدیو برای توضیح تغییرات کد را فراهم می‌کند؟",
+    "search": "OpenAI Capture PR summary text generation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0c0ef6fd6191"
+ }
+}
