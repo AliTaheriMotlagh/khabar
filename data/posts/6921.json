@@ -51,5 +51,14 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-07T18:26:11+00:00"
+ "updated": "2026-12-07T18:26:11+00:00",
+ "ai": {
+  "en": {
+   "title": "Muse introduces Charm, first device made for Muse AI agent",
+   "short": "Muse launches Charm, first device for its AI agent",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c4a241c9d76f"
+  }
+ }
 }
