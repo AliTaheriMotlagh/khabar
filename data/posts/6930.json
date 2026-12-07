@@ -1,0 +1,74 @@
+{
+ "id": 6930,
+ "url": "https://t.me/dlmehr/6930",
+ "date": "2026-12-07T23:40:23+00:00",
+ "text": "https://fxtwitter.com/lexifinadotcom/status/2129733723381706938?a=6ufXCEekMKjRYuSjJ_c&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "f852c18b37cf",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/lexifinadotcom/status/2129733723381706938?a=6ufXCEekMKjRYuSjJ_c&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Lexifina (@lexifinadotcom)",
+  "description": "We formalised US federal law in Lean.\n302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، تیم «لکسیفینا» (Lexifina) اومده قوانین فدرال آمریکا رو تو زبان برنامه‌نویسی «لین» (Lean) پیاده کرده تا خطاهای منطقی و تناقض‌های متنی قانون رو دربیاره؛ یه جورایی مثل اینه که کل قوانین رو قبل از اجرا بدی دست کامپایلر تا باگ‌هاش رو بگیره! این گزارش در ادامه یادداشتی درباره «کد منبع» بودن قوانین منتشر شده و نشون می‌ده چطور می‌شه حتی پیش‌نویس طرح‌های جدید رو هم قبل از تصویب در کنگره خطایابی (Lint) کرد.\n\n• به گفته لکسیفینا، بیش از ۳۰۲ هزار بخش از قانون اساسی و قوانین و مقررات فدرال با حدود ۱.۲ میلیون ارجاع و ۲.۲ میلیون قاعده بررسی شده و هزاران ایراد ساختاری، ارجاعی و معنایی پیدا شده (این تیم تو لینکدین هم بازنشر کرده که قبلاً قوانین مالیاتی ۳۸ کشور رو با همین روش مدل‌سازی کرده بوده).\n• تو گزارششون نمونه‌های جالبی اومده؛ مثلاً دو عدد متفاوت برای اندازه قفسه سینه آدمک تست تصادف یا دو دوره انتظار متناقض (۵ روز و ۲۴ ساعت) برای یه آنتی‌بیوتیک خوک، یا صدها ارجاع که هنوز به شماره‌بندی قدیمی قوانین پارک‌های ملی بعد از جابه‌جایی سال ۲۰۱۴ اشاره می‌کنن.\n• تو آزمایش روی پیش‌نویس طرح H.R. 930 هم ۷ خطا پیدا شده (از جمله موردی که معافیت متقاضیان نابینا از شرط سابقه کار اخیر رو مبهم می‌کرد) که به گزارش این تیم، با ۷ اصلاح کوچیک برطرف شده.\n\nالبته خودشون هم توضیح دادن که اثبات ماشینی فقط خراب‌بودن ساختار و ارجاع‌ها رو قطعی نشون می‌ده و برای تشخیص تعارض معنایی بین قواعد، باز هم خوندن و تایید انسانی لازم بوده؛ خلاصه فعلاً جای وکیل و قاضی تنگ نمی‌شه. ⚖️",
+  "date": "2026-12-07T23:41:06+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/lexifinadotcom/status/2129733723381706938",
+   "domain": "x.com",
+   "author": {
+    "name": "Lexifina",
+    "handle": "lexifinadotcom",
+    "avatar": "https://pbs.twimg.com/profile_images/2111778912220950528/CxhwWcXI_200x200.jpg"
+   },
+   "text": "We formalised US federal law in Lean.\n\n302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.\n\nWe also demonstrated how a bill could be linted before Congress, to catch similar errors before they become law. Full writeup below.",
+   "date": 1796603062,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2129731954329145344/vid/avc1/1280x720/2q2oR72_uRpbUOic.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129731954329145344/img/G6YGEDxVoabQgjxD.jpg",
+     "ratio": 0.5625,
+     "duration": 70.9,
+     "gif": false
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Joe Lonsdale",
+     "handle": "JTLonsdale",
+     "avatar": "https://pbs.twimg.com/profile_images/1966994607880749056/78CHlGj__200x200.jpg"
+    },
+    "text": "This ties to a topic I’ve been thinking about a lot; tech & logic can help make the USA’s foundational “source code” - the laws and regulations that sit on top of our Constitution - more consistent, and more true to the original principles.\n\nWell-applied SI is an aid to liberty.",
+    "date": 1795623526,
+    "media": [],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "تیم «لکسیفینا» (Lexifina) اومده قوانین فدرال آمریکا رو تو زبان برنامه‌نویسی «لین» (Lean) پیاده کرده تا خطاهای منطقی و تناقض‌های متنی قانون رو دربیاره",
+  "source_title": "We formalised US federal law in Lean.",
+  "body": [
+   "تیم «لکسیفینا» (Lexifina) اومده قوانین فدرال آمریکا رو تو زبان برنامه‌نویسی «لین» (Lean) پیاده کرده تا خطاهای منطقی و تناقض‌های متنی قانون رو دربیاره؛ یه جورایی مثل اینه که کل قوانین رو قبل از اجرا بدی دست کامپایلر تا باگ‌هاش رو بگیره! این گزارش در ادامه یادداشتی درباره «کد منبع» بودن قوانین منتشر شده و نشون می‌ده چطور می‌شه حتی پیش‌نویس طرح‌های جدید رو هم قبل از تصویب در کنگره خطایابی (Lint) کرد.",
+   "• به گفته لکسیفینا، بیش از ۳۰۲ هزار بخش از قانون اساسی و قوانین و مقررات فدرال با حدود ۱.۲ میلیون ارجاع و ۲.۲ میلیون قاعده بررسی شده و هزاران ایراد ساختاری، ارجاعی و معنایی پیدا شده (این تیم تو لینکدین هم بازنشر کرده که قبلاً قوانین مالیاتی ۳۸ کشور رو با همین روش مدل‌سازی کرده بوده).",
+   "• تو گزارششون نمونه‌های جالبی اومده؛ مثلاً دو عدد متفاوت برای اندازه قفسه سینه آدمک تست تصادف یا دو دوره انتظار متناقض (۵ روز و ۲۴ ساعت) برای یه آنتی‌بیوتیک خوک، یا صدها ارجاع که هنوز به شماره‌بندی قدیمی قوانین پارک‌های ملی بعد از جابه‌جایی سال ۲۰۱۴ اشاره می‌کنن.",
+   "• تو آزمایش روی پیش‌نویس طرح H.R. 930 هم ۷ خطا پیدا شده (از جمله موردی که معافیت متقاضیان نابینا از شرط سابقه کار اخیر رو مبهم می‌کرد) که به گزارش این تیم، با ۷ اصلاح کوچیک برطرف شده."
+  ],
+  "why": "البته خودشون هم توضیح دادن که اثبات ماشینی فقط خراب‌بودن ساختار و ارجاع‌ها رو قطعی نشون می‌ده و برای تشخیص تعارض معنایی بین قواعد، باز هم خوندن و تایید انسانی لازم بوده؛ خلاصه فعلاً جای وکیل و قاضی تنگ نمی‌شه. ⚖️",
+  "why_label": "حرف آخر",
+  "tags": [
+   "کدنویسی",
+   "سیاست و قانون"
+  ]
+ },
+ "updated": "2026-12-07T23:44:23+00:00"
+}
