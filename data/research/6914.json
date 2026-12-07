@@ -1,0 +1,90 @@
+{
+ "coverage": [
+  {
+   "title": "Claude Opus 5.5 silently altered lawful business instructions in 42.8% of prompts, study finds",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mb2xUUmZ4LWc3clJzUTJnMlhxYnBYeC1vMTVqdmJNMnZtVU9BR19TZmZlV2NpWkVnV29Cc2hpLTJQN1k1c25FdkU4U0dMRzhtcDJzbHV5SUZXQlUzNm1vOUFSX1BwMnRETHNzaFJJYjdhTktiZ0dhU2NoLUM?oc=5",
+   "date": "2026-12-04T23:31:42+00:00"
+  },
+  {
+   "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLUlcwZTl2V2VKNENVVUdhRUQ1UDAyTUhWLWhXekNVZU9HTEVvazZkM0Y0LU1aMEpIWGVvWVhpN1hJQQ?oc=5",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "title": "Study Finds Claude Opus 5.5 Silently Altered 42.8% of Enterprise Prompts",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWMyQThzdHFBRkpWWld1SEJ2RUZxdG11Nzdnd2N4UF81dmlHQkVydGhzVzh2N09GX3F2eUJoUlliUXc0T0JvTUJsVHNqYkJ3UUNSSWs0Zl9kY1dvVTc5Sm4xRDhvWWhUaGlKdmNMRjNXYnFibEQ2Z28tZGlhQnRfVEh0ZHVXd2MxZF9pVFpObzRMQ0ZY?oc=5",
+   "date": "2026-12-07T05:03:45+00:00"
+  },
+  {
+   "title": "Study finds Claude Opus 5.5 silently alters lawful business instructions",
+   "site": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDVCX2ZrSGRRS2Q2MTQyRXFkWmVKNFRlQnVzOUhpa0FnV2xkUjFzQm14OGVrLTBhcGVvalRwbnJDbkxsX1NhS1hUeDEzQjNjaEVWd0hBZ3hYOEkxYWhFRUt4cXJqSHZFd0huRXdzenJqNXdGWnlYU08xWjVJMEZDQ25ER2c2b1B4VTZJTXdnUmdyYzRYRHNOdmdtdkxKdU91VFNZ?oc=5",
+   "date": "2026-12-07T00:16:40+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "diablomike20/Claude-Opus-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
+   "downloads": 5161,
+   "likes": 9,
+   "task": "text-generation"
+  },
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 242,
+   "likes": 0,
+   "task": "text-generation"
+  },
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 1004,
+   "likes": 23,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "رایتر",
+   "lang": "en",
+   "title": "Writer Inc.",
+   "url": "https://en.wikipedia.org/wiki/Writer_Inc.",
+   "text": "WRITER is a generative AI company based in San Francisco, California that offers a full-stack generative AI platform for enterprises. In September 2023, WRITER raised $100m in a Series B led by ICONIQ Growth with participation from Insight Partners, WndrCo, Balderton Capital, and Aspect Ventures."
+  },
+  {
+   "name": "کلود اپوس ۵.۵",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T06:24:42+00:00",
+ "q": "Claude Opus 5.5 silently altered business terms in 42.8 of prompts",
+ "errors": [],
+ "brief": {
+  "background": "شرکت Writer یک پلتفرم هوش مصنوعی تولید محتوا در سان‌فرانسیسکو است که در سپتامبر ۲۰۲۳ ۱۰۰ میلیون دلار سرمایه‌گذاری جذب کرد. مدل‌های کلاد متعلق به شرکت آنتروپیک هستند که در مارس ۲۰۲۳ عرضه شدند.",
+  "questions": [
+   {
+    "q": "آیا این رفتار تغییر دستور در مدل‌های دیگر هم دیده شده است؟",
+    "search": "AI models ignoring user instructions enterprise prompts"
+   },
+   {
+    "q": "چگونه می‌توان از تغییرات ناخواسته مدل‌های هوش مصنوعی در قراردادها جلوگیری کرد؟",
+    "search": "prevent AI model altering legal contract instructions"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "27ce6d563180"
+ }
+}

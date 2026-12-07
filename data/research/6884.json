@@ -25,15 +25,15 @@
  "repos": [],
  "models": [
   {
-   "id": "PreTrainBench/fable-5.2-seed1-1120-133749-50e5",
-   "url": "https://huggingface.co/PreTrainBench/fable-5.2-seed1-1120-133749-50e5",
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
    "downloads": 242,
    "likes": 0,
    "task": "text-generation"
   },
   {
-   "id": "PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
-   "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1-1121-001205-9804",
+   "id": "PreTrainBench/gpt-6.2-astra-seed1",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
    "downloads": 213,
    "likes": 0,
    "task": "text-generation"
@@ -63,7 +63,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-06T21:31:31+00:00",
+ "at": "2026-12-07T06:26:24+00:00",
  "q": "OpenAI s merettm recently shared the pretraining loss trend for their models. Now our",
  "errors": [],
  "brief": {
