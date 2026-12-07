@@ -77,5 +77,23 @@
    "فضا"
   ]
  },
- "updated": "2026-12-07T21:43:15+00:00"
+ "updated": "2026-12-07T21:43:15+00:00",
+ "ai": {
+  "title": "ناسا با تلسکوپ رومن جزئیات جدیدی از سحابی شکارچی ثبت کرد",
+  "short": "تصویر تازه سحابی شکارچی",
+  "topics": [
+   "فضا"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6d7d9d8bb4a5",
+  "en": {
+   "title": "Roman Space Telescope captures Orion Nebula in 10 hours",
+   "short": "Roman reveals Orion Nebula details in 10 hours",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "01b5dbc4cdb1"
+  }
+ }
 }

@@ -59,5 +59,22 @@
    "اپل"
   ]
  },
- "updated": "2026-12-07T21:43:16+00:00"
+ "updated": "2026-12-07T21:43:16+00:00",
+ "ai": {
+  "title": "اجرای مدل‌های Qwen4 و Inkling روی آیفون ۱۶ پرو مکس با TensorFold",
+  "short": "Qwen روی آیفون اجرا شد",
+  "topics": [
+   "چین"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a4704718fece",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "16ff4b8897b3"
+  }
+ }
 }
