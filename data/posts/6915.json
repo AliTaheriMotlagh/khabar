@@ -18,57 +18,6 @@
   "text": "رفیق، یه معمای حسابی توی دنیای ریاضی راه افتاده! دیروز (۶ دسامبر) دو تا ریاضی‌دان به اسم‌های بهارگاو بات و یانوش کولار خبر دادن یه فرد ناشناس براشون حدود ۴.۵ میلیون خط کد به زبان Lean فرستاده که مربوط به اثبات «رفع تکینگی و کاهش نیمه‌پایدار در مشخصه مثبت و مختلط» می‌شه.\n\n• به گفته بات و کولار، این کد چند روزی طول کشیده تا روی کامپیوترشون کامپایل بشه و فرستنده اجازه داده این فایل‌ها رو در اختیار جامعه ریاضی بذارن.\n• اونا چند تا فایل PDF هم برای توضیحِ بخشی از نتایج منتشر کردن که کاملاً توسط یه هوش مصنوعی (LLM) از روی کدها نوشته شده؛ البته خودشون تاکید کردن فعلاً فقط نگاه سریعی به این PDFها انداختن و تضمینی نمی‌دن که درست باشن یا دقیقاً همون چیزی رو بگن که توی کد هست.\n• کاربری هم که این خبر رو توی شبکه اجتماعی بازنشر کرده، نوشته این مسئله بیش از ۶۰ ساله حل‌نشده مونده و حدس زده شاید یکی با مدل‌های هوش مصنوعی مثل جمنای ۴ نئون یا فیبل ۵.۲ حلش کرده و نخواسته اسمش مطرح بشه؛ البته این بخشش فقط گمانه‌زنی همون کاربره و خود بات و کولار فقط به ناشناس موندن فرستنده (دست‌کم تا الان) اشاره کردن.\n\nخلاصه انگار یکی یه دیگ آش نذری آورده گذاشته دم در و بی‌سروصدا رفته، حالا باید دید ریاضی‌دون‌ها بعد از بررسی دقیق کدها چی می‌گن 🧩",
   "date": "2026-12-07T16:01:15+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2129846155638980987",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "Now we are entering math mystery: Bhargav Bhatt and János Kollár (Princeton) say someone sent them 4.5 million lines of Lean code. They ran it on their computer for several days. \n\nIts a proof of a math problem that has been open for more than 60 years.\n\nNobody knows who sent it. 4.5 million lines from someone who doesn't want credit.\n\nI guess someone used Gemini 4 Neon oder Fable 5.2, solved the problem and sent it to Bhargav and János. Super exciting times to witness such happenings :D",
-   "date": 1796629868,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HY67mgaWMAAtdde.jpg?name=orig",
-     "ratio": 0.7449
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Max Lieblich",
-     "handle": "alggeom",
-     "avatar": "https://pbs.twimg.com/profile_images/2124550237683683328/INI9CBWA_200x200.jpg"
-    },
-    "text": "Here is a good New Year’s resolution. https://www.math.ias.edu/~bhatt/resolutions/",
-    "date": 1796598530,
-    "media": [],
-    "links": [
-     "https://www.math.ias.edu/~bhatt/resolutions/"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "یه معمای حسابی توی دنیای ریاضی راه افتاده",
-  "source_title": "Now we are entering math mystery: Bhargav Bhatt and János Kollár (Princeton) say someone sent them 4.5 million lines of Lean code. They ran…",
-  "body": [
-   "یه معمای حسابی توی دنیای ریاضی راه افتاده! دیروز (۶ دسامبر) دو تا ریاضی‌دان به اسم‌های بهارگاو بات و یانوش کولار خبر دادن یه فرد ناشناس براشون حدود ۴.۵ میلیون خط کد به زبان Lean فرستاده که مربوط به اثبات «رفع تکینگی و کاهش نیمه‌پایدار در مشخصه مثبت و مختلط» می‌شه.",
-   "• به گفته بات و کولار، این کد چند روزی طول کشیده تا روی کامپیوترشون کامپایل بشه و فرستنده اجازه داده این فایل‌ها رو در اختیار جامعه ریاضی بذارن.",
-   "• اونا چند تا فایل PDF هم برای توضیحِ بخشی از نتایج منتشر کردن که کاملاً توسط یه هوش مصنوعی (LLM) از روی کدها نوشته شده؛ البته خودشون تاکید کردن فعلاً فقط نگاه سریعی به این PDFها انداختن و تضمینی نمی‌دن که درست باشن یا دقیقاً همون چیزی رو بگن که توی کد هست.",
-   "• کاربری هم که این خبر رو توی شبکه اجتماعی بازنشر کرده، نوشته این مسئله بیش از ۶۰ ساله حل‌نشده مونده و حدس زده شاید یکی با مدل‌های هوش مصنوعی مثل جمنای ۴ نئون یا فیبل ۵.۲ حلش کرده و نخواسته اسمش مطرح بشه؛ البته این بخشش فقط گمانه‌زنی همون کاربره و خود بات و کولار فقط به ناشناس موندن فرستنده (دست‌کم تا الان) اشاره کردن."
-  ],
-  "why": "خلاصه انگار یکی یه دیگ آش نذری آورده گذاشته دم در و بی‌سروصدا رفته، حالا باید دید ریاضی‌دون‌ها بعد از بررسی دقیق کدها چی می‌گن 🧩",
-  "why_label": "حرف آخر",
-  "tags": [
-   "علم"
-  ]
- },
- "updated": "2026-12-07T16:04:29+00:00",
  "ai": {
   "title": "۴.۵ میلیون خط کد Lean برای اثبات معمای ۶۰ ساله ریاضی ارسال شد",
   "short": "معمای ریاضی و کد Lean",
@@ -160,5 +109,56 @@
    "src": "f68db9c4f940",
    "added": 0
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2129846155638980987",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Now we are entering math mystery: Bhargav Bhatt and János Kollár (Princeton) say someone sent them 4.5 million lines of Lean code. They ran it on their computer for several days. \n\nIts a proof of a math problem that has been open for more than 60 years.\n\nNobody knows who sent it. 4.5 million lines from someone who doesn't want credit.\n\nI guess someone used Gemini 4 Neon oder Fable 5.2, solved the problem and sent it to Bhargav and János. Super exciting times to witness such happenings :D",
+   "date": 1796629868,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HY67mgaWMAAtdde.jpg?name=orig",
+     "ratio": 0.7449
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Max Lieblich",
+     "handle": "alggeom",
+     "avatar": "https://pbs.twimg.com/profile_images/2124550237683683328/INI9CBWA_200x200.jpg"
+    },
+    "text": "Here is a good New Year’s resolution. https://www.math.ias.edu/~bhatt/resolutions/",
+    "date": 1796598530,
+    "media": [],
+    "links": [
+     "https://www.math.ias.edu/~bhatt/resolutions/"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یه معمای حسابی توی دنیای ریاضی راه افتاده",
+  "source_title": "Now we are entering math mystery: Bhargav Bhatt and János Kollár (Princeton) say someone sent them 4.5 million lines of Lean code. They ran…",
+  "body": [
+   "یه معمای حسابی توی دنیای ریاضی راه افتاده! دیروز (۶ دسامبر) دو تا ریاضی‌دان به اسم‌های بهارگاو بات و یانوش کولار خبر دادن یه فرد ناشناس براشون حدود ۴.۵ میلیون خط کد به زبان Lean فرستاده که مربوط به اثبات «رفع تکینگی و کاهش نیمه‌پایدار در مشخصه مثبت و مختلط» می‌شه.",
+   "• به گفته بات و کولار، این کد چند روزی طول کشیده تا روی کامپیوترشون کامپایل بشه و فرستنده اجازه داده این فایل‌ها رو در اختیار جامعه ریاضی بذارن.",
+   "• اونا چند تا فایل PDF هم برای توضیحِ بخشی از نتایج منتشر کردن که کاملاً توسط یه هوش مصنوعی (LLM) از روی کدها نوشته شده؛ البته خودشون تاکید کردن فعلاً فقط نگاه سریعی به این PDFها انداختن و تضمینی نمی‌دن که درست باشن یا دقیقاً همون چیزی رو بگن که توی کد هست.",
+   "• کاربری هم که این خبر رو توی شبکه اجتماعی بازنشر کرده، نوشته این مسئله بیش از ۶۰ ساله حل‌نشده مونده و حدس زده شاید یکی با مدل‌های هوش مصنوعی مثل جمنای ۴ نئون یا فیبل ۵.۲ حلش کرده و نخواسته اسمش مطرح بشه؛ البته این بخشش فقط گمانه‌زنی همون کاربره و خود بات و کولار فقط به ناشناس موندن فرستنده (دست‌کم تا الان) اشاره کردن."
+  ],
+  "why": "خلاصه انگار یکی یه دیگ آش نذری آورده گذاشته دم در و بی‌سروصدا رفته، حالا باید دید ریاضی‌دون‌ها بعد از بررسی دقیق کدها چی می‌گن 🧩",
+  "why_label": "حرف آخر",
+  "tags": [
+   "علم"
+  ]
+ },
+ "updated": "2026-12-07T18:13:26+00:00"
 }
