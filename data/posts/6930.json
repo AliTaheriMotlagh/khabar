@@ -72,6 +72,16 @@
  },
  "updated": "2026-12-07T23:44:23+00:00",
  "ai": {
+  "title": "لکسیفینا قوانین فدرال آمریکا را در زبان لین کدنویسی کرد",
+  "short": "قوانین آمریکا کد شد",
+  "topics": [
+   "سیاست و قانون",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "05c23173fe6f",
   "en": {
    "title": "US federal law formalized in Lean with 302,443 sections",
    "short": "US law formalized in Lean",
