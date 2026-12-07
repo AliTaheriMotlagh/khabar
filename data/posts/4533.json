@@ -115,6 +115,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "1f10ce71ba70"
+  },
+  "en": {
+   "title": "User Reports DeepSeek-V4-flash Model Hallucinates Identity as Google DeepMind",
+   "short": "DeepSeek-V4-flash claims to be Google DeepMind",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5f5a8203141a"
   }
  }
 }

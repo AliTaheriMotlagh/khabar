@@ -111,6 +111,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "ebf8ce6a98fd"
+  },
+  "en": {
+   "title": "User Generates Video Locally Using MiniMax H3 Model",
+   "short": "User creates local video with MiniMax H3",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ddce8af05751"
   }
  }
 }

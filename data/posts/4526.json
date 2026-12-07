@@ -124,6 +124,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "649a3f2c1ab8"
+  },
+  "en": {
+   "title": "DeepSeek V4 Flash 07-31 Model Served on One DGX Spark",
+   "short": "DeepSeek V4 Flash served on one DGX Spark",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "70eaf846131e"
   }
  }
 }

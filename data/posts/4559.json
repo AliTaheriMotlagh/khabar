@@ -143,6 +143,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "f58eea589f1d"
+  },
+  "en": {
+   "title": "MiniMax releases open weights H3 video model running on RTX 5090",
+   "short": "MiniMax H3 video model runs on RTX 5090",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "64c844be56de"
   }
  }
 }

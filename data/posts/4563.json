@@ -106,6 +106,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "5946335cf82e"
+  },
+  "en": {
+   "title": "Qwen3.8-Max identified as best object detection VLM",
+   "short": "Qwen3.8-Max excels at object detection",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f0d1cc885a7e"
   }
  }
 }

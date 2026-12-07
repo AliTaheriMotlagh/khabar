@@ -115,6 +115,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "8b9bdd22fecd"
+  },
+  "en": {
+   "title": "Developer builds functioning React app by describing it to GPT-3",
+   "short": "Developer builds React app using GPT-3",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6ece4f364e60"
   }
  }
 }

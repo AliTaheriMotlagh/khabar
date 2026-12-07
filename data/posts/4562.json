@@ -118,6 +118,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "d91747691c29"
+  },
+  "en": {
+   "title": "OpenAI internal model solves 10 long-standing math and CS problems",
+   "short": "OpenAI model solves 10 math and CS problems",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "28d2fc729e17"
   }
  }
 }
