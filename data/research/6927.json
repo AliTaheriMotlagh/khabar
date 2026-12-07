@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+   "site": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
+   "date": "2026-12-04T23:33:36+00:00"
+  },
+  {
+   "title": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
+   "date": "2026-12-05T15:55:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "jesdga/Qwen4-35B-A3B-Basalt",
+   "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+   "downloads": 1956279,
+   "likes": 261,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اپل",
+   "lang": "fa",
+   "title": "اپل",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%BE%D9%84",
+   "text": "اپل (به انگلیسی: Apple Inc.) یک شرکت فناوری چندملیتی آمریکایی است که در زمینهٔ طراحی، توسعهٔ فناوری و تولید انواع لوازم الکترونیکی مصرفی، نرم‌افزار، سخت‌افزار رایانه و ارائه خدمات برخط (آنلاین) فعالیت می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T22:02:28+00:00",
+ "q": "Today got Qwen4 35B and Inkling 2 Mini running fully on device on an",
+ "errors": [],
+ "brief": {
+  "background": "اپل شرکتی آمریکایی است که در طراحی و تولید لوازم الکترونیکی و نرم‌افزار فعالیت می‌کند. اخیراً با معرفی آیفون ۱۶ پرو مکس، توجه توسعه‌دهندگان را به اجرای مدل‌های هوش مصنوعی سنگین روی دستگاه‌های موبایل جلب کرده است.",
+  "questions": [
+   {
+    "q": "تکنولوژی TensorFold دقیقاً چگونه اجازه اجرای مدل‌های بزرگ را روی موبایل می‌دهد؟",
+    "search": "TensorFold technology mobile AI inference"
+   },
+   {
+    "q": "آیا اجرای این مدل‌ها روی آیفون باعث گرم شدن بیش از حد یا باتری‌خوری می‌شود؟",
+    "search": "TensorFold iPhone thermal battery impact"
+   },
+   {
+    "q": "آیا این قابلیت اجرای مدل‌های هوش مصنوعی روی آیفون به زودی برای کاربران عادی در دسترس خواهد بود؟",
+    "search": "TensorFold iPhone public availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "91f7204404fd"
+ }
+}
