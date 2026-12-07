@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "Amodei Says He’d Back a Global AI Pause if China Joins It",
+   "site": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd0NkcTQxUktkUFZ5Y05lQThURm5ScUxwZTRCV3VRQ0x5MEJ0SHQ0Rzl6Vi1QWmpWTC1nV0UyLUtHWENfZDBiNVh5blpTM2NCU2cwbWJQNlB0U3luRGxsZ2xXbTcxLXRiNnpFeUlUbTI5MWhlWEpDY29xd2I3MGdyd25QX0hOUzVTWTdoZA?oc=5",
+   "date": "2026-12-07T05:03:20+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "داریو آمودی",
+   "lang": "fa",
+   "title": "داریو آمودی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%DB%8C%D9%88_%D8%A2%D9%85%D9%88%D8%AF%DB%8C",
+   "text": "داریو آمودی (انگلیسی: Dario Amodei؛ زادهٔ ۱۹۸۳) پژوهشگر و کارآفرین آمریکایی در حوزه هوش مصنوعی است. او یکی از بنیان‌گذاران و مدیرعامل شرکت آنتروپیک است که سری مدل‌های زبانی بزرگ پیشرو به نام کلاد را توسعه داده است."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T05:16:23+00:00",
+ "q": "To reiterate my views across both pacing letters: Anthropic should not unilaterally pause and",
+ "errors": [],
+ "brief": {
+  "background": "داریو آمودی بنیان‌گذار و مدیرعامل شرکت آنتروپیک است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا چین تاکنون قوانینی برای محدود کردن سرعت توسعه هوش مصنوعی تصویب کرده است؟",
+    "search": "China AI development speed limits regulations"
+   },
+   {
+    "q": "مکانیزم‌های پیشنهادی برای کنترل صادرات تراشه به چین چیست؟",
+    "search": "US chip export controls to China AI"
+   },
+   {
+    "q": "آنتروپیک چه دیدگاهی درباره توقف یک‌طرفه توسعه هوش مصنوعی دارد؟",
+    "search": "Anthropic unilateral AI pause stance"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "d02a496683a5"
+ }
+}
