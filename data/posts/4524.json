@@ -129,6 +129,13 @@
    "v": 1,
    "src": "972f6b66f062",
    "added": 2
+  },
+  "en": {
+   "title": "BarunLM 35m model outperforms larger models trained on single H200 GPU",
+   "short": "35m BarunLM beats larger models on single GPU",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7256a677051a"
   }
  }
 }

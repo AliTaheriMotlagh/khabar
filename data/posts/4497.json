@@ -132,6 +132,12 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "b5569b0a3f0d"
+  },
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "35bec32fa027"
   }
  }
 }

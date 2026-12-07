@@ -128,6 +128,12 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "069489b5158b"
+  },
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c485b674fece"
   }
  }
 }

@@ -153,6 +153,13 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "efc035e57351"
+  },
+  "en": {
+   "title": "1-bit Kimi K3 performs at Opus 5 level on 3D physics",
+   "short": "1-bit Kimi K3 matches Opus 5 on 3D physics",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "19fe6ec96a25"
   }
  }
 }
