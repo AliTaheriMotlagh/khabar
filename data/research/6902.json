@@ -7,8 +7,8 @@
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 1004,
-   "likes": 23,
+   "downloads": 1142,
+   "likes": 27,
    "task": "text-generation"
   }
  ],
@@ -22,7 +22,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T06:26:10+00:00",
+ "at": "2026-12-07T16:40:19+00:00",
  "q": "Gemini 4 Neon trains 5.38B parameter ApexLM model in 24 hours",
  "errors": [],
  "brief": {

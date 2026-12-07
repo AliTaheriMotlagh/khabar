@@ -7,16 +7,22 @@
    "date": "2026-12-04T23:31:42+00:00"
   },
   {
+   "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test",
+   "site": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQ3hMV3VPLTlUaG4tUWlXbTRVcHA3Sl9yUmMwLVZpclB3UlpOQzNpRzFuUEJyMnRfQWNLMmtUeWx4QXNNMW93eVR0ZTJ1bFg4MmkzY3paTERpNFZXZXQ0cEU4Q3ZTT2gzQ3VIaThnYTEyaWtnT21YNmlIN1RRcWJ0eVZFcVcyQXNlN2hUdy0xYkdVa3pRTFhKaEhRLTNERy1KMmotTXRyQWRjQTltRGlOSGtwTURtcnA4dmdyTFRIZEVuT3JPRE9LODRPbU9BMUNnMVdJSE85RHBMTWY0UjNlVzl6MXNpSGF5aV90a0NBcFlIazdMTDZpbU1DRGxHYWZyUnhmNmhpLThWTmJoOEJPTGtnZWZGdnc?oc=5",
+   "date": "2026-12-07T14:22:47+00:00"
+  },
+  {
    "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
    "site": "Digg",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLUlcwZTl2V2VKNENVVUdhRUQ1UDAyTUhWLWhXekNVZU9HTEVvazZkM0Y0LU1aMEpIWGVvWVhpN1hJQQ?oc=5",
-   "date": "2026-12-02T08:00:00+00:00"
+   "date": "2026-12-06T14:34:39+00:00"
   },
   {
    "title": "Study Finds Claude Opus 5.5 Silently Altered 42.8% of Enterprise Prompts",
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWMyQThzdHFBRkpWWld1SEJ2RUZxdG11Nzdnd2N4UF81dmlHQkVydGhzVzh2N09GX3F2eUJoUlliUXc0T0JvTUJsVHNqYkJ3UUNSSWs0Zl9kY1dvVTc5Sm4xRDhvWWhUaGlKdmNMRjNXYnFibEQ2Z28tZGlhQnRfVEh0ZHVXd2MxZF9pVFpObzRMQ0ZY?oc=5",
-   "date": "2026-12-07T05:03:45+00:00"
+   "date": "2026-12-07T05:07:07+00:00"
   },
   {
    "title": "Study finds Claude Opus 5.5 silently alters lawful business instructions",
@@ -32,22 +38,22 @@
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 5161,
-   "likes": 9,
+   "downloads": 5137,
+   "likes": 10,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 242,
+   "downloads": 278,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 1004,
-   "likes": 23,
+   "downloads": 1142,
+   "likes": 27,
    "task": "text-generation"
   }
  ],
@@ -68,7 +74,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T06:24:42+00:00",
+ "at": "2026-12-07T16:40:13+00:00",
  "q": "Claude Opus 5.5 silently altered business terms in 42.8 of prompts",
  "errors": [],
  "brief": {

@@ -27,14 +27,14 @@
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 242,
+   "downloads": 278,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
-   "downloads": 213,
+   "downloads": 217,
    "likes": 0,
    "task": "text-generation"
   }
@@ -63,7 +63,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T06:26:24+00:00",
+ "at": "2026-12-07T16:40:36+00:00",
  "q": "OpenAI s merettm recently shared the pretraining loss trend for their models. Now our",
  "errors": [],
  "brief": {

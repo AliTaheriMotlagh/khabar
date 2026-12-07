@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 1142,
+   "likes": 27,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "یانوش کولار",
+   "lang": "en",
+   "title": "János Kollár",
+   "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Koll%C3%A1r",
+   "text": "János Kollár (born 7 June 1956) is a Hungarian mathematician, specializing in algebraic geometry."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T16:38:55+00:00",
+ "q": "Now we are entering math mystery: Bhargav Bhatt and János Kollár Princeton say someone",
+ "errors": [],
+ "brief": {
+  "background": "یانوش کولار ریاضیدان مجارستانی است که در زمینه هندسه جبری تخصص دارد و با بهارگاو بات همکاری می‌کند.",
+  "questions": [
+   {
+    "q": "زبان برنامه‌نویسی Lean چیست و چرا برای اثبات‌های ریاضی استفاده می‌شود؟",
+    "search": "Lean theorem prover mathematics"
+   },
+   {
+    "q": "آیا هوش مصنوعی می‌تواند اثبات‌های ریاضی پیچیده را بدون خطا تولید کند؟",
+    "search": "AI generated mathematical proofs accuracy"
+   },
+   {
+    "q": "مفهوم رفع تکینگی و کاهش نیمه‌پایدار در ریاضیات چیست؟",
+    "search": "resolution of singularities semi-stable reduction"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6d5b5597f94b"
+ }
+}
