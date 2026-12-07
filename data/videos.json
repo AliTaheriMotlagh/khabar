@@ -779,9 +779,6 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "extras"
-    ],
     "chapters": [
      {
       "t": 0,
@@ -896,6 +893,18 @@
      "ok": null,
      "status": 403
     }
+   },
+   "study": {
+    "v": 1,
+    "model": "qwen3.5-9b-q4_k_m",
+    "todo": [
+     "quiz",
+     "cards",
+     "map"
+    ],
+    "skipped": [
+     "words"
+    ]
    }
   },
   {
