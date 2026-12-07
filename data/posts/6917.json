@@ -45,5 +45,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-07T17:05:08+00:00"
+ "updated": "2026-12-07T17:05:08+00:00",
+ "ai": {
+  "title": "تیم رسمی لوگان کِش: محدودیت‌های نرخ استفاده را سه برابر می‌کند",
+  "short": "سه برابر شدن Rate Limit",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ad73a00f6f82",
+  "en": {
+   "title": "Team to triple rate limits live tomorrow morning PST",
+   "short": "Rate limits tripled live tomorrow PST",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "77890601f442"
+  }
+ }
 }
