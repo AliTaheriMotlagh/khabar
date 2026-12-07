@@ -79,5 +79,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-07T21:17:53+00:00"
+ "updated": "2026-12-07T21:17:53+00:00",
+ "ai": {
+  "title": "OpenAI افزونه Capture را آورد: دمو گرفتن از کد با یک کلیک",
+  "short": "افزونه Capture در Codex",
+  "topics": [
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "227ab19c7acc",
+  "en": {
+   "title": "OpenAI Codex Capture Plugin Creates Video Walkthroughs for PRs",
+   "short": "OpenAI Codex adds video walkthroughs to PRs",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7c1c4f309cb1"
+  }
+ }
 }
