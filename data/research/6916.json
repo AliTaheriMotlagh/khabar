@@ -1,0 +1,65 @@
+{
+ "coverage": [
+  {
+   "title": "Why Attack Path Analysis Could Stop Rogue AI Agent Swarms",
+   "site": "Forbes",
+   "url": "https://www.forbes.com/sites/timkeary/2026/10/08/why-attack-path-analysis-could-stop-rogue-ai-agent-swarms/",
+   "date": "2026-10-08T08:58:00+00:00"
+  },
+  {
+   "title": "Anaconda expands beyond Python with agent swarms and AI security testing",
+   "site": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/10/06/anaconda-expands-beyond-python-with-agent-swarms-and-ai-security-testing/",
+   "date": "2026-10-06T06:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [
+  {
+   "name": "alphaXiv/OpenResearch",
+   "url": "https://github.com/alphaXiv/OpenResearch",
+   "desc": "Turn your coding agents into research agents",
+   "stars": 8690,
+   "lang": "Rust",
+   "license": "MIT"
+  }
+ ],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "کلود کد",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T16:58:54+00:00",
+ "q": "Agent swarms now available in OpenResearch for research problems",
+ "errors": [],
+ "brief": {
+  "background": "ابزار OpenResearch یک محیط محلی برای پژوهش است که از ایجنت‌هایی مانند Claude Code و مدل‌های محلی برای مرور مقالات و اجرای آزمایش‌ها استفاده می‌کند.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان سقف بودجه را برای گروه ایجنت‌ها تنظیم کرد؟",
+    "search": "OpenResearch Agent Swarms budget limit"
+   },
+   {
+    "q": "آیا داده‌های آزمایش‌ها در OpenResearch به صورت پیش‌فرض در فضای ابری ذخیره می‌شوند؟",
+    "search": "OpenResearch local database privacy"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "98aa9da65810"
+ }
+}
