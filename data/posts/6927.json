@@ -1,0 +1,63 @@
+{
+ "id": 6927,
+ "url": "https://t.me/dlmehr/6927",
+ "date": "2026-12-07T21:18:19+00:00",
+ "text": "https://fxtwitter.com/petruspennanen/status/2130015139651076415?a=NmryJMWDPRU_n71zul8&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "10ca5852e8dd",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/petruspennanen/status/2130015139651076415?a=NmryJMWDPRU_n71zul8&s=52",
+  "site": "FxTwitter",
+  "title": "Petrus Pennanen (@petruspennanen)",
+  "description": "Today got Qwen4 35B and Inkling 2 Mini running fully on device on an iPhone 16 pro max, bit-exact on TensorFold!\nPrefill 6.5 / decode 3.5 tps for Qwen at the moment but growing :)\nAlso got the models running in an Android app on Samsung Fold8, CPU only…",
+  "image": "https://cdn4.telesco.pe/file/SKR42T1nPe2lTyWv1t2wxAPpbuV9JdabygRvq1l-MeGCPuw05BEoacw6XnUCY6Oz8NDkSYI1zqjZDeMCqeGO-hwFoD-x-87oEI26joG_IXPeFD36gCybmLN1NU_HpRgVc1iOUKLUpU4zrvnByqx1Zhthut84uMoG_SHP3WsXkBABCgTszq__fy0ZDBp_E3jlqFAGlDIkjIxv4pU2z40kPPoGf1j6fTaeV2orRjqMVXtgrAjG8FkFND5bbZe0ZD3oXvmt5XaSvmaygS_jot7ZfJK4YeF6IYRko1r-PfbhKyRbxUrCTC3rSm6dWjq4bULNCVkNraa2osP6zV0Wd32DNw.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، یه توسعه‌دهنده به اسم @petruspennanen توی ایکس نوشته که تونسته مدل‌های Qwen4 35B و Inkling 2 Mini رو کاملاً روی خود گوشی آیفون ۱۶ پرو مکس و با TensorFold اجرا کنه. یه جورایی مثل این می‌مونه که یه موتور سنگین رو با کلی ظریف‌کاری زیر کاپوت یه ماشین جمع‌وجور جا بدی! 📱\n• به گفته نویسنده، سرعت مدل Qwen فعلاً توی پردازش اولیه ۶.۵ و توی تولید متن ۳.۵ توکن در ثانیه است و در حال بهتر شدنه.\n• توی عکس‌هایی هم که منتشر کرده، مدل Qwen4-35B-A3B (از نوع MoE و با کش ۲۵۶ مگابایت) ظرف ۱۳.۵ ثانیه و با اوج مصرف ۲.۴۴ گیگابایت (GiB) حافظه لود شده و داره به یه سؤال درباره گرانش کوانتومی جواب می‌ده.\n• همین مدل‌ها رو توی یه اپ اندرویدی روی سامسونگ Fold8 هم فعلاً فقط با CPU اجرا کرده و الان داره پشتیبانی از Vulkan رو بهش اضافه می‌کنه تا سرعتش بالاتر بره.",
+  "date": "2026-12-07T21:18:45+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/petruspennanen/status/2130015139651076415",
+   "domain": "x.com",
+   "author": {
+    "name": "Petrus Pennanen",
+    "handle": "petruspennanen",
+    "avatar": "https://pbs.twimg.com/profile_images/1720172811430301696/mGEM-SvG_200x200.jpg"
+   },
+   "text": "Today got Qwen4 35B and Inkling 2 Mini running fully on device on an iPhone 16 pro max, bit-exact on TensorFold!\n\nPrefill 6.5 / decode 3.5 tps for Qwen at the moment but growing :)\n \nAlso got the models running in an Android app on Samsung Fold8, CPU only for now, so adding Vulkan support to speed it up.\n\nCheers @ashxhart 🙏😇",
+   "date": 1796670157,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HY9Vd18X0AIt30P.jpg?name=orig",
+     "ratio": 1.3333
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HY9VeZRWcAA18SY.jpg?name=orig",
+     "ratio": 1.3333
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه توسعه‌دهنده به اسم @petruspennanen توی ایکس نوشته که تونسته مدل‌های Qwen4 35B و Inkling 2 Mini رو کاملاً روی خود گوشی آیفون ۱۶ پرو مکس و با TensorFold اجرا کنه",
+  "source_title": "Today got Qwen4 35B and Inkling 2 Mini running fully on device on an iPhone 16 pro max, bit-exact on TensorFold!",
+  "body": [
+   "یه توسعه‌دهنده به اسم @petruspennanen توی ایکس نوشته که تونسته مدل‌های Qwen4 35B و Inkling 2 Mini رو کاملاً روی خود گوشی آیفون ۱۶ پرو مکس و با TensorFold اجرا کنه. یه جورایی مثل این می‌مونه که یه موتور سنگین رو با کلی ظریف‌کاری زیر کاپوت یه ماشین جمع‌وجور جا بدی! 📱",
+   "• به گفته نویسنده، سرعت مدل Qwen فعلاً توی پردازش اولیه ۶.۵ و توی تولید متن ۳.۵ توکن در ثانیه است و در حال بهتر شدنه.",
+   "• توی عکس‌هایی هم که منتشر کرده، مدل Qwen4-35B-A3B (از نوع MoE و با کش ۲۵۶ مگابایت) ظرف ۱۳.۵ ثانیه و با اوج مصرف ۲.۴۴ گیگابایت (GiB) حافظه لود شده و داره به یه سؤال درباره گرانش کوانتومی جواب می‌ده.",
+   "• همین مدل‌ها رو توی یه اپ اندرویدی روی سامسونگ Fold8 هم فعلاً فقط با CPU اجرا کرده و الان داره پشتیبانی از Vulkan رو بهش اضافه می‌کنه تا سرعتش بالاتر بره."
+  ],
+  "why": null,
+  "tags": [
+   "اپل"
+  ]
+ },
+ "updated": "2026-12-07T21:43:16+00:00"
+}
