@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "پژار وی‌سی",
+   "lang": "en",
+   "title": "Pear VC",
+   "url": "https://en.wikipedia.org/wiki/Pear_VC",
+   "text": "Pear VC (prior name Pejman Mar) is a seed-stage venture firm based in Menlo Park, California. It was founded by Pejman Nozad and Mar Hershenson in 2013."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-07T17:48:44+00:00",
+ "q": "AI Agents Rise to 1 in 6 Startups as SaaS and Marketplaces Decline",
+ "errors": [],
+ "brief": {
+  "background": "پیر‌وی‌سی (Pear VC) یک شرکت سرمایه‌گذاری خطرپذیر در مرحله بذر است که در سال ۲۰۱۳ توسط پژمان نوزاد و مار هرشنسون تأسیس شده و بر اساس گزارش اخیر، بیش از ۳۰ هزار درخواست از بنیان‌گذاران استارتاپی را در پنج سال گذشته بررسی کرده است.",
+  "questions": [
+   {
+    "q": "ایجنت‌های هوش مصنوعی دقیقاً چه تفاوتی با دستیارهای کمکی (Copilot) دارند؟",
+    "search": "difference between AI agents and copilots"
+   },
+   {
+    "q": "آیا مدل کسب‌وکار فروش «کار» به جای نرم‌افزار در بازارهای دیگر هم موفق بوده است؟",
+    "search": "selling work instead of software business model success"
+   },
+   {
+    "q": "چرا بنیان‌گذاران استارتاپ‌ها در سال ۲۰۲۶ جوان‌تر و با سابقه کاری کمتر شده‌اند؟",
+    "search": "reasons for younger founders in 2026 startups"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "742e67127aeb"
+ }
+}
