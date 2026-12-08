@@ -13,7 +13,14 @@
    "date": "2026-12-07T14:48:00+00:00"
   }
  ],
- "discuss": [],
+ "discuss": [
+  {
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://news.ycombinator.com/item?id=50803387",
+   "points": 59,
+   "comments": 5
+  }
+ ],
  "papers": [],
  "repos": [],
  "models": [
@@ -35,7 +42,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T20:50:51+00:00",
+ "at": "2026-12-08T05:17:56+00:00",
  "q": "Simulation is solved.",
  "errors": [],
  "brief": {
