@@ -1,0 +1,73 @@
+{
+ "id": 6936,
+ "url": "https://t.me/dlmehr/6936",
+ "date": "2026-12-08T16:32:41+00:00",
+ "text": "https://x.com/WeightSpaceLabs/status/2130286280332505465?s=19",
+ "forwarded_from": "Mehdi",
+ "digest": false,
+ "hash": "350fc4339956",
+ "media": [],
+ "preview": {
+  "url": "https://x.com/WeightSpaceLabs/status/2130286280332505465?s=19",
+  "site": "X (formerly Twitter)",
+  "title": "Weight Space Labs (@WeightSpaceLabs) on X",
+  "description": "1/ Today we release Theta, the first foundation model of neural networks. It reads and writes neural network weights. Trained on 50,000 Hugging Face models, it maps any network into one latent spa…",
+  "image": "https://cdn4.telesco.pe/file/g-0DbceITRVaEXeVj_FbR9K1tn9wXKwLSskKht1vJv9bxUN0fx841pKkFfTi9M4KPHZgVEWkgReaKiaaBAkCxc37PM2r8Hx8uTEdaDKDJ1G3bAo-kK1dNGLGYO_ZZ3WizPwFhOkZvnhOJbh2BTQd79LnXKvTE5x2bE6mWlKXioGrfmYq9j5RiLL5AUOT8lkw7t14ez0VsxkHBz86N08iqvcuNXv1w0-_03GrYi7LWpOPx8w3cqbkTDRpcuzlUJIxFgBNPaxUvyb3ZSgHy9OLJdMdDfj2I29S7musRfFhnOUfZY3jmS8vfZSgA_BQmX2_d4TTIbv53qqcMCS_2XPbDA.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، تیم WeightSpaceLabs از مدل جدیدی به اسم «تتا» (Theta) رونمایی کرده و به گفته خودشون، این اولین مدل پایه برای خودِ شبکه‌های عصبیه؛ یعنی به‌جای متن و تصویر، مستقیم وزن‌های مدل‌های هوش مصنوعی رو می‌خونه و می‌نویسه. انگار یه مکانیک کاربلد باشه که زیر کاپوت ۵۰ هزار تا مدل مختلف رو دیده و قلقِ همه‌شون دستش اومده! 🤖\n\n• تتا در سه اندازه ۲۰۰ میلیونی، ۱ میلیاردی و ۳ میلیاردی روی ۵۰ هزار مدلِ زیر ۳ میلیارد پارامتر از هاگینگ‌فیس (در حوزه‌هایی مثل متن، تصویر، صدا و غیره) آموزش دیده و فایل وزن‌ها و مجموعه امبدینگ‌هاش هم در هاگینگ‌فیس منتشر شده.\n• به گفته این تیم، تتا می‌تونه هر مدل رو به یک بردار تبدیل کنه، شبکه‌ها رو در فضای نهفته بازسازی و اصلاح کنه و حتی در آزمایش روی یک شبکه CNN در CIFAR-10 با ۲.۸ برابر قدم کمتر نسبت به Adam به دقت ۶۶ درصد برسه.\n• البته خودشون هم روراست اشاره کردن که تتا فعلاً مثل «GPT-1 برای وزن‌هاست»؛ روی مدل‌های زبانی بزرگ تست نشده، در بازسازی ViTهای ایمج‌نت هنوز خوب عمل نمی‌کنه و چون هر قدمش از یک قدم Adam سنگین‌تره، فعلاً تعداد قدم‌ها رو کم می‌کنه نه زمان واقعی آموزش رو.\n\nمتن کامل وبلاگ و صفحه گیت‌هاب این پروژه در دسترس نبود، اما همین توضیحات و نسخه آزمایشی‌اش برای علاقه‌مندان به پژوهش روی وزن مدل‌ها شروع جالبی به نظر می‌رسه.",
+  "date": "2026-12-08T16:33:35+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+   "domain": "x.com",
+   "author": {
+    "name": "Weight Space Labs",
+    "handle": "WeightSpaceLabs",
+    "avatar": "https://pbs.twimg.com/profile_images/2129867731369447424/4juKJ0ym_200x200.jpg"
+   },
+   "text": "1/ Today we release Theta, the first foundation model of neural networks. It reads and writes neural network weights. Trained on 50,000 Hugging Face models, it maps any network into one latent space to embed, refine and optimize it. Theta model sizes are 200M / 1B / 3B. http://weightspacelabs.ai/theta",
+   "date": 1796734802,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2130272626006265857/vid/avc1/720x720/R8I9dHe_YVXGdPp9.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130272626006265857/img/KsZauB8BhQlDonW-.jpg",
+     "ratio": 1.0,
+     "duration": 75,
+     "gif": false
+    }
+   ],
+   "links": [
+    "http://weightspacelabs.ai/theta"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://weightspacelabs.ai/theta/",
+   "domain": "weightspacelabs.ai",
+   "title": "Introducing Theta",
+   "description": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+   "image": null,
+   "site": "weightspacelabs.ai"
+  }
+ ],
+ "article": {
+  "title": "تیم WeightSpaceLabs از مدل جدیدی به اسم «تتا» (Theta) رونمایی کرده و به گفته خودشون، این اولین مدل پایه برای خودِ شبکه‌های عصبیه",
+  "source_title": "1/ Today we release Theta, the first foundation model of neural networks. It reads and writes neural network weights. Trained on 50,000…",
+  "body": [
+   "تیم WeightSpaceLabs از مدل جدیدی به اسم «تتا» (Theta) رونمایی کرده و به گفته خودشون، این اولین مدل پایه برای خودِ شبکه‌های عصبیه؛ یعنی به‌جای متن و تصویر، مستقیم وزن‌های مدل‌های هوش مصنوعی رو می‌خونه و می‌نویسه. انگار یه مکانیک کاربلد باشه که زیر کاپوت ۵۰ هزار تا مدل مختلف رو دیده و قلقِ همه‌شون دستش اومده! 🤖",
+   "• تتا در سه اندازه ۲۰۰ میلیونی، ۱ میلیاردی و ۳ میلیاردی روی ۵۰ هزار مدلِ زیر ۳ میلیارد پارامتر از هاگینگ‌فیس (در حوزه‌هایی مثل متن، تصویر، صدا و غیره) آموزش دیده و فایل وزن‌ها و مجموعه امبدینگ‌هاش هم در هاگینگ‌فیس منتشر شده.",
+   "• به گفته این تیم، تتا می‌تونه هر مدل رو به یک بردار تبدیل کنه، شبکه‌ها رو در فضای نهفته بازسازی و اصلاح کنه و حتی در آزمایش روی یک شبکه CNN در CIFAR-10 با ۲.۸ برابر قدم کمتر نسبت به Adam به دقت ۶۶ درصد برسه.",
+   "• البته خودشون هم روراست اشاره کردن که تتا فعلاً مثل «GPT-1 برای وزن‌هاست»؛ روی مدل‌های زبانی بزرگ تست نشده، در بازسازی ViTهای ایمج‌نت هنوز خوب عمل نمی‌کنه و چون هر قدمش از یک قدم Adam سنگین‌تره، فعلاً تعداد قدم‌ها رو کم می‌کنه نه زمان واقعی آموزش رو."
+  ],
+  "why": "متن کامل وبلاگ و صفحه گیت‌هاب این پروژه در دسترس نبود، اما همین توضیحات و نسخه آزمایشی‌اش برای علاقه‌مندان به پژوهش روی وزن مدل‌ها شروع جالبی به نظر می‌رسه.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-08T16:36:31+00:00"
+}
