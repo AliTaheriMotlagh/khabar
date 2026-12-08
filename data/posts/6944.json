@@ -47,5 +47,14 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-08T19:58:02+00:00"
+ "updated": "2026-12-08T19:58:02+00:00",
+ "ai": {
+  "en": {
+   "title": "PhD student finds new dwarf planet candidate in public telescope data",
+   "short": "New dwarf planet candidate found in public data",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c3467eb9d80b"
+  }
+ }
 }

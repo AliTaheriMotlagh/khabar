@@ -68,5 +68,14 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-08T19:58:02+00:00"
+ "updated": "2026-12-08T19:58:02+00:00",
+ "ai": {
+  "en": {
+   "title": "Anthropic updates policy to block cryptography breaking",
+   "short": "Anthropic blocks crypto-breaking AI use",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "429bf6b4a842"
+  }
+ }
 }
