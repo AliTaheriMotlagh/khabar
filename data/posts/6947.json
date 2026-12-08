@@ -1,0 +1,72 @@
+{
+ "id": 6947,
+ "url": "https://t.me/dlmehr/6947",
+ "date": "2026-12-08T21:10:06+00:00",
+ "text": "https://fxtwitter.com/nvidiahealth/status/2130395741495623762?a=OOi-PH3VfGAVz1cY96I&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "1cb2149a9a4f",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/nvidiahealth/status/2130395741495623762?a=OOi-PH3VfGAVz1cY96I&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "NVIDIA Healthcare (@NVIDIAHealth)",
+  "description": "🆕\nNVIDIA Parabricks v4.8\nSpeed up DNA and RNA alignment with fewer file-conversion steps. Use pangenome alignment to reduce reference bias in DNA analysis, and improve splice junction detection with DeepSAP, an open-source model co-developed by @genentech…",
+  "image": "https://cdn4.telesco.pe/file/XB9UF2XupuCZsjLrRwK4U230a0kct1BRlO3w6NY1K-p1ZAiHRe6M_uRDidRa__bLWKDpgkzwK9Qp-Au8ROFE78ciYF2SsqSoGhfgEhnVqGeifn43uipJn2AaS-dVS21nAsOTOrltjNv7YQi_Ibx9XBCF50P7PGZHjCW-Ohmz2c-ZiFvSQJAhLDT7wjIUdzIx_ZPb0Er8phaH8rAIV7yL38O6qYz9NNaNTfZ5QUoZrVbUg0KM0XL-ZxQ778zo3tvbNFsUSdruo2UBj7L1CFtieCVf8zqbe4XfycduU5xxPIQVM6XzXq8Pa6NRS66fs6UVnnnmLtiHEpThmvEOhlzqvg.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، بخش سلامت انویدیا از نسخه جدید ابزار ژنومیکس خودش یعنی NVIDIA Parabricks v4.8 رونمایی کرده تا سرعت و دقت تحلیل داده‌های DNA و RNA روی پردازنده‌های گرافیکی بیشتر بشه. تو وبلاگ فنی انویدیا توضیح داده شده که تکیه به یه ژنوم مرجع تکی برای تحلیل DNA، مثل اینه که بخوای الگوی خیاطی کل یه شهر رو فقط از روی سایز یه نفر دربیاری که طبیعتاً برای بقیه جمعیت‌ها خطا میندازه؛ به همین خاطر سراغ هم‌ترازی با «پان‌ژنوم» (هزاران ژنوم) رفتن تا این سوگیری کمتر بشه. 🧬\n\n• به گزارش وبلاگ انویدیا، ابزار minimap2 تو این نسخه روی ۴ تا پردازنده گرافیکی RTX PRO 6000 حدود ۱.۵ برابر سریع‌تر شده (زمان اجرا از ۱۵.۶ دقیقه تو نسخه ۴.۷ به ۱۰.۱۷ دقیقه رسیده) و ابزار Giraffe هم با پشتیبانی مستقیم از فایل‌های CRAM، سرعت هم‌ترازی پان‌ژنومی رو ۱.۱ تا ۱.۴ برابر بالا برده.\n• در کنارش، مدل متن‌باز DeepSAP (ساخته‌شده با همکاری انویدیا و جننتک) به‌صورت یه کانتینر جداگونه عرضه شده تا تشخیص اتصال‌های RNA (splice junctions) دقیق‌تر بشه؛ تو این گزارش اومده که مدل مذکور روی بنچمارک شبیه‌سازی‌شده Baruzzo امتیاز F1 معادل ۰.۹۷۱ گرفته و می‌تونه کنار ابزارهایی مثل STAR هم کار کنه.\n• پشتیبانی از Hi-C، سازگاری با BWA-MEM 0.7.17 و پشتیبانی از معماری Rubin با CUDA 13.3.1 هم از دیگر قابلیت‌های جدیدی هستن که انویدیا برای این نسخه اعلام کرده و نسخه‌هاش رو تو کاتالوگ NGC گذاشته.\n\nاگه کارتون به بیوانفورماتیک و پزشکی دقیق گره خورده، انویدیا یه بسته ابزار تازه برای تست و بررسی روی میز گذاشته.",
+  "date": "2026-12-08T21:10:46+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/NVIDIAHealth/status/2130395741495623762",
+   "domain": "x.com",
+   "author": {
+    "name": "NVIDIA Healthcare",
+    "handle": "NVIDIAHealth",
+    "avatar": "https://pbs.twimg.com/profile_images/1864479660530438144/NJZZqouX_200x200.jpg"
+   },
+   "text": "🆕 NVIDIA Parabricks v4.8\n\nSpeed up DNA and RNA alignment with fewer file-conversion steps. Use pangenome alignment to reduce reference bias in DNA analysis, and improve splice junction detection with DeepSAP, an open-source model co-developed by @genentech and NVIDIA, for RNA-seq alignment.\n\nExplore the technical blog ➡️ https://nvda.ws/4AfAhI7\n\nGet the tools below 👇",
+   "date": 1796760900,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZChTMTa8AAXJu1.jpg?name=orig",
+     "ratio": 1.0
+    }
+   ],
+   "links": [
+    "https://nvda.ws/4AfAhI7"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/?ncid=so-twit-257024",
+   "domain": "developer.nvidia.com",
+   "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP | NVIDIA Technical Blog",
+   "description": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma. Better understanding these changes in DNA…",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image2-13.webp",
+   "site": "NVIDIA Technical Blog"
+  }
+ ],
+ "article": {
+  "title": "بخش سلامت انویدیا از نسخه جدید ابزار ژنومیکس خودش یعنی NVIDIA Parabricks v4.8 رونمایی کرده تا سرعت و دقت تحلیل داده‌های DNA و RNA روی پردازنده‌های گرافیکی بیشتر بشه",
+  "source_title": "🆕 NVIDIA Parabricks v4.8",
+  "body": [
+   "بخش سلامت انویدیا از نسخه جدید ابزار ژنومیکس خودش یعنی NVIDIA Parabricks v4.8 رونمایی کرده تا سرعت و دقت تحلیل داده‌های DNA و RNA روی پردازنده‌های گرافیکی بیشتر بشه. تو وبلاگ فنی انویدیا توضیح داده شده که تکیه به یه ژنوم مرجع تکی برای تحلیل DNA، مثل اینه که بخوای الگوی خیاطی کل یه شهر رو فقط از روی سایز یه نفر دربیاری که طبیعتاً برای بقیه جمعیت‌ها خطا میندازه؛ به همین خاطر سراغ هم‌ترازی با «پان‌ژنوم» (هزاران ژنوم) رفتن تا این سوگیری کمتر بشه. 🧬",
+   "• به گزارش وبلاگ انویدیا، ابزار minimap2 تو این نسخه روی ۴ تا پردازنده گرافیکی RTX PRO 6000 حدود ۱.۵ برابر سریع‌تر شده (زمان اجرا از ۱۵.۶ دقیقه تو نسخه ۴.۷ به ۱۰.۱۷ دقیقه رسیده) و ابزار Giraffe هم با پشتیبانی مستقیم از فایل‌های CRAM، سرعت هم‌ترازی پان‌ژنومی رو ۱.۱ تا ۱.۴ برابر بالا برده.",
+   "• در کنارش، مدل متن‌باز DeepSAP (ساخته‌شده با همکاری انویدیا و جننتک) به‌صورت یه کانتینر جداگونه عرضه شده تا تشخیص اتصال‌های RNA (splice junctions) دقیق‌تر بشه؛ تو این گزارش اومده که مدل مذکور روی بنچمارک شبیه‌سازی‌شده Baruzzo امتیاز F1 معادل ۰.۹۷۱ گرفته و می‌تونه کنار ابزارهایی مثل STAR هم کار کنه.",
+   "• پشتیبانی از Hi-C، سازگاری با BWA-MEM 0.7.17 و پشتیبانی از معماری Rubin با CUDA 13.3.1 هم از دیگر قابلیت‌های جدیدی هستن که انویدیا برای این نسخه اعلام کرده و نسخه‌هاش رو تو کاتالوگ NGC گذاشته."
+  ],
+  "why": "اگه کارتون به بیوانفورماتیک و پزشکی دقیق گره خورده، انویدیا یه بسته ابزار تازه برای تست و بررسی روی میز گذاشته.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "انویدیا",
+   "تراشه",
+   "سلامت"
+  ]
+ },
+ "updated": "2026-12-08T21:14:29+00:00"
+}
