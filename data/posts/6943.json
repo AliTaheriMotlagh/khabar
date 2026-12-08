@@ -54,5 +54,24 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-08T19:14:27+00:00"
+ "updated": "2026-12-08T19:14:27+00:00",
+ "ai": {
+  "title": "گوگل قابلیت کمیک را به Gemini Notebook اضافه کرد",
+  "short": "کمیک در Gemini Notebook",
+  "topics": [
+   "گوگل",
+   "تصویر و ویدیو"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "809317709796",
+  "en": {
+   "title": "Gemini Notebook introduces comics feature with Nano Banana 3",
+   "short": "Gemini Notebook adds comics to Pro and Ultra users",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "eb8c60d0449e"
+  }
+ }
 }
