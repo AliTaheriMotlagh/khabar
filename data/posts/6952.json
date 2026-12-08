@@ -42,5 +42,14 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-08T23:27:27+00:00"
+ "updated": "2026-12-08T23:27:27+00:00",
+ "ai": {
+  "en": {
+   "title": "Claude finds bright candidate for Planet 9 in TESS images",
+   "short": "Claude finds bright candidate for Planet 9",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "40275aa07e89"
+  }
+ }
 }
