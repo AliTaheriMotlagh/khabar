@@ -50,5 +50,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-08T21:14:25+00:00"
+ "updated": "2026-12-08T21:14:25+00:00",
+ "ai": {
+  "title": "داریو آمودی: لایحه‌های ایمنی هوش مصنوعی کنگره را امیدوارکننده می‌داند",
+  "short": "لایحه‌های ایمنی هوش مصنوعی",
+  "topics": [
+   "آنتروپیک",
+   "سیاست و قانون"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "3d27240e4e45",
+  "en": {
+   "title": "Anthropic welcomes new California AI safety bills",
+   "short": "Anthropic supports new California AI safety bills",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c05cf59af9a2"
+  }
+ }
 }
