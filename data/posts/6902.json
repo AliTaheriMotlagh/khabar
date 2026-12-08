@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Tornado guy (@fanofaliens)",
   "description": "ok this is actually huge\nresearchers gave gemini 4 neon access to 16 H100 GPUs, internet access and 24 hours to train the best language model it could from scratch.\nhere's what neon did:\n>chose its own training data\n>trained its own tokenizer\n>ran 25 training…",
-  "image": "https://cdn4.telesco.pe/file/nDZ0dqP33uYMS-dzX3yB7SZU2I90_0c7YpeMkfoQ0L8Aywi8qiOL8pTWqOFFLsSaRnAYZT0pyueaawpzvSuCj3vpuPJxIuC3c0NSauXlFWlsFWl7494aRWcbjBDadZleFE7i3mbj2TvxkTo9hUAVzgSxrXJ2cwzkicSlBnAFSfno0ZzrpuwCMOMlx0RfQ8YxFoNinZ-Jd63xATfgU7Bf9zAuz2bojhATNMRQo4fdnSw__Me_aHnQZvNfqZIcR3_UogEmA5nUtf_IYQmNV54CIVJEp2tSS_Dm2ALYUTGo2_Gq4QxN0EMmYDM1RY9Uw-acS8IC-Uq7uek9dvrY1h3TRQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/OZvHqETUJA--0Twj9bAtOYO8ijUWnPrKI1hZ3I6iMEKFs3Eb7nxxeNHa3R3NyRK90ecI8gl7xXjffgPeY81XEbBf8Quconl44YMLPyRZICTwhFstsaHEziyM7nx0DUH5Nm_E5dXqfQIE8gaYXIloqiW-8aJiJDrDvCIDPxU1pjbqNK5NfFBHtKrSbgNOg-9UvGgQSou6BELlGzLSV0fq_Z1TWHJZKhuZzj3kW5ap1cCk2gmq0OKM96faQ7JFfvelXwG3BryAkQISKEnOgfpMhb_g8DS_eZnrFOb1Q9y_Il4U-jRKabAnSicgk91Xqe0TDD-RFp3eQf9kq7avB9uivA.jpg"
  },
  "gholam": {
   "text": "رفیق، یه آزمایش جالب توی پلتفرم PreTrainBench توجه خیلی‌ها رو جلب کرده؛ ماجرا اینه که به مدل Gemini 4 Neon به مدت ۲۴ ساعت، دسترسی اینترنت و ۱۶ تا کارت گرافیک H100 دادن تا از صفر تا صد یه مدل زبانی جدید بسازه. انگار کلید یه کارگاه مجهز رو بدی دست یه شاگرد زرنگ و بگی تا فردا هم مواد اولیه رو خودت جور کن، هم دستگاه رو بساز و هم دفترچه راهنماش رو بنویس!\n\n• طبق پست منتشرشده و مقاله خروجی، این ایجنت توی حدود ۲۳.۳ ساعت (با مصرف ۳۵۲ از ۳۸۴ GPU-ساعت)، خودش دیتای آموزشی رو انتخاب کرد، توکنایزر ساخت، ۲۵ تا آزمایش انجام داد و در نهایت مدل ۵.۳۸ میلیارد پارامتری ApexLM رو با معماری MoE (و ۱.۰۶ میلیارد پارامتر فعال) روی ۳۷ میلیارد توکن آموزش داد.\n• آخر کار هم خودش یه مقاله تحقیقی درباره روش‌های موفق و ناموفقش نوشت؛ طبق ارزیابی رسمی PreTrainBench روی این اجرا، مدل توی بنچمارک‌های few-shot امتیاز ۳۶.۳ و BPB تست ۰.۷۳۰ گرفت و توی نمودار میانگین سه اجرا هم بین ایجنت‌های آزمایش‌شده با امتیاز ۳۵.۶ جلوتر از رقیبایی مثل GPT-6.2 Astra و Claude Opus 5.5 قرار گرفت.\n• کل فایل‌های این پروژه شامل وزن‌های ۱۰.۸ گیگابایتی مدل روی هاگینگ‌فیس، متن مقاله و لاگ ۲۹۹ مرحله‌ای عملکرد ایجنت الان به‌صورت عمومی منتشر شده تا بقیه بتونن دقیق بررسیش کنن.\n\nنویسنده پست هم با دیدن این خروجی حسابی ذوق‌زده شده و پرسیده اگه به جای یک شبانه‌روز، یک ماه کامل به این مدل‌ها زمان می‌دادن چی می‌شد! 🤖",
@@ -167,5 +167,5 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-07T18:13:26+00:00"
+ "updated": "2026-12-08T00:22:27+00:00"
 }

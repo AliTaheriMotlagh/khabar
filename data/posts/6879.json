@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Qwen (@Alibaba_Qwen)",
   "description": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!\n🎉\n⚡\nQwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at…",
-  "image": "https://cdn4.telesco.pe/file/JPwQ1TicnFZA4fP73Ozgbg2JnnY6POKjKaHxM9s35N3pKa3i0u4cGtucg4-qoK7BKzdMJqUcnxSNGVRkbuV7P4vYjFa8ie5OFPHj5HS52zywn2IVjpKZfqHLaWfShLgs9LryaTRUPnZCfMZQYIvL2iDgvc6mqhS2u9yQK_r54mC8bsbQ-Vj4BeGBUYP6bVHiE9Xn0qAMjMYxxHJzoRjYZbNwbFxJhIS4u7K5go-BG5NthzvQ92G7Dy5kXPo9rWqc4opwH4YFlXG7aWOg93BRNvDUQSqw2Nc1UEBfSqk2uY3gTI-gWfAnD0b-t-SZtNeX6nRB0WufVLSdDtm-JF5cLQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/QVtzimtuXL-wJhO8wtH7dC8XwqeIoVqhiLQIeRRt8mis3DyVQpXCyYAEik0LyIgKOcte8ojlq0j0K1vM9vH1Yn_RCeMq54trdLZHVg7-t6eexiL3lBCKvMr6xYcrROqG3M4r10USrV3ptbLzttBw6n1wdsPHMgXWIw1mwIQe9mbkNBpY_RjoQ-z7MagS9icfew_IDB4AiR2XUi5o9E_lILqyDb23-zsl1NTq2wTdfCDZCwZ6X1XLsS71eNrvozSsTh1BlDqXQOkexTe_zEmM0GhkBQLUMqX-RnHEz2oPYSJGMS-2As90cDe5RMTZw8qxQSINdJrumk8O7Ss_GCq7sQ.jpg"
  },
  "gholam": {
   "text": "تیم Qwen علی‌بابا مدل جدید Qwen4-35B-A3B رو با لایسنس باز Apache 2.0 منتشر کرده؛ یه مدل چندوجهی (متن و تصویر) با معماری MoE که از ۳۵ میلیارد پارامتر اصلیش، موقع اجرا فقط ۳ میلیارد پارامتر فعال می‌شه. این مدل مثل اینه که یه انبار بزرگ کتاب داشته باشی، ولی برای هر سوال فقط چند تا جلد لازم رو بیاری رو میز که کار سبک و سریع پیش بره.\n\n• معماری و حافظه: طبق توضیحات صفحه هاگینگ‌فیس، این مدل از ترکیب توجه خطی و اسپارس استفاده می‌کنه و به‌طور بومی از حدود ۱ میلیون توکن (دقیق‌تر ۱,۰۴۸,۵۷۶ توکن) پشتیبانی می‌کنه که برای تحلیل اسناد طولانی و کارهای ایجنتی طراحی شده.\n• عملکرد و بنچمارک‌ها: علی‌بابا میگه این مدل با حدود یک‌سوم اندازه، هم‌تراز Qwen3.8-Flash-Next عمل می‌کنه؛ در نمودار مقایسه‌ای هم توی بنچمارک‌هایی مثل DeepSWE (امتیاز ۶۱.۸)، AutomationBench (۵۷.۹) و HealthBench (۴۷.۴) از رقبا جلوتره، هرچند تو آزمون‌هایی مثل FrontierCode (۱۶.۱ در برابر ۲۷.۱) و GPQA (۸۶.۹ در برابر ۹۱.۷) پایین‌تر از Flash-Next ایستاده.\n• اجرا و امکانات: به گفته سازنده‌ها، نسخه کوانتیزه‌شده مدل روی یک کارت گرافیک هم اجرا می‌شه و ابزارهایی مثل vLLM، SGLang، Ollama و llama.cpp ازش پشتیبانی می‌کنن؛ همچنین سطح تفکر مدل قابل تنظیمه و API رسمیش قراره به‌زودی روی Qwen Cloud در دسترس قرار بگیره.\n\nرفقا، اگه دنبال یه مدل متن‌باز و جمع‌وجور برای اجرای محلی یا کارهای ایجنتی هستین، ارزش یه سرک کشیدن رو داره. 🚀",
@@ -162,5 +162,5 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-07T18:13:27+00:00"
+ "updated": "2026-12-08T00:22:28+00:00"
 }
