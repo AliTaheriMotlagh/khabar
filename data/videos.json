@@ -2905,11 +2905,44 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "chapters",
-     "story",
-     "extras"
-    ]
+    "story": [
+     "ویدیو با اشاره به تنش‌های اخیر بین ریاضیدان‌ها و آزمایشگاه‌های هوش مصنوعی مانند OpenAI و Anthropic آغاز می‌شود که در آن‌ها درباره تأثیر هوش مصنوعی بر علم و امنیت بحث می‌شود.",
+     "سپس به گزارش Anthropic درباره سوءاستفاده‌های دولت‌ها از ابررایانه‌ها برای ساخت سلاح‌های بیولوژیکی و همچنین هشدار دو کارمند درباره احتمال انقراض انسان با احتمال بالای ۱۰ درصد می‌پردازد.",
+     "جف هینتون نیز در این بخش اعلام می‌کند که اگرچه خطر انقراض وجود دارد، اما آسیب‌پذیری‌های فنی فعلی باید اولویت حل قرار گیرند و حتی اشاره می‌شود که اینترنت با هزاران ایجنت هوشمند فعال ۲۴ ساعته قابل مقابله نیست.",
+     "پس از بیان این هشدارها، ویدیو وارد مبحث اصلی یعنی تکنیک Speculative Decoding می‌شود که هدف آن افزایش سرعت تولید خروجی مدل‌های زبانی بدون افت کیفیت است.",
+     "در این روش، یک مدل کوچک‌تر (Draft) ابتدا توکن‌ها را حدس می‌زند و مدل اصلی (Target) آن‌ها را به صورت موازی تأیید می‌کند، مشابه نحوه کار ماشین راهنما با تریلی یا اجرای Speculative در کامپایلرها که در آن سیستم کوچک فرضیه‌ها را پیش‌بینی می‌کند تا سیستم بزرگتر بررسی کند."
+    ],
+    "quotes": [
+     "اگر سوراخ‌های امنیتی اینترنت بسته نشوند، یک مدل هوش مصنوعی می‌تواند اینترنت را از کار بیندازد.",
+     "تکنیک Speculative Decoding مانند یک ماشین راهنما عمل می‌کند که مسیر را برای تریلی بزرگ باز می‌کند.",
+     "مدل مدوسا (Medusa) به جای مدل مجزا، چندین لایه آخر به نام هد (Head) را به مدل اصلی اضافه می‌کند.",
+     "مدل‌های ام‌تی‌پی (MTP) اکنون در بسیاری از مدل‌های هوش مصنوعی مانند هاکینگ‌فیس به صورت پیش‌فرض استفاده می‌شوند."
+    ],
+    "names": [
+     "OpenAI",
+     "Anthropic",
+     "Claude",
+     "Medusa",
+     "MTP",
+     "EAGLE",
+     "DFlash",
+     "DFlash 2",
+     "DSpark"
+    ],
+    "takeaways": [
+     "با استفاده از مدل‌های Draft کوچکتر، می‌توان سرعت تولید خروجی مدل‌های بزرگ را بدون افت کیفیت افزایش داد.",
+     "تکنیک‌های جدیدی مانند MTP و EAGLE با استفاده از ویژگی‌های داخلی مدل، مشکل اتورگرسیو بودن و کندی را حل می‌کنند.",
+     "روش DFlash از تکنیک Diffusion برای تولید همزمان توکن‌ها استفاده می‌کند تا سرعت را نسبت به روش‌های خطی بهبود بخشد."
+    ],
+    "teaser": {
+     "hook": "آیا می‌دانستید می‌توانید سرعت هوش مصنوعی را بدون افت کیفیت دو برابر کنید؟",
+     "points": [
+      "تکنیک Speculative Decoding چیست؟",
+      "معرفی مدل‌های Medusa، MTP و EAGLE",
+      "چگونه از این روش‌ها در پروژه‌های خود استفاده کنیم؟"
+     ],
+     "why": "این ویدیو نقشه راه کاملی برای بهینه‌سازی سرعت مدل‌های زبانی در سال ۲۰۲۶ است."
+    }
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:19 بحث ریاضی‌دان‌ها با OpenAI و Anthropic | Mathematicians vs. AI labs debate\n0:52 گزارش Anthropic درباره‌ی سوءاستفاده از Claude | Anthropic's report on Claude misuse\n1:37 هشدارهای ایمنی و بحث انقراض | Safety warnings and the extinction debate\n2:59 آیا agent ها می‌تونن اینترنت رو از کار بندازن؟ | Could AI agents take down the internet?\n4:04 Speculative decoding چیه؟ | What is speculative decoding?\n4:40 inference و تولید کلمه به کلمه | Inference and autoregressive generation\n5:50 چرا سرعت inference مهمه و KV cache | Why inference speed matters, and KV cache\n6:40 مثال ماشین راهنما و تریلی | Analogy: the escort car and the big truck\n7:41 اجرای speculative در کامپایلرها | Speculative execution in compilers\n9:23 Draft and verify با یک مثال | Draft and verify, with an example\n10:15 سه شرط: draft سریع، verify سریع، خطای کم | Three requirements: fast draft, fast verify, few errors\n11:22 بدون افت کیفیت: چرا خروجی عوض نمی‌شه | No quality loss: why the output stays the same\n13:35 مدل draft جدا کنار مدل target | A separate draft model next to the target model\n14:50 Medusa: چند head اضافه | Medusa: extra decoding heads\n16:44 MTP: پیش‌بینی چند توکن | MTP: multi-token prediction\n18:26 EAGLE: استفاده از فیچرهای داخلی مدل | EAGLE: using the model's internal features\n19:40 DFlash: draft با diffusion | DFlash: drafting with diffusion\n20:42 DFlash 2: توکن‌هایی که کنار هم معنی بدن | DFlash 2: picking tokens that fit together\n21:39 DSpark و confidence head | DSpark and the confidence head\n22:56 جمع‌بندی: کِی از اینا استفاده کنیم | Wrap-up: when to use these\n\n#هوش_مصنوعی #SpeculativeDecoding #LLM #یادگیری_عمیق #DeepLearning",
    "chapters": [
@@ -10892,9 +10925,9 @@
  "took": {
   "notes": 165,
   "core": 265,
-  "chapters": 850,
-  "story": 290,
-  "extras": 415,
+  "chapters": 779,
+  "story": 233,
+  "extras": 345,
   "words": 440,
   "quiz": 420,
   "cards": 355,
