@@ -69,5 +69,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-08T16:36:31+00:00"
+ "updated": "2026-12-08T16:36:31+00:00",
+ "ai": {
+  "title": "مدل Theta از WeightSpaceLabs: اولین مدل پایه برای خواندن و نوشتن وزن‌های شبکه‌های عصبی",
+  "short": "مدل Theta از WeightSpaceLabs",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5860b005fff9",
+  "en": {
+   "title": "Weight Space Labs releases Theta, first foundation model for neural networks",
+   "short": "Weight Space Labs launches Theta foundation model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "3d8cda4c119c"
+  }
+ }
 }

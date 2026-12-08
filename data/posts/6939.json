@@ -57,5 +57,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-08T16:36:29+00:00"
+ "updated": "2026-12-08T16:36:29+00:00",
+ "ai": {
+  "title": "کلود با افزونه‌های QuickBooks و Intuit Accountant Suite مدیریت مالی را به کاربران داد",
+  "short": "کلود: مدیریت مالی با QuickBooks",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e371da0c96d0",
+  "en": {
+   "title": "Claude Adds QuickBooks Integration for Business Transaction Management",
+   "short": "Claude integrates QuickBooks for US business users",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f37f8077aeac"
+  }
+ }
 }

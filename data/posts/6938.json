@@ -64,5 +64,25 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-08T16:36:29+00:00"
+ "updated": "2026-12-08T16:36:29+00:00",
+ "ai": {
+  "title": "متا مدل Muse Ember 1.1 را معرفی کرد: هوشمندتر و ارزان‌تر برای کارهای ایجنتی",
+  "short": "مدل Muse Ember 1.1 متا",
+  "topics": [
+   "متا",
+   "کدنویسی",
+   "ایجنت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "eb39f574fb0a",
+  "en": {
+   "title": "Muse Ember 1.1 Released With Improved Coding And Multimodal Tasks",
+   "short": "Muse Ember 1.1 costs half as much per task",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "bd18628f8ebb"
+  }
+ }
 }

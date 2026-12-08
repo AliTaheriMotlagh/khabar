@@ -47,5 +47,24 @@
    "متا"
   ]
  },
- "updated": "2026-12-08T16:36:29+00:00"
+ "updated": "2026-12-08T16:36:29+00:00",
+ "ai": {
+  "title": "متا مدل Muse Ember را منتشر کرد: هوش بیشتر با هزینه کمتر برای کارهای تکراری",
+  "short": "مدل Muse Ember از متا",
+  "topics": [
+   "متا",
+   "ایجنت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e26b409de5bb",
+  "en": {
+   "title": "Meta releases Muse Ember smallest model with higher intelligence per dollar",
+   "short": "Meta releases Muse Ember model today",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1f33ba3ac406"
+  }
+ }
 }
