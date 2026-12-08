@@ -46,7 +46,8 @@ jobs:
           key: film-profile-v1-${{ github.run_id }}
           restore-keys: film-profile-v1-
       - name: ffmpeg (no longer on GitHub's runner image)
-        run: command -v ffmpeg || for i in 1 2 3; do (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) && break; sleep $((i * 15)); done
+        timeout-minutes: 25
+        run: scripts/ffmpeg.sh
       - name: Make and publish
         env:
           SITE: ${{ vars.API_URL || 'https://blog.remixt.app' }}
@@ -58,7 +59,7 @@ jobs:
           node scripts/films.mjs --limit "${{ inputs.limit || '12' }}" ${{ inputs.ids && format('--ids {0}', inputs.ids) || '' }}
       - name: Keep the films of this run
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: films
           path: .cache/films/*.mp4

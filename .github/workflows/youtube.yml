@@ -33,7 +33,8 @@ jobs:
         with:
           node-version: 24
       - name: ffmpeg (no longer on GitHub's runner image)
-        run: command -v ffmpeg || for i in 1 2 3; do (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) && break; sleep $((i * 15)); done
+        timeout-minutes: 25
+        run: scripts/ffmpeg.sh
       - name: Upload
         env:
           SITE: ${{ vars.API_URL || 'https://blog.remixt.app' }}
@@ -50,6 +51,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git config merge.json.driver 'python3 scripts/json-merge.py %O %A %B'  # data JSON merged by key
           git commit -qm "data: YouTube uploads"
           for attempt in 1 2 3 4; do
             if git pull --rebase -q origin main && git push -q origin HEAD:main; then break; fi

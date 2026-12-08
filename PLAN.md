@@ -3,6 +3,28 @@
 One place for everything unfinished. Last checked 2026-11-25 (data through post 6725).
 Tick items off here; move anything that becomes a lasting rule into CLAUDE.md.
 
+## Progress (2026-12-09): the failed-run emails, work lost between runs
+
+- [x] **The emails** (4 failed `site` runs, 12-07 → 12-08): "Commit the model's headlines/extras" failed on «Invalid
+  format 'Auto-merging data/posts/6946.json'» — `commit-data.sh`'s stdout is teed into `$GITHUB_OUTPUT`, and git's merge
+  messages went there too. Now only `changed=…` reaches stdout.
+- [x] **Why they conflicted, and what it cost:** the crawl and `ai-backfill` (also podcast/weekly) save the same JSON
+  files; a line merge conflicted, and the loser's work was dropped (`git reset --hard`). On 12-08 the backfill redid one
+  episode's cards/map three times and another's subtitle notes twice. Now a git merge driver merges `data/**/*.json` by
+  key (`scripts/json-merge.py`, `.gitattributes`; lists by id/slug/term; the file's own format kept), set up in every
+  workflow that commits data. Tests: `pipeline/tests/test_json_merge.py` (a real rebase that conflicted before).
+- [x] **The crawl's episode step was killed in 7 runs of 12** (300 s, nothing saved, the same part again next run):
+  parts' times were guessed from their token caps (chapters 250 s guessed, ~830 s taken). Now measured times
+  (`videos.json took`, seeded from the runner) decide what fits, and a part's second try waits for the next run when it
+  can't finish in time (`v.retry`). The crawl now leaves the long parts to the backfill.
+- [x] **Podcast 12-07 lost:** `apt-get install ffmpeg` crawled for 46 min on Ubuntu's mirror until the 60-min limit.
+  `scripts/ffmpeg.sh`: a static build from GitHub (checksum-checked), apt only as a fallback, each try time-limited
+  (films, podcast, youtube).
+- [x] `actions/upload-artifact@v5` → v7 (Node 20 deprecation warning in films.yml).
+- [x] Checked, fine: no open issues, no site-health failure, pytest 87, npm test 106, astro check 0 errors, e2e passes;
+  every published film (97) has its cover and length (the 11-28 item below is done).
+- File budget: 10,622 files now, ~70 more a day → `publish.sh`'s 18,000 warning around March 2027.
+
 ## Progress (2026-12-06): words explained for every reader; Mehrzad's videos as lessons
 
 Asked: more meanings of hard words for readers of every level; tools to read and understand Mehrzad's videos (he
@@ -83,8 +105,8 @@ and 222 crawled but not indexed, 6 duplicates). An audit of the build (every pag
 - [x] `/cinema/` redesigned + `/en/cinema/`; R2 keeps each film's cover and length (`?meta=1`).
 - [ ] Check `/api/clip` on Cloudflare with a real X video (the dev machine can't reach video.twimg.com; tested with a mock
   clip), and a film with footage on a mid-range phone (decode + encode at once).
-- [ ] Films published before today have no cover/length: the cinema falls back to the story's picture; `films.yml` adds
-  them for new ones.
+- [x] Films published before today have no cover/length: the cinema falls back to the story's picture; `films.yml` adds
+  them for new ones. (2026-12-09: all 97 in films/index.json have both.)
 
 ## Progress (2026-11-28, later): films, cinema, podcast, YouTube — built
 

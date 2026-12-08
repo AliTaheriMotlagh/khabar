@@ -66,6 +66,7 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git config merge.json.driver 'python3 scripts/json-merge.py %O %A %B'  # data JSON merged by key
           # Episodes with work left: a summary part or a study tool (pipeline/videos.py next_part).
           videos_left() { python -m pipeline.videos --pending 2>/dev/null || echo 0; }
           # Glossary entries the model hasn't reviewed yet (pipeline/glossary.py).
@@ -79,7 +80,9 @@ jobs:
           # A step past its budget by far (a hung server, a stuck download) is stopped; what it saved is still committed.
           run_step() { timeout --kill-after=60 $(( $(budget) + 600 )) "$@" || echo "::warning::$* stopped ($?)"; }
           progress=0
-          # Commit data/ and push; a post the crawl changed meanwhile drops this step's work (the next step redoes it).
+          # Commit data/ and push. A post or data file the crawl changed meanwhile is merged by key (scripts/json-merge.py):
+          # before it, such a conflict dropped the whole step's work (episode parts were redone 3 times on 2026-12-08).
+          # Only a merge the driver can't do still drops it (the next step redoes it).
           commit() {
             git add data
             git diff --cached --quiet && return 1

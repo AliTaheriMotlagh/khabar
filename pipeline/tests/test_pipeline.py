@@ -619,3 +619,43 @@ def test_podcast_lines_are_grounded_in_their_story():
     assert [l["who"] for l in lines] == ["p", "g", "p", "g", "p", "g"]
     assert lines[1]["text"].startswith("جمله‌ی اول")  # the bullet is gone
     assert lines[-1]["text"] == "چون مهمه."
+
+
+def test_videos_retry_only_when_it_fits(monkeypatch):
+    """A part's second try waits for the next run when it wouldn't finish before the step's deadline (it was killed
+    with the first try's work, every run); the next run asks once more, warmer, and that one counts as the retry."""
+    import time
+
+    from pipeline import ai, videos
+
+    calls = []
+    monkeypatch.setattr(videos, "transcript", lambda vid: None)
+    monkeypatch.setattr(videos, "tidy", lambda part, a, v, known: a.get("good"))
+
+    def chat(http, system, ex, q, schema, *, name, temperature, max_tokens):
+        calls.append(temperature)
+        return {"good": None}
+
+    monkeypatch.setattr(ai, "chat", chat)
+    v = {"id": "x", "title": "t", "description": "d", "ai": {"v": videos.SUMMARY_V, "title": "a", "summary": "b", "todo": ["chapters"]}}
+    videos.do_part(None, v, "chapters", deadline=time.monotonic() - 1)  # no time for a second try
+    assert calls == [0.1] and v["retry"] == "chapters" and v["ai"]["todo"] == ["chapters"]
+    videos.do_part(None, v, "chapters", deadline=time.monotonic() + 999)  # the next run: the warmer try, once
+    assert calls == [0.1, 0.4] and "retry" not in v and "todo" not in v["ai"]
+    calls.clear()
+    videos.do_part(None, {**v, "ai": {**v["ai"], "todo": ["story"]}}, "story", deadline=None)  # no deadline: both tries
+    assert calls == [0.1, 0.4]
+
+
+def test_videos_cost_learned_from_the_runner():
+    """The crawl's step (270 s budget, killed at 300 s) never starts a part measured to take longer."""
+    from pipeline import videos
+
+    assert videos.cost("chapters") >= 800  # seeded from the runner, not the cap-based 250 s
+    took = {}
+    videos.remember(took, "chapters", 846)
+    assert videos.cost("chapters", took) == 846
+    videos.remember(took, "chapters", 100)  # one quick answer lowers it slowly
+    assert 600 < videos.cost("chapters", took) < 846
+    videos.remember(took, "chapters", 900)  # a slower one counts at once
+    assert videos.cost("chapters", took) == 900

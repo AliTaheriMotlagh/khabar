@@ -682,13 +682,36 @@ def next_part(v: dict) -> Optional[str]:
     return (s.get("todo") or [None])[0]
 
 
-def cost(part: str) -> float:
-    """What a part is expected to take on the runner, in seconds: ~0.2 s a token of its cap, plus reading the input."""
-    return 30 + 0.2 * (600 if part == "notes" else PARTS[part][2])
+# Seconds each part took on the runner (ai-backfill, 2026-12-08, an episode with subtitles): reading the long input is
+# most of it, so the cap-based guess was far too low (chapters: 250 s guessed, 830 s taken) and the crawl's 300 s step
+# started parts it could never finish, killed with nothing saved, every run. Measured times replace these
+# (`data["took"]`, kept by `summarize`).
+TOOK_SEED = {"notes": 165, "core": 265, "chapters": 850, "story": 290, "extras": 415, "words": 440, "quiz": 420,
+             "cards": 355, "map": 330}
 
 
-def do_part(http: httpx.Client, v: dict, part: str) -> bool:
-    """Do one part and store it on the video. True when it changed something."""
+def cost(part: str, took: Optional[dict] = None) -> float:
+    """What a part is expected to take on the runner, in seconds: as measured (`took`), else the larger of ~0.2 s a
+    token of its cap plus reading the input, and the seed above."""
+    if took and part in took:
+        return float(took[part])
+    return max(30 + 0.2 * (600 if part == "notes" else PARTS[part][2]), TOOK_SEED.get(part, 0))
+
+
+def remember(took: dict, part: str, seconds: float) -> None:
+    """Keep a part's time: a slower run counts at once, a faster one lowers it slowly (one quick answer, e.g. a short
+    episode, mustn't let the crawl start a part that usually takes three times as long)."""
+    old = took.get(part)
+    took[part] = round(seconds if old is None or seconds >= old else 0.7 * old + 0.3 * seconds)
+
+
+def do_part(http: httpx.Client, v: dict, part: str, deadline: Optional[float] = None) -> bool:
+    """Do one part and store it on the video. True when it changed something.
+
+    A first answer that fails the checks is asked again (warmer) only when that fits before `deadline` (monotonic): the
+    crawl's step is killed at its limit, and a retry cut short lost the first try too, every run (2026-12-08: the core
+    summary, ~250 s a try, retried past the 300 s step 7 runs in 12). Instead the retry is the next run's first try
+    (`v["retry"]`), which then counts as the second."""
     from . import ai
 
     tr = transcript(v["id"])
@@ -714,17 +737,26 @@ def do_part(http: httpx.Client, v: dict, part: str) -> bool:
     known = q
     schema, system, max_tokens = PARTS[part]
     got = None
-    for temperature in (0.1, 0.4):
+    temperatures = (0.4,) if v.pop("retry", None) == part else (0.1, 0.4)
+    for n, temperature in enumerate(temperatures):
+        if n and deadline is not None and time.monotonic() + took > deadline:
+            v["retry"] = part
+            print(f"  … {part} {v['id']}: no time left to ask again; next run")
+            return True
+        t = time.monotonic()
         try:
             answer = ai.chat(http, system, [], q, schema, name=part, temperature=temperature, max_tokens=max_tokens)
         except (httpx.HTTPError, ValueError, KeyError) as exc:
             if isinstance(exc, httpx.TransportError):
                 raise
             print(f"  ! {part} {v['id']}: {exc}")
-            continue
-        got = tidy(part, answer, v, known)
+            answer = None
+        took = time.monotonic() - t
+        got = tidy(part, answer, v, known) if answer is not None else None
         if got is not None:
             break
+        if answer is not None:
+            print(f"  ! {part} {v['id']}: the answer failed the checks ({took:.0f}s)")
     if summary_parts:
         if part == "core":
             if got is None:
@@ -760,6 +792,7 @@ def summarize(limit: int = 1, budget: float = VIDEOS_BUDGET) -> int:
     from . import ai
 
     data = load()
+    took = data.setdefault("took", dict(TOOK_SEED))
     start, done, touched, asked = time.monotonic(), 0, set(), 0
     with httpx.Client() as http:
         for v in data["videos"]:
@@ -771,20 +804,24 @@ def summarize(limit: int = 1, budget: float = VIDEOS_BUDGET) -> int:
                 asked += 1
                 get_transcript(v)
                 _save(data)
-            while (part := next_part(v)) and time.monotonic() - start + cost(part) <= budget:
+            while (part := next_part(v)) and time.monotonic() - start + cost(part, took) <= budget:
                 t = time.monotonic()
                 try:
-                    changed = do_part(http, v, part)
+                    changed = do_part(http, v, part, start + budget)
                 except httpx.TransportError as exc:
                     ai.server_gone("videos", exc, 1)
                     _save(data)
                     return done
                 touched.add(v["id"])
                 done += 1
+                if v.get("retry") != part:
+                    remember(took, part, time.monotonic() - t)
                 _save(data)
+                if v.get("retry") == part:
+                    break
                 state = "failed" if (v.get("ai") or {}).get("failed") and part == "core" else ("skipped" if part in (v.get("study") or {}).get("skipped", []) else "done")
                 print(f"  ✓ video {v['id']} {part}: {state} ({time.monotonic() - t:.1f}s){'' if changed else ' (no change)'}")
-            if next_part(v) and time.monotonic() - start + cost(next_part(v)) > budget:
+            if next_part(v) and time.monotonic() - start + cost(next_part(v), took) > budget:
                 print(f"videos: budget of {budget:.0f}s used ({next_part(v)} of {v['id']} next)")
                 break
     _save(data)
