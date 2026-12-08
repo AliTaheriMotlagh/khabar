@@ -55,5 +55,24 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-08T00:22:26+00:00"
+ "updated": "2026-12-08T00:22:26+00:00",
+ "ai": {
+  "title": "هک سامانه پرداخت وزارت خارجه آمریکا: سیستم SHIFTS خاموش شد",
+  "short": "هک سامانه وزارت خارجه",
+  "topics": [
+   "امنیت",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0a57072cd3d1",
+  "en": {
+   "title": "U.S. Department of State has been hacked",
+   "short": "U.S. Department of State hacked",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4a08d8033f13"
+  }
+ }
 }
