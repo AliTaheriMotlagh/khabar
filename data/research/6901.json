@@ -27,7 +27,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T16:40:20+00:00",
+ "at": "2026-12-08T00:43:12+00:00",
  "q": "BREAKING: OpenSSH just dropped 256-bit keys as the default and jumped to 384-bit. It",
  "errors": [],
  "brief": {
@@ -52,16 +52,16 @@
  },
  "coverage": [
   {
-   "title": "OpenSSH drops Ed25519 as default key, ECDSA P-384 arrives",
-   "site": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbm1sQmc0ZWZHeUtFSEJtZzJLRkVxcFJjMzZlV2Iyek50czlNaUM3WE1VRGV3bHY1QWcza2x3dWp6SjViNWxiRkVZc0VBMC1XMk8zRVAzT3NIV2ZtY2JaSzdBVTBZTURWWGQxU0QyQXhTVTRrekNWSHU0cEdMY1ZVaQ?oc=5",
-   "date": "2026-12-05T18:29:38+00:00"
-  },
-  {
    "title": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
    "site": "CyberSecurityNews",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DazVNVk9wSjdDMldzZGcxbWt3bEtIY2Q2WUlqc3RuSHhwR2pOZy1qQkRrcW1uYUJsajJSN0lxbkVOdmo1VWVMc0NCZnVJbllLMzF2TFdZVEJnUklmcHV2dVpndWVkUk0weHFVTnM0SdIBdEFVX3lxTE5nNVdCQWpxV3JDRUN1eEljSFZ4cEtZd1I1ZW8zempMWlI5Z3gyb0VNM3NsVmZESkZrNndfRzZTbTNyLUVwOWVXTWdySzB5ZVpJakRwMjdmZzR4ajhQNGRoZlJ4YU1pRko3SXJnNDZkanZIbzcz?oc=5",
    "date": "2026-12-07T01:41:37+00:00"
+  },
+  {
+   "title": "OpenSSH drops Ed25519 as default key, ECDSA P-384 arrives",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbm1sQmc0ZWZHeUtFSEJtZzJLRkVxcFJjMzZlV2Iyek50czlNaUM3WE1VRGV3bHY1QWcza2x3dWp6SjViNWxiRkVZc0VBMC1XMk8zRVAzT3NIV2ZtY2JaSzdBVTBZTURWWGQxU0QyQXhTVTRrekNWSHU0cEdMY1ZVaQ?oc=5",
+   "date": "2026-12-05T18:29:38+00:00"
   }
  ]
 }

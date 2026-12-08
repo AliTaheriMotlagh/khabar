@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
+   "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test",
+   "site": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSU4wY0VmTUNiT2w1aXBnbGJwVTNWaFp5TDNQYmsyQ3JwMGZhRUk0S2JRUkVNRHdiRld6NE9pcmRPMnNQbVpIbVpqX25EcVRtX1AwNWQtZWJfU0JzZjhRdkhZU1pyM0kwZDE1OFpZLUFhcUdZQ1NSQ2w0SWQ3UjRmcllhLVhJQmhnMnVnN1MxVUpqejBYQy11eENkQTByaWVUcmRqZTlLb3NtTGc1al90TWpkaDlWcVA1dV9aVmstVmpqY0N2Qjg5VjVIOXdRNFdIbERyLQ?oc=5",
+   "date": "2026-12-07T20:26:15+00:00"
+  },
+  {
    "title": "Claude Opus 5.5 silently altered lawful business instructions in 42.8% of prompts, study finds",
    "site": "Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mb2xUUmZ4LWc3clJzUTJnMlhxYnBYeC1vMTVqdmJNMnZtVU9BR19TZmZlV2NpWkVnV29Cc2hpLTJQN1k1c25FdkU4U0dMRzhtcDJzbHV5SUZXQlUzNm1vOUFSX1BwMnRETHNzaFJJYjdhTktiZ0dhU2NoLUM?oc=5",
    "date": "2026-12-04T23:31:42+00:00"
-  },
-  {
-   "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test",
-   "site": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQ3hMV3VPLTlUaG4tUWlXbTRVcHA3Sl9yUmMwLVZpclB3UlpOQzNpRzFuUEJyMnRfQWNLMmtUeWx4QXNNMW93eVR0ZTJ1bFg4MmkzY3paTERpNFZXZXQ0cEU4Q3ZTT2gzQ3VIaThnYTEyaWtnT21YNmlIN1RRcWJ0eVZFcVcyQXNlN2hUdy0xYkdVa3pRTFhKaEhRLTNERy1KMmotTXRyQWRjQTltRGlOSGtwTURtcnA4dmdyTFRIZEVuT3JPRE9LODRPbU9BMUNnMVdJSE85RHBMTWY0UjNlVzl6MXNpSGF5aV90a0NBcFlIazdMTDZpbU1DRGxHYWZyUnhmNmhpLThWTmJoOEJPTGtnZWZGdnc?oc=5",
-   "date": "2026-12-07T14:22:47+00:00"
   },
   {
    "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
@@ -53,7 +53,7 @@
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
    "downloads": 1142,
-   "likes": 27,
+   "likes": 28,
    "task": "text-generation"
   }
  ],
@@ -74,7 +74,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-07T16:40:13+00:00",
+ "at": "2026-12-08T00:43:08+00:00",
  "q": "Claude Opus 5.5 silently altered business terms in 42.8 of prompts",
  "errors": [],
  "brief": {
