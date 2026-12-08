@@ -119,6 +119,10 @@
   "at": "2026-12-04T09:28:36+00:00",
   "none": true
  },
+ "Axios": {
+  "at": "2026-12-08T21:53:59+00:00",
+  "none": true
+ },
  "Berkshire Hathaway": {
   "at": "2026-12-04T09:30:55+00:00",
   "en": "Berkshire Hathaway",
@@ -137,6 +141,10 @@
  },
  "Black Forest Labs": {
   "at": "2026-12-04T09:27:27+00:00",
+  "none": true
+ },
+ "Brad Smith": {
+  "at": "2026-12-08T21:53:59+00:00",
   "none": true
  },
  "Build": {
@@ -463,6 +471,10 @@
   "en_text": "Groq, Inc. is an American artificial intelligence (AI) company that builds an AI accelerator application-specific integrated circuit (ASIC).",
   "none": false
  },
+ "Gymnastics": {
+  "at": "2026-12-08T21:52:44+00:00",
+  "none": true
+ },
  "Harnes": {
   "at": "2026-12-04T09:28:35+00:00",
   "none": true
@@ -766,6 +778,12 @@
  "NeurIPS": {
   "at": "2026-12-04T09:29:02+00:00",
   "none": true
+ },
+ "Neuralese": {
+  "at": "2026-12-08T21:53:59+00:00",
+  "en": "Neuralese",
+  "en_text": "In artificial intelligence (AI) research, neuralese is a method where large language models (LLMs) perform intermediate reasoning steps in their high-dimensional latent space (vector embeddings) rather than outputting human-readable text tokens. While standard chain-of-thought reasoning forces a model to generate a sequence of words, neuralese allows the model to pass raw, continuous vectors betwe",
+  "none": false
  },
  "Neuralink": {
   "at": "2026-12-07T22:19:50+00:00",

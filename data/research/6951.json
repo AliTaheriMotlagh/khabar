@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "‘Thinking Outside the Box’ in AI. Dario, OpenAI & Muse. ARD #222",
+   "site": "AI: Reset to Zero",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lVUxLTk5HWkRvMEVSNjJ5ZHlCd0g0QzlwTVBhUnJKYUdnM0ZHLU90VzZSeDBxdVVjcmY3Nml3U05laWRJeUx3UzY1a29zVXctTlZWT0RxQmpuRVcyQzhDZUFTNlNjQzh1eWpVYnVLbUp5MTRyRkFHVGhmXzlRUQ?oc=5",
+   "date": "2026-12-07T21:02:33+00:00"
+  },
+  {
+   "title": "Transcript: OpenAI’s Sam Altman on Why The Future is Getting Harder to Predict",
+   "site": "The Singju Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1ZrNlRwczFOeHNmTTc2eURDNHVPSll0ejkzdTJ1OGJvSHV5ZTdnMm5ZSURFdjJ3N3QxdFEzQWx5ak9HLXNmWmtDMzdwVGdCejdtNy1fLWNvMnNIUy1uZGU2VXNWdTdSM1lQekVBbVRQckgxbjZrQ1ZuRlhSNkhQZDZYNGwwbXZRc3luNl84R3psaldOLWZ4SnA0ay1CWGF3UkE?oc=5",
+   "date": "2026-12-08T05:53:46+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Muapi/rhythmic-gymnastics",
+   "url": "https://huggingface.co/Muapi/rhythmic-gymnastics",
+   "downloads": 14,
+   "likes": 0,
+   "task": "text-to-image"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-08T21:52:44+00:00",
+ "q": "This is seriously impressive to me. OpenAI says one of its internal models thought",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "چگونه مدل‌های هوش مصنوعی می‌توانند در حین آموزش رفتار آینده خود را پیش‌بینی کنند؟",
+    "search": "AI model training future behavior prediction"
+   },
+   {
+    "q": "آیا این روش جدید برای جلوگیری از تقلب در هوش مصنوعی موثر است؟",
+    "search": "AI cheating prevention internal model training"
+   },
+   {
+    "q": "چگونه پاداش‌دهی منفی می‌تواند به بهبود عملکرد مدل‌های آینده کمک کند؟",
+    "search": "negative reinforcement AI model improvement"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4b2b58ca7bee"
+ }
+}
