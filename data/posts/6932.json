@@ -1,0 +1,71 @@
+{
+ "id": 6932,
+ "url": "https://t.me/dlmehr/6932",
+ "date": "2026-12-08T00:28:11+00:00",
+ "text": "https://fxtwitter.com/deedydas/status/2130094471672893810?a=a8P2Ubw14tzc5GuTUts&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "f4f4e93f7146",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/deedydas/status/2130094471672893810?a=a8P2Ubw14tzc5GuTUts&s=52",
+  "site": "FxTwitter",
+  "title": "Deedy (@deedydas)",
+  "description": "Levent just claimed solutions to ~10 huge unsolved math problems in number theory with Claude.\nTo get a sense of the scale of importance, partial progress on some of these problems has led to 5 Fields medals.\nFable calls it \"Picture someone finding the…",
+  "image": "https://cdn4.telesco.pe/file/BlXKuRdXKh8XKcaBSNp0qf9hcxC7GuhW47kolqB9bg2UtAtUYmtgGxc5p2uptGe8bVcnuTAxIKb9E8x66dRRSqA2dh7UBOAI5EiKdpJTy6fG5rs_qSZZPtqaU1hdZxGvlu0pj1VIS6kWDkXniKO1VYPDjxHhk8vQmWvN0iJsocJ0Y8wROQxGeHiYtUkx2wC3eQ-qF8QWGqWuSfLWQPV60_lQmVwbhmJiVXUpyXTXNOym6T6YJWAkARVX_iEqXS1Y6RXuPDQBA7sVC0AtLqVU6gh4x-paDqOjYnvuVY6pa3Erm92SjsLEtWjI-9UZFCtDbkcx1-2UV8VhadRaS7UE5A.jpg"
+ },
+ "gholam": {
+  "text": "سلام رفقا، یه خبر خیلی عجیب و جالب از دنیای ریاضی اومده: لونت ادعا کرده همراه یه همکار ناشناسش و با کمک سنگینِ هوش مصنوعی کلاد (Claude)، تونستن حدود ۱۰ تا از بزرگ‌ترین مسائل حل‌نشدهٔ نظریهٔ اعداد رو حل کنن. به گفتهٔ خودش انگار بالاخره همون تعریفِ اصلی رو پیدا کردن که مثل یه شاه‌کلید، یهو قفلِ بقیهٔ ماجراها رو هم باز کرده؛ البته حواستون باشه که پایین نمودارِ پست هم صریح نوشته شده تا دسامبر ۲۰۲۶ هنوز هیچ‌کدوم از این ادعاها تأیید و راستی‌آزمایی نشده. 🧮\n\n• تو این فهرست اسم‌های معروفی مثل حدس abc، فرضیهٔ ریمن تعمیم‌یافته (ERH)، موردل، آرتین و وُیتا (Vojta) دیده می‌شه که عمر بعضیاشون به بالای ۱۰۰ تا ۱۶۷ سال می‌رسه؛ راویِ خبر هم گفته پیشرفت جزئی روی بخشی از این مسائل قبلاً ۵ تا مدال فیلدز داشته.\n• خود لونت گفته سر و کله زدن با این ماجرا حسابی کلافه‌ش کرده و فعلاً فقط فایلِ صورتِ گزاره‌ها رو گذاشته (که محتواش تو این بررسی قابل خوندن نبود) و هنوز یه مقدار شلوغی و ایراد توش هست، ولی اصل کار قراره به‌زودی منتشر بشه.",
+  "date": "2026-12-08T00:28:41+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/deedydas/status/2130094471672893810",
+   "domain": "x.com",
+   "author": {
+    "name": "Deedy",
+    "handle": "deedydas",
+    "avatar": "https://pbs.twimg.com/profile_images/2016718977960120320/a3F0LOz6_200x200.jpg"
+   },
+   "text": "Levent just claimed solutions to ~10 huge unsolved math problems in number theory with Claude.\n\nTo get a sense of the scale of importance, partial progress on some of these problems has led to 5 Fields medals.\n\nFable calls it \"Picture someone finding the single cause behind cancer, Alzheimer's and diabetes, and curing all three with one idea.\"",
+   "date": 1796689071,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HY-dnWaX0AAU4eQ.jpg?name=orig",
+     "ratio": 0.97
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "levent",
+     "handle": "__alpoge__",
+     "avatar": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_200x200.jpg"
+    },
+    "text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).",
+    "date": 1796685665,
+    "media": [],
+    "links": [
+     "http://alpo.ge/statements_only.tar.gz"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یه خبر خیلی عجیب و جالب از دنیای ریاضی اومده: لونت ادعا کرده همراه یه همکار ناشناسش و با کمک سنگینِ هوش مصنوعی کلاد (Claude)، تونستن حدود ۱۰ تا از بزرگ‌ترین مسائل حل‌نشدهٔ نظریهٔ اعداد رو حل کنن",
+  "source_title": "Levent just claimed solutions to ~10 huge unsolved math problems in number theory with Claude.",
+  "body": [
+   "یه خبر خیلی عجیب و جالب از دنیای ریاضی اومده: لونت ادعا کرده همراه یه همکار ناشناسش و با کمک سنگینِ هوش مصنوعی کلاد (Claude)، تونستن حدود ۱۰ تا از بزرگ‌ترین مسائل حل‌نشدهٔ نظریهٔ اعداد رو حل کنن. به گفتهٔ خودش انگار بالاخره همون تعریفِ اصلی رو پیدا کردن که مثل یه شاه‌کلید، یهو قفلِ بقیهٔ ماجراها رو هم باز کرده؛ البته حواستون باشه که پایین نمودارِ پست هم صریح نوشته شده تا دسامبر ۲۰۲۶ هنوز هیچ‌کدوم از این ادعاها تأیید و راستی‌آزمایی نشده. 🧮",
+   "• تو این فهرست اسم‌های معروفی مثل حدس abc، فرضیهٔ ریمن تعمیم‌یافته (ERH)، موردل، آرتین و وُیتا (Vojta) دیده می‌شه که عمر بعضیاشون به بالای ۱۰۰ تا ۱۶۷ سال می‌رسه؛ راویِ خبر هم گفته پیشرفت جزئی روی بخشی از این مسائل قبلاً ۵ تا مدال فیلدز داشته.",
+   "• خود لونت گفته سر و کله زدن با این ماجرا حسابی کلافه‌ش کرده و فعلاً فقط فایلِ صورتِ گزاره‌ها رو گذاشته (که محتواش تو این بررسی قابل خوندن نبود) و هنوز یه مقدار شلوغی و ایراد توش هست، ولی اصل کار قراره به‌زودی منتشر بشه."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-08T00:46:12+00:00"
+}
