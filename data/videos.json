@@ -10888,5 +10888,16 @@
     "model": "qwen3.5-9b-q4_k_m"
    }
   }
- ]
+ ],
+ "took": {
+  "notes": 165,
+  "core": 265,
+  "chapters": 850,
+  "story": 290,
+  "extras": 415,
+  "words": 440,
+  "quiz": 420,
+  "cards": 355,
+  "map": 330
+ }
 }
