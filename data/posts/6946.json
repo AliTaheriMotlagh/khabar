@@ -70,6 +70,16 @@
  },
  "updated": "2026-12-08T19:58:02+00:00",
  "ai": {
+  "title": "آنتروپیک دسترسی کلود به رمزنگاری و مسائل ریاضی را محدود کرد",
+  "short": "محدودیت کلود در رمزنگاری",
+  "topics": [
+   "آنتروپیک",
+   "امنیت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "96ba5fd43199",
   "en": {
    "title": "Anthropic updates policy to block cryptography breaking",
    "short": "Anthropic blocks crypto-breaking AI use",
