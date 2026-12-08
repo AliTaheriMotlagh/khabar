@@ -361,6 +361,10 @@
   "at": "2026-12-05T03:30:51+00:00",
   "none": true
  },
+ "Gemini": {
+  "at": "2026-12-08T19:37:51+00:00",
+  "none": true
+ },
  "Gemini 4": {
   "at": "2026-12-04T09:31:20+00:00",
   "none": true
@@ -383,6 +387,10 @@
  },
  "Gemini Hydrogen": {
   "at": "2026-12-05T05:14:32+00:00",
+  "none": true
+ },
+ "Gemini Notebook": {
+  "at": "2026-12-08T19:36:19+00:00",
   "none": true
  },
  "Gemma 4": {
@@ -411,6 +419,14 @@
   "en_text": "Google LLC (also known simply as Google and pronounced or GOO-gəl) is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC,",
   "fa": "گوگل",
   "fa_text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد. بنیان‌گذاران این شرکت دو فرد به نام‌های لری پیج و سرگئی برین بودند که هردوی آن‌ها در دانشگاه استنفورد به‌عنوان دانشجوی کارشناسی ارشد حضور ",
+  "none": false
+ },
+ "Google AI Studio": {
+  "at": "2026-12-08T19:37:51+00:00",
+  "en": "Google AI Studio",
+  "en_text": "Google AI Studio is a web-based integrated development environment developed by Google for prototyping applications using generative AI models. Released in December 2023 alongside the Gemini API, the platform provides access to Google's Gemini family of models and related tools for image, video, and audio generation.",
+  "fa": "استودیوی هوش مصنوعی گوگل",
+  "fa_text": "استودیوی هوش مصنوعی گوگل یا گوگل ای‌آی استودیو (به انگلیسی: Google AI Studio) یک محیط توسعه یکپارچه مبتنی بر وب است که گوگل آن را برای نمونه‌سازی اولیهٔ برنامه‌های کاربردی با استفاده از مدل‌های هوش مصنوعی مولد توسعه داده است. این پلتفرم که در دسامبر ۲۰۲۳ هم‌زمان با رابط برنامه‌نویسی نرم‌افزار (API) جمینای منتشر شد، دسترسی به خانواده مدل‌های جمینای گوگل و ابزارهای مرتبط با تولید تصویر، ویدیو و صدا ",
   "none": false
  },
  "Google DeepMind": {
@@ -725,6 +741,10 @@
  },
  "Nancy Grace Roman Space Telescope": {
   "at": "2026-12-07T20:50:47+00:00",
+  "none": true
+ },
+ "Nano Banana 3": {
+  "at": "2026-12-08T19:36:19+00:00",
   "none": true
  },
  "NeDO": {
