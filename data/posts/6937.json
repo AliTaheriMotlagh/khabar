@@ -19,35 +19,6 @@
   "text": "رفیق، اکانت finkd توی پستی خبر از انتشار مدل جدیدی به اسم Muse Ember داده که توی Meta Model API و Muse Code در دسترس قرار گرفته. به گفته خودشون، این کوچک‌ترین مدل اون‌هاست که نسبت به هم‌رده‌هاش، در ازای هر دلار هزینه، هوش و کارایی بیشتری ارائه می‌ده. 🤖\n\nاین مدل مخصوص کارهای پرتوکن و تکراری ساخته شده که ایجنت‌های هوش مصنوعی مدام انجام می‌دن؛ مثل صدا زدن ابزارها، خرده‌کارهای کدنویسی، مسیریابی، استخراج اطلاعات و پردازش اسناد طولانی. انگار یه شاگرد فرز و کم‌خرج گذاشتن کنار دست سیستم تا همین ریزه‌کاری‌های روزمره رو سریع‌تر پیش ببره.",
   "date": "2026-12-08T16:33:51+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/finkd/status/2119851180948152590",
-   "domain": "x.com",
-   "author": {
-    "name": "Mark Zuckerberg",
-    "handle": "finkd",
-    "avatar": "https://pbs.twimg.com/profile_images/77846223/profile_200x200.jpg"
-   },
-   "text": "Releasing Muse Ember today -- our smallest model that delivers higher intelligence per dollar than others in its class. Built for token-heavy work that agents repeat all day: tool calls, coding subtasks, routing, extraction, and long document parsing. Available today on the Meta Model API and in Muse Code.",
-   "date": 1794246881,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "اکانت finkd توی پستی خبر از انتشار مدل جدیدی به اسم Muse Ember داده که توی Meta Model API و Muse Code در دسترس قرار گرفته",
-  "source_title": "Releasing Muse Ember today -- our smallest model that delivers higher intelligence per dollar than others in its class. Built for…",
-  "body": [
-   "اکانت finkd توی پستی خبر از انتشار مدل جدیدی به اسم Muse Ember داده که توی Meta Model API و Muse Code در دسترس قرار گرفته. به گفته خودشون، این کوچک‌ترین مدل اون‌هاست که نسبت به هم‌رده‌هاش، در ازای هر دلار هزینه، هوش و کارایی بیشتری ارائه می‌ده. 🤖",
-   "این مدل مخصوص کارهای پرتوکن و تکراری ساخته شده که ایجنت‌های هوش مصنوعی مدام انجام می‌دن؛ مثل صدا زدن ابزارها، خرده‌کارهای کدنویسی، مسیریابی، استخراج اطلاعات و پردازش اسناد طولانی. انگار یه شاگرد فرز و کم‌خرج گذاشتن کنار دست سیستم تا همین ریزه‌کاری‌های روزمره رو سریع‌تر پیش ببره."
-  ],
-  "why": null,
-  "tags": [
-   "متا"
-  ]
- },
- "updated": "2026-12-08T16:36:29+00:00",
  "ai": {
   "title": "متا مدل Muse Ember را منتشر کرد: هوش بیشتر با هزینه کمتر برای کارهای تکراری",
   "short": "مدل Muse Ember از متا",
@@ -133,5 +104,34 @@
    "src": "2abd19489804",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/finkd/status/2119851180948152590",
+   "domain": "x.com",
+   "author": {
+    "name": "Mark Zuckerberg",
+    "handle": "finkd",
+    "avatar": "https://pbs.twimg.com/profile_images/77846223/profile_200x200.jpg"
+   },
+   "text": "Releasing Muse Ember today -- our smallest model that delivers higher intelligence per dollar than others in its class. Built for token-heavy work that agents repeat all day: tool calls, coding subtasks, routing, extraction, and long document parsing. Available today on the Meta Model API and in Muse Code.",
+   "date": 1794246881,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "اکانت finkd توی پستی خبر از انتشار مدل جدیدی به اسم Muse Ember داده که توی Meta Model API و Muse Code در دسترس قرار گرفته",
+  "source_title": "Releasing Muse Ember today -- our smallest model that delivers higher intelligence per dollar than others in its class. Built for…",
+  "body": [
+   "اکانت finkd توی پستی خبر از انتشار مدل جدیدی به اسم Muse Ember داده که توی Meta Model API و Muse Code در دسترس قرار گرفته. به گفته خودشون، این کوچک‌ترین مدل اون‌هاست که نسبت به هم‌رده‌هاش، در ازای هر دلار هزینه، هوش و کارایی بیشتری ارائه می‌ده. 🤖",
+   "این مدل مخصوص کارهای پرتوکن و تکراری ساخته شده که ایجنت‌های هوش مصنوعی مدام انجام می‌دن؛ مثل صدا زدن ابزارها، خرده‌کارهای کدنویسی، مسیریابی، استخراج اطلاعات و پردازش اسناد طولانی. انگار یه شاگرد فرز و کم‌خرج گذاشتن کنار دست سیستم تا همین ریزه‌کاری‌های روزمره رو سریع‌تر پیش ببره."
+  ],
+  "why": null,
+  "tags": [
+   "متا"
+  ]
+ },
+ "updated": "2026-12-08T19:42:27+00:00"
 }

@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Rohan Paul (@rohanpaul_ai)",
   "description": "New Meta paper finds that for LLM program search, a stronger model matters most,\nSo upgrading the model helps more than adding search machinery, and a simple greedy loop is enough.\nIn AlphaEvolve-style search, an LLM proposes code changes, a scorer rates…",
-  "image": "https://cdn4.telesco.pe/file/n0uw2zfb7MEXK30tgdabc8IULlCozkgMNs3bpfZ-WXVVZFePf0LsxE18RIGKhJf_eITjd1rrAwp9jsPSHIkyUVge1v4tyjhR63n-1CQRFMNBaf7i7SdMUWKf5JDBTZ67EsW0ROwgZFSDeNyRxWe4bfIwsDIriY9rAuG6L7opxQJkJH6E9L8Sm2jfQuoIvj-hdwSbBca_ogoWgaA-y4bxjroiB8SCpuy2BI2x4M_2cEihd303mKPaX4DDj7hKiql2Re2sYx4SUhbNEEBC9Dkky2YD76jeyg2u1FE9l8dFBp1JfvqB-BKGw7zjSour84IQ4cY0Ad3H4RYG-rjLT0ua8A.jpg"
+  "image": "https://cdn4.telesco.pe/file/NvL0AQuyZ4NPLgjj2XEpZN4qqQj1RQSXyPV7ytz3AylrgHPlD6MpNi9Nj2nIyZMyeKb6Jksg5xnlNshMOWLWD3t3Yjnh_E_NvkYzSRTbV6ZwZB_dZYsVk5sDjXmu6BHtk3eB6bMvXa0BvLf7-D2TmUCS0_S6QY9ABdP6g5MdYAomq8V87VMoP6qDX-HZ5cKYMGKGvyAPfBfAQKEp-F3Dqqt_0EYQcP1EnLI81XZKXLnIzNWDpSo0b15ibEtitHFp1n1CBFJLnNL2DBLVorOlIas26N_KlnLGKK0xrrykaIbmG1TlCseXXReb4kofkhcDZeSSmnOgYci7gHGtubM2-Q.jpg"
  },
  "gholam": {
   "text": "رفقا، روهان پل یه مقاله تازه از پژوهشگران متا (دسامبر ۲۰۲۶) رو معرفی کرده که می‌گه تو پیدا کردن و بهینه‌سازی کد با هوش مصنوعی، خرج کردن برای یه مدل قوی‌تر از پیچیده کردن الگوریتم جست‌وجو خیلی به‌صرفه‌تره 💡 انگار وقتی یه سرآشپز کاربلد بالا سر دیگ باشه، دیگه نیازی به دنگ‌وفنگ اضافه نیست.\n\n• پژوهشگران متا ۹ مدل از خانواده‌های کلود، کدکس و کوئن رو با ۷ روش جست‌وجو روی ۲۰ تسک در یک محیط مشترک امتحان کردن؛ البته خودشون اشاره می‌کنن که نصف تسک‌ها آن‌قدر اشباع بودن که نمی‌شد روش‌ها رو رویشون رتبه‌بندی کرد.\n• روی تسک‌های باقی‌مونده، سیستم‌های تکاملی تا ۴.۳ برابر توکن بیشتر مصرف کردن و در هزینه برابر، برتری روشنی نسبت به جست‌وجوی حریصانه ساده (Greedy) نداشتن؛ به‌گفته روهان پل هم با مدل‌های کلود، قوی‌ترین مدل ۹۵ درصد مواقع ضعیف‌ترین رو شکست داده، در حالی که بهترین روش جست‌وجو ۸۲ درصد مواقع از نمونه‌گیری ساده بهتر بوده.\n• بالا بردن تعداد تلاش‌ها هم از یه جایی به بعد فقط خرج اضافه داشته؛ با مدل Sonnet روی ۳ تسک، رفتن از ۱۰۰۰ به ۳۰۰۰ تلاش هزینه رو سه برابر کرده بی‌اینکه پیشرفت واضحی دیده بشه.\n\nنویسنده‌های مقاله در ادامه روش SFPG رو پیشنهاد دادن که کار رو با یه مدل قوی شروع می‌کنه و بعد زنجیره رو می‌سپره به یه مدل ارزان‌تر، و روی تسک‌های آزمایشی با ۰.۱۶ تا ۰.۷۰ هزینه روش‌های دیگه همون کیفیت رو گرفته؛ توصیه‌شون هم اینه که اولویت رو بذارید رو مدل قوی، بعد یه حلقه حریصانه ساده، و آخر از همه سراغ بودجه بیشتر برید.",
@@ -157,5 +157,5 @@
    "متا"
   ]
  },
- "updated": "2026-12-08T13:28:36+00:00"
+ "updated": "2026-12-08T19:42:28+00:00"
 }
