@@ -1318,8 +1318,8 @@ function view(name: 'setup' | 'making' | 'done') {
 
 // ---------- the setup: what kind of video, which parts, what's drawn ----------
 const SHAPE_USE: Record<Shape, string> = { v: 'استوری، ریلز، شورتس', h: 'یوتیوب، تلگرام، سایت', s: 'پست اینستاگرام' };
-/** Opens the sheet on its setup for the story at `href` (no sound starts here: «ساختن» is the tap that makes it). A
- *  film someone already published, in the reader's shape, opens to watch at once. */
+/** Opens the sheet on its setup for the story at `href` (no sound starts here: «ساختن» is the tap that makes it). With
+ *  the news film picked in a shape someone already published, «ساختن» shows that film instead of making it again. */
 export async function setupVideo(href: string, opts?: Choice, watchPublished = true) {
   if (busy() && making) {
     pill.hidden = true;
@@ -1341,13 +1341,12 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
     return d.close();
   }
   const F = await import('./film');
-  if (watchPublished && card.id && card.film?.shots.length && sel.mode === 'film') {
-    const pub = await publicFilm(card.id, sel.shape);
-    if (pub) {
-      made = { key: `${href} pub ${sel.shape}`, show: done.bind(null, card, pub, 0, false, href, sel, true, null) };
-      return made.show();
-    }
-  }
+  // The shapes of this story's published film: «ساختن» on the news film in one of them shows that film rather than
+  // making it again. The setup itself always opens, so another kind (explainer, 60 s…) can still be picked.
+  const pubShapes: Promise<string[]> =
+    watchPublished && card.id && card.film?.shots.length
+      ? fetch(`${BASE}/media/films/?ids=${card.id}`).then((r) => (r.ok ? r.json() : null)).then((h: Record<string, string[]> | null) => h?.[card.id] ?? [], () => [])
+      : Promise.resolve([]);
   // The story, as the film will open on it.
   const pic = $('[data-vs-hero-pic]', setup)!;
   pic.style.backgroundImage = card.cover ? `url("${card.cover}")` : '';
@@ -1398,7 +1397,8 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
     };
   }
   // Who narrates, and so who presents.
-  await persianVoice();
+  const [published] = await Promise.all([pubShapes, persianVoice()]);
+  const watch = () => sel.mode === 'film' && published.includes(sel.shape);
   const engine = recordableVoice();
   const voiceName = () => {
     if (engine === 'local') return activeVoice()?.name ?? 'صدای دانلودشده';
@@ -1434,7 +1434,7 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
     $('[data-vs-voice-name]', setup)!.textContent = who
       ? `روایت: ${who}${film && sel.look.anchor ? ` · مجری: ${host === 'p' ? 'پریسا' : 'داش غلام'} (هم‌صدا با راوی)` : ''}`
       : 'صدای فارسی‌ای که در فایل بماند روی این دستگاه نیست: ویدیو بی‌صدا ساخته می‌شود، یا یکی دانلود کنید.';
-    $('[data-vs-go-text]', d)!.textContent = film || explain ? 'ساختن فیلم' : 'ساختن ویدیو';
+    $('[data-vs-go-text]', d)!.textContent = watch() ? 'تماشای فیلم منتشرشده' : film || explain ? 'ساختن فیلم' : 'ساختن ویدیو';
   }
   refresh();
   // Ready only once the picks are drawn: the voice check above can take seconds (a sheet with no kind picked, or e2e
@@ -1443,7 +1443,20 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
   $<HTMLButtonElement>('[data-vs-go]', d)!.onclick = () => {
     // Remembered from here only; the sound may start in this tap (iOS).
     store.set('video-pref', { shape: sel.shape, mode: sel.mode, off: sel.off, look: sel.look });
-    void makeVideo(href, tapAudio(), false, { ...sel });
+    const ac = tapAudio();
+    if (watch()) {
+      const go = $<HTMLButtonElement>('[data-vs-go]', d)!;
+      go.disabled = true;
+      void publicFilm(card.id, sel.shape).then((pub) => {
+        go.disabled = false;
+        if (!pub) return void makeVideo(href, ac, false, { ...sel });
+        ac?.close().catch(() => {});
+        made = { key: `${href} pub ${sel.shape}`, show: done.bind(null, card, pub, 0, false, href, { ...sel }, true, null) };
+        made.show();
+      });
+      return;
+    }
+    void makeVideo(href, ac, false, { ...sel });
   };
 }
 
