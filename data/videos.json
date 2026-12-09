@@ -6421,11 +6421,48 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "chapters",
-     "story",
-     "extras"
-    ]
+    "story": [
+     "مهرزاد صمدی در این ویدیو با عنوان مدل زبانی لوکال ۱، هدف خود را آموزش راهکارهای اجرای هوش مصنوعی با هزینه کم روی سیستم شخصی معرفی می‌کند و برنامه‌ی کلی سری ویدیویی را تشریح می‌نماید.",
+     "او سخت‌افزار مورد استفاده خود را یک کارت گرافیک RTX 4090 با ۲۴ گیگابایت حافظه ویرال معرفی کرده و خانواده‌ی مدل‌های Qwen 3.5 را با سایزهای مختلف پارامتر بررسی می‌کند.",
+     "برای محاسبه حجم مدل، از قانون سرانگشتی هر پارامتر معادل دو بایت استفاده می‌شود؛ به طوری که مدلی با ۹ میلیارد پارامتر حدود ۱۹ گیگابایت و مدلی با ۲۷ میلیارد پارامتر حدود ۵۵ گیگابایت فضای رم نیاز دارد.",
+     "وی توضیح می‌دهد که مدل‌های بسیار بزرگ مانند ۱۲۲ میلیارد و ۳۹۷ میلیارد پارامتر برای شرکت‌های بزرگی مانند OpenAI طراحی شده‌اند و تنها مدل‌های کوچکتر از ۹ میلیارد پارامتر روی سخت‌افزار ۲۴ گیگابایتی قابل اجرا هستند.",
+     "مفهوم Mixture of Experts (MoE) با مثال مدل Mixtral 8x7B که دارای ۳۵ میلیارد پارامتر است اما تنها ۳ میلیارد پارامتر را فعال می‌کند، توضیح داده شده و ابزارهای اجرا مانند Ollama، llama.cpp و فرمت GGUF معرفی می‌شوند."
+    ],
+    "quotes": [
+     "هر پارامتر در حافظه ۲ بایت اشغال می‌کند؛ بنابراین مدلی با ۹ میلیارد پارامتر حدود ۱۹ گیگابایت و مدلی با ۲۷ میلیارد پارامتر حدود ۵۵ گیگابایت فضای رم نیاز دارد.",
+     "مدل‌های بسیار بزرگ مانند ۱۲۲ میلیارد و ۳۹۷ میلیارد پارامتر معمولاً برای شرکت‌های بزرگی مانند OpenAI طراحی شده‌اند و برای کاربران عادی مناسب نیستند.",
+     "مدل Mixtral 8x7B دارای ۳۵ میلیارد پارامتر است اما به صورت Mix-of-Experts طراحی شده که تنها ۳ میلیارد پارامتر را بر اساس توکن‌های ورودی فعال می‌کند.",
+     "Llama.cpp یک فریم‌ورک پایدار و سریع برای اجرای مدل‌ها روی کامپیوترهای شخصی است که بر پایه Llama.cpp ساخته شده است."
+    ],
+    "names": [
+     "مهرزاد صمدی",
+     "RTX 4090",
+     "Qwen 3.5",
+     "Mixtral 8x7B",
+     "OpenAI",
+     "Ollama",
+     "llama.cpp",
+     "vLLM",
+     "MLX",
+     "r/LocalLLaMA",
+     "Hugging Face",
+     "GGUF"
+    ],
+    "takeaways": [
+     "برای محاسبه حجم مدل، از قانون سرانگشتی هر پارامتر معادل دو بایت استفاده کنید و ۱۰ درصد اضافه برای اورهد حافظه در نظر بگیرید.",
+     "مدل‌های Mixture of Experts (MoE) مانند Mixtral 8x7B با فعال نگه داشتن تنها بخشی از پارامترها، سرعت بالاتری نسبت به مدل‌های متراکم دارند.",
+     "برای اجرای مدل‌ها روی سیستم شخصی، از ابزارهای اجرا مانند Ollama یا llama.cpp و فرمت GGUF استفاده کنید.",
+     "با توجه به محدودیت ۲۴ گیگابایت رم در کارت گرافیک RTX 4090، تنها مدل‌های کوچکتر از ۹ میلیارد پارامتر قابل اجرا هستند."
+    ],
+    "teaser": {
+     "hook": "چطور می‌تونید هوش مصنوعی‌های پیشرفته رو با هزینه صفر روی کامپیوتر خودتون اجرا کنید؟",
+     "points": [
+      "آشنایی با قانون محاسبه حجم مدل‌ها",
+      "تفاوت مدل‌های متراکم و Mixture of Experts",
+      "معرفی ابزارهای اجرای لوکال مثل Ollama و llama.cpp"
+     ],
+     "why": "این ویدیو نقشه راه کاملی برای اجرای هوش مصنوعی روی سخت‌افزار محدود شماست."
+    }
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه: سری Local LLM | Intro: the Local LLM series\n1:36 کی‌ها دنبال AI ارزون و لوکال هستن و برنامه‌ی سری | Who else is chasing cheap local AI, and the series plan\n3:15 سخت‌افزار من: RTX 4090 با ۲۴ گیگ | My setup: an RTX 4090 with 24 GB\n3:50 خانواده‌ی Qwen 3.5 و سایز مدل‌ها | The Qwen 3.5 family and its model sizes\n4:46 اسم مدل و تعداد پارامترها | Model names and parameter counts\n5:49 حساب سرانگشتی حجم مدل: هر پارامتر دو بایت | Rule of thumb for model size: two bytes per parameter\n7:20 Mixture of Experts و 35B-A3B | Mixture of Experts and 35B-A3B\n8:39 مدل‌ها تو ۲۴ گیگ GPU جا نمی‌شن | When models don't fit in 24 GB of VRAM\n9:31 ابزارهای اجرا: Ollama، llama.cpp، vLLM و MLX | Inference engines: Ollama, llama.cpp, vLLM and MLX\n11:22 r/LocalLLaMA | The r/LocalLLaMA community\n12:07 صفحه‌ی مدل و فایل‌ها در Hugging Face | The model card and files on Hugging Face\n13:56 فرمت GGUF | The GGUF format\n15:14 کوانتیزیشن: Q4 یعنی چی؟ | Quantization: what Q4 means\n16:20 روش‌های کوانتیزیشن: K، I و S/M/L | Quantization types: K-quants, I-quants and S/M/L\n17:54 کدوم کوانت رو انتخاب کنیم؟ | Which quant should you pick?\n18:37 مدل‌های GGUF شرکت Unsloth | Unsloth's GGUF models\n20:13 چک کردن سخت‌افزار در Hugging Face | Checking hardware fit on Hugging Face\n21:53 راهنمای اجرای لوکال Unsloth | Unsloth's run-locally guide\n22:21 سرعت مدل‌ها: llama.cpp در برابر Ollama | Benchmarks: llama.cpp vs. Ollama tokens per second\n23:53 چرا مدل MoE این‌قدر سریعه | Why the MoE model is so fast\n24:37 llama.cpp و Georgi Gerganov | llama.cpp and Georgi Gerganov\n25:27 دمو: تنظیمات llama-cli | Demo: llama-cli settings\n26:44 اجرای Qwen 3.5 4B | Running Qwen 3.5 4B\n28:11 اجرای 27B با Q4_K_M | Running the 27B at Q4_K_M\n29:59 llama-server و llama-swap | llama-server and llama-swap\n31:57 مدل لوکال در OpenCode | Local models in OpenCode\n33:31 جمع‌بندی و کانال تلگرام | Wrap-up and the Telegram channel\n\n#هوش_مصنوعی #LocalLLM #llamacpp #مدل_زبانی #Qwen #GGUF",
    "chapters": [
@@ -6537,8 +6574,7 @@
      "t": 2011,
      "title": "جمع‌بندی و کانال تلگرام | Wrap-up and the Telegram channel"
     }
-   ],
-   "retry": "chapters"
+   ]
   },
   {
    "id": "Ne-zbyl4Suc",
@@ -12291,9 +12327,9 @@
  "took": {
   "notes": 219,
   "core": 357,
-  "chapters": 284,
-  "story": 503,
-  "extras": 514,
+  "chapters": 321,
+  "story": 406,
+  "extras": 436,
   "words": 571,
   "quiz": 539,
   "cards": 449,
