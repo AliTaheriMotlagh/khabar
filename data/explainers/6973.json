@@ -1,0 +1,201 @@
+{
+ "v": 1,
+ "src": "5b403d9afc54",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایجنت‌های هوش مصنوعی",
+     "icon": "robot",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "کاغذباز",
+     "tone": "bad",
+     "at": "کاغذبازند"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تیم‌های هوشمند",
+     "icon": "user",
+     "at": "گروهی"
+    },
+    {
+     "kind": "box",
+     "text": "منطق فردی",
+     "icon": "clock",
+     "at": "منطقی"
+    },
+    {
+     "kind": "box",
+     "text": "گره خوردن کار",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "گره"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کار"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۳ ساعت",
+     "sub": "از ۲۴ ساعت",
+     "tone": "accent",
+     "at": "۲۳"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰ درصد",
+     "sub": "اصلاحات فوری",
+     "tone": "ok",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "Opus 5.5",
+     "sub": "مدل",
+     "icon": "code",
+     "at": "Opus"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱۰۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "نمودار"
+    },
+    {
+     "kind": "number",
+     "text": "۱٬۲۰۰ درصد",
+     "sub": "رشد قوانین",
+     "tone": "accent",
+     "at": "۱٬۲۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "تولید قانون جدید",
+     "icon": "doc",
+     "at": "قانون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۱٬۲۰۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ناهماهنگی",
+     "tone": "bad",
+     "at": "ناهماهنگی"
+    },
+    {
+     "kind": "box",
+     "text": "توهمات مشترک",
+     "tone": "bad",
+     "at": "توهمات"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داده‌های پژوهش",
+     "icon": "doc",
+     "at": "داده‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مدیریت تیم",
+     "icon": "user",
+     "tone": "ok",
+     "at": "مدیریت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "کار"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مشکلات انسانی",
+     "at": "مشکلات"
+    },
+    {
+     "kind": "box",
+     "text": "انباشت قوانین",
+     "tone": "bad",
+     "at": "انباشت"
+    },
+    {
+     "kind": "box",
+     "text": "دردسر فردا",
+     "tone": "bad",
+     "at": "دردسر"
+    }
+   ]
+  }
+ ]
+}
