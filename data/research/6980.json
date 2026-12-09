@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+   "site": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
+   "date": "2026-12-09T20:08:15+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T22:29:03+00:00",
+ "q": "Anthropic shares breakthrough encryption details at secretive meeting",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود توسعه داده است. اوپن‌ای‌آی نیز یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "هوش مصنوعی دقیقاً چگونه می‌تواند الگوریتم‌های رمزنگاری منحنی بیضوی را بشکند؟",
+    "search": "AI breaking elliptic curve cryptography mechanism"
+   },
+   {
+    "q": "آیا چین پیش از این در زمینه رمزنگاری پسا-کوانتومی پیشرفت‌هایی داشته است؟",
+    "search": "China post-quantum cryptography development status"
+   },
+   {
+    "q": "هزینه‌های مالی و عملیاتی مهاجرت به رمزنگاری پسا-کوانتومی برای بانک‌ها چقدر است؟",
+    "search": "cost of migrating to post-quantum cryptography for banks"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5e1edcb15355"
+ }
+}
