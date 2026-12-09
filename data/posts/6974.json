@@ -1,0 +1,77 @@
+{
+ "id": 6974,
+ "url": "https://t.me/dlmehr/6974",
+ "date": "2026-12-09T18:55:45+00:00",
+ "text": "https://fxtwitter.com/sakanaailabs/status/2130530540944289939?a=axyuUnELqVDvCbq_QqA&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "f4b815e3d00b",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/sakanaailabs/status/2130530540944289939?a=axyuUnELqVDvCbq_QqA&s=52",
+  "site": "FxTwitter",
+  "title": "Sakana AI (@SakanaAILabs)",
+  "description": "Introducing AutoSim: agents that write simulators from data.\nAutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.\nBlog: https://pub.sakana.ai/autosim/\nOn long-horizon rollouts…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، تیم Sakana AI یه ابزار متن‌باز جدید به اسم AutoSim معرفی کرده که به‌جای ساخت مدل‌های هوش مصنوعیِ جعبه‌سیاه، مستقیم از روی داده‌ها کدِ کاملِ شبیه‌ساز علمی می‌نویسه 🔬 به زبون ساده‌تر، به‌جای یه ماشین دربسته که فقط خروجی بده و ندونی زیر کاپوتش چه خبره، کل معادله‌ها و فرمول‌ها رو تو یه کد تمیز و خوانا می‌ذاره جلوت تا پژوهشگرها بتونن چک و دستکاریش کنن.\n\n• این سیستم با روشی که بهش «رگرسیون برنامه‌نویسی» می‌گن کار می‌کنه؛ یعنی ایجنت‌های کدنویسی نسخه به نسخه برنامه شبیه‌ساز رو می‌نویسن، روی داده‌ها تستش می‌کنن و بر اساس خطاها اصلاحش می‌کنن.\n• طبق گزارش و مقاله منتشرشده، AutoSim توی آزمایش روی ۲۰ مجموعه داده فیزیکی (از معادلات سیالات گرفته تا مشاهدات واقعی دود و قطرات روغن)، توی پیش‌بینی‌های بلندمدت روی ۹ دیتاست کمترین خطای نهایی رو بین هشت روش مقایسه‌شده (از جمله یادگیری عمیق و رگرسیون نمادین) ثبت کرده.\n• کل پروژه همراه با یه نمایشگر تعاملی به‌صورت متن‌باز منتشر شده؛ تیم ساکانا می‌گه در حال بررسی کاربردش توی مسائلی مثل پیش‌بینی ال‌نینو، جهت‌یابی مورچه‌ها و رباتیک هم هست و یه نمونه کاربرد زیست‌شناسیش رو هم در کارگاه NeurIPS 2026 سیدنی ارائه می‌کنه.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: تیم Sakana AI ابزار متن‌باز AutoSim را معرفی کرده که از داده‌ها کد خوانای شبیه‌ساز علمی می‌نویسد و طبق گزارش منتشرشده، در ۹ از ۲۰ دیتاست فیزیکی بین هشت روش کمترین خطای بلندمدت را داشته است.",
+  "date": "2026-12-09T18:56:42+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SakanaAILabs/status/2130530540944289939",
+   "domain": "x.com",
+   "author": {
+    "name": "Sakana AI",
+    "handle": "SakanaAILabs",
+    "avatar": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_200x200.jpg"
+   },
+   "text": "Introducing AutoSim: agents that write simulators from data.\n\nAutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.\n\nBlog: https://pub.sakana.ai/autosim/\n\nOn long-horizon rollouts, AutoSim was the best method on more datasets than any other (9 of 20 at the final step) when tested against deep learning, symbolic regression, and program-search baselines across 20 problems, from simulation benchmarks to real observations of smoke plumes and oil droplets.\n\nGuided by interviews with scientists, we’re releasing AutoSim as open source, with skills for your own coding agent and an interactive viewer for inspecting rollouts and math-to-code mappings. Try it on your own data, or reach out to collaborate.\n\nPaper: https://arxiv.org/abs/2612.11280\nCode: https://github.com/SakanaAI/AutoSim\n\nAt #NeurIPS2026 in Sydney? Stop by the SIMBIOCHEM workshop poster session on Friday at 1:50pm (ICC, C4.6–7) to see a use case of how we applied AutoSim to biology. Hope to see you there!",
+   "date": 1796793038,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/tweet_video/HZEqGwRaQAA44AU.mp4",
+     "poster": "https://pbs.twimg.com/tweet_video_thumb/HZEqGwRaQAA44AU.jpg",
+     "ratio": 1.0,
+     "duration": 0,
+     "gif": true
+    }
+   ],
+   "links": [
+    "https://pub.sakana.ai/autosim/",
+    "https://arxiv.org/abs/2612.11280",
+    "https://github.com/SakanaAI/AutoSim"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://pub.sakana.ai/autosim/",
+   "domain": "pub.sakana.ai",
+   "title": "AutoSim: Agents that write simulators from data",
+   "description": "An agentic system that writes numerical simulation programs as source code and refines them against data, providing an interpretable and automatic way to model data.",
+   "image": "https://pub.sakana.ai/autosim/assets/card/ogp.jpg",
+   "site": "pub.sakana.ai"
+  }
+ ],
+ "article": {
+  "title": "تیم Sakana AI یه ابزار متن‌باز جدید به اسم AutoSim معرفی کرده که به‌جای ساخت مدل‌های هوش مصنوعیِ جعبه‌سیاه، مستقیم از روی داده‌ها کدِ کاملِ شبیه‌ساز علمی می‌نویسه 🔬 به زبون ساده‌تر، به‌جای یه ماشین…",
+  "source_title": "Introducing AutoSim: agents that write simulators from data.",
+  "body": [
+   "تیم Sakana AI یه ابزار متن‌باز جدید به اسم AutoSim معرفی کرده که به‌جای ساخت مدل‌های هوش مصنوعیِ جعبه‌سیاه، مستقیم از روی داده‌ها کدِ کاملِ شبیه‌ساز علمی می‌نویسه 🔬 به زبون ساده‌تر، به‌جای یه ماشین دربسته که فقط خروجی بده و ندونی زیر کاپوتش چه خبره، کل معادله‌ها و فرمول‌ها رو تو یه کد تمیز و خوانا می‌ذاره جلوت تا پژوهشگرها بتونن چک و دستکاریش کنن.",
+   "• این سیستم با روشی که بهش «رگرسیون برنامه‌نویسی» می‌گن کار می‌کنه؛ یعنی ایجنت‌های کدنویسی نسخه به نسخه برنامه شبیه‌ساز رو می‌نویسن، روی داده‌ها تستش می‌کنن و بر اساس خطاها اصلاحش می‌کنن.",
+   "• طبق گزارش و مقاله منتشرشده، AutoSim توی آزمایش روی ۲۰ مجموعه داده فیزیکی (از معادلات سیالات گرفته تا مشاهدات واقعی دود و قطرات روغن)، توی پیش‌بینی‌های بلندمدت روی ۹ دیتاست کمترین خطای نهایی رو بین هشت روش مقایسه‌شده (از جمله یادگیری عمیق و رگرسیون نمادین) ثبت کرده.",
+   "• کل پروژه همراه با یه نمایشگر تعاملی به‌صورت متن‌باز منتشر شده؛ تیم ساکانا می‌گه در حال بررسی کاربردش توی مسائلی مثل پیش‌بینی ال‌نینو، جهت‌یابی مورچه‌ها و رباتیک هم هست و یه نمونه کاربرد زیست‌شناسیش رو هم در کارگاه NeurIPS 2026 سیدنی ارائه می‌کنه.",
+   "--مخلص رفقا، داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: تیم Sakana AI ابزار متن‌باز AutoSim را معرفی کرده که از داده‌ها کد خوانای شبیه‌ساز علمی می‌نویسد و طبق گزارش منتشرشده، در ۹ از ۲۰ دیتاست فیزیکی بین هشت روش کمترین خطای بلندمدت را داشته است.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایجنت",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-09T18:57:00+00:00"
+}

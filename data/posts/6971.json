@@ -1,0 +1,65 @@
+{
+ "id": 6971,
+ "url": "https://t.me/dlmehr/6971",
+ "date": "2026-12-09T18:45:39+00:00",
+ "text": "https://fxtwitter.com/claudedevs/status/2130723893526552608?a=cWQhH6VTFRttjAdMMZ8&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "5ce2977aa722",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/claudedevs/status/2130723893526552608?a=cWQhH6VTFRttjAdMMZ8&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "ClaudeDevs (@ClaudeDevs)",
+  "description": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.\nYou can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفقا، حساب رسمی ClaudeDevs اعلام کرده که برای نسخه خودمیزبان (self-hosted) سرویس Claude Managed Agents یه قابلیت جدید به اسم «تشخیص ریسک» (Risk detection) آورده تا مثل یه نگهبان حواس‌جمع، گزارش کار ایجنت‌ها رو روزانه بررسی کنه. 🛡️ به گفته این تیم، اگه ایجنتی کار پرریسکی مثل سوءاستفاده از کلیدهای دسترسی یا فرستادن اطلاعات به بیرون انجام بده، سیستم نشون می‌ده دقیقاً چه کار کرده، مدرکش رو میاره و یه راهکار اصلاح هم پیشنهاد می‌کنه.\n\n• طبق مستندات منتشرشده، کلود گزارش جلسات رو با دستورالعمل‌ها و ابزارهای مجاز مقایسه می‌کنه و مواردی مثل خروج داده، تزریق پرامپت، فرار از سندباکس و دور زدن محدودیت‌ها رو با سطح ریسک «بالا» یا «متوسط» علامت می‌زنه.\n• اگه توقف خودکار فعال باشه و توی ۲۴ ساعت ۳ جلسه یا بیشتر با ریسک بالا پیدا بشه، ایجنت خودبه‌خود متوقف می‌شه و با ایمیل خبر می‌ده تا مدیر دوباره اجازه کار بده.\n• تو همین مستندات اومده که این قابلیت فعلاً تو بتای خصوصی نسخه خودمیزبان برای سازمان‌های واجد شرایطه، بررسی‌ها با مدل Claude Haiku 5.5 و به هزینه سازمان انجام می‌شه، جلسات خیلی بزرگ جا می‌مونن، احتمال خطای کلود وجود داره و متن جلسات هم برای بررسی به ارائه‌دهنده استنتاج فرستاده می‌شه.\n\nبه‌این‌ترتیب دیگه لازم نیست مدیرها دونه به دونه لاگ ایجنت‌ها رو شخم بزنن تا بفهمن کدومشون پاش رو از گلیم دستورالعمل‌هاش درازتر کرده!\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: طبق اعلام ClaudeDevs، قابلیت بتای خصوصی «تشخیص ریسک» در نسخه خودمیزبان Claude Managed Agents، گزارش روزانه ایجنت‌ها را با احتمال خطا بررسی کرده و با ارائه مدرک و راهکار، می‌تواند ایجنت‌های پرریسک را خودکار متوقف کند.",
+  "date": "2026-12-09T18:46:25+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+   "domain": "x.com",
+   "author": {
+    "name": "ClaudeDevs",
+    "handle": "ClaudeDevs",
+    "avatar": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png"
+   },
+   "text": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.\n\nYou can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
+   "date": 1796839137,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2130709757908369408/vid/avc1/1280x720/QmL8zichu3GPQu0X.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130709757908369408/img/ewNa41awCe1iu0dX.jpg",
+     "ratio": 0.5625,
+     "duration": 188.146,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "حساب رسمی ClaudeDevs اعلام کرده که برای نسخه خودمیزبان (self-hosted) سرویس Claude Managed Agents یه قابلیت جدید به اسم «تشخیص ریسک» (Risk detection) آورده تا مثل یه نگهبان حواس‌جمع، گزارش کار ایجنت‌ها رو روزانه بررسی کنه",
+  "source_title": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.",
+  "body": [
+   "حساب رسمی ClaudeDevs اعلام کرده که برای نسخه خودمیزبان (self-hosted) سرویس Claude Managed Agents یه قابلیت جدید به اسم «تشخیص ریسک» (Risk detection) آورده تا مثل یه نگهبان حواس‌جمع، گزارش کار ایجنت‌ها رو روزانه بررسی کنه. 🛡️ به گفته این تیم، اگه ایجنتی کار پرریسکی مثل سوءاستفاده از کلیدهای دسترسی یا فرستادن اطلاعات به بیرون انجام بده، سیستم نشون می‌ده دقیقاً چه کار کرده، مدرکش رو میاره و یه راهکار اصلاح هم پیشنهاد می‌کنه.",
+   "• طبق مستندات منتشرشده، کلود گزارش جلسات رو با دستورالعمل‌ها و ابزارهای مجاز مقایسه می‌کنه و مواردی مثل خروج داده، تزریق پرامپت، فرار از سندباکس و دور زدن محدودیت‌ها رو با سطح ریسک «بالا» یا «متوسط» علامت می‌زنه.",
+   "• اگه توقف خودکار فعال باشه و توی ۲۴ ساعت ۳ جلسه یا بیشتر با ریسک بالا پیدا بشه، ایجنت خودبه‌خود متوقف می‌شه و با ایمیل خبر می‌ده تا مدیر دوباره اجازه کار بده.",
+   "• تو همین مستندات اومده که این قابلیت فعلاً تو بتای خصوصی نسخه خودمیزبان برای سازمان‌های واجد شرایطه، بررسی‌ها با مدل Claude Haiku 5.5 و به هزینه سازمان انجام می‌شه، جلسات خیلی بزرگ جا می‌مونن، احتمال خطای کلود وجود داره و متن جلسات هم برای بررسی به ارائه‌دهنده استنتاج فرستاده می‌شه.",
+   "به‌این‌ترتیب دیگه لازم نیست مدیرها دونه به دونه لاگ ایجنت‌ها رو شخم بزنن تا بفهمن کدومشون پاش رو از گلیم دستورالعمل‌هاش درازتر کرده!",
+   "--مخلص رفقا، داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: طبق اعلام ClaudeDevs، قابلیت بتای خصوصی «تشخیص ریسک» در نسخه خودمیزبان Claude Managed Agents، گزارش روزانه ایجنت‌ها را با احتمال خطا بررسی کرده و با ارائه مدرک و راهکار، می‌تواند ایجنت‌های پرریسک را خودکار متوقف کند.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایجنت",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-09T18:57:03+00:00"
+}
