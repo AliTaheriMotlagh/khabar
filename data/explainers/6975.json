@@ -1,0 +1,187 @@
+{
+ "v": 1,
+ "src": "13f40345b6f6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Cellino",
+     "tone": "accent",
+     "at": "سلینو"
+    },
+    {
+     "kind": "box",
+     "text": "دستگاه نبولا",
+     "sub": "Nebula",
+     "icon": "device",
+     "tone": "ok",
+     "at": "نبولا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "روش دستی",
+     "sub": "چهارماهه و گران",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "دستی"
+    },
+    {
+     "kind": "box",
+     "text": "ماشینی کردن",
+     "sub": "فرآیند خودکار",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "ماشینی"
+    },
+    {
+     "kind": "box",
+     "text": "دسترس‌پذیر",
+     "sub": "برای همه",
+     "icon": "user",
+     "tone": "ok",
+     "at": "دسترس‌پذیرتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ماشینی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رشد در کاست",
+     "icon": "doc",
+     "at": "کاست"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "تشخیص سلول سالم",
+     "icon": "robot",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "لیزر",
+     "sub": "پاکسازی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "لیزر"
+    },
+    {
+     "kind": "box",
+     "text": "مدیریت ده‌ها کاست",
+     "icon": "chart",
+     "at": "ده‌ها"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "این"
+    },
+    {
+     "kind": "chip",
+     "text": "۱۱ ثبت اختراع",
+     "tone": "ok",
+     "at": "۱۱"
+    },
+    {
+     "kind": "box",
+     "text": "FDA",
+     "sub": "تاییدیه",
+     "tone": "accent",
+     "at": "FDA"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "گرفته"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خسلا ونچرز",
+     "sub": "سرمایه‌گذار",
+     "icon": "money",
+     "at": "خسلا"
+    },
+    {
+     "kind": "box",
+     "text": "رزروآر",
+     "sub": "برند خواهر",
+     "icon": "model",
+     "tone": "accent",
+     "at": "رزروآر"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نبولا",
+     "sub": "دستگاه سلینو",
+     "icon": "device",
+     "tone": "accent",
+     "at": "نبولا"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ سال",
+     "sub": "تحقیق",
+     "at": "۱۰"
+    },
+    {
+     "kind": "box",
+     "text": "هدف: دسترس‌پذیر",
+     "icon": "user",
+     "tone": "ok",
+     "at": "دسترس‌پذیرتر"
+    }
+   ]
+  }
+ ]
+}
