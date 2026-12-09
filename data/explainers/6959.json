@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "src": "491000d8fcb5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Solar Mini 4.5",
+     "tone": "accent",
+     "at": "Solar"
+    },
+    {
+     "kind": "box",
+     "text": "Upstage",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "Upstage"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۸ از ۲۶ اول",
+     "tone": "ok",
+     "at": "اول"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تیم ۳۴ نفره",
+     "sub": "مدل",
+     "icon": "user",
+     "at": "۳۴"
+    },
+    {
+     "kind": "box",
+     "text": "۳ نفر فعال",
+     "sub": "سر هر کلمه",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "معماری ترکیبی",
+     "sub": "SDA + SSA",
+     "icon": "code",
+     "at": "معماری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "هدر"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۴ میلیارد",
+     "sub": "پارامتر کل",
+     "at": "۳۴"
+    },
+    {
+     "kind": "number",
+     "text": "۳ میلیارد",
+     "sub": "فعال به ازای هر توکن",
+     "tone": "accent",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "کارت A100 80GB",
+     "sub": "نیاز سخت‌افزاری",
+     "icon": "device",
+     "at": "A100"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "فعال"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رقیب‌ها",
+     "sub": "Qwen4, Nemotron",
+     "icon": "chart",
+     "at": "رقیب‌ها"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "۱۵"
+    },
+    {
+     "kind": "box",
+     "text": "۹۰٪ تخفیف",
+     "sub": "تا ۱۵ دسامبر",
+     "icon": "money",
+     "tone": "accent",
+     "at": "۹۰"
+    },
+    {
+     "kind": "box",
+     "text": "رایگان",
+     "sub": "تا ۶ ژانویه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "تخفیف"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "icon": "user",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۸ از ۲۶",
+     "sub": "بنچمارک اول",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۱۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "اول"
+    }
+   ]
+  }
+ ]
+}
