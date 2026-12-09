@@ -1,0 +1,64 @@
+{
+ "coverage": [
+  {
+   "title": "Sakana AI releases agents that turn physical observations into readable simulation code",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTmRSVnQ4S1JFMHJZQVppcnhBTEZTTXhXc01kbVQ4d3BiUjVfbEhFOFgzSHlqSzkxYXhtakl6Zk9uUHFIelVuUjB0TzFkbzYxOWdrNEVDYW1pMlgwMzM3bnYwQzZ0S2t0SC1iQTVyZDBHczZCRlRjRGE5NC1mTXpOYzNWYl8ydlpyWHRsWUV1UWJRekJuSlk4TWk4eGZGMmZmUE82Zm05emthWVROX1hNaFZIbEJaRFBkcXJuVWZR?oc=5",
+   "date": "2026-12-09T06:44:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [
+  {
+   "title": "Programmatic Discovery of Physical Dynamics",
+   "url": "https://arxiv.org/abs/2612.11280v1",
+   "authors": [
+    "Dennis G. Wilson",
+    "Robert Tjarko Lange",
+    "Aravinth Kulanthaivelu"
+   ],
+   "more_authors": 1,
+   "abstract": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing a clear, physical explanation. Here we show that simulation programs can instead be learned from data. We introduce programmatic regression, the search for complete programs that reproduce data, and AutoSim, a system in which coding agents write, execute, and iteratively revise such programs against measurements. Among"
+  }
+ ],
+ "repos": [
+  {
+   "name": "SakanaAI/AutoSim",
+   "url": "https://github.com/SakanaAI/AutoSim",
+   "desc": "Agents that write simulators from data",
+   "stars": 79,
+   "lang": "TypeScript",
+   "license": "Apache-2.0"
+  }
+ ],
+ "models": [],
+ "wiki": [
+  {
+   "name": "تیم ساکانا",
+   "lang": "en",
+   "title": "Sakana AI",
+   "url": "https://en.wikipedia.org/wiki/Sakana_AI",
+   "text": "Sakana AI Co, Ltd. is a Japanese artificial intelligence company based in Tokyo."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T19:15:47+00:00",
+ "q": "AutoSim agents write simulators from data and return executable code",
+ "errors": [],
+ "brief": {
+  "background": "شرکت ساکانا هوش مصنوعی یک شرکت ژاپنی است که بر روی توسعه مدل‌های هوش مصنوعی متمرکز است. این شرکت اخیراً مقاله‌ای منتشر کرده که نشان می‌دهد چگونه می‌توان به جای مدل‌های جعبه‌سیاه، برنامه‌های شبیه‌سازی فیزیکی را مستقیماً از داده‌ها کشف کرد.",
+  "questions": [
+   {
+    "q": "روش رگرسیون برنامه‌نویسی (Programmatic Regression) دقیقاً چگونه خطاهای مدل را اصلاح می‌کند؟",
+    "search": "how programmatic regression corrects simulation errors"
+   },
+   {
+    "q": "کاربردهای پیشنهادی AutoSim در حوزه‌هایی مثل پیش‌بینی ال‌نینو یا رباتیک چیست؟",
+    "search": "AutoSim applications in El Nino prediction robotics"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "7f619ef8beb9"
+ }
+}
