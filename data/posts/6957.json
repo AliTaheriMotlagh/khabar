@@ -59,5 +59,24 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-09T01:26:14+00:00"
+ "updated": "2026-12-09T01:26:14+00:00",
+ "ai": {
+  "title": "نیوکاگنیشن روش SWM را برای یادگیری ایجنت‌ها معرفی کرد: عملکرد نزدیک به Opus با هزینه بسیار کمتر",
+  "short": "روش SWM نیوکاگنیشن",
+  "topics": [
+   "ایجنت",
+   "آنتروپیک"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "08ef44aa1b85",
+  "en": {
+   "title": "Symbolic World Models enable agents to learn like humans",
+   "short": "SWMs let AI agents learn jobs like humans",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c9d38635a6ae"
+  }
+ }
 }
