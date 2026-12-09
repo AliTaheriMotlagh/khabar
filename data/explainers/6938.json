@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "src": "fce6319b5f7e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Muse Ember 1.1",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "متا",
+     "at": "متا"
+    },
+    {
+     "kind": "chip",
+     "text": "هوشمندتر و ارزان‌تر",
+     "tone": "ok",
+     "at": "هوشمندتر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل بزرگ",
+     "sub": "برنامه‌ریزی",
+     "icon": "clock",
+     "at": "بزرگ‌تر"
+    },
+    {
+     "kind": "box",
+     "text": "Muse Ember",
+     "sub": "ریزه‌کاری‌ها",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "این"
+    },
+    {
+     "kind": "box",
+     "text": "تند و تیز",
+     "sub": "جمع‌آوری",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "تند"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انجام"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جمع"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۰",
+     "sub": "نسخه قبلی",
+     "at": "۱.۰"
+    },
+    {
+     "kind": "number",
+     "text": "هایکو ۵.۵",
+     "sub": "جلوتره",
+     "tone": "bad",
+     "at": "هایکو"
+    },
+    {
+     "kind": "number",
+     "text": "GPT-6 Luna",
+     "sub": "پشت‌تر",
+     "at": "Luna"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "جلوتره"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۴۸ هزار توکن",
+     "sub": "نسخه قبلی",
+     "at": "۴۸"
+    },
+    {
+     "kind": "box",
+     "text": "۲۵۶ هزار توکن",
+     "sub": "معماری جدید",
+     "tone": "accent",
+     "at": "۲۵۶"
+    },
+    {
+     "kind": "stamp",
+     "text": "۳۰٪ کمتر",
+     "tone": "ok",
+     "at": "۳۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "درمیاد"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "Google"
+    },
+    {
+     "kind": "box",
+     "text": "رایگان تا ۱۵ دسامبر",
+     "sub": "Muse Code",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "رایگان"
+    },
+    {
+     "kind": "box",
+     "text": "Google Cloud",
+     "sub": "و دیگران",
+     "icon": "code",
+     "at": "Google"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "رایگانه"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هدیه تعطیلات",
+     "sub": "برای توسعه‌دهنده‌ها",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "هدیه"
+    },
+    {
+     "kind": "stamp",
+     "text": "هزینه کم"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "v": 1,
+ "src": "669ad87dd22a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 3,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Muse Ember",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "متا",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "متا"
+    },
+    {
+     "kind": "stamp",
+     "text": "هوش بیشتر",
+     "tone": "ok",
+     "at": "هزینه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "اکانت"
+    },
+    {
+     "kind": "box",
+     "text": "Muse Code",
+     "sub": "دسترسی در API",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "کم‌خرج",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کارایی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایجنت‌های هوش مصنوعی",
+     "icon": "robot",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "خرده‌کارهای کدنویسی",
+     "sub": "مسیریابی و اسناد",
+     "icon": "code",
+     "tone": "accent",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "شاگرد فرز",
+     "sub": "سریع‌تر",
+     "icon": "user",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ]
+  }
+ ]
+}

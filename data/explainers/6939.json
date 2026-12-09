@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "src": "07d3c3b963d2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "مدیریت مالی",
+     "sub": "با افزونه‌ها",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "مدیریت"
+    },
+    {
+     "kind": "chip",
+     "text": "Intuit",
+     "at": "Intuit"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "کلود"
+    },
+    {
+     "kind": "box",
+     "text": "QuickBooks",
+     "sub": "در Claude",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "QuickBooks"
+    },
+    {
+     "kind": "box",
+     "text": "Accountant Suite",
+     "sub": "برای حسابدار",
+     "icon": "user",
+     "tone": "ok",
+     "at": "Accountant"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "اضافه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تراکنش‌ها",
+     "sub": "دسته‌بندی",
+     "icon": "money",
+     "at": "تراکنش‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "صورت‌حساب",
+     "sub": "تطبیق بانکی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "بانکی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دفتر چند مشتری",
+     "icon": "doc",
+     "at": "دفتر"
+    },
+    {
+     "kind": "box",
+     "text": "استانداردها",
+     "sub": "مجموعه خودشون",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "استانداردها"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تأیید کاربر",
+     "sub": "قبل از ذخیره",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "تأیید"
+    },
+    {
+     "kind": "box",
+     "text": "شناسه پیگیری",
+     "sub": "برای هر تغییر",
+     "icon": "code",
+     "at": "تغییر"
+    }
+   ]
+  }
+ ]
+}
