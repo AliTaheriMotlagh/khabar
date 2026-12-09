@@ -3,10 +3,46 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "JuneoAI/Laplace-1-Atlas",
+   "url": "https://huggingface.co/JuneoAI/Laplace-1-Atlas",
+   "downloads": 23661,
+   "likes": 48,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "ای‌ام‌دی",
+   "lang": "fa",
+   "title": "ای‌ام‌دی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%E2%80%8C%D8%A7%D9%85%E2%80%8C%D8%AF%DB%8C",
+   "text": "ای‌ام‌دی (AMD) (به انگلیسی: Advanced Micro Devices) یک شرکت فناوری چندملیتی آمریکایی است که در صنعت نیمه‌رسانا (شاخه‌ای از صنعت الکترونیک) و به‌طور ویژه در زمینهٔ طراحی و توسعهٔ فناوری انواع پردازنده و چیپست فعالیت می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-08T20:26:41+00:00",
+ "at": "2026-12-09T05:13:55+00:00",
  "q": "",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "شرکت ورلد لابس در همکاری با شرکت ای‌ام‌دی (AMD)، یک شرکت آمریکایی فعال در صنعت نیمه‌رسانا و طراحی پردازنده، گزارش فنی مدل ایتلس را منتشر کرده است.",
+  "questions": [
+   {
+    "q": "این مدل دقیقاً چگونه جهان‌های سه‌بعدی را بازسازی می‌کند؟",
+    "search": "World Labs Atlas model 3D reconstruction mechanism"
+   },
+   {
+    "q": "آیا مدل ایتلس برای کاربردهای تجاری آماده است؟",
+    "search": "World Labs Atlas commercial availability status"
+   },
+   {
+    "q": "شرکت ورلد لابس چه پیشینه‌ای در توسعه مدل‌های هوش مصنوعی دارد؟",
+    "search": "World Labs AI company background history"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a8da9f4cba73"
+ }
 }

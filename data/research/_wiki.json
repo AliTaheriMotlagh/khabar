@@ -1,4 +1,12 @@
 {
+ "AMD": {
+  "at": "2026-12-09T05:13:53+00:00",
+  "en": "AMD",
+  "en_text": "Advanced Micro Devices, Inc. (AMD) is an American multinational semiconductor company headquartered in Santa Clara, California.",
+  "fa": "ای‌ام‌دی",
+  "fa_text": "ای‌ام‌دی (AMD) (به انگلیسی: Advanced Micro Devices) یک شرکت فناوری چندملیتی آمریکایی است که در صنعت نیمه‌رسانا (شاخه‌ای از صنعت الکترونیک) و به‌طور ویژه در زمینهٔ طراحی و توسعهٔ فناوری انواع پردازنده و چیپست فعالیت می‌کند. این شرکت در سال ۱۹۶۹ توسط جری ساندرز در کالیفرنیا تأسیس شده‌است و رقیب اصلی شرکت اینتل به‌شمار می‌رود.",
+  "none": false
+ },
  "AMD FSR": {
   "at": "2026-12-04T09:28:16+00:00",
   "en": "GPUOpen",
@@ -113,6 +121,10 @@
  },
  "Astra": {
   "at": "2026-12-04T09:28:24+00:00",
+  "none": true
+ },
+ "Atlas": {
+  "at": "2026-12-09T05:13:55+00:00",
   "none": true
  },
  "Author": {
@@ -551,6 +563,14 @@
   "fa_text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد. این شرکت بیش از همه به‌خاطر کتابخانه ترنسفورمر برای برنامه‌های پردازش زبان‌های طبیعی و همچنین پلتفرمی که به کاربران اجازه می‌دهد مدل‌های یادگیری ماشین و داده‌مجموعه‌ها را به اشتراک گذاشته و کارهای خود را به نمایش بگذارند، شناخته",
   "none": false
  },
+ "IAU": {
+  "at": "2026-12-09T05:15:30+00:00",
+  "en": "International Astronomical Union",
+  "en_text": "The International Astronomical Union (IAU; French: Union astronomique internationale, UAI) is an international non-governmental organization (INGO) with the objective of advancing astronomy in all aspects, including promoting astronomical research, outreach, education, and development through global cooperation. It was founded on 28 July 1919 in Brussels, Belgium, and is based in Paris, France.",
+  "fa": "اتحادیه بین‌المللی اخترشناسی",
+  "fa_text": "اتحادیهٔ بین‌المللی اخترشناسی یک انجمن بین‌المللی برای ستاره‌شناسان حرفه‌ای با درجهٔ پی‌اچ‌دی و بالاتر از آن است که در زمینه‌های آموزش و پژوهش حرفه‌ای ستاره‌شناسی کار می‌کنند. در میان دیگر کنش‌های اتحادیهٔ بین‌المللی اخترشناسی، اختیار آن در نامگذاری اجرام آسمانی (ستاره، سیاره، سیارک، دنباله‌دار، شهاب‌سنگ و مانند آن‌ها) و هر گونه عوارضی بر روی آن‌ها به رسمیت شناخته می‌شود.",
+  "none": false
+ },
  "Inkling": {
   "at": "2026-12-07T22:02:28+00:00",
   "none": true
@@ -863,6 +883,10 @@
  },
  "NimAkbarzadeh": {
   "at": "2026-12-09T01:41:18+00:00",
+  "none": true
+ },
+ "Nolan Cubellis": {
+  "at": "2026-12-09T05:15:29+00:00",
   "none": true
  },
  "Notion": {
@@ -1215,6 +1239,10 @@
  },
  "White Circle": {
   "at": "2026-12-09T00:44:23+00:00",
+  "none": true
+ },
+ "World Labs": {
+  "at": "2026-12-09T05:13:53+00:00",
   "none": true
  },
  "Writer": {
