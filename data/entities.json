@@ -16229,6 +16229,24 @@
    "name_en": "Ideogram 4.6 Dev",
    "name_fa": "ایدیوگرام ۴.۶ دیو",
    "kind": "model"
+  },
+  {
+   "slug": "langchain",
+   "name_en": "LangChain",
+   "name_fa": "لنگ‌چین",
+   "kind": "company"
+  },
+  {
+   "slug": "langsmith",
+   "name_en": "LangSmith",
+   "name_fa": "لنگ‌اسمیت",
+   "kind": "product"
+  },
+  {
+   "slug": "langsmith-managed-agents",
+   "name_en": "LangSmith Managed Agents",
+   "name_fa": "لنگ‌اسمیت ایجنت‌های مدیریت شده",
+   "kind": "product"
   }
  ]
 }
