@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "6267eba0c9cd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Chai Discovery",
+     "tone": "accent",
+     "at": "Chai"
+    },
+    {
+     "kind": "box",
+     "text": "Gilead Sciences",
+     "at": "Gilead"
+    },
+    {
+     "kind": "stamp",
+     "text": "همکاری جدید",
+     "tone": "ok",
+     "at": "همکاری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آزمایشگاه واقعی",
+     "sub": "محک زه شد",
+     "at": "آزمایشگاه"
+    },
+    {
+     "kind": "box",
+     "text": "دقت اپی‌توپ",
+     "sub": "بخش مشخص",
+     "tone": "accent",
+     "at": "اپی‌توپ"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌ها و دانش",
+     "sub": "Gilead",
+     "tone": "ok",
+     "at": "داده‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "استفاده"
+    }
+   ]
+  }
+ ]
+}

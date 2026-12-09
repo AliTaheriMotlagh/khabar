@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "src": "5b947c8d2780",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Nano Banana 3",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "گوگل دیپ‌مایند",
+     "at": "گوگل"
+    },
+    {
+     "kind": "stamp",
+     "text": "دقیق‌ترین",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تغییر جزئیات",
+     "sub": "بدون بازسازی کل",
+     "icon": "bolt",
+     "at": "جزئیات"
+    },
+    {
+     "kind": "box",
+     "text": "مرحله‌به‌مرحله",
+     "sub": "دستکاری اجزا",
+     "icon": "code",
+     "tone": "accent",
+     "at": "مرحله‌به‌مرحله"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جدا کردن سوژه",
+     "icon": "user",
+     "at": "جدا"
+    },
+    {
+     "kind": "box",
+     "text": "شفاف‌سازی پس‌زمینه",
+     "icon": "globe",
+     "at": "شفاف"
+    },
+    {
+     "kind": "box",
+     "text": "خروجی SVG",
+     "sub": "قابل ویرایش",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "SVG"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "خروجی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصاویر"
+    },
+    {
+     "kind": "chip",
+     "text": "واترمارک SynthID",
+     "at": "واترمارک"
+    },
+    {
+     "kind": "chip",
+     "text": "شناسنامه C2PA",
+     "at": "شناسنامه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "واترمارک"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جمنای و گوگل",
+     "sub": "۸ دسامبر ۲۰۲۶",
+     "icon": "clock",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "ادوبی و فیگما",
+     "sub": "ابزارهای جانبی",
+     "icon": "code",
+     "at": "ادوبی"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "src": "23507f5bbdf3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Nano Banana 3",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "ساندار پیچای",
+     "icon": "user",
+     "at": "پیچای"
+    },
+    {
+     "kind": "stamp",
+     "text": "ویرایش جزئی",
+     "tone": "ok",
+     "at": "جزئی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تغییر کوچک",
+     "icon": "bolt",
+     "at": "کوچیک"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات حفظ",
+     "icon": "lock",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "دست بازتر",
+     "tone": "accent",
+     "at": "بازتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بدی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جدا کردن سوژه",
+     "sub": "پس‌زمینه شفاف",
+     "icon": "user",
+     "at": "سوژه"
+    },
+    {
+     "kind": "box",
+     "text": "ثبات شخصیت",
+     "tone": "ok",
+     "at": "شخصیت‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ثابت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تنظیم رنگ",
+     "sub": "کد هگز",
+     "at": "رنگ‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "تنظیم فونت",
+     "at": "فونت‌ها"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Google Flow",
+     "sub": "تقسیم لایه‌ها",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Flow"
+    },
+    {
+     "kind": "box",
+     "text": "تغییر متن",
+     "sub": "افکت‌ها زنده",
+     "tone": "ok",
+     "at": "متن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تغییر"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اپ جمینای",
+     "sub": "جستجوی گوگل",
+     "at": "جمینای"
+    }
+   ]
+  }
+ ]
+}

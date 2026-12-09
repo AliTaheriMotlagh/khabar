@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "40ab00da923f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini Notebook",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "قابلیت کمیک",
+     "tone": "ok",
+     "at": "کمیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "یادداشت و ایده",
+     "icon": "doc",
+     "at": "یادداشت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "Nano Banana 3",
+     "sub": "موتور تبدیل",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "کمیک چندپنلی",
+     "sub": "قابل ویرایش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کمیک‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تبدیل"
+    }
+   ]
+  }
+ ]
+}
