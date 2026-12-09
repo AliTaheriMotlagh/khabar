@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "3bf55654d375",
+ "src": "dff0ca617e78",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 8,
  "scenes": [
@@ -11,15 +11,14 @@
     {
      "kind": "name",
      "text": "Google Quantum AI",
-     "tone": "accent",
-     "at": "Google"
+     "tone": "accent"
     },
     {
      "kind": "box",
-     "text": "دانشگاه MIT",
-     "sub": "مشتری",
+     "text": "سوندار پیچای",
+     "sub": "مدیر ارشد",
      "icon": "user",
-     "at": "MIT"
+     "at": "سوندار"
     },
     {
      "kind": "stamp",
@@ -36,15 +35,14 @@
     {
      "kind": "box",
      "text": "آزمایشگاه گوگل",
-     "sub": "محل فعلی",
+     "sub": "محل ساخت",
      "icon": "lock",
-     "at": "آزمایشگاه"
+     "at": "آزمایشگاه‌ها"
     },
     {
      "kind": "box",
      "text": "دانشگاه MIT",
      "sub": "محل نصب",
-     "icon": "user",
      "tone": "accent",
      "at": "MIT"
     },
@@ -53,7 +51,8 @@
      "text": "دانشمندان",
      "sub": "کار مستقیم",
      "icon": "user",
-     "tone": "ok"
+     "tone": "ok",
+     "at": "دانشمندا"
     }
    ],
    "acts": [
@@ -61,6 +60,11 @@
      "do": "flow",
      "target": 2,
      "at": "میره"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "باهاش"
     }
    ]
   },
@@ -78,9 +82,9 @@
    ],
    "acts": [
     {
-     "do": "focus",
+     "do": "check",
      "target": 1,
-     "at": "۲۰۲۷"
+     "at": "شروع"
     }
    ]
   },
@@ -110,7 +114,7 @@
    ],
    "acts": [
     {
-     "do": "check",
+     "do": "highlight",
      "target": 2,
      "at": "نصب"
     }
@@ -118,56 +122,54 @@
   },
   {
    "p": 4,
-   "layout": "grid",
+   "layout": "compare",
    "els": [
     {
      "kind": "box",
      "text": "فیزیک کوانتوم",
      "sub": "بررسی عملی",
-     "icon": "model",
      "at": "کوانتوم"
     },
     {
      "kind": "box",
      "text": "علوم زیستی و شیمی",
-     "sub": "حوزه‌های هدف",
-     "icon": "doc",
-     "at": "علوم"
-    },
-    {
-     "kind": "box",
-     "text": "آموزش نیروی متخصص",
-     "icon": "user",
+     "sub": "کاربردها",
      "tone": "ok",
-     "at": "آموزش"
+     "at": "زیستی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "علوم"
     }
    ]
   },
   {
    "p": 5,
-   "layout": "compare",
+   "layout": "focus",
    "els": [
     {
      "kind": "box",
-     "text": "محیط بسته آزمایشگاه",
-     "sub": "محدود",
-     "icon": "lock",
-     "tone": "bad",
-     "at": "آزمایشگاه"
+     "text": "ابزارهای کوانتومی",
+     "sub": "بیرون از آزمایشگاه",
+     "tone": "accent",
+     "at": "بیرون"
     },
     {
      "kind": "box",
-     "text": "دسترس پژوهشگران",
-     "sub": "باز",
-     "icon": "bolt",
-     "tone": "ok"
+     "text": "دسترسی پژوهشگران",
+     "icon": "user",
+     "tone": "ok",
+     "at": "پژوهشگرا"
     }
    ],
    "acts": [
     {
-     "do": "strike",
-     "target": 1,
-     "at": "بیرون"
+     "do": "check",
+     "target": 2,
+     "at": "قرار"
     }
    ]
   },
@@ -177,13 +179,14 @@
    "els": [
     {
      "kind": "box",
-     "text": "داش غلام"
+     "text": "داش غلام",
+     "at": "غلام"
     }
    ]
   },
   {
    "p": 7,
-   "layout": "focus",
+   "layout": "grid",
    "els": [
     {
      "kind": "box",
@@ -191,6 +194,12 @@
      "sub": "آغاز نصب",
      "tone": "accent",
      "at": "۲۰۲۷"
+    },
+    {
+     "kind": "box",
+     "text": "کامپیوتر کوانتومی",
+     "sub": "قرارداد تجاری",
+     "at": "کوانتومی"
     }
    ]
   }
