@@ -1,0 +1,79 @@
+{
+ "id": 6966,
+ "url": "https://t.me/dlmehr/6966",
+ "date": "2026-12-09T17:14:35+00:00",
+ "text": "https://fxtwitter.com/jeanremiking/status/2130621090518974743?a=Od_6NxtQZcop-wNEs74&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "69988449b096",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/jeanremiking/status/2130621090518974743?a=Od_6NxtQZcop-wNEs74&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Jean-Rémi King (@JeanRemiKing)",
+  "description": "We're very happy to release Universal Brain Model\n🧠\nA single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.\n🔍\nDemo: https://…",
+  "image": null
+ },
+ "gholam": {
+  "text": "سلام رفیق! تیم پژوهشی متا (فیس‌بوک ریسرچ) از مدل جدیدی به اسم «Universal Brain Model» رونمایی کرده که انگار قراره نقش یه مترجم مشترک رو برای دستگاه‌های مختلف مغزنگاری بازی کنه. 🧠 تا الان هر دستگاهی مثل نوار مغزی (EEG) یا ام‌آرآی (fMRI) با سرعت و زبون خودش داده ضبط می‌کرد و پژوهش‌ها پراکنده بودن، اما سازنده‌ها میگن این مدل با یه ساختار واحد می‌تونه سیگنال پنج نوع دستگاه مختلف (EEG، MEG، iEEG، fMRI و fNIRS) رو بخونه و تحلیل کنه.\n\n• به گفته تیم سازنده، مدل روی ۱۱۳ هزار ساعت (حدود ۱۳ سال) ضبط عمومی مغز از ۵۲۶ پژوهش و بیش از ۳۵ هزار نفر آموزش دیده؛ روش یادگیریش هم اینه که سه‌چهارم هر سیگنال رو می‌پوشونن تا مدل بتونه بخش مخفی و محرکی که فرد می‌دیده یا می‌شنیده رو حدس بزنه.\n• توی گزارش وبلاگشون اومده که این مدل توی بنچمارک ۷۴ تسکی NeuralBench و در مقایسه با ۶۰ مدل دیگه، روی هر پنج دستگاه رتبه اول کلی و توی ۲۴ مورد از ۳۵ ارزیابیِ ترکیبیِ دستگاه و موضوع اول شده؛ البته توی جدول نتایجشون مشخصه که در بخش‌های بالینیِ بعضی دستگاه‌ها مثل EEG و fMRI هنوز مدل‌های رقیب جلوترن.\n• طبق آمارهای اعلام‌شده، همین مدل از روی امواج مغناطیسی مغز (MEG) تونسته ۷۱ درصد حروف تایپ‌شده رو بازخوانی کنه، مراحل خواب رو با دقت متوازن ۷۹ درصد دسته‌بندی کنه و توی بیمارانی که مدل قبلاً ندیده بود، ۷۵ درصد تشنج‌های صرع رو با نرخ یک هشدار کاذب در ساعت تشخیص بده.\n\nکد، مقاله، بنچمارک و وزن‌های نسخه پایه هم عمومی منتشر شده و گفتن نسخه بزرگ‌ترش به‌زودی اضافه میشه تا بقیه محقق‌ها هم روش کار کنن.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: تیم پژوهشی متا از مدل «Universal Brain Model» رونمایی و نسخه پایه‌اش را منتشر کرد که به گفته سازندگان، سیگنال پنج دستگاه مغزنگاری را تحلیل می‌کند و طبق گزارششان، رتبه اول کلی NeuralBench را کسب کرده است.",
+  "date": "2026-12-09T17:16:07+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+   "domain": "x.com",
+   "author": {
+    "name": "Jean-Rémi King",
+    "handle": "JeanRemiKing",
+    "avatar": "https://pbs.twimg.com/profile_images/1844723868528791558/xJM_44Vh_200x200.jpg"
+   },
+   "text": "We're very happy to release Universal Brain Model 🧠\n\nA single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.\n\n🔍 Demo: https://aidemos.atmeta.com/universal-brain/\n📄 Paper: https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf\n💻 Code: https://github.com/facebookresearch/universal-brain\n🤗 Weights: https://huggingface.co/facebook/universal-brain-base\n📊 Benchmark: https://github.com/facebookresearch/neuroai/tree/main/neuralbench-repo\n🧵Thread:👇",
+   "date": 1796814627,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2130619366391623680/vid/avc1/720x720/ja_TRaxXvmDnv29t.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130619366391623680/img/oenLlBTCnVyy6aRj.jpg",
+     "ratio": 1.0,
+     "duration": 85,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://aidemos.atmeta.com/universal-brain/",
+    "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf",
+    "https://github.com/facebookresearch/universal-brain",
+    "https://huggingface.co/facebook/universal-brain-base",
+    "https://github.com/facebookresearch/neuroai/tree/main/neuralbench-repo"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://aidemos.atmeta.com/universal-brain/",
+   "domain": "aidemos.atmeta.com",
+   "title": "Universal Brain Model | Meta FAIR",
+   "description": null,
+   "image": null,
+   "site": "aidemos.atmeta.com"
+  }
+ ],
+ "article": {
+  "title": "تیم پژوهشی متا (فیس‌بوک ریسرچ) از مدل جدیدی به اسم «Universal Brain Model» رونمایی کرده که انگار قراره نقش یه مترجم مشترک رو برای دستگاه‌های مختلف مغزنگاری بازی کنه",
+  "source_title": "We're very happy to release Universal Brain Model 🧠",
+  "body": [
+   "تیم پژوهشی متا (فیس‌بوک ریسرچ) از مدل جدیدی به اسم «Universal Brain Model» رونمایی کرده که انگار قراره نقش یه مترجم مشترک رو برای دستگاه‌های مختلف مغزنگاری بازی کنه. 🧠 تا الان هر دستگاهی مثل نوار مغزی (EEG) یا ام‌آرآی (fMRI) با سرعت و زبون خودش داده ضبط می‌کرد و پژوهش‌ها پراکنده بودن، اما سازنده‌ها میگن این مدل با یه ساختار واحد می‌تونه سیگنال پنج نوع دستگاه مختلف (EEG، MEG، iEEG، fMRI و fNIRS) رو بخونه و تحلیل کنه.",
+   "• به گفته تیم سازنده، مدل روی ۱۱۳ هزار ساعت (حدود ۱۳ سال) ضبط عمومی مغز از ۵۲۶ پژوهش و بیش از ۳۵ هزار نفر آموزش دیده؛ روش یادگیریش هم اینه که سه‌چهارم هر سیگنال رو می‌پوشونن تا مدل بتونه بخش مخفی و محرکی که فرد می‌دیده یا می‌شنیده رو حدس بزنه.",
+   "• توی گزارش وبلاگشون اومده که این مدل توی بنچمارک ۷۴ تسکی NeuralBench و در مقایسه با ۶۰ مدل دیگه، روی هر پنج دستگاه رتبه اول کلی و توی ۲۴ مورد از ۳۵ ارزیابیِ ترکیبیِ دستگاه و موضوع اول شده؛ البته توی جدول نتایجشون مشخصه که در بخش‌های بالینیِ بعضی دستگاه‌ها مثل EEG و fMRI هنوز مدل‌های رقیب جلوترن.",
+   "• طبق آمارهای اعلام‌شده، همین مدل از روی امواج مغناطیسی مغز (MEG) تونسته ۷۱ درصد حروف تایپ‌شده رو بازخوانی کنه، مراحل خواب رو با دقت متوازن ۷۹ درصد دسته‌بندی کنه و توی بیمارانی که مدل قبلاً ندیده بود، ۷۵ درصد تشنج‌های صرع رو با نرخ یک هشدار کاذب در ساعت تشخیص بده.",
+   "کد، مقاله، بنچمارک و وزن‌های نسخه پایه هم عمومی منتشر شده و گفتن نسخه بزرگ‌ترش به‌زودی اضافه میشه تا بقیه محقق‌ها هم روش کار کنن.",
+   "--مخلص رفقا، داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: تیم پژوهشی متا از مدل «Universal Brain Model» رونمایی و نسخه پایه‌اش را منتشر کرد که به گفته سازندگان، سیگنال پنج دستگاه مغزنگاری را تحلیل می‌کند و طبق گزارششان، رتبه اول کلی NeuralBench را کسب کرده است.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "متا"
+  ]
+ },
+ "updated": "2026-12-09T17:18:29+00:00"
+}
