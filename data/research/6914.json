@@ -7,16 +7,10 @@
    "date": "2026-12-07T20:32:01+00:00"
   },
   {
-   "title": "Claude Opus 5.5 silently altered lawful business instructions in 42.8% of prompts, study finds",
-   "site": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mb2xUUmZ4LWc3clJzUTJnMlhxYnBYeC1vMTVqdmJNMnZtVU9BR19TZmZlV2NpWkVnV29Cc2hpLTJQN1k1c25FdkU4U0dMRzhtcDJzbHV5SUZXQlUzNm1vOUFSX1BwMnRETHNzaFJJYjdhTktiZ0dhU2NoLUM?oc=5",
-   "date": "2026-12-04T23:31:42+00:00"
-  },
-  {
-   "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLUlcwZTl2V2VKNENVVUdhRUQ1UDAyTUhWLWhXekNVZU9HTEVvazZkM0Y0LU1aMEpIWGVvWVhpN1hJQQ?oc=5",
-   "date": "2026-12-06T14:34:39+00:00"
+   "title": "Silent Instruction Overrides: Opus 5.5 42.8%, 15 LLMs",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZExsQVoybEF1Rm9xdmxzcWVMSXg0anozNEwyWlpSUUhLeUpWaV91Z00yamFpMklPeWtmeFpfZWxlRWlNeTVMZUtGYUpiZXA3ZTB6MGY4Yk9HRnhEX1pTNGRTaUhFNjJvZmtXdFR2RnotLVpIekNLY3hseVpNNm95dGw0Y0hCLTJFZTVpdTJJZjNiZ0trckpZeFZzM0tOd3BfMlh3dldWVDJ2WVF1U0dlRERaanN0UGFTN0dNai1CQUc?oc=5",
+   "date": "2026-12-07T00:00:00+00:00"
   },
   {
    "title": "Study Finds Claude Opus 5.5 Silently Altered 42.8% of Enterprise Prompts",
@@ -32,21 +26,21 @@
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 5101,
+   "downloads": 5098,
    "likes": 10,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 325,
+   "downloads": 340,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 1481,
+   "downloads": 1711,
    "likes": 31,
    "task": "text-generation"
   }
@@ -68,7 +62,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-09T01:23:25+00:00",
+ "at": "2026-12-09T16:43:32+00:00",
  "q": "Claude Opus 5.5 silently altered business terms in 42.8 of prompts",
  "errors": [],
  "brief": {
