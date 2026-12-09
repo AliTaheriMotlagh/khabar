@@ -57,5 +57,24 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-09T23:07:55+00:00"
+ "updated": "2026-12-09T23:07:55+00:00",
+ "ai": {
+  "title": "مدیر مالی انویدیا بابت دو هفته مدیرعاملی موقت ۲۰ میلیون دلار سهام و ۲۵۰ هزار دلار نقد دریافت می‌کند",
+  "short": "پاداش ۲۰ میلیون دلاری CFO انویدیا",
+  "topics": [
+   "انویدیا",
+   "کسب‌وکار"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2d3232b31b16",
+  "en": {
+   "title": "Nvidia CFO Kress to receive $20M stock and $250k cash as interim CEO",
+   "short": "Nvidia CFO Kress gets $20M stock and $250k cash",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e2c622435b8e"
+  }
+ }
 }
