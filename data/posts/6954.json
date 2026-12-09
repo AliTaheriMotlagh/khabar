@@ -14,7 +14,24 @@
   "description": "We ran a randomized controlled trial to see how much AI coding tools speed up experienced open-source developers.\nThe results surprised us: Developers thought they were 20% faster with AI tools, but they were actually 19% slower when they had access to AI…",
   "image": "https://cdn4.telesco.pe/file/uM0FZRWirpE8-NJk6QCRskaTR47p5xQV53hp4ELbRjQ8iMiGd0Hp4k7PPEQNsR9H8MtoyqmNvoFPA0wFCQsUBjqF-0CmBUT5lrbjfrklpX93vqYN2YE7SFXQadP8GvLa1m-KWQwIwO50wucYFj-nl3Dp2fufLHdfSD1ZfnBS497fv849cZwpCOkEMzRDiRwupggGfmGVEu8OcvR7qRVC9U5PZDZuBT37nwzeHTYrrrFe9WPBlbVl5oXD6ZVG66HSLaY2K80UNuDuzz_4RE2uNmqHPGQruXm8BPGfswZEymGsCHKhJ0086kPymSOCSY5tefl7XZ1Cx7HEUObBJ8spQQ.jpg"
  },
- "gholam": null,
+ "gholam": {
+  "text": "رفقا، یه پژوهش جالب از گروه METR اومده که نشون می‌ده تو دنیای واقعی، همیشه هم با ابزارهای هوش مصنوعی سریع‌تر به مقصد نمی‌رسیم! این گروه تو اوایل ۲۰۲۵، ۱۶ تا برنامه‌نویس کارکشته اوپن‌سورس رو روی پروژه‌های بزرگ خودشون آزمایش کرده تا ببینه هوش مصنوعی چقدر دستشون رو تو کار تند می‌کنه. 🤖\n• تو ۲۴۶ تسک واقعی (معمولاً با Cursor Pro و مدل‌های Claude 3.5/3.7)، برنامه‌نویس‌ها اول پیش‌بینی می‌کردن ۲۴ درصد و بعد از تموم شدن کار حس می‌کردن ۲۰ درصد سریع‌تر شدن، اما تو عمل ۱۹ درصد کندتر از حالت بدون هوش مصنوعی پیش رفتن.\n• طبق بررسی‌ها، دلیلش هم تک‌عامل نبوده؛ با اومدن هوش مصنوعی وقت کمتری صرف کد زدن و گشتن مستقیم می‌شده و در عوض کلی زمان پای پرامپت نوشتن، منتظر موندن، بازبینی خروجی‌های هوش مصنوعی و زمان‌های معطلی وسط کار می‌رفته.\nالبته خود METR هم گفته این آزمایش نه نماینده کل برنامه‌نویسیه و نه یعنی مدل‌های بعدی بهتر نمی‌شن، ولی تأکید کرده که برای سنجش سرعت واقعی، دیگه نمی‌شه فقط رو حس و برآورد خودِ آدم‌ها حساب باز کرد.",
+  "date": "2026-12-09T00:26:23+00:00"
+ },
+ "ai": {
+  "en": {
+   "title": "AI coding tools make experienced open-source developers 19% slower",
+   "short": "AI tools slow experienced developers by 19%",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "70de96f79fc3"
+  },
+  "speech": {
+   "v": 1,
+   "src": "66af51e2fd39",
+   "added": 8
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -38,28 +55,19 @@
   }
  ],
  "article": {
-  "title": "We ran a randomized controlled trial to see how much AI coding tools speed up experienced open-source developers.",
-  "source_title": null,
-  "body": [],
-  "why": null,
+  "title": "یه پژوهش جالب از گروه METR اومده که نشون می‌ده تو دنیای واقعی، همیشه هم با ابزارهای هوش مصنوعی سریع‌تر به مقصد نمی‌رسیم",
+  "source_title": "We ran a randomized controlled trial to see how much AI coding tools speed up experienced open-source developers.",
+  "body": [
+   "یه پژوهش جالب از گروه METR اومده که نشون می‌ده تو دنیای واقعی، همیشه هم با ابزارهای هوش مصنوعی سریع‌تر به مقصد نمی‌رسیم! این گروه تو اوایل ۲۰۲۵، ۱۶ تا برنامه‌نویس کارکشته اوپن‌سورس رو روی پروژه‌های بزرگ خودشون آزمایش کرده تا ببینه هوش مصنوعی چقدر دستشون رو تو کار تند می‌کنه. 🤖",
+   "• تو ۲۴۶ تسک واقعی (معمولاً با Cursor Pro و مدل‌های Claude 3.5/3.7)، برنامه‌نویس‌ها اول پیش‌بینی می‌کردن ۲۴ درصد و بعد از تموم شدن کار حس می‌کردن ۲۰ درصد سریع‌تر شدن، اما تو عمل ۱۹ درصد کندتر از حالت بدون هوش مصنوعی پیش رفتن.",
+   "• طبق بررسی‌ها، دلیلش هم تک‌عامل نبوده؛ با اومدن هوش مصنوعی وقت کمتری صرف کد زدن و گشتن مستقیم می‌شده و در عوض کلی زمان پای پرامپت نوشتن، منتظر موندن، بازبینی خروجی‌های هوش مصنوعی و زمان‌های معطلی وسط کار می‌رفته."
+  ],
+  "why": "البته خود METR هم گفته این آزمایش نه نماینده کل برنامه‌نویسیه و نه یعنی مدل‌های بعدی بهتر نمی‌شن، ولی تأکید کرده که برای سنجش سرعت واقعی، دیگه نمی‌شه فقط رو حس و برآورد خودِ آدم‌ها حساب باز کرد.",
+  "why_label": "حرف آخر",
   "tags": [
    "کدنویسی",
    "متن‌باز"
   ]
  },
- "updated": "2026-12-08T23:56:44+00:00",
- "ai": {
-  "en": {
-   "title": "AI coding tools make experienced open-source developers 19% slower",
-   "short": "AI tools slow experienced developers by 19%",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "70de96f79fc3"
-  },
-  "speech": {
-   "v": 1,
-   "src": "66af51e2fd39",
-   "added": 8
-  }
- }
+ "updated": "2026-12-09T00:28:25+00:00"
 }

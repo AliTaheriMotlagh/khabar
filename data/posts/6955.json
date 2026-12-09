@@ -1,0 +1,74 @@
+{
+ "id": 6955,
+ "url": "https://t.me/dlmehr/6955",
+ "date": "2026-12-09T00:24:17+00:00",
+ "text": "https://fxtwitter.com/kimmonismus/status/2130452399487901847?a=wu8OUo7-kajhmqLNqJ4&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "5020a28295de",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/kimmonismus/status/2130452399487901847?a=wu8OUo7-kajhmqLNqJ4&s=52",
+  "site": "FxTwitter",
+  "title": "Chubby ♨️ (@kimmonismus)",
+  "description": "Anthropic once invited Denis Shilov to break its models. He got bored doing it by hand.\nSo he built a system where one AI red-teams another, and the results train a guardrail model. That turned into @whitecircle, which just raised a $60M Series A at a $500M…",
+  "image": null
+ },
+ "gholam": {
+  "text": "سلام رفیق! به گفته نویسنده این پست، آنتروپیک یه زمانی از «دنیس شیلوف» دعوت کرده بوده مدل‌های هوش مصنوعیش رو تست و عیب‌یابی کنه؛ اما ایشون حوصله‌ش از کار دستی سر رفته و سیستمی ساخته که یه هوش مصنوعی به جون یه مدل دیگه بیفته و نتیجه این آزمایش‌ها به یه مدل نگهبان آموزش داده بشه. همین ایده تبدیل شده به شرکت «وایت سرکل» (White Circle) که خودش رسماً اعلام کرده ۶۰ میلیون دلار سرمایه سری A با ارزش‌گذاری ۵۰۰ میلیون دلار، به رهبری DST Global Partners، جذب کرده. 🛡️\n\n• وایت سرکل میگه یه تیم ۳۵ نفره در پاریس، لندن و نیویورک داره و در حال استخدامه؛ طبق صفحه معرفی این شرکت هم مجموع سرمایه‌اش به ۷۰ میلیون دلار می‌رسه و ماهانه ده‌ها میلیون درخواست رو برای چک کردن ورودی، خروجی و اقدامات هوش مصنوعی در لحظه پردازش می‌کنه.\n• توی سایت وایت سرکل اومده که لایه نظارتی‌شون طوری طراحی شده که خیلی سریع و مطابق قوانین اختصاصی هر کسب‌وکار عمل کنه، چون به باور اون‌ها آزمایشگاهی که مدل رو آموزش میده نباید تنها قاضیِ ایمنی کارش باشه.\n• نویسنده پست هم اضافه کرده که پلتفرم Lovable همین الان از این سیستم برای زیر نظر گرفتن پیام‌ها و ابزارهای ایجنت‌هاش استفاده می‌کنه و پیش‌بینی کرده چون سرعت عرضه ایجنت‌ها خیلی بیشتر از توان تست دستیه، سرمایه بیشتری سمت این لایه نظارتی سرازیر بشه.",
+  "date": "2026-12-09T00:26:49+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2130452399487901847",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Anthropic once invited Denis Shilov to break its models. He got bored doing it by hand.\n\nSo he built a system where one AI red-teams another, and the results train a guardrail model. That turned into @whitecircle, which just raised a $60M Series A at a $500M valuation, led by DST Global.\n\nLovable already runs it as a supervision layer that checks messages and tool calls while the agent works.\n\nAgents are going out much faster than people can test them by hand, so I expect a lot more money to go into this layer.",
+   "date": 1796774408,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "White Circle",
+     "handle": "whitecircle",
+     "avatar": "https://pbs.twimg.com/profile_images/2073239756415385601/qVEk4KtH_200x200.jpg"
+    },
+    "text": "Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners.\n\nWe're an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production.\n\nOur team of 35 works across Paris, London, and New York, and we're actively hiring!\n\nhttps://whitecircle.com/careers",
+    "date": 1796753788,
+    "media": [
+     {
+      "type": "video",
+      "src": "https://video.twimg.com/tweet_video/HZCREyrWIAAdhtb.mp4",
+      "poster": "https://pbs.twimg.com/tweet_video_thumb/HZCREyrWIAAdhtb.jpg",
+      "ratio": 1.0,
+      "duration": 0,
+      "gif": true
+     }
+    ],
+    "links": [
+     "https://whitecircle.com/careers"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "به گفته نویسنده این پست، آنتروپیک یه زمانی از «دنیس شیلوف» دعوت کرده بوده مدل‌های هوش مصنوعیش رو تست و عیب‌یابی کنه",
+  "source_title": "Anthropic once invited Denis Shilov to break its models. He got bored doing it by hand.",
+  "body": [
+   "به گفته نویسنده این پست، آنتروپیک یه زمانی از «دنیس شیلوف» دعوت کرده بوده مدل‌های هوش مصنوعیش رو تست و عیب‌یابی کنه؛ اما ایشون حوصله‌ش از کار دستی سر رفته و سیستمی ساخته که یه هوش مصنوعی به جون یه مدل دیگه بیفته و نتیجه این آزمایش‌ها به یه مدل نگهبان آموزش داده بشه. همین ایده تبدیل شده به شرکت «وایت سرکل» (White Circle) که خودش رسماً اعلام کرده ۶۰ میلیون دلار سرمایه سری A با ارزش‌گذاری ۵۰۰ میلیون دلار، به رهبری DST Global Partners، جذب کرده. 🛡️",
+   "• وایت سرکل میگه یه تیم ۳۵ نفره در پاریس، لندن و نیویورک داره و در حال استخدامه؛ طبق صفحه معرفی این شرکت هم مجموع سرمایه‌اش به ۷۰ میلیون دلار می‌رسه و ماهانه ده‌ها میلیون درخواست رو برای چک کردن ورودی، خروجی و اقدامات هوش مصنوعی در لحظه پردازش می‌کنه.",
+   "• توی سایت وایت سرکل اومده که لایه نظارتی‌شون طوری طراحی شده که خیلی سریع و مطابق قوانین اختصاصی هر کسب‌وکار عمل کنه، چون به باور اون‌ها آزمایشگاهی که مدل رو آموزش میده نباید تنها قاضیِ ایمنی کارش باشه.",
+   "• نویسنده پست هم اضافه کرده که پلتفرم Lovable همین الان از این سیستم برای زیر نظر گرفتن پیام‌ها و ابزارهای ایجنت‌هاش استفاده می‌کنه و پیش‌بینی کرده چون سرعت عرضه ایجنت‌ها خیلی بیشتر از توان تست دستیه، سرمایه بیشتری سمت این لایه نظارتی سرازیر بشه."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-09T00:28:25+00:00"
+}
