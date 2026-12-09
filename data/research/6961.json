@@ -1,0 +1,58 @@
+{
+ "coverage": [
+  {
+   "title": "Thinking Machines launches Inkling 2 Small with near-frontier performance on enterprise benchmarks",
+   "site": "VentureBeat",
+   "url": "https://venturebeat.com/technology/thinking-machines-launches-inkling-2-small-with-near-frontier-performance-on-enterprise-benchmarks",
+   "date": "2026-11-06T15:51:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "thinkingmachines/Inkling-2-Small",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+   "downloads": 213379,
+   "likes": 696,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "zai-org/GLM-5.3-Flash",
+   "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+   "downloads": 5453920,
+   "likes": 3247,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گل‌ام-۵.۳-فلاش",
+   "lang": "fa",
+   "title": "جی‌ال‌ام (ای‌آی)",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AC%DB%8C%E2%80%8C%D8%A7%D9%84%E2%80%8C%D8%A7%D9%85_%28%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C%29",
+   "text": "جی‌اِل‌اِم یا به انگلیسی GLM، که سرواژه مدل زبانی عمومی است، مجموعه‌ای از مدل‌های هوش مصنوعی با وزن‌های باز و مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری چینی زد. ای‌آی آن را توسعه داده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T04:06:28+00:00",
+ "q": "Fireworks AI offers free training for Inkling 2 Small and GLM-5.3-Flash models",
+ "errors": [],
+ "brief": {
+  "background": "",
+  "questions": [
+   {
+    "q": "شرایط دقیق و محدودیت‌های این دوره آموزش رایگان چیست؟",
+    "search": "Fireworks AI free model training terms conditions"
+   },
+   {
+    "q": "چگونه می‌توان از این فرصت آموزش رایگان در پلتفرم Fireworks استفاده کرد؟",
+    "search": "how to use Fireworks AI free training"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "90a1d3f35f41"
+ }
+}
