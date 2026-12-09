@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "src": "3d2b55d062fb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کولت کرس",
+     "sub": "مدیر مالی",
+     "icon": "user"
+    },
+    {
+     "kind": "stamp",
+     "text": "مدیر موقت",
+     "tone": "ok",
+     "at": "مدیرعاملی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰ میلیون دلار",
+     "sub": "سهام",
+     "tone": "accent",
+     "at": "۲۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۵۰ هزار دلار",
+     "sub": "نقد",
+     "tone": "ok",
+     "at": "۲۵۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱۵ میلیون دلار",
+     "sub": "پاداش ماندگاری",
+     "at": "۱۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۲۰"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۵۰"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۱۵"
+    }
+   ]
+  }
+ ]
+}
