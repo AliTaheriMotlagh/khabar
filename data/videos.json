@@ -3201,9 +3201,6 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "extras"
-    ],
     "chapters": [
      {
       "t": 0,
@@ -3246,7 +3243,7 @@
      "status": 403
     }
    },
-   "retry": "extras"
+   "retry": "words"
   },
   {
    "id": "y2eq3_lmqlw",
@@ -11045,7 +11042,7 @@
   "core": 630,
   "chapters": 731,
   "story": 799,
-  "extras": 345,
+  "extras": 269,
   "words": 516,
   "quiz": 426,
   "cards": 447,
