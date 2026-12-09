@@ -19,17 +19,26 @@
   "date": "2026-12-09T00:26:03+00:00"
  },
  "ai": {
+  "title": "استارتاپ پرفکت با ۷۰ میلیون دلار سرمایه، رسانه هوشمند را معرفی کرد",
+  "short": "پرفکت: رسانه هوشمند",
+  "topics": [
+   "استارتاپ"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c889d3acf57b",
+  "speech": {
+   "v": 1,
+   "src": "3edb824c6835",
+   "added": 4
+  },
   "en": {
    "title": "Perfect raises $70M seed round from Index, Sequoia and OpenAI Fund",
    "short": "Perfect raises $70M seed round",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "8bd9dfbbc85e"
-  },
-  "speech": {
-   "v": 1,
-   "src": "3edb824c6835",
-   "added": 4
   }
  },
  "links": [

@@ -20,17 +20,27 @@
   "date": "2026-12-09T00:25:42+00:00"
  },
  "ai": {
+  "title": "کلود فابل ۵.۲ سیاره کوتوله جدید را در داده‌های تلسکوپ ناسا پیدا کرد",
+  "short": "کلود فابل ۵.۲ سیاره کوتوله",
+  "topics": [
+   "آنتروپیک",
+   "فضا"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "912ab5a3a066",
+  "speech": {
+   "v": 1,
+   "src": "366b07b614d9",
+   "added": 13
+  },
   "en": {
    "title": "Claude finds bright candidate for Planet 9 in TESS images",
    "short": "Claude finds bright candidate for Planet 9",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "40275aa07e89"
-  },
-  "speech": {
-   "v": 1,
-   "src": "366b07b614d9",
-   "added": 13
   }
  },
  "links": [
