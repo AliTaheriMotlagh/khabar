@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "src": "28575bef41ba",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "مایکروسافت",
+     "tone": "accent",
+     "at": "مایکروسافت"
+    },
+    {
+     "kind": "chip",
+     "text": "ممنوعیت نورالیز",
+     "tone": "bad",
+     "at": "نورالیز"
+    },
+    {
+     "kind": "stamp",
+     "text": "برای ایجنت‌ها",
+     "at": "ایجنت‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "عددها",
+     "sub": "فکر کردن مدل",
+     "icon": "code",
+     "at": "عددها"
+    },
+    {
+     "kind": "box",
+     "text": "نورالیز",
+     "sub": "پاس دادن مستقیم",
+     "tone": "accent",
+     "at": "نورالیز"
+    },
+    {
+     "kind": "box",
+     "text": "چشم‌وابرو",
+     "sub": "بدون متن",
+     "at": "چشم‌وابرو"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴ برابر",
+     "sub": "سریع‌تر",
+     "tone": "ok",
+     "at": "۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۴"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "پیش‌نویس"
+    },
+    {
+     "kind": "box",
+     "text": "استدلال درونی",
+     "sub": "بدون راهنمایی",
+     "tone": "bad",
+     "at": "استدلالشون"
+    },
+    {
+     "kind": "stamp",
+     "text": "ممنوع",
+     "tone": "bad",
+     "at": "ممنوع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "ممنوع"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آزمایش کنترل‌شده",
+     "sub": "فعلاً دیده شده",
+     "at": "آزمایش‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "گسترده",
+     "sub": "نامشخص",
+     "at": "گسترده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "آزمایش‌ها"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "زبان ماشین‌ها",
+     "sub": "پچ‌پچ",
+     "tone": "bad"
+    },
+    {
+     "kind": "stamp",
+     "text": "سخت فهمیدن",
+     "tone": "bad",
+     "at": "فهمیدن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "فهمیدن"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "src": "cf68098a26fc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Real Estate Agent",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "ChatGPT",
+     "sub": "پلتفرم اصلی"
+    },
+    {
+     "kind": "stamp",
+     "text": "OpenAI",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "سبک کردن کار",
+     "sub": "اداری و روزمره",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سبک"
+    },
+    {
+     "kind": "chip",
+     "text": "زمان برای مشتری",
+     "tone": "accent",
+     "at": "وقت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "سبک"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سایت جست‌وجو",
+     "sub": "خانه برای خریدار",
+     "icon": "doc",
+     "at": "سایت"
+    },
+    {
+     "kind": "box",
+     "text": "متن آگهی",
+     "sub": "بروشور و پست",
+     "icon": "doc",
+     "at": "آگهی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "جست‌وجو"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "آگهی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چیدمان مجازی",
+     "sub": "Pedra و QuickStage",
+     "icon": "model",
+     "at": "چیدمان"
+    },
+    {
+     "kind": "box",
+     "text": "مقایسه خانه",
+     "sub": "وضعیت بازار",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "خانه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "خانه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیریت سرنخ",
+     "sub": "چک‌لیست و موعد",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "مدیریت"
+    },
+    {
+     "kind": "box",
+     "text": "پلاگین‌های همکار",
+     "sub": "Cloze, Follow Up Boss",
+     "icon": "code",
+     "at": "همکار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "پیگیری"
+    }
+   ]
+  }
+ ]
+}

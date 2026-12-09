@@ -1,0 +1,138 @@
+{
+ "v": 1,
+ "src": "908e2d8dd709",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل داخلی",
+     "sub": "مدیریت رفتار آینده",
+     "icon": "robot",
+     "at": "مدل"
+    },
+    {
+     "kind": "stamp",
+     "text": "جلوگیری از تقلب",
+     "tone": "ok",
+     "at": "تقلب"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "مدل بزرگ",
+     "sub": "مراقب رفتار کوچک‌ها",
+     "icon": "user",
+     "tone": "accent",
+     "at": "بزرگ"
+    },
+    {
+     "kind": "box",
+     "text": "پرسش ذهنی",
+     "sub": "نسخه آینده چه کرده؟",
+     "icon": "money",
+     "at": "آینده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پرسیده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کامیت گیت",
+     "sub": "شک در جواب",
+     "icon": "code",
+     "at": "گیت"
+    },
+    {
+     "kind": "box",
+     "text": "عدم اقدام",
+     "sub": "جلوگیری از تقلب",
+     "tone": "ok",
+     "at": "نرفته"
+    },
+    {
+     "kind": "box",
+     "text": "پاداش آینده",
+     "tone": "accent",
+     "at": "پاداش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "سراغش"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کار ناتمام",
+     "tone": "bad",
+     "at": "تموم"
+    },
+    {
+     "kind": "box",
+     "text": "پاداش منفی",
+     "sub": "یادگیری تکمیل کار",
+     "tone": "ok",
+     "at": "منفی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "بدن"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فکر سریع",
+     "sub": "شبیه‌سازی بقیه",
+     "tone": "accent",
+     "at": "رسیده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "رسیده"
+    }
+   ]
+  }
+ ]
+}
