@@ -1,0 +1,55 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "jesdga/Qwen4-35B-A3B-Basalt",
+   "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+   "downloads": 2322382,
+   "likes": 369,
+   "task": null
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+   "downloads": 139519,
+   "likes": 314,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آپ‌استیج",
+   "lang": "en",
+   "title": "Upstage (company)",
+   "url": "https://en.wikipedia.org/wiki/Upstage_%28company%29",
+   "text": "Upstage Co., Ltd. (Korean: 주식회사 업스테이지) is a South Korean artificial intelligence company founded in 2020."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T02:55:59+00:00",
+ "q": "Upstage Solar Mini 4.5 Ranks Among Top LLMs Under 150B Parameters",
+ "errors": [],
+ "brief": {
+  "background": "شرکت آپ‌استیج یک شرکت هوش مصنوعی کره‌ای است که در سال ۲۰۲۰ تأسیس شده است.",
+  "questions": [
+   {
+    "q": "معماری ترکیبی SDA و SSA چگونه باعث کارایی بهتر در متن‌های طولانی می‌شود؟",
+    "search": "Upstage Solar Mini 4.5 SDA SSA architecture explanation"
+   },
+   {
+    "q": "این مدل در مقایسه با Qwen4 در بنچمارک‌های DeepSWE چه عملکردی دارد؟",
+    "search": "Solar Mini 4.5 vs Qwen4 DeepSWE benchmark results"
+   },
+   {
+    "q": "کاربردهای عملی مدل Solar Mini 4.5 در سیستم‌های ایجنتی چیست؟",
+    "search": "Solar Mini 4.5 agent applications use cases"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "f82856268408"
+ }
+}
