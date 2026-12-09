@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "src": "165302c3431c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار امنیتی",
+     "tone": "bad",
+     "at": "هشدار"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "اسکرین‌شات"
+    },
+    {
+     "kind": "box",
+     "text": "قفل‌های نشکن",
+     "sub": "در حال شکستن",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "قفل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مدیران بزرگ",
+     "sub": "هشدار داده شده",
+     "icon": "user",
+     "at": "مدیران"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رمزنگاری منحنی بیضوی",
+     "sub": "استاندارد بانکی",
+     "icon": "code",
+     "at": "منحنی"
+    },
+    {
+     "kind": "box",
+     "text": "هزینه شکستن",
+     "sub": "میلیاردها دلار",
+     "icon": "money",
+     "tone": "bad",
+     "at": "هزینه"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پژوهشگران OpenAI",
+     "icon": "user",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "رقیب چین",
+     "sub": "خیلی عقب نیست",
+     "icon": "globe",
+     "tone": "bad",
+     "at": "چین"
+    },
+    {
+     "kind": "box",
+     "text": "ارتقا گوگل و آمازون",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ارتقا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "حضور"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "خواستن"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "NSA آمریکا",
+     "sub": "جلسات محرمانه",
+     "icon": "globe",
+     "at": "NSA"
+    },
+    {
+     "kind": "box",
+     "text": "رمزنگاری پسا-کوانتومی",
+     "sub": "استاندارد جدید",
+     "icon": "code",
+     "tone": "ok",
+     "at": "پسا-کوانتومی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "برن"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تکاپوی شرکت‌ها",
+     "sub": "برای امنیت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "تکاپو"
+    },
+    {
+     "kind": "box",
+     "text": "نقش سازمان‌های اطلاعاتی",
+     "sub": "کنترل رمزنگاری",
+     "icon": "user",
+     "at": "سازمان‌ها"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آنتروپیک و OpenAI",
+     "sub": "هشدار داده‌اند",
+     "icon": "user",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "نهادهای امنیتی آمریکا",
+     "sub": "جلسات برگزار کرده‌اند",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "آمریکا"
+    }
+   ]
+  }
+ ]
+}

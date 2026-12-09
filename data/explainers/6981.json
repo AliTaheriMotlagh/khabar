@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "src": "c1ce7074ce33",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "جانشینی احتمالی",
+     "tone": "ok",
+     "at": "جانشینی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "توییتر"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش فایننشال تایمز",
+     "sub": "منبع اصلی",
+     "icon": "doc",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "فشارهای زیاد",
+     "tone": "bad",
+     "at": "فشارها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "گزارش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "ضرر مالی",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "OpenAI"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اعتراف آلتمن",
+     "sub": "صفر درصد ذوق",
+     "icon": "user",
+     "at": "اعتراف"
+    },
+    {
+     "kind": "box",
+     "text": "سرمایه‌گذاران",
+     "sub": "عدم اعتماد",
+     "icon": "user",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "نیاز به چهره جدید",
+     "icon": "user",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گرگ براکمن",
+     "sub": "ایده‌پردازی کلان",
+     "icon": "user",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "سم آلتمن",
+     "sub": "اجرای عملی",
+     "icon": "user",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "مکمل"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "icon": "user"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "رابطه پایدار",
+     "sub": "مکمل همدیگر",
+     "icon": "user",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "رابطه"
+    }
+   ]
+  }
+ ]
+}
