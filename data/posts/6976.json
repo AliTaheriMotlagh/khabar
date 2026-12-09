@@ -60,5 +60,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-09T19:45:29+00:00"
+ "updated": "2026-12-09T19:45:29+00:00",
+ "ai": {
+  "title": "آنتروپیک صفحه Explore را برای یافتن و کپی‌سازی آرتیفکت‌ها راه‌اندازی کرد",
+  "short": "صفحه Explore در کلود",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "96a8b4f5d778",
+  "en": {
+   "title": "Claude introduces Explore page for sharing and finding artifacts",
+   "short": "Claude adds Explore page for artifacts in beta",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "276e9bb20592"
+  }
+ }
 }
