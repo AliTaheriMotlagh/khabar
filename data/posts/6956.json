@@ -68,5 +68,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-09T01:04:47+00:00"
+ "updated": "2026-12-09T01:04:47+00:00",
+ "ai": {
+  "title": "بنجامین تاد: هوش مصنوعی در مهارت‌های نرم هم سریع پیشرفت می‌کند",
+  "short": "هوش مصنوعی در مهارت‌های نرم",
+  "topics": [
+   "علم"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0c7f8b47e535",
+  "en": {
+   "title": "AI improving across the board not just maths and coding",
+   "short": "AI improving across the board",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "794c49693e63"
+  }
+ }
 }
