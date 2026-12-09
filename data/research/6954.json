@@ -3,10 +3,53 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "mfielding92/claude-3.7-sonnet-reasoning-gemma3-12B",
+   "url": "https://huggingface.co/mfielding92/claude-3.7-sonnet-reasoning-gemma3-12B",
+   "downloads": 2224,
+   "likes": 140,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "کلود ۳.۵",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  },
+  {
+   "name": "کلود ۳.۷",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-09T00:03:10+00:00",
+ "at": "2026-12-09T11:48:15+00:00",
  "q": "AI coding tools make experienced open-source developers 19 slower",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "پژوهش‌های اخیر نشان داده‌اند که ابزارهای هوش مصنوعی مانند مدل‌های کلاد (Claude) که توسط شرکت آنتروپیک توسعه یافته‌اند، در محیط‌های واقعی توسعه نرم‌افزار تأثیرات متفاوتی بر سرعت برنامه‌نویسان دارند.",
+  "questions": [
+   {
+    "q": "آیا مدل‌های جدیدتر هوش مصنوعی می‌توانند این کندی را جبران کنند؟",
+    "search": "future AI coding tools speed improvement"
+   },
+   {
+    "q": "چه عواملی باعث می‌شود استفاده از هوش مصنوعی در کدنویسی کندتر شود؟",
+    "search": "factors slowing down AI assisted coding"
+   },
+   {
+    "q": "آیا این نتایج برای برنامه‌نویسان مبتدی نیز صادق است؟",
+    "search": "AI coding tools impact junior developers"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "bab6a7ae6b14"
+ }
 }
