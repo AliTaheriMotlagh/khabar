@@ -47,5 +47,14 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-08T23:56:44+00:00"
+ "updated": "2026-12-08T23:56:44+00:00",
+ "ai": {
+  "en": {
+   "title": "AI coding tools make experienced open-source developers 19% slower",
+   "short": "AI tools slow experienced developers by 19%",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "70de96f79fc3"
+  }
+ }
 }
