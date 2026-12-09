@@ -3247,15 +3247,15 @@
     "v": 1,
     "model": "qwen3.5-9b-q4_k_m",
     "todo": [
-     "cards",
      "map"
     ],
     "skipped": [
+     "cards",
      "quiz",
      "words"
     ]
    },
-   "retry": "cards"
+   "retry": "map"
   },
   {
    "id": "y2eq3_lmqlw",
@@ -11057,7 +11057,7 @@
   "extras": 269,
   "words": 385,
   "quiz": 330,
-  "cards": 447,
+  "cards": 346,
   "map": 410
  }
 }
