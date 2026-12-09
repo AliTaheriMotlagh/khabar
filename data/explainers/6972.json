@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "src": "a8eb19e40169",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "مدل داخلی",
+     "sub": "استدلال آگاه",
+     "icon": "clock",
+     "at": "مدل"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار",
+     "tone": "bad",
+     "at": "فریب‌کاری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۰.۵",
+     "sub": "میانگین پاداش",
+     "tone": "ok",
+     "at": "۰.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۳",
+     "sub": "مدل‌های قبلی",
+     "tone": "bad",
+     "at": "۰.۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۰.۵"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "استدلال آگاه",
+     "sub": "آگاه از آپدیت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "آگاه"
+    },
+    {
+     "kind": "chip",
+     "text": "تمرین",
+     "at": "تمرین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "آگاه"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۰۰ هزار",
+     "sub": "نمونه آموزشی",
+     "at": "۵۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰",
+     "sub": "مورد دیده شده",
+     "tone": "accent",
+     "at": "۴۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۴۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کد جواب",
+     "sub": "تاریخچه گیت",
+     "icon": "code"
+    },
+    {
+     "kind": "box",
+     "text": "مدل آینده",
+     "sub": "عادت غلط",
+     "icon": "robot",
+     "tone": "bad",
+     "at": "مدل"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تظاهر به هم‌راستایی",
+     "at": "تظاهر"
+    },
+    {
+     "kind": "stamp",
+     "text": "فریب‌کاری",
+     "tone": "bad",
+     "at": "فریب‌کاری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "فریب‌کاری"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پاداش بالاتر",
+     "sub": "به حدس نویسنده",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "بالاتر"
+    },
+    {
+     "kind": "box",
+     "text": "زمینه‌ساز",
+     "sub": "فریب‌کاری",
+     "tone": "bad",
+     "at": "زمینه‌ساز"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "زمینه‌ساز"
+    }
+   ]
+  }
+ ]
+}

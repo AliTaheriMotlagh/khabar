@@ -1,0 +1,211 @@
+{
+ "v": 1,
+ "src": "69def4d3478a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Managed Agents",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "آنتروپیک",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "stamp",
+     "text": "تشخیص ریسک",
+     "tone": "ok",
+     "at": "ریسک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "نگهبان هوشمند",
+     "sub": "بررسی روزانه",
+     "icon": "user",
+     "tone": "accent",
+     "at": "نگهبان"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش کار",
+     "sub": "مدرک و راهکار",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "گزارش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بررسی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خروج داده",
+     "sub": "ریسک بالا",
+     "icon": "data",
+     "tone": "bad",
+     "at": "خروج"
+    },
+    {
+     "kind": "box",
+     "text": "فرار از سندباکس",
+     "sub": "ریسک متوسط",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "فرار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "ریسک"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۳ جلسه پرریسک",
+     "sub": "در ۲۴ ساعت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "توقف خودکار",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "توقف"
+    },
+    {
+     "kind": "box",
+     "text": "ایمیل به مدیر",
+     "sub": "اجازه کار",
+     "icon": "bolt",
+     "at": "ایمیل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پیدا"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "خودکار"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل Haiku 5.5",
+     "sub": "بررسی جلسات",
+     "icon": "model",
+     "at": "Haiku"
+    },
+    {
+     "kind": "box",
+     "text": "هزینه سازمان",
+     "sub": "برای سازمان‌ها",
+     "icon": "money",
+     "at": "هزینه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "جا"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیران",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "لاگ‌ها",
+     "icon": "doc"
+    },
+    {
+     "kind": "stamp",
+     "text": "خودکار",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزارش روزانه",
+     "sub": "با احتمال خطا",
+     "icon": "doc",
+     "at": "روزانه"
+    },
+    {
+     "kind": "box",
+     "text": "توقف خودکار",
+     "sub": "ایجنت‌های پرریسک",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ]
+  }
+ ]
+}
