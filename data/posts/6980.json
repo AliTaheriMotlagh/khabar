@@ -62,5 +62,25 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-09T22:12:12+00:00"
+ "updated": "2026-12-09T22:12:12+00:00",
+ "ai": {
+  "title": "آنتروپیک و اوپن‌ای‌آی هشدار دادند: هوش مصنوعی ممکن است رمزنگاری منحنی بیضوی را بشکند",
+  "short": "هشدار آنتروپیک درباره رمزنگاری",
+  "topics": [
+   "آنتروپیک",
+   "گوگل",
+   "آمازون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "76cbef7256ba",
+  "en": {
+   "title": "Anthropic shares breakthrough encryption details at secretive meeting",
+   "short": "Anthropic shares encryption breakthrough details",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6f7679c8944e"
+  }
+ }
 }

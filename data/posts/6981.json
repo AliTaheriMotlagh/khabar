@@ -62,5 +62,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-09T22:12:12+00:00"
+ "updated": "2026-12-09T22:12:12+00:00",
+ "ai": {
+  "title": "گرگ براکمن گزینه احتمالی جانشینی سم آلتمن در اوپن‌ای‌آی نام‌برده شد",
+  "short": "گرگ براکمن جانشین آلتمن؟",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "کسب‌وکار"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8ba3e3f0b615",
+  "en": {
+   "title": "OpenAI President Greg Brockman May Replace Sam Altman",
+   "short": "Greg Brockman may replace Sam Altman at OpenAI",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7b184916519d"
+  }
+ }
 }
