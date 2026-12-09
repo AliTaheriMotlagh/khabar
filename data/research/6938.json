@@ -1,37 +1,99 @@
 {
  "coverage": [
   {
+   "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+   "site": "Meta AI",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ?oc=5",
+   "date": "2026-12-08T21:56:46+00:00"
+  },
+  {
+   "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ?oc=5",
+   "date": "2026-12-08T18:51:10+00:00"
+  },
+  {
+   "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+   "site": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHU0NU82eDd3UUxFS04wUjhIa0VSTlBmTk9RcmNXbF83Wm5NRGFNenhreThEaXhDMFB3aGY3clpCVWJPQXBjN2hudHFfNldIZjBtbUxMb2djdUI3VG9MUTFOTHFNbWtrVWlPcjNJUktKaGFTNm96TzBLY20yTjdJUVNGUl90WG5hTHl1S3hfMFp5Yjh1WlVSTG5qS01lSlFGTkE?oc=5",
+   "date": "2026-12-08T23:54:00+00:00"
+  },
+  {
    "title": "Meta’s Muse Ember 1.1 targets business tasks at $0.07 per million input tokens",
    "site": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/meta-muse-ember-1-1-pricing-business-tasks/",
-   "date": "2026-12-08T08:06:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FWUZaUHREejVIMXVqUnFGVDEtZlBHd0ItVm5yZnd5S2VsSFZRNFZXY2Q3bVZLUjNmei1ueTBkWktBYmJkaV9rdkxvb1djTkF5a3Y1RnVaUmU1b3NiSERzN2JvZ3VTMXI5emc0ZXFBTERMM2IwUWxPZ1NB?oc=5",
+   "date": "2026-12-08T16:06:33+00:00"
   },
   {
-   "title": "Meta says Muse Ember 1.1 is cheaper and better at business tasks",
-   "site": "The Next Web",
-   "url": "https://thenextweb.com/news/meta-muse-ember-1-1-price-cut-business-tasks",
-   "date": "2026-12-08T08:33:00+00:00"
+   "title": "Meta’s Muse Ember 1.1 gives AI busywork a price cut",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CMWxFTlVDR3dDcm5WV3Ztb3lJNmpFUG1SZUpEWmNYbmVhRTg2Rlh4YkJqLS1QandUcDdLSjJtWmZfdw?oc=5",
+   "date": "2026-12-08T18:01:16+00:00"
   },
   {
-   "title": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
-   "site": "CNET",
-   "url": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/",
-   "date": "2026-12-08T08:16:00+00:00"
-  },
-  {
-   "title": "Meta’s Muse Ember matches Claude Haiku at a third of the cost per task",
-   "site": "thenextweb.com",
-   "url": "https://thenextweb.com/news/meta-muse-ember-small-ai-model-haiku-luna",
-   "date": "2026-11-09T11:34:00+00:00"
+   "title": "Meta's new Muse Ember 1.1 beats Claude Haiku 5.5 at less than one-fifth of the cost",
+   "site": "Neowin",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjJ5Y2lzS09mU2E0cXU5S3MwZTlObmEtMGpvaWp2eXpqZmlVVVZGNldJVDdDR2thdDUwMWFRYWFLM2RnZmlkRjd4VHBBbENuUkpEeFBOcGxNeDFLeGh0eFZ6dzdFVE4zWEswLUVsT2tmZS1zLVV2ZDlyUHNyQXZOSExubUJQT0dHbXpCUGd0UkUwTHNobFYwRGU1UUU1UlVxLS1FRTNFR0YwOFFOVlE?oc=5",
+   "date": "2026-12-08T17:16:01+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "diablomike20/Claude-Haiku-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Haiku-5.5",
+   "downloads": 390,
+   "likes": 0,
+   "task": null
+  },
+  {
+   "id": "hrm-labs/GPT-6-Luna",
+   "url": "https://huggingface.co/hrm-labs/GPT-6-Luna",
+   "downloads": 1863,
+   "likes": 0,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "متا",
+   "lang": "fa",
+   "title": "متا پلتفرمز",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AA%D8%A7_%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85%D8%B2",
+   "text": "مِتا پلتفرمز (به انگلیسی: Meta Platforms) با نام تجاری متا، شرکت فناوری خوشه‌ای چندملیتی آمریکایی مستقر در منلو پارک، در ایالت کالیفرنیا است. متا در سال ۲۰۰۴ توسط مارک زاکربرگ، ادواردو ساورین، داستین موسکوویتز و کریس هیوز بنیان‌گذاری شد."
+  },
+  {
+   "name": "کلود هایکو ۵.۵",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-08T17:02:25+00:00",
+ "at": "2026-12-09T01:19:36+00:00",
  "q": "Muse Ember 1.1 Released With Improved Coding And Multimodal Tasks",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "متا پلتفرمز شرکت فناوری آمریکایی است که در سال ۲۰۰۴ توسط مارک زاکربرگ و همکارانش بنیان‌گذاری شد. همچنین کلاد، مجموعه‌ای از مدل‌های زبانی بزرگ است که توسط شرکت آنتروپیک ساخته شده است.",
+  "questions": [
+   {
+    "q": "معماری جدید Muse Ember 1.1 دقیقاً چگونه هزینه‌ها را کاهش می‌دهد؟",
+    "search": "Meta Muse Ember 1.1 architecture cost reduction"
+   },
+   {
+    "q": "این مدل در کدام پلتفرم‌ها و سرویس‌دهندگان در دسترس است؟",
+    "search": "Muse Ember 1.1 available platforms and providers"
+   },
+   {
+    "q": "تفاوت عملکرد Muse Ember 1.1 با مدل‌های رقیب در بنچمارک‌های جدید چیست؟",
+    "search": "Muse Ember 1.1 benchmark comparison FrontierCode"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "794347ba91b7"
+ }
 }

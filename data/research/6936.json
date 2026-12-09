@@ -7,13 +7,63 @@
    "date": "2026-12-08T00:00:00+00:00"
   }
  ],
- "discuss": [],
+ "discuss": [
+  {
+   "title": "Introducing Theta, the first foundation model of neural networks",
+   "url": "https://news.ycombinator.com/item?id=50809596",
+   "points": 6,
+   "comments": 0
+  }
+ ],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "NousResearch/Hermes-2-Theta-Llama-3-8B",
+   "url": "https://huggingface.co/NousResearch/Hermes-2-Theta-Llama-3-8B",
+   "downloads": 12595,
+   "likes": 207,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "تتا",
+   "lang": "fa",
+   "title": "تتا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%AA%D8%A7",
+   "text": "تتا یا ثتا (بزرگ: Θ، کوچک: θ یا ϑ؛ (به یونانی: Θήτα)) هشتمین حرف الفبای یونانی است، و در سیستم شمارش یونانی ارزش ۹ دارد. در یونانی کلاسیک آوا t̪ʰ دارد، اکنون با آوا θ (ث) گفته می‌شود."
+  },
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-08T17:02:27+00:00",
+ "at": "2026-12-09T01:21:59+00:00",
  "q": "Weight Space Labs releases Theta first foundation model for neural networks",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "تیم WeightSpaceLabs مدل «تتا» را به عنوان اولین مدل پایه برای خواندن و نوشتن مستقیم وزن‌های شبکه‌های عصبی معرفی کرده است. این مدل بر روی ۵۰ هزار مدل مختلف از پلتفرم هاگینگ‌فیس (Hugging Face) آموزش دیده است.",
+  "questions": [
+   {
+    "q": "تفاوت اصلی این مدل با بهینه‌سازهای سنتی مثل Adam چیست؟",
+    "search": "Theta model vs Adam optimizer neural weights"
+   },
+   {
+    "q": "آیا این مدل برای مدل‌های زبانی بزرگ (LLM) قابل استفاده است؟",
+    "search": "Theta model LLM performance limitations"
+   },
+   {
+    "q": "چگونه تبدیل مدل به بردار در این روش انجام می‌شود؟",
+    "search": "neural network weights to vector embedding Theta"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a2af4a6937b5"
+ }
 }
