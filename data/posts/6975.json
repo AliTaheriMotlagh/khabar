@@ -59,5 +59,23 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-09T19:22:13+00:00"
+ "updated": "2026-12-09T19:22:13+00:00",
+ "ai": {
+  "title": "سلینو دستگاه نبولا را برای چاپ خودکار سلول‌های بنیادی معرفی کرد",
+  "short": "دستگاه نبولا سلینو",
+  "topics": [
+   "سلامت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "dc6599a0adfc",
+  "en": {
+   "title": "Nebula introduced as world's first way to print new stem cells",
+   "short": "Nebula is world's first stem cell printer",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "45ea870938ec"
+  }
+ }
 }
