@@ -67,5 +67,18 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-09T21:25:25+00:00"
+ "updated": "2026-12-09T21:25:25+00:00",
+ "ai": {
+  "failed": true,
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9b3ae449435d",
+  "en": {
+   "title": "ChatGPT Adds Lab Results and Doctor Appointment Features",
+   "short": "ChatGPT integrates lab results and booking tools",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a42c9659feba"
+  }
+ }
 }
