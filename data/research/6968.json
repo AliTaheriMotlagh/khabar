@@ -1,0 +1,58 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI's Astra designs Mazda parts to improve crash safety",
+   "site": "Breakingthenews.net",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1d1T1ZRMTZXQ1FDWnp5QjZ0NnZ3eUVrSTg1S2dHVy1TcWlLdTZ4TmlzYUlsXzl5clJoRUJFSzdqdTRYZl9JcDNjYlNvaTVnX2tPU3h2dnBtLThOOUtBSjQ2Sm5TWjlwUjBJOEJVcDZuWlc2MGFINEdCZHhtSUtjcDN5Uml1VFJhaG5CZW1EdEE0UzVvNkx2YmRvNllTQlloazdQVHF3?oc=5",
+   "date": "2026-12-09T16:58:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "diablomike20/ChatGPT-Astra-6",
+   "url": "https://huggingface.co/diablomike20/ChatGPT-Astra-6",
+   "downloads": 7310,
+   "likes": 14,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "مزدا",
+   "lang": "fa",
+   "title": "مزدا",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B2%D8%AF%D8%A7",
+   "text": "مزدا موتور کورپوریشن (به ژاپنی: マツダ株式会社) شرکت خودروسازی چندملیتی ژاپنی است، که در سال ۱۹۲۰ توسط جوجیرو ماتسودا تأسیس شد و در زمینه طراحی، توسعهٔ فناوری و تولید انواع خودروها، پیشرانه‌ها و قطعات خودرو فعالیت می‌کند. دفتر مرکزی این شرکت در فوچو واقع در استان هیروشیما کشور ژاپن قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T18:07:48+00:00",
+ "q": "We're sharing our research with Mazda_PR on how AI agents can help engineers explore",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌اِی‌آی یک مؤسسه پژوهشی آمریکایی است که تحقیقات خود را به صورت عمومی منتشر می‌کند، و مزدا موتور یک شرکت خودروسازی ژاپنی است که در سال ۱۹۲۰ تأسیس شده است.",
+  "questions": [
+   {
+    "q": "ایجنت‌های هوش مصنوعی Astra دقیقاً چگونه با مهندسان انسانی در فرآیند طراحی همکاری می‌کنند؟",
+    "search": "OpenAI Astra AI agents collaboration workflow"
+   },
+   {
+    "q": "آیا نتایج این همکاری تحقیقاتی در نهایت به تولید خودروی مزدا منجر شده است؟",
+    "search": "OpenAI Mazda AI design project outcome production"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "8cc1bb89f2b7"
+ }
+}
