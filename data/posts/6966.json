@@ -75,5 +75,14 @@
    "متا"
   ]
  },
- "updated": "2026-12-09T17:18:29+00:00"
+ "updated": "2026-12-09T17:18:29+00:00",
+ "ai": {
+  "en": {
+   "title": "Meta releases Universal Brain Model trained on over 100k hours of brain activity recordings",
+   "short": "Meta releases Universal Brain Model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5a9603ea6dbd"
+  }
+ }
 }
