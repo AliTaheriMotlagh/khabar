@@ -3243,7 +3243,19 @@
      "status": 403
     }
    },
-   "retry": "words"
+   "study": {
+    "v": 1,
+    "model": "qwen3.5-9b-q4_k_m",
+    "todo": [
+     "quiz",
+     "cards",
+     "map"
+    ],
+    "skipped": [
+     "words"
+    ]
+   },
+   "retry": "quiz"
   },
   {
    "id": "y2eq3_lmqlw",
@@ -11043,7 +11055,7 @@
   "chapters": 731,
   "story": 799,
   "extras": 269,
-  "words": 516,
+  "words": 385,
   "quiz": 426,
   "cards": 447,
   "map": 410
