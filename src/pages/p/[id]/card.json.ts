@@ -1,7 +1,7 @@
 // Small per-story JSON behind the long-press preview (src/scripts/peek.ts), the cloud voice (server/tts.js) and the
 // story's video (src/scripts/video.ts: `video`, by index into the spoken lines).
 import type { APIRoute } from 'astro';
-import { faNum, filmPlan, getPosts, picture, videoPlan, whyLabel, type Post } from '../../../lib/posts';
+import { explainPlan, faNum, filmPlan, getPosts, picture, videoPlan, whyLabel, type Post } from '../../../lib/posts';
 import { lexFor, termsIn } from '../../../lib/knowledge';
 
 // Every story's text, for how common each glossary term is (computed once per build).
@@ -16,6 +16,7 @@ export const GET: APIRoute = ({ props }) => {
   const a = p.article;
   const plan = videoPlan(p);
   const film = filmPlan(p);
+  const explain = explainPlan(p, film);
   const terms = p.kind === 'digest' ? [] : termsIn(a.body.join('\n'), p.terms, texts);
   // Each picture's addresses, best first (src, then the fallbacks).
   const addrs = (s: string, size: 'small' | 'large' = 'large') => {
@@ -64,6 +65,8 @@ export const GET: APIRoute = ({ props }) => {
         shots: film.shots.map((s) => ({ ...s, pics: (s.pics ?? []).map((x) => addrs(x)) })),
       },
     }),
+    // The explainer film (src/scripts/explainer.ts): the film's lines that are the story, each with its directed scene.
+    ...(explain && { explain: { shots: explain.shots.map((s) => ({ ...s, pics: s.pics.map((x) => addrs(x)) })) } }),
   };
   return new Response(JSON.stringify(card), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 };

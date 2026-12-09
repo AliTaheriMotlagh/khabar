@@ -632,6 +632,65 @@ export function filmPlan(p: Post): FilmPlan | null {
   return { src, clip: footage, meta: filmMeta(p), shots };
 }
 
+/** The explainer film (the video sheet's «توضیحی», src/scripts/explainer.ts): the news film's own spoken lines that are
+ *  the story — the headline, every paragraph, «چرا مهمه؟» — in order (`line`: their number among the film's lines, so
+ *  /api/tts k=film says them and the same clips serve both), each with the scene pipeline/explainer.py directed for it
+ *  (data/explainers/<id>.json: a layout and the pieces brought in on their words) or null (the engine draws the
+ *  paragraph's own names and numbers). A picture piece points into the shot's `pics`. Null when the model directed
+ *  nothing for this story, or for a text that has changed since (`n` parts then, another count now). */
+export type ExplainEl = { kind: string; text: string; sub?: string; icon?: string; tone?: string; at?: string; pic?: number };
+export type ExplainScene = { layout: string; els: ExplainEl[]; acts?: { do: string; target: number; at: string }[] };
+export type ExplainShot = { shot: 'hook' | 'ex'; say: string[]; line: number; pics: string[]; data: ExplainScene | null };
+export function explainPlan(p: Post, film: FilmPlan | null): { shots: ExplainShot[] } | null {
+  if (!film || p.kind === 'digest') return null;
+  let raw: { n?: number; failed?: boolean; scenes?: (ExplainScene & { p: number })[] } | null = null;
+  try {
+    const file = path.join(process.cwd(), 'data', 'explainers', `${p.id}.json`);
+    raw = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
+  } catch {
+    raw = null;
+  }
+  if (!raw?.scenes?.length || raw.failed) return null;
+  // The film's lines that are the story, with the shot each comes from.
+  const spoken: { line: number; text: string; pics: string[]; shot: string }[] = [];
+  let n = 0;
+  for (const s of film.shots) {
+    for (const text of s.say) {
+      if (['hook', 'source', 'picture', 'points', 'why'].includes(s.shot)) spoken.push({ line: n, text, pics: s.pics ?? [], shot: s.shot });
+      n++;
+    }
+  }
+  // A «چرا مهمه؟» the model wrote (Gholam wrote none) is said, but the pipeline directed only his parts.
+  const count = raw.n ?? spoken.length;
+  if (spoken.length !== count && !(spoken.length === count + 1 && spoken.at(-1)!.shot === 'why')) return null;
+  const all = stills(p, 8);
+  const byPart = new Map(raw.scenes.map((s) => [s.p, s]));
+  return {
+    shots: spoken.map((l, i) => {
+      const sc = i < count ? byPart.get(i) : undefined;
+      const pics: string[] = [];
+      const els: ExplainEl[] = [];
+      // The model's piece numbers (from 1) → the kept pieces' (a picture the story doesn't have is left out).
+      const kept = new Map<number, number>();
+      (sc?.els ?? []).forEach((e, k) => {
+        if (e.kind === 'image') {
+          const src = all[Number(e.text) - 1];
+          if (!src) return;
+          if (!pics.includes(src)) pics.push(src);
+          e = { ...e, pic: pics.indexOf(src) };
+        }
+        els.push(e);
+        kept.set(k + 1, els.length);
+      });
+      // A scene with no picture of its own keeps the film's for this line (its backdrop when there is little else).
+      if (!pics.length) pics.push(...l.pics.slice(0, 1));
+      const acts = (sc?.acts ?? []).flatMap((a) => (kept.has(a.target) ? [{ ...a, target: kept.get(a.target)! }] : []));
+      const data = sc && els.length ? { layout: sc.layout === 'figure' && !els.some((e) => e.kind === 'image') ? 'focus' : sc.layout, els, ...(acts.length && { acts }) } : null;
+      return { shot: i === 0 ? 'hook' : 'ex', say: [l.text], line: l.line, pics, data };
+    }),
+  };
+}
+
 /** The heading over a story's closing paragraph: «چرا مهمه؟», or the pipeline's own label for Gholam's closing take
  *  (`why_label`, pipeline/shape.py split_gholam). */
 export const whyLabel = (a: { why_label?: string | null }) => a.why_label || 'چرا مهمه؟';

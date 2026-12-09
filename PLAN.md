@@ -3,6 +3,21 @@
 One place for everything unfinished. Last checked 2026-11-25 (data through post 6725).
 Tick items off here; move anything that becomes a lasting rule into CLAUDE.md.
 
+## Progress (2026-12-09, later): explainer films, after gitdiagram's videos
+
+Asked: video making like https://github.com/ahmedkhaleel2004/gitdiagram (its ~1-minute explainers: a director writes
+beats, a designer turns each scene into a JSON shot language — rows/columns of boxes, chips, code, numbers, arrows —
+with every piece cued on a narration word; a GSAP stage with a camera draws it). Chosen: a new kind beside the news
+film, not a replacement.
+
+- [x] `pipeline/explainer.py`: Qwen directs, never narrates (Gholam's text stays the story): per paragraph a layout and
+  ≤6 pieces with cue words, ≤3 moves; every piece checked on its own (`tidy`). Local Qwen 4B: ~90 s a story, scenes kept.
+- [x] `src/scripts/explainer.ts`: canvas stage, row/column tree fitted to h/v/s, entrances per kind, arrows with
+  packets, camera push, strike/tick/highlight, lit captions, soft hits over the film's bed. Video sheet «توضیحی».
+- [x] Crawl (last step of the second pass) and backfill (14 days) run it; tests (pytest + e2e).
+- [ ] Watch the first runner answers (9B): how many stories `failed`, which checks drop most (the step's log).
+- [ ] Maybe: publish explainers too (R2 `<id>-<shape>-x.mp4`, a cinema filter) once they look right on real stories.
+
 ## Progress (2026-12-09): the failed-run emails, work lost between runs
 
 - [x] **The emails** (4 failed `site` runs, 12-07 → 12-08): "Commit the model's headlines/extras" failed on «Invalid

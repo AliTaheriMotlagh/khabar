@@ -122,6 +122,9 @@ jobs:
               [ "$gloss" -gt 0 ] && [ "$(budget)" -gt 600 ] && GLOSSARY_BUDGET=$(( $(budget) - 420 )) run_step python -m pipeline.glossary
               # The threads' names and backgrounds (pipeline/threads.py), a few minutes per chunk.
               [ "$(budget)" -gt 600 ] && THREADS_BUDGET=300 run_step python -m pipeline.threads
+              # The explainer films of the last two weeks (pipeline/explainer.py), ≤15 minutes a chunk, never alone:
+              # they don't keep the chain going.
+              [ "$(budget)" -gt 1200 ] && EXPLAINER_BUDGET=900 run_step python -m pipeline.explainer --all
               commit "extras" && changed=1
             fi
             # Nothing came out of a whole step (every answer failed the checks): don't loop on it.

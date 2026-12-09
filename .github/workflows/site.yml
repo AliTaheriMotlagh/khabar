@@ -136,10 +136,12 @@ jobs:
           threads=$(python -m pipeline.threads --pending)
           # «بررسی بیشتر» (pipeline/research.py): the web around each new story, refreshed while it's new.
           research=$(python -m pipeline.research --pending)
+          # The explainer film's direction (pipeline/explainer.py): stories of the last 3 days not directed yet.
+          explainer=$(python -m pipeline.explainer --pending)
           # New stories also need their vectors (related stories) and the podcast's host lines.
           news=$([ '${{ steps.commit.outputs.changed }}' = true ] && echo 1 || echo 0)
           echo "core=$core" | tee -a "$GITHUB_OUTPUT"
-          echo "pending=$((core + en + more + threads + research + news))" | tee -a "$GITHUB_OUTPUT"
+          echo "pending=$((core + en + more + threads + research + explainer + news))" | tee -a "$GITHUB_OUTPUT"
       - uses: actions/cache@v6
         if: steps.ai.outputs.pending > 0
         with:
@@ -195,7 +197,7 @@ jobs:
           SITE: ${{ vars.API_URL || 'https://blog.remixt.app' }}
           LATEST: ${{ steps.latest.outputs.latest }}
 
-      - name: AI, second pass (extras, voices' names, related, threads, podcast, video summaries, comment checks)
+      - name: AI, second pass (extras, voices' names, related, threads, podcast, video summaries, comment checks, explainers)
         if: steps.ai.outputs.pending > 0
         continue-on-error: true
         timeout-minutes: 22
@@ -223,6 +225,9 @@ jobs:
           GLOSSARY_BUDGET=160 step 190 python -m pipeline.glossary
           # Last: the web around each story and the model's background for it (free sources, no keys but GitHub's).
           step 300 python -m pipeline.research
+          # After everything else, with what's left: the explainer films' scenes, important stories first (~1–3 min each;
+          # each saved as it's done, so a cut-off step keeps them).
+          EXPLAINER_BUDGET=200 step 240 python -m pipeline.explainer
       - name: Commit the extras
         id: commit_more
         if: steps.ai.outputs.pending > 0

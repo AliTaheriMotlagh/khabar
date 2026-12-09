@@ -123,6 +123,40 @@ await check('video: made in the background — the floating frame, then «ready�
   await p.close();
 });
 
+// The explainer (src/scripts/explainer.ts): the newest story the model directed (data/explainers/), if any yet.
+const explained = fs.existsSync('data/explainers')
+  ? fs.readdirSync('data/explainers').map((f) => Number(f.replace('.json', ''))).filter((id) => {
+    try {
+      return !!JSON.parse(fs.readFileSync(`dist/p/${id}/card.json`, 'utf8')).explain;
+    } catch {
+      return false;
+    }
+  }).sort((a, b) => b - a)[0]
+  : undefined;
+if (explained) {
+  await check('video: the explainer — offered in the setup, made as a reel, plays', async () => {
+    const href = `/p/${explained}/`;
+    const { p, errors } = await page(href);
+    await p.evaluate(([c, href]) => import(`/_astro/${c}`).then((m) => void m.setupVideo(href, { shape: 'v', mode: 'explain' }, false)), [videoChunk, href]);
+    await p.waitForSelector('#video-sheet[open] [data-vs-pick-mode="explain"]:not([hidden])', { timeout: 10000 });
+    assert.equal(await p.locator('#video-sheet [data-vs-pick-mode="explain"]').getAttribute('aria-checked'), 'true');
+    assert.ok(await p.locator('#video-sheet [data-vs-parts-box]').isHidden(), 'no parts to leave out');
+    await makeVideo(p, href, 'v', 'explain');
+    await p.waitForSelector('#video-sheet [data-vs-done]:not([hidden])', { timeout: 240000 });
+    assert.equal(await p.locator('#video-sheet [data-vs-title-text]').textContent(), 'فیلم توضیحی');
+    const v = await p.evaluate(async () => {
+      const el = document.querySelector('[data-vs-video]');
+      await new Promise((r) => (el.readyState >= 1 ? r() : el.addEventListener('loadedmetadata', r, { once: true })));
+      return { w: el.videoWidth, h: el.videoHeight, d: el.duration };
+    });
+    assert.ok(v.w === 1080 && v.h === 1920, `vertical 1080×1920, got ${v.w}×${v.h}`);
+    assert.ok(v.d > 5, `a few seconds at least, got ${v.d}`);
+    assert.ok(await p.locator('[data-vs-public]').isHidden(), 'only the news film is published');
+    assert.deepEqual(errors, []);
+    await p.close();
+  });
+}
+
 if (videos[0]) {
   await check('videos: an episode is a lesson — one tab at a time, a chapter ticked and notes kept on the device', async () => {
     const { p, errors } = await page(`/videos/${videos[0]}/`);

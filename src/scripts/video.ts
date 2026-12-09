@@ -99,6 +99,9 @@ type Card = {
   /** The short film's shots (src/lib/posts.ts filmPlan, drawn by src/scripts/film.ts), the source's own video, and
    *  what a newscast shows around the story (status, ticker…). */
   film?: { src?: FilmSrc; clip?: FilmClipJson; meta?: FilmMeta; shots: FilmShotJson[] };
+  /** The explainer film (src/lib/posts.ts explainPlan, drawn by src/scripts/explainer.ts): the film's lines that are the
+   *  story (`line`: their number among the film's lines), each with its directed scene (`data`) or null. */
+  explain?: { shots: FilmShotJson[] };
   cover?: string | null; coverAlt?: string | null;
   importance?: number;
 };
@@ -374,7 +377,7 @@ async function buildFilm(card: Card, pics: Map<string, ImageBitmap | null>, engi
 }
 
 // ---------- which lines, in which plan: the full story, or the short one (PLAN.md P1-C) ----------
-export type Mode = 'short' | 'full' | 'film';
+export type Mode = 'short' | 'full' | 'film' | 'explain';
 /** The lines a video says, as /api/tts reads them: the story's [title, ...body, why] (by index), or the 60-second
  *  script [hook, 3 points, why] (`?id=&k=clip&n=`), or an episode teaser's lines (`?vid=&i=`). */
 function spokenLines(card: Card): string[] {
@@ -1351,7 +1354,7 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
   pic.classList.toggle('has-clip', !!card.film?.clip);
   $('[data-vs-hero-kicker]', setup)!.textContent = [card.film?.meta?.type ?? card.tag, card.source].filter(Boolean).join(' · ');
   $('[data-vs-hero-title]', setup)!.textContent = card.title;
-  const has = (m: Mode) => (m === 'film' ? !!card.film?.shots.length : m === 'short' ? !!card.clip || card.kind === 'digest' : true);
+  const has = (m: Mode) => (m === 'film' ? !!card.film?.shots.length : m === 'explain' ? !!card.explain?.shots.some((s) => s.data) && !!card.film : m === 'short' ? !!card.clip || card.kind === 'digest' : true);
   if (!has(sel.mode)) sel.mode = has('film') ? 'film' : 'full';
   // Shapes and kinds.
   const pickShape = (shape: Shape) => {
@@ -1412,25 +1415,26 @@ export async function setupVideo(href: string, opts?: Choice, watchPublished = t
     for (const b of setup.querySelectorAll<HTMLButtonElement>('[data-vs-pick-shape]')) b.setAttribute('aria-checked', String(b.dataset.vsPickShape === sel.shape));
     for (const b of setup.querySelectorAll<HTMLButtonElement>('[data-vs-pick-mode]')) b.setAttribute('aria-checked', String(b.dataset.vsPickMode === sel.mode));
     const film = sel.mode === 'film';
+    const explain = sel.mode === 'explain';
     $('[data-vs-parts-box]', setup)!.hidden = !film || !present.length;
-    $('[data-vs-look-box]', setup)!.hidden = !film;
+    $('[data-vs-look-box]', setup)!.hidden = !film && !explain;
     for (const b of parts.querySelectorAll<HTMLButtonElement>('[data-part]')) b.setAttribute('aria-pressed', String(!sel.off.includes(b.dataset.part!)));
     for (const b of setup.querySelectorAll<HTMLButtonElement>('[data-vs-opt]')) {
       b.setAttribute('aria-pressed', String(sel.look[b.dataset.vsOpt as keyof typeof LOOK]));
       // A reel has no ticker (its bottom is the app's buttons).
-      b.hidden = b.dataset.vsOpt === 'ticker' && (sel.shape === 'v' || !card.film?.meta?.ticker.length);
+      b.hidden = (b.dataset.vsOpt === 'ticker' && (explain || sel.shape === 'v' || !card.film?.meta?.ticker.length)) || (b.dataset.vsOpt === 'anchor' && explain);
     }
     $('[data-vs-hero]', setup)!.dataset.shape = sel.shape;
     // About how long: the lines it will say, at the voices' pace (~14 characters a second), plus its opening/closing.
-    const said = film ? F.pickShots(shots, new Set(present.map((p) => p.key).filter((k) => !sel.off.includes(k)))).flatMap((s) => s.say).join(' ').length : sel.mode === 'short' && card.clip ? [card.clip.hook, ...card.clip.points, card.clip.why].join(' ').length : [card.title, ...card.body, card.why ?? ''].join(' ').length;
-    const secs = Math.round(said / 14 + (film ? 9 : 6));
+    const said = explain ? card.explain!.shots.flatMap((s) => s.say).join(' ').length : film ? F.pickShots(shots, new Set(present.map((p) => p.key).filter((k) => !sel.off.includes(k)))).flatMap((s) => s.say).join(' ').length : sel.mode === 'short' && card.clip ? [card.clip.hook, ...card.clip.points, card.clip.why].join(' ').length : [card.title, ...card.body, card.why ?? ''].join(' ').length;
+    const secs = Math.round(said / 14 + (film ? 9 : explain ? 7 : 6));
     const length = secs < 60 ? `حدود ${fmtNum(secs)} ثانیه` : `حدود ${fmtNum(Math.round(secs / 60))} دقیقه`;
     const who = voiceName();
     $('[data-vs-hero-meta]', setup)!.textContent = `${length} · ${SHAPE_FA[sel.shape]}`;
     $('[data-vs-voice-name]', setup)!.textContent = who
       ? `روایت: ${who}${film && sel.look.anchor ? ` · مجری: ${host === 'p' ? 'پریسا' : 'داش غلام'} (هم‌صدا با راوی)` : ''}`
       : 'صدای فارسی‌ای که در فایل بماند روی این دستگاه نیست: ویدیو بی‌صدا ساخته می‌شود، یا یکی دانلود کنید.';
-    $('[data-vs-go-text]', d)!.textContent = film ? 'ساختن فیلم' : 'ساختن ویدیو';
+    $('[data-vs-go-text]', d)!.textContent = film || explain ? 'ساختن فیلم' : 'ساختن ویدیو';
   }
   refresh();
   // Ready only once the picks are drawn: the voice check above can take seconds (a sheet with no kind picked, or e2e
@@ -1535,11 +1539,12 @@ export async function makeVideo(href: string, ac: AudioContext | null = null, as
     const want = choice(opts);
     stage.dataset.shape = want.shape;
     const full = await cardOf(href);
-    const filmed = want.mode === 'film' && !!full.film?.shots.length;
-    const short = !filmed && want.mode === 'short' ? shortCard(full) : null;
-    const mode: Mode = filmed ? 'film' : short ? 'short' : 'full';
+    const explained = want.mode === 'explain' && !!full.film && !!full.explain?.shots.some((s) => s.data);
+    const filmed = (want.mode === 'film' || (want.mode === 'explain' && !explained)) && !!full.film?.shots.length;
+    const short = !filmed && !explained && want.mode === 'short' ? shortCard(full) : null;
+    const mode: Mode = explained ? 'explain' : filmed ? 'film' : short ? 'short' : 'full';
     const look: FilmOpts = { host: voiceHost(engine), ...want.look };
-    const key = `${href} ${want.shape} ${mode} ${engine} ${chosenVoice()}${mode === 'film' ? ` ${[...want.off].sort().join(',')} ${Object.entries(look).map(([k, v]) => (v === true ? k : v === false ? '' : v)).join('')}` : ''}`;
+    const key = `${href} ${want.shape} ${mode} ${engine} ${chosenVoice()}${mode === 'film' || mode === 'explain' ? ` ${[...want.off].sort().join(',')} ${Object.entries(look).map(([k, v]) => (v === true ? k : v === false ? '' : v)).join('')}` : ''}`;
     if (made?.key === key) return made.show();
     const hit = await kept(key);
     if (hit) {
@@ -1547,11 +1552,16 @@ export async function makeVideo(href: string, ac: AudioContext | null = null, as
       return made.show();
     }
     let made1: { blob: Blob; total: number; silent: boolean; card: Card; cover: Blob | null };
-    if (mode === 'film') {
+    if (mode === 'film' || mode === 'explain') {
       const F = await import('./film');
-      const all = numbered(full.film!.shots);
+      // The explainer says the film's own lines (each shot carries its `line`), drawn by src/scripts/explainer.ts: no
+      // parts to leave out, no source video, its own opening and closing.
+      const E = mode === 'explain' ? await import('./explainer') : null;
+      const all = E ? full.explain!.shots : numbered(full.film!.shots);
       const parts = new Set(F.FILM_PARTS.map((p) => p.key).filter((k) => !want.off.includes(k)));
-      const picked = F.pickShots(all, parts);
+      const picked = E ? all : F.pickShots(all, parts);
+      const [INTRO_S, OUTRO_S] = E ? [E.EX_INTRO, E.EX_OUTRO] : [F.FILM_INTRO, F.FILM_OUTRO];
+      const paint = (ctx: CanvasRenderingContext2D, v: FilmVideo) => (E ? E.explainerPainter(ctx, W, H, v) : F.filmPainter(ctx, W, H, v));
       const fc = filmCard(full);
       $('[data-vs-skel]', stage)!.textContent = full.title;
       useShape(want.shape);
@@ -1559,7 +1569,7 @@ export async function makeVideo(href: string, ac: AudioContext | null = null, as
       say('آوردن تصویرها…', 0.03);
       const wanted = new Map(picked.flatMap((c) => c.pics).map((a) => [a[0], a]));
       const avatarAt = full.film!.src?.avatar ?? null;
-      const clip = parts.has('footage') && picked.some((s) => s.vid) ? full.film!.clip : undefined;
+      const clip = !E && parts.has('footage') && picked.some((s) => s.vid) ? full.film!.clip : undefined;
       let got = 0;
       const [list, avatar, footage] = await Promise.all([
         Promise.all([...wanted.values()].map((a) => picture(a).then((b) => (say('آوردن تصویرها…', 0.03 + (0.05 * ++got) / Math.max(1, wanted.size), got / Math.max(1, wanted.size)), b)))),
@@ -1579,22 +1589,22 @@ export async function makeVideo(href: string, ac: AudioContext | null = null, as
         const ct = F.clipTimeAt(v, t);
         if (ct != null) await footage.seek(ct);
       } : undefined);
-      const draft = shell(await buildFilm({ ...fc, film: { ...full.film!, shots: picked } }, pics, null, () => {}, lines, F.FILM_INTRO, F.FILM_OUTRO));
-      preview(draft, stop, (ctx) => F.filmPainter(ctx, W, H, draft), before(draft));
+      const draft = shell(await buildFilm({ ...fc, film: { ...full.film!, shots: picked } }, pics, null, () => {}, lines, INTRO_S, OUTRO_S));
+      preview(draft, stop, (ctx) => paint(ctx, draft), before(draft));
       step('voice');
       say(engine ? 'ساختن روایت…' : 'آماده کردن متن…', 0.08);
-      const film = shell(await buildFilm({ ...fc, film: { ...full.film!, shots: picked } }, pics, engine, (p) => say('ساختن روایت با صدای فارسی…', 0.08 + p * 0.37, p), lines, F.FILM_INTRO, F.FILM_OUTRO));
+      const film = shell(await buildFilm({ ...fc, film: { ...full.film!, shots: picked } }, pics, engine, (p) => say('ساختن روایت با صدای فارسی…', 0.08 + p * 0.37, p), lines, INTRO_S, OUTRO_S));
       if (stop.aborted) return;
       // The clip's own sound, under the shots it plays in.
       if (footage) for (const s of film.scenes) if (s.clipAt != null) {
         const pcm = await footage.sound(s.clipAt, Math.min(footage.duration, s.clipAt + (s.to - s.from)), RATE);
         if (pcm) film.nat.push({ at: s.from, pcm });
       }
-      const sound = engine ? F.filmSound(film, RATE) : null;
+      const sound = engine ? (E ? E.explainerSound(film, RATE) : F.filmSound(film, RATE)) : null;
       const canvas = document.createElement('canvas');
       canvas.width = W;
       canvas.height = H;
-      const draw = F.filmPainter(canvas.getContext('2d', { alpha: false })!, W, H, film);
+      const draw = paint(canvas.getContext('2d', { alpha: false })!, film);
       previewing++;
       show(canvas, 'frames');
       step('frames');
@@ -1606,7 +1616,8 @@ export async function makeVideo(href: string, ac: AudioContext | null = null, as
         blob = await record(v, canvas, draw, frames, stop, ac, before(film));
       }
       if (stop.aborted) return;
-      made1 = { blob, total: film.total, silent: !sound, card: full, cover: await filmCover(F, film) };
+      // Only the news film is published (its cover is the cinema's poster); the explainer stays the reader's.
+      made1 = { blob, total: film.total, silent: !sound, card: full, cover: E ? null : await filmCover(F, film) };
     } else {
     const card = short?.card ?? full;
     $('[data-vs-skel]', stage)!.textContent = card.title;
@@ -1772,7 +1783,7 @@ function done(card: Card, blob: Blob, seconds: number, silent: boolean, href: st
   const ext = blob.type.includes('mp4') ? 'mp4' : 'webm';
   const file = new File([blob], `khabar-${card.id || card.vid}-${shape}.${ext}`, { type: blob.type.split(';')[0] });
   view('done');
-  $('[data-vs-title-text]', d)!.textContent = mode === 'film' ? 'فیلم خبر' : 'ویدیوی خبر';
+  $('[data-vs-title-text]', d)!.textContent = mode === 'film' ? 'فیلم خبر' : mode === 'explain' ? 'فیلم توضیحی' : 'ویدیوی خبر';
   $('[data-vs-bg]', d)!.hidden = true;
   stage.querySelector('canvas')?.remove();
   showing = null;
