@@ -19,17 +19,27 @@
   "date": "2026-12-09T00:26:23+00:00"
  },
  "ai": {
+  "title": "پژوهش METR: ابزارهای هوش مصنوعی کدنویسی را ۱۹ درصد کندتر می‌کنند",
+  "short": "هوش مصنوعی کدنویسی کندتر",
+  "topics": [
+   "کدنویسی",
+   "آنتروپیک"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "cae92dc6a0a7",
+  "speech": {
+   "v": 1,
+   "src": "66af51e2fd39",
+   "added": 8
+  },
   "en": {
    "title": "AI coding tools make experienced open-source developers 19% slower",
    "short": "AI tools slow experienced developers by 19%",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "70de96f79fc3"
-  },
-  "speech": {
-   "v": 1,
-   "src": "66af51e2fd39",
-   "added": 8
   }
  },
  "links": [
