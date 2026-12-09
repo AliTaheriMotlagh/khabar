@@ -3246,16 +3246,13 @@
    "study": {
     "v": 1,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "map"
-    ],
     "skipped": [
      "cards",
+     "map",
      "quiz",
      "words"
     ]
-   },
-   "retry": "map"
+   }
   },
   {
    "id": "y2eq3_lmqlw",
@@ -11050,7 +11047,7 @@
   }
  ],
  "took": {
-  "notes": 226,
+  "notes": 203,
   "core": 630,
   "chapters": 731,
   "story": 799,
@@ -11058,6 +11055,6 @@
   "words": 385,
   "quiz": 330,
   "cards": 346,
-  "map": 410
+  "map": 315
  }
 }
