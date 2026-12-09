@@ -51,5 +51,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-09T03:14:46+00:00"
+ "updated": "2026-12-09T03:14:46+00:00",
+ "ai": {
+  "title": "گفته‌های غیررسمی: اوپن‌ای‌آی قصد عرضه سری GPT-6.3 را دارد",
+  "short": "خبر GPT-6.3 اوپن‌ای‌آی",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4b21dc815fae",
+  "en": {
+   "title": "OpenAI plans to release GPT-6.3 variants soon",
+   "short": "OpenAI plans to release GPT-6.3 variants soon",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "eadcced6f494"
+  }
+ }
 }
