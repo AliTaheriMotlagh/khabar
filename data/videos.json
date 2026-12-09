@@ -3804,16 +3804,43 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "extras"
-    ],
     "story": [
      "ویدیو با مقدمه‌ای کوتاه درباره اولین لایو و برنامه‌ریزی آن آغاز می‌شود که شامل ۲۰ دقیقه صحبت درباره اخبار و ۲۰ دقیقه دیگر درباره یک کانسپت جدید همراه با دمو است. سخنران در ابتدای کار برای تست کیفیت، محتوای ضبط شده را به صورت زنده پخش می‌کند و متعهد می‌شود سوالات مفید مخاطبان را حتماً پاسخ دهد.",
      "در بخش اول، بحث بر سر این است که کجاها نباید از هوش مصنوعی استفاده کرد؛ تصمیم نهایی و مسئولیت در حوزه‌هایی مانند پزشکی و تراپیست همچنان باید بر عهده انسان باشد. مخاطبان مثال زدند که هوش مصنوعی نمی‌تواند جایگزین پزشک شود و جستجوی گوگل توسط پزشک با جستجوی خود فرد تفاوت ماهوی دارد.",
      "سخنران توضیح می‌دهد که استفاده از ابزارهای هوش مصنوعی برای مدیریت مکالمات ممکن است باعث شود افراد نتوانند به صورت مستقل تصمیم بگیرند و یادگیری عمیق نیازمند زمان است. همچنین اشاره می‌شود که اعتماد به نفس کاذب ناشی از یادگیری عمیق می‌تواند باعث کاهش مهارت‌های انسانی مانند ارتباطات و ماهیچه‌هایی شود که با تمرین ساخته می‌شوند.",
      "در ادامه به هنر و خلاقیت و تربیت فرزند اشاره می‌شود که در آن‌ها هوش مصنوعی فاقد داستان پشت اثر و ارزش تلاش هنرمند انسانی است. بحث به سمت مدیریت و کدنویسی می‌رود که کدنویسی مانند یک ماهیچه است و عدم تمرین آن باعث ضعیف‌تر شدن مهارت فرد می‌شود.",
      "سخنران به مدل ناشناس OX Alpha اشاره می‌کند که روزانه ۱۰ تریلیون توکن به صورت رایگان ارائه می‌دهد و فاقد دیتا ریتنشن است. همچنین مدل Qwen 27B معرفی می‌شود که نشان می‌دهد ۲۷ میلیارد پارامتر برای هوشمندی قابل توجه کافی است و حتی بهتر از مدل‌های بزرگتری عمل می‌کند."
-    ]
+    ],
+    "quotes": [
+     "اگرچه هوش مصنوعی می‌تواند مشاوره دهد، اما تصمیم‌گیری نهایی باید توسط انسان گرفته شود.",
+     "اعتماد به نفس کاذب ناشی از یادگیری عمیق می‌تواند باعث کاهش مهارت‌های انسانی مانند ارتباطات شود.",
+     "مهم‌ترین مهارت برای ساخت محصول بهتر با هوش مصنوعی، خودِ ساخت محصول است، زیرا هوش مصنوعی صرفاً ابزاری است.",
+     "به جای تخصص‌گرایی، بهتر است به عنوان یک عمومی‌گرا عمل کنید تا بتوانید از هوش مصنوعی در حوزه‌های مختلف برای یافتن شغل استفاده نمایید."
+    ],
+    "names": [
+     "OX Alpha",
+     "Qwen 27B",
+     "K3.8T",
+     "Moderna",
+     "Generalist GEN-1.5",
+     "Claude Code",
+     "Unsloth"
+    ],
+    "takeaways": [
+     "در حوزه‌های حساسی مانند پزشکی و تراپیست، تصمیم‌گیری نهایی و مسئولیت همیشه باید بر عهده انسان باشد.",
+     "برای حفظ مهارت‌های انسانی و جلوگیری از اعتماد به نفس کاذب، باید زمان کافی برای تمرین عمیق و یادگیری اختصاصی صرف کنید.",
+     "به جای تمرکز بر تخصص‌گرایی، به عنوان یک عمومی‌گرا (Generalist) عمل کنید تا در بازار کار آینده امن‌تر باشید.",
+     "مهم‌ترین مهارت در عصر هوش مصنوعی، توانایی ساخت محصول است، نه صرفاً تسلط بر ابزارها یا تئوری‌ها."
+    ],
+    "teaser": {
+     "hook": "آیا هوش مصنوعی قرار است جایگزین پزشک شود یا فقط یک ابزار کمکی؟",
+     "points": [
+      "چرا نباید در تصمیم‌گیری‌های حیاتی به AI تکیه کرد؟",
+      "معرفی مدل ناشناس OX Alpha و مدل قدرتمند Qwen 27B",
+      "تفاوت مهندسی گراف با روش‌های خطی سنتی"
+     ],
+     "why": "این ویدیو مرزهای جدید هوش مصنوعی و نقش انسان را با مثال‌های واقعی و دموهای عملی بررسی می‌کند."
+    }
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه: اولین لایو | Intro: the first live stream\n1:53 کجاها نباید از AI استفاده کنیم؟ | Where shouldn't we use AI?\n3:22 تصمیم نهایی و مسئولیت با انسانه | The final decision and responsibility stay human\n4:14 پزشک و تراپیست | Doctors and therapists\n6:13 ارتباط با آدم‌ها و ماهیچه‌هایی که ضعیف می‌شن | Human connection and the muscles we lose\n7:16 یادگیری عمیق و اعتماد به نفس کاذب | Deep learning and false confidence\n9:21 هنر و خلاقیت | Art and creativity\n10:53 تربیت فرزند، مدیریت، کتاب خوندن و کد زدن | Parenting, management, reading and coding\n12:35 سؤال: دستیار شخصی با داده‌های شخصی | Q: a personal assistant on your own data\n14:24 مدل ناشناس OX Alpha و توکن رایگان | The mystery OX Alpha model and its free tokens\n17:43 Artificial Analysis Intelligence Index و Qwen 27B | The Artificial Analysis index and Qwen 27B\n19:22 واقعاً چند میلیارد پارامتر لازم داریم؟ | How many parameters do we really need?\n20:36 Claude و طراحی پروتئین | Claude for protein engineering\n23:52 واکسن شخصی‌سازی‌شده‌ی سرطان Moderna | Moderna's personalized cancer vaccine\n27:10 چرا خبرها سرطان رو به AI ربط می‌دن؟ | Why the headlines credit AI\n29:18 Generalist GEN-1.5 و in-context learning در رباتیک | Generalist GEN-1.5 and in-context learning for robots\n31:52 مسابقات ربات‌های انسان‌نمای چین | China's humanoid robot games\n33:01 پرسش و پاسخ: مدل بهتر، کار خوب یا بد؟ | Q&A: is a better model good or bad?\n34:28 توصیه برای دانشجوهای پزشکی | Advice for medical students\n35:28 PhD در AI یا علوم اعصاب؟ | A PhD in AI or neuroscience?\n36:45 فاین‌تیون کردن مدل، Unsloth و LoRA | Fine-tuning, Unsloth and LoRA\n37:39 مهم‌ترین مهارت: ساختن محصول | The key skill: building the product\n38:06 AI و آینده‌ی بازار کار | AI and the job market\n40:16 از prompt engineering تا context engineering | From prompt engineering to context engineering\n41:08 harness | The harness\n41:41 loop engineering و /goal در Claude Code | Loop engineering and /goal in Claude Code\n43:35 مشکل loop و context rot | The problem with loops: context rot\n44:00 graph engineering چیه؟ | What is graph engineering?\n45:31 dynamic workflows در Claude Code | Dynamic workflows in Claude Code\n47:47 دمو: ساختن خبرنامه‌ی AI با dynamic workflow | Demo: building an AI newsletter with a dynamic workflow\n50:16 سؤال: چیزی جای Transformer رو می‌گیره؟ | Q: will anything replace the Transformer?\n50:52 ایجنت‌های موازی در workflow | Parallel agents in the workflow\n53:11 پرسش و پاسخ: دکترا برای مهاجرت؟ | Q&A: a PhD for immigration?\n54:46 همگام موندن با مقاله‌ها و خبرها | Keeping up with papers and news\n55:46 فرقش با delegate کردن قبلی | How this differs from plain delegation\n56:41 کجا harness لازمه؟ | When do you need a harness?\n57:25 جایگزین ارزون‌تر Claude | Cheaper alternatives to Claude\n58:13 کدوم مسیر شغلی امن‌تره؟ generalist باشید | Which career is safer? Be a generalist\n59:21 مرحله‌ی curate در workflow | The curate step of the workflow\n1:00:05 انتخاب رشته، Figma و سخت‌افزار | Choosing a major, Figma and hardware\n1:01:36 بازار کار C",
    "chapters": [
@@ -3981,7 +4008,8 @@
      "t": 3696,
      "title": "بازار کار C"
     }
-   ]
+   ],
+   "retry": "words"
   },
   {
    "id": "6-SdqFdPVzE",
@@ -11217,7 +11245,7 @@
   "core": 564,
   "chapters": 533,
   "story": 637,
-  "extras": 579,
+  "extras": 543,
   "words": 631,
   "quiz": 602,
   "cards": 360,
