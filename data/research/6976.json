@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic launches Explore feature for sharing Claude tools at work",
+   "site": "9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
+   "date": "2026-12-09T19:15:00+00:00"
+  },
+  {
+   "title": "Anthropic unveils Claude Explore page for finding colleagues’ artifacts",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLVHlheTdoLWU5Rk1ySU1UMWVnMUJLR1ZoNFFtcm9xMjVjT2gzYzdyWkFha3ozQTJmWmprN2NUdGFXaGM2ZUtSX2JfS0wxelJZXzVDaXVqR1liaVoxdFR2YkhJb3A5ZEVlZl9JeGdJdjZCRUhYdXc?oc=5",
+   "date": "2026-12-09T19:35:23+00:00"
+  },
+  {
+   "title": "Anthropic adds a Claude page for finding and reusing coworkers’ AI tools",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa09IbmlMcEktYm5MdUo5WUpoUHotelBnclFUeU43bEpPa0V3UF9mcU9HUWZvcmc3RHpPOEZDeHRCVF9tZDhjbW9Oa0laX0FBeFIwNTNOZXhrODZtbUdxQTlqOVJ6Uy1RaGxJb3dHWEhJdERLdmlkLUxWNGFGTVVNR1NtUnRSSXdpUXJmYUxQX1BOb1kyODNZQnVndWFHc3R0am9TR0J0VDA?oc=5",
+   "date": "2026-12-09T19:27:28+00:00"
+  },
+  {
+   "title": "Anthropic Expands Claude Access as Apple Prepares AI Integration",
+   "site": "www.suaralandak.co.id",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WREc4YmV5RjVYeTFlRGRjRTl0OWhGMzd2YmNQZEYzUEZIV1ZlM0FwZWtmMkNKNmkwczFHR2p5UGZRTU9iUjkySlZxaEVDaHdGMlEwVXFQWEJoNWJvaHRrb0p2VEdZM1RSWGhrMGJ0MER3bW5SRXI2eUtEN1NuYWM?oc=5",
+   "date": "2026-12-09T19:33:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T19:59:06+00:00",
+ "q": "Claude introduces Explore page for sharing and finding artifacts",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا قابلیت اشتراک‌گذاری آرتیفکت‌ها در نسخه‌های موبایل کلود نیز فعال خواهد شد؟",
+    "search": "Claude Explore mobile app availability"
+   },
+   {
+    "q": "آیا کاربران رایگان در آینده به پروفایل عمومی در بخش Explore دسترسی خواهند یافت؟",
+    "search": "Claude Explore free tier public profile"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "fd6a62dce1c6"
+ }
+}
