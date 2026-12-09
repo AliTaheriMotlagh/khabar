@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "src": "fb78fc1cd525",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "SHIFTS",
+     "tone": "accent",
+     "at": "SHIFTS"
+    },
+    {
+     "kind": "stamp",
+     "text": "خاموش شد",
+     "tone": "bad",
+     "at": "خاموش"
+    },
+    {
+     "kind": "box",
+     "text": "وزارت خارجه آمریکا",
+     "sub": "سامانه مالی",
+     "icon": "globe",
+     "at": "وزارت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پست AndrewCurran_",
+     "sub": "منبع خبر",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "پول به دنیا",
+     "icon": "money",
+     "at": "پول"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مسکن و حقوق",
+     "sub": "پرداخت پایه",
+     "icon": "doc",
+     "at": "مسکن"
+    },
+    {
+     "kind": "box",
+     "text": "حمل‌ونقل و مدرسه",
+     "icon": "bolt",
+     "at": "مدرسه"
+    },
+    {
+     "kind": "box",
+     "text": "دیپلمات‌ها",
+     "icon": "user",
+     "at": "دیپلمات‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "استفاده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شناسایی رخنه",
+     "icon": "lock",
+     "at": "شناسایی"
+    },
+    {
+     "kind": "box",
+     "text": "بستن حفره",
+     "icon": "code",
+     "tone": "ok",
+     "at": "بسته"
+    },
+    {
+     "kind": "box",
+     "text": "راه جایگزین",
+     "sub": "ادامه پرداخت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جایگزین"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وزارت خارجه",
+     "sub": "هک شده",
+     "icon": "globe",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "نیروی هوایی",
+     "sub": "پنتاگون و اف‌بی‌آی",
+     "icon": "globe",
+     "tone": "bad",
+     "at": "نیروی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "قفل دیجیتال",
+     "sub": "کار راحتی نیست",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "قفل"
+    },
+    {
+     "kind": "stamp",
+     "text": "آب‌ها از آسیاب",
+     "at": "آب‌ها"
+    }
+   ]
+  }
+ ]
+}

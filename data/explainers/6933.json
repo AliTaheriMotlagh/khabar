@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "src": "21e549a29b76",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "جایگزین آیلتس و تافل",
+     "tone": "accent",
+     "at": "جایگزین"
+    },
+    {
+     "kind": "box",
+     "text": "دانشگاه‌های کانادا",
+     "sub": "پذیرش ایرانی‌ها",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "کانادایی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ایکس"
+    },
+    {
+     "kind": "box",
+     "text": "لیست لینکدین",
+     "sub": "نوشته مهدی واعظی",
+     "icon": "doc",
+     "at": "لینکدین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "لیستی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "UBC، اتاوا، کارلتون",
+     "sub": "مدرک Oxford ELLT",
+     "icon": "model",
+     "tone": "ok",
+     "at": "UBC"
+    },
+    {
+     "kind": "box",
+     "text": "کنکوردیا",
+     "sub": "مدرک Oxford ELLT",
+     "icon": "model",
+     "tone": "ok",
+     "at": "کنکوردیا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "UBC"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اپلای بدون نمره",
+     "sub": "دانشگاه منیتوبا",
+     "icon": "doc",
+     "at": "اپلای"
+    },
+    {
+     "kind": "box",
+     "text": "تحویل مدرک بعداً",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "بعداً"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تحویل"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارشناسی (TMU)",
+     "sub": "بررسی پرونده",
+     "icon": "user",
+     "at": "کارشناسی"
+    },
+    {
+     "kind": "box",
+     "text": "تحصیلات تکمیلی",
+     "sub": "Oxford ELLT",
+     "icon": "model",
+     "tone": "ok",
+     "at": "تکمیلی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تکمیلی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "موقتی و متفاوت",
+     "at": "موقتی"
+    }
+   ]
+  }
+ ]
+}

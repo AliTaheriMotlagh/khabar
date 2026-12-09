@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "95d797ac3a25",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "کنترل تله‌پاتیک بازوی رباتیک",
+     "tone": "accent",
+     "at": "تله‌پاتیک"
+    },
+    {
+     "kind": "box",
+     "text": "حساب رسمی نورالینک",
+     "sub": "پست جدید",
+     "icon": "user",
+     "at": "نورالینک"
+    },
+    {
+     "kind": "stamp",
+     "text": "تجربه شخصی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داوطلبان کارآزمایی",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "نتایج آینده",
+     "icon": "chart",
+     "at": "آینده"
+    },
+    {
+     "kind": "box",
+     "text": "مرحله تحقیقاتی",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "تحقیقاتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نتایج"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "نگرفتن"
+    }
+   ]
+  }
+ ]
+}
