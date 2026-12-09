@@ -10,10 +10,46 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "gf43hhd/Qwen2.5-0.5B-Instruct-Gensyn-Swarm-armored_zealous_giraffe",
+   "url": "https://huggingface.co/gf43hhd/Qwen2.5-0.5B-Instruct-Gensyn-Swarm-armored_zealous_giraffe",
+   "downloads": 1588,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-08T21:34:23+00:00",
+ "at": "2026-12-09T16:34:55+00:00",
  "q": "NVIDIA Parabricks v4.8 speeds DNA RNA alignment",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری چندملیتی آمریکایی با دفتر مرکزی در سانتا کلارا است که در این نسخه جدید ابزار ژنومیکس خود، تمرکز را بر تحلیل داده‌های DNA و RNA با استفاده از پردازنده‌های گرافیکی گذاشته است.",
+  "questions": [
+   {
+    "q": "مفهوم پان‌ژنوم (Pan-genome) در مقایسه با ژنوم مرجع چیست؟",
+    "search": "difference between pan-genome and reference genome"
+   },
+   {
+    "q": "ابزار DeepSAP چه کاربردی در بیوانفورماتیک دارد؟",
+    "search": "DeepSAP RNA splice junction detection"
+   },
+   {
+    "q": "معماری Rubin انویدیا چیست و چه زمانی عرضه می‌شود؟",
+    "search": "NVIDIA Rubin architecture release date"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a8e6360c1412"
+ }
 }
