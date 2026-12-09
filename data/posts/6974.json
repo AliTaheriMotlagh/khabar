@@ -73,5 +73,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-09T18:57:00+00:00"
+ "updated": "2026-12-09T18:57:00+00:00",
+ "ai": {
+  "title": "تیم ساکانا ابزار متن‌باز AutoSim را معرفی کرد: نوشتن شبیه‌ساز علمی از داده‌ها",
+  "short": "AutoSim: شبیه‌ساز از داده",
+  "topics": [
+   "کدنویسی",
+   "علم"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d21040b98bb4",
+  "en": {
+   "title": "AutoSim agents write simulators from data and return executable code",
+   "short": "AutoSim agents write simulators from data",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e4f700683604"
+  }
+ }
 }
