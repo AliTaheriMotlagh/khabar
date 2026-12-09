@@ -16003,16 +16003,28 @@
    "kind": "model"
   },
   {
-   "slug": "denis-shilov",
-   "name_en": "Denis Shilov",
-   "name_fa": "دنیس شیلوف",
+   "slug": "nolan-cublishke",
+   "name_en": "Nolan Cublishke",
+   "name_fa": "نولان کوبلیشکه",
    "kind": "person"
   },
   {
-   "slug": "dst-global-partners",
-   "name_en": "DST Global Partners",
-   "name_fa": "دی‌اس‌تی گلوبال پارتنرز",
-   "kind": "company"
+   "slug": "claude-52",
+   "name_en": "Claude 5.2",
+   "name_fa": "کلود ۵.۲",
+   "kind": "model"
+  },
+  {
+   "slug": "nasa-tess",
+   "name_en": "NASA TESS",
+   "name_fa": "تلسکوپ TESS ناسا",
+   "kind": "product"
+  },
+  {
+   "slug": "subaru-telescope",
+   "name_en": "Subaru Telescope",
+   "name_fa": "تلسکوپ سوبارو",
+   "kind": "product"
   },
   {
    "slug": "perfect",
@@ -16045,10 +16057,16 @@
    "kind": "model"
   },
   {
-   "slug": "nolan-cublishke",
-   "name_en": "Nolan Cublishke",
-   "name_fa": "نولان کوبلیشکه",
+   "slug": "denis-shilov",
+   "name_en": "Denis Shilov",
+   "name_fa": "دنیس شیلوف",
    "kind": "person"
+  },
+  {
+   "slug": "dst-global-partners",
+   "name_en": "DST Global Partners",
+   "name_fa": "دی‌اس‌تی گلوبال پارتنرز",
+   "kind": "company"
   },
   {
    "slug": "planet-9",
@@ -16081,9 +16099,9 @@
    "kind": "product"
   },
   {
-   "slug": "nolan-cubillos",
-   "name_en": "Nolan Cubillos",
-   "name_fa": "نولان کوبیلیشکه",
+   "slug": "nolan-cubellis",
+   "name_en": "Nolan Cubellis",
+   "name_fa": "نولان کوبلیشکه",
    "kind": "person"
   },
   {
@@ -16093,22 +16111,16 @@
    "kind": "company"
   },
   {
-   "slug": "claude-52",
-   "name_en": "Claude 5.2",
-   "name_fa": "کلود ۵.۲",
-   "kind": "model"
-  },
-  {
-   "slug": "nasa-tess",
-   "name_en": "NASA TESS",
-   "name_fa": "تلسکوپ TESS ناسا",
+   "slug": "intelligent-media",
+   "name_en": "Intelligent Media",
+   "name_fa": "رسانه هوشمند",
    "kind": "product"
   },
   {
-   "slug": "subaru-telescope",
-   "name_en": "Subaru Telescope",
-   "name_fa": "تلسکوپ سوبارو",
-   "kind": "product"
+   "slug": "nolan-cubillos",
+   "name_en": "Nolan Cubillos",
+   "name_fa": "نولان کوبیلیشکه",
+   "kind": "person"
   },
   {
    "slug": "upstage",
