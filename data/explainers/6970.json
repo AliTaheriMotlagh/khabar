@@ -1,0 +1,229 @@
+{
+ "v": 1,
+ "src": "5795f6f3aaea",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "LangSmith",
+     "tone": "accent",
+     "at": "لنگ‌چین"
+    },
+    {
+     "kind": "name",
+     "text": "Managed Agents"
+    },
+    {
+     "kind": "stamp",
+     "text": "پس‌زمینه",
+     "tone": "ok",
+     "at": "پس‌زمینه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "لنگ‌چین"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت‌های ماندگار",
+     "sub": "همیشه‌فعال",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "تمرکز روی کار",
+     "sub": "نه زیرساخت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "برن"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توضیح ساده",
+     "sub": "زبان معمولی",
+     "icon": "doc",
+     "at": "ساده"
+    },
+    {
+     "kind": "box",
+     "text": "پایتون/تایپ‌اسکریپت",
+     "sub": "کدنویسی کامل",
+     "icon": "code",
+     "tone": "accent",
+     "at": "پایتون"
+    },
+    {
+     "kind": "box",
+     "text": "نمونه اولیه",
+     "sub": "شخصی‌سازی شده",
+     "icon": "model",
+     "tone": "ok",
+     "at": "اولیه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بسازین"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنین"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "زمان‌بندی خودکار",
+     "at": "زمان‌بندی"
+    },
+    {
+     "kind": "chip",
+     "text": "حافظه ماندگار",
+     "at": "حافظه"
+    },
+    {
+     "kind": "chip",
+     "text": "اتصال به ابزارها",
+     "tone": "ok",
+     "at": "اتصال"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کلود لنگ‌چین",
+     "at": "کلود"
+    },
+    {
+     "kind": "box",
+     "text": "BYOC",
+     "sub": "کلود اختصاصی",
+     "tone": "accent",
+     "at": "BYOC"
+    },
+    {
+     "kind": "box",
+     "text": "سلف‌هاست",
+     "sub": "راه‌اندازی محلی",
+     "tone": "ok",
+     "at": "سلف‌هاست"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "BYOC"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گاردریل",
+     "sub": "کنترل دسترسی",
+     "icon": "lock",
+     "at": "گاردریل"
+    },
+    {
+     "kind": "box",
+     "text": "کلید توقف اضطراری",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "توقف"
+    },
+    {
+     "kind": "stamp",
+     "text": "تا ۳۱ دسامبر",
+     "tone": "accent",
+     "at": "۳۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "شروع"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "لنگ‌چین"
+    },
+    {
+     "kind": "box",
+     "text": "کاربران جدید",
+     "sub": "رایگان تا دسامبر",
+     "icon": "user",
+     "tone": "ok",
+     "at": "کاربران"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "می‌کنند"
+    }
+   ]
+  }
+ ]
+}

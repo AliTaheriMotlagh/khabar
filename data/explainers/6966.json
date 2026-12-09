@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "34b06fdbc634",
+ "src": "33992f5f0ec3",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 8,
  "scenes": [
@@ -20,12 +20,6 @@
      "sub": "فیس‌بوک ریسرچ",
      "icon": "company",
      "at": "متا"
-    },
-    {
-     "kind": "stamp",
-     "text": "مترجم مشترک",
-     "tone": "ok",
-     "at": "مترجم"
     }
    ]
   },
@@ -44,18 +38,10 @@
     {
      "kind": "box",
      "text": "ساختار واحد",
-     "sub": "سیگنال پنج دستگاه",
-     "icon": "model",
+     "sub": "مترجم مشترک",
+     "icon": "code",
      "tone": "accent",
      "at": "ساختار"
-    },
-    {
-     "kind": "box",
-     "text": "تحلیل یکپارچه",
-     "sub": "EEG, MEG, fMRI",
-     "icon": "chart",
-     "tone": "ok",
-     "at": "تحلیل"
     }
    ],
    "acts": [
@@ -63,11 +49,6 @@
      "do": "flow",
      "target": 2,
      "at": "می‌تونه"
-    },
-    {
-     "do": "flow",
-     "target": 3,
-     "at": "کنه"
     }
    ]
   },
@@ -84,22 +65,22 @@
     },
     {
      "kind": "number",
-     "text": "۵۲۶",
-     "sub": "پژوهش",
-     "at": "۵۲۶"
+     "text": "۳۵ هزار",
+     "sub": "نفر آموزش",
+     "at": "۳۵"
     },
     {
-     "kind": "number",
-     "text": "۳۵ هزار",
-     "sub": "نفر",
-     "at": "۳۵"
+     "kind": "chip",
+     "text": "حدس زدن محرک",
+     "tone": "ok",
+     "at": "حدس"
     }
    ],
    "acts": [
     {
      "do": "focus",
      "target": 1,
-     "at": "۱۱۳"
+     "at": "آموزش"
     }
    ]
   },
@@ -117,10 +98,11 @@
     },
     {
      "kind": "box",
-     "text": "۶۰ مدل دیگر",
-     "sub": "رقیب",
+     "text": "مدل‌های رقیب",
+     "sub": "در بخش بالینی",
      "icon": "chart",
-     "at": "۶۰"
+     "tone": "bad",
+     "at": "رقیب"
     }
    ],
    "acts": [
@@ -128,26 +110,29 @@
      "do": "highlight",
      "target": 1,
      "at": "اول"
+    },
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "جلوترن"
     }
    ]
   },
   {
    "p": 4,
-   "layout": "grid",
+   "layout": "figure",
    "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "امواج"
+    },
     {
      "kind": "number",
      "text": "۷۱ درصد",
      "sub": "حروف تایپ‌شده",
-     "tone": "ok",
+     "tone": "accent",
      "at": "۷۱"
-    },
-    {
-     "kind": "number",
-     "text": "۷۹ درصد",
-     "sub": "دقت خواب",
-     "tone": "ok",
-     "at": "۷۹"
     },
     {
      "kind": "number",
@@ -159,9 +144,9 @@
    ],
    "acts": [
     {
-     "do": "check",
-     "target": 3,
-     "at": "تشخیص"
+     "do": "focus",
+     "target": 2,
+     "at": "۷۱"
     }
    ]
   },
@@ -172,8 +157,8 @@
     {
      "kind": "box",
      "text": "کد و مقاله",
-     "sub": "عمومی منتشر شد",
-     "icon": "code",
+     "sub": "عمومی منتشر",
+     "icon": "doc",
      "tone": "ok",
      "at": "عمومی"
     },
@@ -181,6 +166,24 @@
      "kind": "stamp",
      "text": "نسخه بزرگتر",
      "at": "بزرگتر"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Universal Brain Model",
+     "tone": "accent",
+     "at": "Universal"
+    },
+    {
+     "kind": "stamp",
+     "text": "رتبه اول",
+     "tone": "ok",
+     "at": "اول"
     }
    ]
   }
