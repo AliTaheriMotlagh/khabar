@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T23:01:22+00:00",
+ "q": "In our new Alignment Science blog post we present several lines of evidence that",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شده و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "چگونه داده‌های پیش‌آموزش باعث ایجاد رفتارهای ناهمسوی می‌شوند؟",
+    "search": "how pretraining data causes AI misalignment"
+   },
+   {
+    "q": "آیا فیلتر کردن داده‌های پرخطر در پیش‌آموزش کافی است؟",
+    "search": "is filtering risky pretraining data sufficient for alignment"
+   },
+   {
+    "q": "آنتروپیک چه راهکارهایی برای مقابله با درهای پشتی پیشنهاد داده است؟",
+    "search": "Anthropic solutions for backdoor attacks in LLMs"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "43f6442b6a62"
+ }
+}
