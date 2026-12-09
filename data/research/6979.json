@@ -1,0 +1,60 @@
+{
+ "coverage": [
+  {
+   "title": "Claude Explore Page: Find Colleagues Artifacts (Beta)",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkc4dFcxNVlFWEJMSmFoVm9hWmE3VTlGeTBZQnNLd2VlbTc1YUExSG5hNnh3LVpnRXVDT2E3MkptXzUtS1BUMU5VQnBKaTVDSDF6bWxmSng1UXd4VWxzcWxGOHE2ZlQzYUFpVkR0b2FrX0ZvVlVyYkYwZnI5c05MYVVON2E3QTZpbVQzWFl0eHB5QXV0NXZj?oc=5",
+   "date": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Appy Pie Launches ChatGPT and Claude Plugins to Build Native Mobile Apps Through Conversation",
+   "site": "PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTVZ0MkRvT01Nd2pkWmhjZUdVb3Z6V3FfRjluLWsyZk9DSUhuZU5FN0Vzd0RBRjFZSlFkUW9EUzR4c2lRdkJ2MlZxM05VWVloNnBrSWVVcE1Pc09fWU1aQmVKWk9RQ2V2VTJGUnlvUVUwNFdtRXp6bDlGYmxwWTB0WXlGSHZOc3VycWhaNjVZTXhfRE5BMGM4Qnp0TzUtUFdPNFN5RWZvQTNxSTJ2bnBRSWF5Mk81RUt0VWtGeU5XWFlMUUs2QmxZM1lpWEp5V1premRNQ0FNM3c1djRFTXBEVmhTaw?oc=5",
+   "date": "2026-12-07T16:40:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "کلویایو",
+   "lang": "en",
+   "title": "Klaviyo",
+   "url": "https://en.wikipedia.org/wiki/Klaviyo",
+   "text": "Klaviyo is an international SaaS technology company headquartered in Boston, Massachusetts, that provides an omnichannel, customer relationship management (CRM) platform with agentic AI features."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-09T22:07:24+00:00",
+ "q": "Claude launches Explore app store allowing users to modify small apps",
+ "errors": [],
+ "brief": {
+  "background": "کلود مجموعه‌ای از مدل‌های زبانی بزرگ است که توسط شرکت آنتروپیک، یک شرکت آمریکایی هوش مصنوعی تأسیس شده در سال ۲۰۲۱، توسعه یافته است.",
+  "questions": [
+   {
+    "q": "آیا کاربران عادی می‌توانند از این صفحه بتا استفاده کنند؟",
+    "search": "Claude Explore beta public access requirements"
+   },
+   {
+    "q": "آیا امکان فروش مستقیم این آرتیفکت‌ها وجود دارد؟",
+    "search": "Claude Explore artifacts monetization status"
+   },
+   {
+    "q": "چگونه شرکت‌ها می‌توانند از بخش خصوصی این صفحه استفاده کنند؟",
+    "search": "Claude Explore private workspace setup for teams"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6ea1bfeeac33"
+ }
+}
