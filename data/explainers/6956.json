@@ -1,0 +1,196 @@
+{
+ "v": 1,
+ "src": "63cb4f62d706",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "هوش مصنوعی"
+    },
+    {
+     "kind": "stamp",
+     "text": "مهارت‌های نرم",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "منتقدان",
+     "sub": "فقط ریاضی و کد",
+     "icon": "user",
+     "tone": "bad",
+     "at": "منتقدها"
+    },
+    {
+     "kind": "box",
+     "text": "بنجامین تاد",
+     "sub": "توییت و یادداشت",
+     "icon": "user",
+     "tone": "accent",
+     "at": "تاد"
+    },
+    {
+     "kind": "box",
+     "text": "رشد سریع",
+     "sub": "یک‌دو سال عقب‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سریع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌گه"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "جلو"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "نویسنده"
+    },
+    {
+     "kind": "chip",
+     "text": "آزمون‌های ۲۰۲۶",
+     "tone": "accent",
+     "at": "۲۰۲۶"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "استدلال فلسفی",
+     "sub": "ذوق پژوهشی",
+     "icon": "model",
+     "at": "استدلال"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰۲۸",
+     "sub": "نیمه اول",
+     "tone": "accent",
+     "at": "۲۰۲۸"
+    },
+    {
+     "kind": "box",
+     "text": "طراحی آزمایش",
+     "sub": "سرعت بیشتر",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "طراحی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۰۲۸"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آزمون Harvey",
+     "sub": "حقوق و مالی",
+     "icon": "globe",
+     "at": "Harvey"
+    },
+    {
+     "kind": "number",
+     "text": "۱۶٪",
+     "sub": "نوامبر ۲۰۲۶",
+     "tone": "accent",
+     "at": "۱۶"
+    },
+    {
+     "kind": "box",
+     "text": "مدیر صندوق",
+     "sub": "آشغال به چند ساعت",
+     "icon": "user",
+     "tone": "ok",
+     "at": "مدیر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۱۶"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "خلاقیت"
+    },
+    {
+     "kind": "box",
+     "text": "بازی مافیاطور",
+     "sub": "Blood on the Clocktower",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "مافیاطور"
+    },
+    {
+     "kind": "box",
+     "text": "نیویورک‌تایمز",
+     "sub": "متن به نویسنده",
+     "icon": "doc",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "جا"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "تحلیل نویسنده",
+     "at": "تحلیل"
+    }
+   ]
+  }
+ ]
+}

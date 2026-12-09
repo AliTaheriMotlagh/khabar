@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "src": "eb91578f061e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "White Circle",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۶۰ میلیون دلار",
+     "sub": "سرمایه سری A",
+     "tone": "ok",
+     "at": "۶۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "نظارت هوش مصنوعی",
+     "at": "نظارتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دنیس شیلوف",
+     "sub": "تست دستی",
+     "icon": "user",
+     "at": "دعوت"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "به‌جای انسان",
+     "icon": "robot",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "مدل نگهبان",
+     "sub": "آموزش داده شده",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "نگهبان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بیفته"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "آموزش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۵ نفر",
+     "sub": "تیم جهانی",
+     "at": "۳۵"
+    },
+    {
+     "kind": "number",
+     "text": "۷۰ میلیون دلار",
+     "sub": "مجموع سرمایه",
+     "tone": "ok",
+     "at": "۷۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "می‌رسه"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "قوانین اختصاصی",
+     "sub": "برای هر کسب‌وکار",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "قوانین"
+    },
+    {
+     "kind": "stamp",
+     "text": "نه تنها قاضی",
+     "at": "قاضی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "باشه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تست دستی",
+     "sub": "کند و محدود",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "دستی"
+    },
+    {
+     "kind": "box",
+     "text": "لایه نظارتی",
+     "sub": "سریع و خودکار",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "نظارتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "تست"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "سرازیر"
+    }
+   ]
+  }
+ ]
+}
