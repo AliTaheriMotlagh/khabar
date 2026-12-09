@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "src": "34147ad56564",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "METR",
+     "tone": "accent",
+     "at": "METR"
+    },
+    {
+     "kind": "stamp",
+     "text": "پژوهش جدید",
+     "at": "پژوهش"
+    },
+    {
+     "kind": "number",
+     "text": "۱۹ درصد",
+     "sub": "کندتر",
+     "tone": "bad",
+     "at": "۱۹"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۶ برنامه‌نویس",
+     "sub": "اوپن‌سورس",
+     "icon": "user",
+     "at": "۱۶"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰۲۵",
+     "sub": "اوایل سال",
+     "icon": "clock",
+     "at": "۲۰۲۵"
+    },
+    {
+     "kind": "box",
+     "text": "نتیجه",
+     "sub": "سریع‌تر نیست",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "سریع‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "آزمایش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۴۶",
+     "sub": "تسک واقعی",
+     "at": "۲۴۶"
+    },
+    {
+     "kind": "box",
+     "text": "پیش‌بینی",
+     "sub": "۲۴٪ سریع‌تر",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۲۴"
+    },
+    {
+     "kind": "box",
+     "text": "واقعیت",
+     "sub": "۱۹٪ کندتر",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۱۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۱۹"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "chip",
+     "text": "پرامپت",
+     "at": "پرامپت"
+    },
+    {
+     "kind": "chip",
+     "text": "منتظر ماندن",
+     "tone": "bad",
+     "at": "منتظر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "پرامپت"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حس و برآورد",
+     "sub": "نادرست",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "حس"
+    },
+    {
+     "kind": "box",
+     "text": "سنجش سرعت",
+     "sub": "واقع‌بینانه",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "سنجش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "حس"
+    }
+   ]
+  }
+ ]
+}

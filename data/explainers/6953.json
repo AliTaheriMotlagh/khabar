@@ -1,0 +1,137 @@
+{
+ "v": 1,
+ "src": "14b2b45dc70c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Perfect",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "استارتاپ",
+     "sub": "رسانه هوشمند",
+     "icon": "company",
+     "at": "استارتاپ"
+    },
+    {
+     "kind": "stamp",
+     "text": "۷۰ میلیون دلار",
+     "tone": "ok",
+     "at": "۷۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۶۱ روز",
+     "sub": "راه‌اندازی",
+     "icon": "clock",
+     "at": "۶۱"
+    },
+    {
+     "kind": "box",
+     "text": "الگوریتم‌ها",
+     "sub": "پیشنهاددهنده",
+     "icon": "code",
+     "at": "الگوریتم‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های ویدیو",
+     "sub": "تولیدی",
+     "icon": "clock",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "رسانه هوشمند",
+     "sub": "مفهوم جدید",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "هوشمند"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "رفته"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ویدیو آماده",
+     "sub": "آرشیو فیلم‌ها",
+     "icon": "doc",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "ویدیو زنده",
+     "sub": "واکنش کاربر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "زنده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "کُند"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "پژوهشگر",
+     "icon": "company",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "متا",
+     "sub": "مهندس",
+     "icon": "company",
+     "at": "متا"
+    },
+    {
+     "kind": "box",
+     "text": "سکویا",
+     "sub": "سرمایه‌گذار",
+     "icon": "money",
+     "tone": "ok",
+     "at": "سکویا"
+    },
+    {
+     "kind": "box",
+     "text": "صندوق OpenAI",
+     "sub": "مشارکت",
+     "icon": "money",
+     "at": "OpenAI"
+    }
+   ]
+  }
+ ]
+}

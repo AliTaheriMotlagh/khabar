@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "src": "5e61e65cbebf",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ناسا",
+     "sub": "تلسکوپ",
+     "icon": "globe",
+     "at": "ناسا"
+    },
+    {
+     "kind": "stamp",
+     "text": "سیاره کوتوله",
+     "tone": "ok",
+     "at": "سیاره"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دانشجو",
+     "sub": "نولان کوبلیشکه",
+     "icon": "user",
+     "at": "دانشجو"
+    },
+    {
+     "kind": "box",
+     "text": "کلود",
+     "sub": "هوش مصنوعی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "کلود"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تهی‌جایی",
+     "sub": "آسمون خلوت",
+     "at": "خلوت"
+    },
+    {
+     "kind": "box",
+     "text": "دل شلوغ",
+     "sub": "راه شیری",
+     "tone": "accent",
+     "at": "شلوغ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "نکرده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "TESS",
+     "sub": "ناسا",
+     "icon": "doc",
+     "at": "TESS"
+    },
+    {
+     "kind": "box",
+     "text": "سوبارو",
+     "sub": "هاوایی",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "سوبارو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "تأییدش"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۷۰۰-۹۰۰",
+     "sub": "کیلومتر",
+     "at": "۷۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "پلوتو",
+     "sub": "یک‌سوم",
+     "at": "پلوتو"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دانشگاه MIT",
+     "sub": "تیم مستقل",
+     "icon": "user",
+     "at": "MIT"
+    },
+    {
+     "kind": "box",
+     "text": "ترکیب داده",
+     "sub": "دقت بیشتر",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "ترکیب"
+    },
+    {
+     "kind": "box",
+     "text": "همکار",
+     "sub": "کوبلیشکه",
+     "icon": "user",
+     "at": "همکار"
+    }
+   ]
+  }
+ ]
+}
