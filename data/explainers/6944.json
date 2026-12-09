@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "src": "f74c5fd3e9e0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دانش‌آموخته",
+     "sub": "نولان کوبلیشکه",
+     "icon": "user",
+     "at": "دانش‌آموخته"
+    },
+    {
+     "kind": "stamp",
+     "text": "سیاره کوتوله",
+     "tone": "ok",
+     "at": "سیاره"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داده‌های تلسکوپ",
+     "sub": "عمومی",
+     "icon": "data",
+     "at": "داده‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "نامزد جدید",
+     "sub": "سیاره کوتوله",
+     "icon": "globe",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "داده‌ها"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "یافتن اجرام",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "انجام"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های زبانی",
+     "sub": "داده‌های نجومی",
+     "icon": "code",
+     "at": "می‌توانند"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "انجام"
+    }
+   ]
+  }
+ ]
+}

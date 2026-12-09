@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "src": "2058949376fe",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Atlas",
+     "tone": "accent",
+     "at": "Atlas"
+    },
+    {
+     "kind": "box",
+     "text": "شرکت ورلد لابس",
+     "icon": "company",
+     "at": "شرکت"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "همکاری با ای‌ام‌دی",
+     "icon": "globe",
+     "at": "همکاری"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش فنی",
+     "icon": "doc",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "جهان‌های سه‌بعدی",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "سه‌بعدی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "منتشر"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "طراحی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "محققان",
+     "icon": "user",
+     "at": "محققان"
+    },
+    {
+     "kind": "box",
+     "text": "توسعه‌دهندگان",
+     "icon": "code",
+     "at": "توسعه‌دهندگان"
+    },
+    {
+     "kind": "box",
+     "text": "اکوسیستم باز",
+     "icon": "model",
+     "tone": "ok",
+     "at": "باز"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "اکوسیستم"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "وزن‌ها"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰۲۷",
+     "sub": "اوایل سال",
+     "tone": "accent",
+     "at": "۲۰۲۷"
+    },
+    {
+     "kind": "chip",
+     "text": "دسترسی آزاد",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "قرار"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اکوسیستم باز",
+     "icon": "model",
+     "tone": "ok",
+     "at": "اکوسیستم"
+    },
+    {
+     "kind": "box",
+     "text": "جامعه پژوهشی",
+     "icon": "user",
+     "at": "جامعه"
+    },
+    {
+     "kind": "box",
+     "text": "توسعه‌دهندگان",
+     "icon": "code",
+     "at": "توسعه‌دهندگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "هدف"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تعهد شرکت‌ها",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "تعهد"
+    },
+    {
+     "kind": "box",
+     "text": "اشتراک مدل‌ها",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "اشتراک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "نشان"
+    }
+   ]
+  }
+ ]
+}

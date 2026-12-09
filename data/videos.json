@@ -5311,9 +5311,14 @@
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
     "todo": [
-     "chapters",
-     "story",
      "extras"
+    ],
+    "story": [
+     "گوینده با معرفی دستگاه NVIDIA DGX Spark شروع می‌کند و توضیح می‌دهد که این سیستم با کابل‌های USB-C، HDMI، Ethernet و QSFP به چهار سوئیچ متصل شده است. او اشاره می‌کند که نسخه رسمی این دستگاه تنها از چهار کارت گرافیک پشتیبانی می‌کند، در حالی که مدل‌های دیگر ممکن است ۸ یا ۱۶ کارت گرافیک داشته باشند. تاریخچه تکامل سخت‌افزارها از مدل اولیه DGX با ۸ کارت گرافیک تا مدل سنگین DGX-1 با ۱۶ کارت و مدل جدید DGX Station با ۴ کارت مرور می‌شود.",
+     "در بخش فنی، گوینده نرم‌افزار SMR را برای مدیریت سیستم معرفی می‌کند و وضعیت حافظه ۱۲۸ گیگابایتی دستگاه را در داشبورد بررسی می‌کند که ۸۴ گیگابایت آن استفاده شده است. او تفاوت حافظه یکپارچه DGX Spark با کارت‌های گرافیک جداگانه را توضیح می‌دهد؛ جایی که حافظه اختصاصی RTXها بسیار سریع‌تر است اما DGX Spark فاقد حافظه اختصاصی بوده و از حافظه CPU کندتر استفاده می‌کند. برای انتخاب سخت‌افزار مناسب، سه معیار سرعت پردازنده، اندازه حافظه و سرعت حافظه به عنوان عوامل کلیدی معرفی می‌شوند.",
+     "مفاهیم پردازشی مدل زبانی شامل پریفیل و دیکود تشریح می‌شود که در آن محاسبات اولیه سنگین در پریفیل انجام شده و نتایج در کی‌وی کش ذخیره می‌شوند. گوینده مزایای مدل‌های MoE مانند Qwen 3.6 35B-A3B را در برابر مدل‌های متراکم توضیح می‌دهد؛ در این مدل‌ها تنها ۳ میلیارد پارامتر از ۳۵ میلیارد پارامتر کلی فعال می‌شوند که مصرف حافظه و زمان لود را کاهش می‌دهد. تکنیک کوانتیزیشن نیز با کاهش دقت اعداد از ۱۶ بیت به ۴ بیت، حجم مدل را کوچک کرده و سرعت آن را افزایش می‌دهد.",
+     "در ادامه، فرمت NVFP4 در کارت‌های گرافیک Blackwell معرفی می‌شود که امکان انجام عملیات ضرب و جمع مستقیماً در ۴ بیت را بدون بازگشت به دقت بالاتر فراهم می‌کند. گوینده نحوه اجرای مدل با vLLM و استفاده از Codex برای برنامه‌ریزی را نشان می‌دهد که در آن مدل اصلی وظایف تصمیم‌گیری را انجام داده و مدل لوکال کوچک وظایف اجرایی را بر عهده می‌گیرد. این پیکربندی سرعت پردازش را به ۱۰۰ توکن در ثانیه برای یک مدل ۲۷ میلیارد پارامتری و تا ۲۰۰ توکن در ثانیه با ایجاد ۱۶ سشن موازی افزایش می‌دهد.",
+     "کاربرد ربات Hermes و مقایسه آن با OpenClaw بررسی می‌شود که Hermes به دلیل پشتیبانی قوی‌تر جامعه و قابلیت‌های پیشرفته‌تر مانند مدیریت پروژه جذاب‌تر است. گوینده از سیستمی استفاده می‌کند که با استفاده از cron job، هر روز در ساعت ۱۲ ظهر کارهایی مانند خلاصه اخبار در تلگرام یا مرتب‌سازی فایل‌های شخصی را پیشنهاد می‌دهد. هشدار امنیتی درباره خطر دسترسی غیرمجاز به اطلاعات شخصی در اتصال این ربات‌ها به تلگرام در محیط‌های شرکتی ذکر می‌شود و در نهایت تولید تصویر با ComfyUI و استفاده از پرامپت‌های مثبت و منفی برای حذف عناصر ناخواسته از خروجی تصویر توضیح داده می‌شود."
     ]
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:31 آنباکس DGX Spark | Unboxing the NVIDIA DGX Spark\n1:29 تاریخچه‌ی DGX: از DGX-1 تا GB10 | DGX history: from DGX-1 to GB10\n2:43 nvidia-smi و داشبورد DGX Spark | nvidia-smi and the DGX Spark dashboard\n3:58 حافظه‌ی یکپارچه (unified memory) | Unified memory\n4:52 پهنای باند حافظه: RTX Pro، Mac Studio و DGX Spark | Memory bandwidth: RTX Pro vs. Mac Studio vs. DGX Spark\n5:42 سه معیار برای انتخاب سخت‌افزار | Three things to check when choosing hardware\n6:40 prefill و decode | Prefill vs. decode\n8:20 چرا MoE؟ Qwen 3.6 35B در برابر 27B | Why MoE: Qwen 3.6 35B-A3B vs. the dense 27B\n9:58 کوانتیزیشن به زبان ساده | Quantization explained\n11:08 فرمت NVFP4 در Blackwell | NVFP4 on Blackwell GPUs\n12:40 اجرای مدل با vLLM و Codex | Serving the model with vLLM, set up by Codex\n13:46 سرعت: توکن در ثانیه و درخواست‌های موازی | Speed: tokens per second and concurrent requests\n15:08 Hermes چیه؟ | What is Hermes?\n15:32 از Clawdbot و Moltbook تا OpenClaw | From Clawdbot and Moltbook to OpenClaw\n18:07 Hermes در برابر OpenClaw | Hermes vs. OpenClaw\n19:08 Codex برنامه‌ریزی می‌کنه، مدل لوکال اجرا | Codex plans, the local model does the work\n20:50 تست: پنج وبسایت برای ایرانی‌ها | Test: five websites for Iranians\n22:08 داشبورد Hermes و Skills | The Hermes dashboard and skills\n22:42 کارهای زمان‌بندی‌شده با cron job | Scheduled tasks with cron jobs\n23:14 خلاصه‌ی روزانه‌ی اخبار در تلگرام | A daily news digest on Telegram\n24:10 مرتب کردن فایل‌های شخصی | Organizing personal files\n24:55 هشدار امنیتی | Security warning\n25:25 هر روز یه سؤال مصاحبه‌ی Deep Learning | A daily deep learning interview question\n27:06 حافظه و یادگیری Hermes | Hermes memory and self-learning\n27:49 نتیجه: وبسایت‌هایی که ساخت | Result: the websites it built\n29:14 ساخت تصویر با Z-Image Turbo و ComfyUI | Image generation with Z-Image Turbo and ComfyUI\n30:20 positive و negative prompt | Positive and negative prompts\n31:20 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #LocalLLM #DGXSpark #مدل_زبانی #HermesAgent #ComfyUI",
@@ -5434,8 +5439,7 @@
      "t": 1880,
      "title": "جمع‌بندی | Wrap-up"
     }
-   ],
-   "retry": "chapters"
+   ]
   },
   {
    "id": "3JyKypJsFCc",
@@ -11838,8 +11842,8 @@
  "took": {
   "notes": 206,
   "core": 524,
-  "chapters": 399,
-  "story": 522,
+  "chapters": 361,
+  "story": 599,
   "extras": 595,
   "words": 639,
   "quiz": 505,

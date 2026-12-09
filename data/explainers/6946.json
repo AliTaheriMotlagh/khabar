@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "src": "a52ae446cdda",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "محدودیت کلود",
+     "sub": "رمزنگاری و ریاضی",
+     "icon": "lock",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شکستن رمزنگاری",
+     "sub": "ممنوع",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "شکستن"
+    },
+    {
+     "kind": "box",
+     "text": "حل مسائل ریاضی",
+     "sub": "ممنوع",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "حل"
+    },
+    {
+     "kind": "box",
+     "text": "پیدا کردن باگ",
+     "sub": "آزاد",
+     "icon": "code",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "تعویض الگوریتم",
+     "sub": "آزاد",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "تعویض"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "رمزنگاری‌ها"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مسائل"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Claude Opus 5.5",
+     "sub": "مدل",
+     "icon": "model",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "Fable 5.2",
+     "sub": "مدل",
+     "icon": "model",
+     "at": "Fable"
+    },
+    {
+     "kind": "box",
+     "text": "Mythos 5.2",
+     "sub": "مدل",
+     "icon": "model",
+     "at": "Mythos"
+    },
+    {
+     "kind": "box",
+     "text": "همه کاربران",
+     "sub": "حتی Cyber Verification",
+     "icon": "user",
+     "at": "کاربرها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "فعال"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "فعال"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "chip",
+     "text": "cryptanalysis",
+     "tone": "accent",
+     "at": "cryptanalysis"
+    },
+    {
+     "kind": "chip",
+     "text": "پساکوانتومی",
+     "at": "پساکوانتومی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "cryptanalysis"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دربان سخت‌گیر",
+     "sub": "ممکن خطا بگیرد",
+     "icon": "robot",
+     "tone": "bad",
+     "at": "دربان"
+    },
+    {
+     "kind": "box",
+     "text": "طراحی رمزنگاری",
+     "sub": "کار مجاز",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "طراحی"
+    },
+    {
+     "kind": "box",
+     "text": "نظریه اعداد",
+     "sub": "پژوهش آزاد",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "نظریه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "دربان"
+    },
+    {
+     "do": "check",
+     "target": 2,
+     "at": "گزارش"
+    }
+   ]
+  }
+ ]
+}
