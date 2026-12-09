@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "src": "3bf55654d375",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Google Quantum AI",
+     "tone": "accent",
+     "at": "Google"
+    },
+    {
+     "kind": "box",
+     "text": "دانشگاه MIT",
+     "sub": "مشتری",
+     "icon": "user",
+     "at": "MIT"
+    },
+    {
+     "kind": "stamp",
+     "text": "اولین قرارداد",
+     "tone": "ok",
+     "at": "اولین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آزمایشگاه گوگل",
+     "sub": "محل فعلی",
+     "icon": "lock",
+     "at": "آزمایشگاه"
+    },
+    {
+     "kind": "box",
+     "text": "دانشگاه MIT",
+     "sub": "محل نصب",
+     "icon": "user",
+     "tone": "accent",
+     "at": "MIT"
+    },
+    {
+     "kind": "box",
+     "text": "دانشمندان",
+     "sub": "کار مستقیم",
+     "icon": "user",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "میره"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰۲۷",
+     "sub": "سال نصب",
+     "tone": "accent",
+     "at": "۲۰۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۲۰۲۷"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "پردازنده ابررسانا",
+     "sub": "جدیدترین گوگل",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "پردازنده"
+    },
+    {
+     "kind": "chip",
+     "text": "قابلیت ارتقا",
+     "tone": "ok",
+     "at": "ارتقا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "نصب"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فیزیک کوانتوم",
+     "sub": "بررسی عملی",
+     "icon": "model",
+     "at": "کوانتوم"
+    },
+    {
+     "kind": "box",
+     "text": "علوم زیستی و شیمی",
+     "sub": "حوزه‌های هدف",
+     "icon": "doc",
+     "at": "علوم"
+    },
+    {
+     "kind": "box",
+     "text": "آموزش نیروی متخصص",
+     "icon": "user",
+     "tone": "ok",
+     "at": "آموزش"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "محیط بسته آزمایشگاه",
+     "sub": "محدود",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "آزمایشگاه"
+    },
+    {
+     "kind": "box",
+     "text": "دسترس پژوهشگران",
+     "sub": "باز",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "بیرون"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰۲۷",
+     "sub": "آغاز نصب",
+     "tone": "accent",
+     "at": "۲۰۲۷"
+    }
+   ]
+  }
+ ]
+}

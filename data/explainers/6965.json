@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "87d250489276",
+ "src": "5e15e7dbb147",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 4,
  "scenes": [
@@ -9,97 +9,78 @@
    "layout": "focus",
    "els": [
     {
-     "kind": "box",
-     "text": "قابلیت هنرمندان",
-     "sub": "استایل شخصی",
-     "icon": "user",
-     "tone": "ok",
-     "at": "هنرمندها"
+     "kind": "name",
+     "text": "Gemini",
+     "tone": "accent",
+     "at": "Gemini"
     },
     {
      "kind": "chip",
-     "text": "چاپ‌دستی و تایپوگرافی",
-     "at": "چاپ‌دستی"
+     "text": "هنرمندان مستقل",
+     "at": "هنرمندان"
+    },
+    {
+     "kind": "stamp",
+     "text": "قابلیت جدید",
+     "tone": "ok"
     }
    ]
   },
   {
    "p": 1,
-   "layout": "path",
+   "layout": "figure",
    "els": [
     {
-     "kind": "box",
-     "text": "پرامپت",
-     "sub": "علامت @",
-     "icon": "code",
-     "at": "پرامپت"
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
     },
     {
      "kind": "box",
-     "text": "گالری",
-     "sub": "بچرخید",
-     "icon": "globe",
+     "text": "Bruna Bismara",
+     "sub": "هنرمند نمونه",
+     "icon": "user",
      "tone": "accent",
-     "at": "گالریشون"
+     "at": "Bruna"
     },
     {
      "kind": "box",
-     "text": "استایل شخصی",
-     "sub": "اشتراک‌گذاری",
-     "icon": "bolt",
-     "tone": "ok",
-     "at": "استایل"
+     "text": "Shawna X",
+     "sub": "هنرمند نمونه",
+     "icon": "user",
+     "at": "Shawna"
     }
    ],
    "acts": [
     {
-     "do": "flow",
+     "do": "focus",
      "target": 2,
-     "at": "بچرخید"
-    },
-    {
-     "do": "flow",
-     "target": 3,
-     "at": "بذاره"
+     "at": "Bruna"
     }
    ]
   },
   {
    "p": 2,
-   "layout": "figure",
-   "els": [
-    {
-     "kind": "image",
-     "text": "1"
-    },
-    {
-     "kind": "box",
-     "text": "Bruna Bismara",
-     "sub": "هنرمند",
-     "icon": "user",
-     "tone": "accent"
-    },
-    {
-     "kind": "box",
-     "text": "Shawna X",
-     "sub": "هنرمند",
-     "icon": "user"
-    }
-   ]
-  },
-  {
-   "p": 3,
    "layout": "grid",
    "els": [
     {
-     "kind": "stamp",
-     "text": "اول راه",
-     "tone": "ok"
+     "kind": "box",
+     "text": "پرامپت @",
+     "sub": "نام استایل",
+     "icon": "code"
     },
     {
-     "kind": "stamp",
-     "text": "هنرمندها بیشتر",
-     "tone": "accent"
+     "kind": "box",
+     "text": "گالری",
+     "sub": "مرور طرح‌ها",
+     "icon": "globe"
+    },
+    {
+     "kind": "box",
+     "text": "اشتراک‌گذاری",
+     "sub": "لینک شخصی",
+     "icon": "bolt",
+     "tone": "ok"
     }
    ]
   }

@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "src": "34b06fdbc634",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Universal Brain Model",
+     "tone": "accent",
+     "at": "Universal"
+    },
+    {
+     "kind": "box",
+     "text": "متا",
+     "sub": "فیس‌بوک ریسرچ",
+     "icon": "company",
+     "at": "متا"
+    },
+    {
+     "kind": "stamp",
+     "text": "مترجم مشترک",
+     "tone": "ok",
+     "at": "مترجم"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داده‌های پراکنده",
+     "sub": "هر دستگاه جدا",
+     "icon": "data",
+     "tone": "bad",
+     "at": "پراکنده"
+    },
+    {
+     "kind": "box",
+     "text": "ساختار واحد",
+     "sub": "سیگنال پنج دستگاه",
+     "icon": "model",
+     "tone": "accent",
+     "at": "ساختار"
+    },
+    {
+     "kind": "box",
+     "text": "تحلیل یکپارچه",
+     "sub": "EEG, MEG, fMRI",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "تحلیل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌تونه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۱۳ هزار",
+     "sub": "ساعت ضبط",
+     "tone": "accent",
+     "at": "۱۱۳"
+    },
+    {
+     "kind": "number",
+     "text": "۵۲۶",
+     "sub": "پژوهش",
+     "at": "۵۲۶"
+    },
+    {
+     "kind": "number",
+     "text": "۳۵ هزار",
+     "sub": "نفر",
+     "at": "۳۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۱۳"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رتبه اول کلی",
+     "sub": "۷۴ تسک NeuralBench",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "اول"
+    },
+    {
+     "kind": "box",
+     "text": "۶۰ مدل دیگر",
+     "sub": "رقیب",
+     "icon": "chart",
+     "at": "۶۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "اول"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۷۱ درصد",
+     "sub": "حروف تایپ‌شده",
+     "tone": "ok",
+     "at": "۷۱"
+    },
+    {
+     "kind": "number",
+     "text": "۷۹ درصد",
+     "sub": "دقت خواب",
+     "tone": "ok",
+     "at": "۷۹"
+    },
+    {
+     "kind": "number",
+     "text": "۷۵ درصد",
+     "sub": "تشخیص صرع",
+     "tone": "ok",
+     "at": "۷۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "تشخیص"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کد و مقاله",
+     "sub": "عمومی منتشر شد",
+     "icon": "code",
+     "tone": "ok",
+     "at": "عمومی"
+    },
+    {
+     "kind": "stamp",
+     "text": "نسخه بزرگتر",
+     "at": "بزرگتر"
+    }
+   ]
+  }
+ ]
+}
