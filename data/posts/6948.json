@@ -19,38 +19,6 @@
   "text": "رفیق، داریو آمودی توی پستی از معرفی چند لایحه جدید ایمنی هوش مصنوعی توی کالیفرنیا (از جمله ASSURE Act و Keep Human Control of AI Act) استقبال کرده و گفته احتمالاً از ماه آینده توی کنگره هم تحرکات جدی‌ای شروع بشه. به گفته خودش هنوز زوده آنتروپیک موضع رسمی بگیره، ولی در نگاه اول نکات مثبت زیادی دیده؛ انگار می‌خوان یه چارچوب بچینن که غول‌های این حوزه زیر ذره‌بین باشن و استارتاپ‌های کوچیک‌تر هم بی‌خودی زیر دست‌وپا نرن. 🤖\n\n• چند لایحه آستانه توان محاسباتی مدل‌های پیشرفته رو از ۱۰ به توان ۲۶ به ۱۰ به توان ۲۵ پایین آوردن تا مدل‌هایی مثل Opus 5.5 هم مشمول قانون بشن، ولی با شرط هزینه یا درآمد (مثلاً ۱ میلیارد دلار در سال در یکی از طرح‌ها) بیشتر استارتاپ‌ها رو معاف نگه داشتن.\n• حضور ارزیاب‌های مستقر، حمایت بیشتر از افشاگرها، نداشتن مصونیت حقوقی برای شرکت‌ها، در نظر گرفتن مهلت انتظار برای استفاده از هوش مصنوعی در ساخت مدل‌های بعدی، امکان جلوگیری از انتشار مدل و انتشار عمومی گزارش‌های ویرایش‌شده ریسک (حتی برای مدل‌های داخلی) جزو بخش‌هاییه که آمودی مثبت ارزیابی کرده.\n• در کنار این‌ها گفته درباره مواردی که ممکنه انگیزه‌های غلط بسازه یا با تجربه عملیشون هم‌خوانی نداشته باشه نگرانی و سؤال‌هایی دارن و طی هفته‌های آینده مستقیم با قانون‌گذارها گفتگو می‌کنن.",
   "date": "2026-12-08T21:11:04+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/DarioAmodei/status/2130409054237298715",
-   "domain": "x.com",
-   "author": {
-    "name": "Dario Amodei",
-    "handle": "DarioAmodei",
-    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_200x200.jpg"
-   },
-   "text": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’.\n\nSome elements we see as positive in these bills on a first read:\n\n• Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered.\n• Some of the bills include embedded evaluators (principle 3 in my essay), an important measure.\n• One bill strengthens whistleblower protections, which we are supportive of.\n• The bills don’t shield AI companies from liability — we agree with this.\n• One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support.\n• Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts.\n\nThe above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\n\nWe’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them.",
-   "date": 1796764074,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "داریو آمودی توی پستی از معرفی چند لایحه جدید ایمنی هوش مصنوعی توی کالیفرنیا (از جمله ASSURE Act و Keep Human Control of AI Act) استقبال کرده و گفته احتمالاً از ماه آینده توی کنگره هم تحرکات جدی‌ای شروع بشه",
-  "source_title": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month.…",
-  "body": [
-   "داریو آمودی توی پستی از معرفی چند لایحه جدید ایمنی هوش مصنوعی توی کالیفرنیا (از جمله ASSURE Act و Keep Human Control of AI Act) استقبال کرده و گفته احتمالاً از ماه آینده توی کنگره هم تحرکات جدی‌ای شروع بشه. به گفته خودش هنوز زوده آنتروپیک موضع رسمی بگیره، ولی در نگاه اول نکات مثبت زیادی دیده؛ انگار می‌خوان یه چارچوب بچینن که غول‌های این حوزه زیر ذره‌بین باشن و استارتاپ‌های کوچیک‌تر هم بی‌خودی زیر دست‌وپا نرن. 🤖",
-   "• چند لایحه آستانه توان محاسباتی مدل‌های پیشرفته رو از ۱۰ به توان ۲۶ به ۱۰ به توان ۲۵ پایین آوردن تا مدل‌هایی مثل Opus 5.5 هم مشمول قانون بشن، ولی با شرط هزینه یا درآمد (مثلاً ۱ میلیارد دلار در سال در یکی از طرح‌ها) بیشتر استارتاپ‌ها رو معاف نگه داشتن.",
-   "• حضور ارزیاب‌های مستقر، حمایت بیشتر از افشاگرها، نداشتن مصونیت حقوقی برای شرکت‌ها، در نظر گرفتن مهلت انتظار برای استفاده از هوش مصنوعی در ساخت مدل‌های بعدی، امکان جلوگیری از انتشار مدل و انتشار عمومی گزارش‌های ویرایش‌شده ریسک (حتی برای مدل‌های داخلی) جزو بخش‌هاییه که آمودی مثبت ارزیابی کرده.",
-   "• در کنار این‌ها گفته درباره مواردی که ممکنه انگیزه‌های غلط بسازه یا با تجربه عملیشون هم‌خوانی نداشته باشه نگرانی و سؤال‌هایی دارن و طی هفته‌های آینده مستقیم با قانون‌گذارها گفتگو می‌کنن."
-  ],
-  "why": null,
-  "tags": [
-   "سیاست و قانون",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-08T21:14:25+00:00",
  "ai": {
   "title": "داریو آمودی: لایحه‌های ایمنی هوش مصنوعی کنگره را امیدوارکننده می‌داند",
   "short": "لایحه‌های ایمنی هوش مصنوعی",
@@ -134,5 +102,37 @@
    "src": "c08b373dee8a",
    "added": 4
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+   "domain": "x.com",
+   "author": {
+    "name": "Dario Amodei",
+    "handle": "DarioAmodei",
+    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_200x200.jpg"
+   },
+   "text": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’.\n\nSome elements we see as positive in these bills on a first read:\n\n• Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered.\n• Some of the bills include embedded evaluators (principle 3 in my essay), an important measure.\n• One bill strengthens whistleblower protections, which we are supportive of.\n• The bills don’t shield AI companies from liability — we agree with this.\n• One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support.\n• Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts.\n\nThe above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\n\nWe’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them.",
+   "date": 1796764074,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "داریو آمودی توی پستی از معرفی چند لایحه جدید ایمنی هوش مصنوعی توی کالیفرنیا (از جمله ASSURE Act و Keep Human Control of AI Act) استقبال کرده و گفته احتمالاً از ماه آینده توی کنگره هم تحرکات جدی‌ای شروع بشه",
+  "source_title": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month.…",
+  "body": [
+   "داریو آمودی توی پستی از معرفی چند لایحه جدید ایمنی هوش مصنوعی توی کالیفرنیا (از جمله ASSURE Act و Keep Human Control of AI Act) استقبال کرده و گفته احتمالاً از ماه آینده توی کنگره هم تحرکات جدی‌ای شروع بشه. به گفته خودش هنوز زوده آنتروپیک موضع رسمی بگیره، ولی در نگاه اول نکات مثبت زیادی دیده؛ انگار می‌خوان یه چارچوب بچینن که غول‌های این حوزه زیر ذره‌بین باشن و استارتاپ‌های کوچیک‌تر هم بی‌خودی زیر دست‌وپا نرن. 🤖",
+   "• چند لایحه آستانه توان محاسباتی مدل‌های پیشرفته رو از ۱۰ به توان ۲۶ به ۱۰ به توان ۲۵ پایین آوردن تا مدل‌هایی مثل Opus 5.5 هم مشمول قانون بشن، ولی با شرط هزینه یا درآمد (مثلاً ۱ میلیارد دلار در سال در یکی از طرح‌ها) بیشتر استارتاپ‌ها رو معاف نگه داشتن.",
+   "• حضور ارزیاب‌های مستقر، حمایت بیشتر از افشاگرها، نداشتن مصونیت حقوقی برای شرکت‌ها، در نظر گرفتن مهلت انتظار برای استفاده از هوش مصنوعی در ساخت مدل‌های بعدی، امکان جلوگیری از انتشار مدل و انتشار عمومی گزارش‌های ویرایش‌شده ریسک (حتی برای مدل‌های داخلی) جزو بخش‌هاییه که آمودی مثبت ارزیابی کرده.",
+   "• در کنار این‌ها گفته درباره مواردی که ممکنه انگیزه‌های غلط بسازه یا با تجربه عملیشون هم‌خوانی نداشته باشه نگرانی و سؤال‌هایی دارن و طی هفته‌های آینده مستقیم با قانون‌گذارها گفتگو می‌کنن."
+  ],
+  "why": null,
+  "tags": [
+   "سیاست و قانون",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-09T01:43:51+00:00"
 }

@@ -18,57 +18,6 @@
   "text": "سلام رفقا! آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه. به‌گفته این شرکت و سم مک‌کندلیش، سرعت پیشرفت هوش مصنوعی توی ریاضی و رمزنگاری زیاد شده و هدفشون اینه که امنیت زیرساخت‌های دیجیتال به خطر نیفته، ولی کارهای دفاعی مثل پیدا کردن باگ در کدهای رمزنگاری، تعویض الگوریتم‌های قدیمی یا اضافه کردن رمز به برنامه‌ها همچنان آزاده. 🔐\n• این فیلترهای جدید روی مدل‌های Claude Opus 5.5، Fable 5.2 و Mythos 5.2 برای همه کاربرها (حتی اعضای Cyber Verification Program) فعال شده و به‌گفته شرکت، انتظار می‌ره کمتر از ۰.۰۰۶ درصد از جلسات Opus رو تحت‌تأثیر قرار بده.\n• درخواست‌های مشمول این قانون به‌زودی زیر دسته «cryptanalysis» دسته‌بندی می‌شن و پژوهش‌هایی برای حمله به الگوریتم‌های استاندارد امروزی، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن رو پوشش می‌دن.\n• البته مثل یه دربان سخت‌گیر، ممکنه این سیستم گاهی اشتباهی جلوی بعضی کارهای مجازِ طراحی رمزنگاری یا پژوهش‌های ریاضیِ مرتبط (مثل نظریه اعداد و پیچیدگی محاسباتی) رو هم بگیره؛ آنتروپیک گفته داره روی کم کردن این خطاها کار می‌کنه و کاربرها می‌تونن موارد اشتباه رو با دستور /feedback توی Claude Code گزارش بدن.",
   "date": "2026-12-08T19:56:56+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AndrewCurran_/status/2130349842480402538",
-   "domain": "x.com",
-   "author": {
-    "name": "Andrew Curran",
-    "handle": "AndrewCurran_",
-    "avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_200x200.jpg"
-   },
-   "text": "Anthropic has updated their usage policy:\n\n'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'",
-   "date": 1796749957,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89.jpg?name=orig",
-     "ratio": 0.7296
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Sam McCandlish",
-     "handle": "Sam_McCandlish",
-     "avatar": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_200x200.jpg"
-    },
-    "text": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\n\nAI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\n\nWe expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements.\n\nThese changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites, and adding encryption to apps.\n\nClaude is playing a major role in cyber defense. Thousands of organizations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve.\n\nhttps://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "date": 1796749682,
-    "media": [],
-    "links": [
-     "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه",
-  "source_title": "Anthropic has updated their usage policy:",
-  "body": [
-   "آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه. به‌گفته این شرکت و سم مک‌کندلیش، سرعت پیشرفت هوش مصنوعی توی ریاضی و رمزنگاری زیاد شده و هدفشون اینه که امنیت زیرساخت‌های دیجیتال به خطر نیفته، ولی کارهای دفاعی مثل پیدا کردن باگ در کدهای رمزنگاری، تعویض الگوریتم‌های قدیمی یا اضافه کردن رمز به برنامه‌ها همچنان آزاده. 🔐",
-   "• این فیلترهای جدید روی مدل‌های Claude Opus 5.5، Fable 5.2 و Mythos 5.2 برای همه کاربرها (حتی اعضای Cyber Verification Program) فعال شده و به‌گفته شرکت، انتظار می‌ره کمتر از ۰.۰۰۶ درصد از جلسات Opus رو تحت‌تأثیر قرار بده.",
-   "• درخواست‌های مشمول این قانون به‌زودی زیر دسته «cryptanalysis» دسته‌بندی می‌شن و پژوهش‌هایی برای حمله به الگوریتم‌های استاندارد امروزی، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن رو پوشش می‌دن.",
-   "• البته مثل یه دربان سخت‌گیر، ممکنه این سیستم گاهی اشتباهی جلوی بعضی کارهای مجازِ طراحی رمزنگاری یا پژوهش‌های ریاضیِ مرتبط (مثل نظریه اعداد و پیچیدگی محاسباتی) رو هم بگیره؛ آنتروپیک گفته داره روی کم کردن این خطاها کار می‌کنه و کاربرها می‌تونن موارد اشتباه رو با دستور /feedback توی Claude Code گزارش بدن."
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک",
-   "امنیت"
-  ]
- },
- "updated": "2026-12-08T19:58:02+00:00",
  "ai": {
   "title": "آنتروپیک دسترسی کلود به رمزنگاری و مسائل ریاضی را محدود کرد",
   "short": "محدودیت کلود در رمزنگاری",
@@ -178,5 +127,56 @@
    "src": "12f6c019f300",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AndrewCurran_/status/2130349842480402538",
+   "domain": "x.com",
+   "author": {
+    "name": "Andrew Curran",
+    "handle": "AndrewCurran_",
+    "avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_200x200.jpg"
+   },
+   "text": "Anthropic has updated their usage policy:\n\n'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'",
+   "date": 1796749957,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89.jpg?name=orig",
+     "ratio": 0.7296
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Sam McCandlish",
+     "handle": "Sam_McCandlish",
+     "avatar": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_200x200.jpg"
+    },
+    "text": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\n\nAI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\n\nWe expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements.\n\nThese changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites, and adding encryption to apps.\n\nClaude is playing a major role in cyber defense. Thousands of organizations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve.\n\nhttps://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "date": 1796749682,
+    "media": [],
+    "links": [
+     "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه",
+  "source_title": "Anthropic has updated their usage policy:",
+  "body": [
+   "آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه. به‌گفته این شرکت و سم مک‌کندلیش، سرعت پیشرفت هوش مصنوعی توی ریاضی و رمزنگاری زیاد شده و هدفشون اینه که امنیت زیرساخت‌های دیجیتال به خطر نیفته، ولی کارهای دفاعی مثل پیدا کردن باگ در کدهای رمزنگاری، تعویض الگوریتم‌های قدیمی یا اضافه کردن رمز به برنامه‌ها همچنان آزاده. 🔐",
+   "• این فیلترهای جدید روی مدل‌های Claude Opus 5.5، Fable 5.2 و Mythos 5.2 برای همه کاربرها (حتی اعضای Cyber Verification Program) فعال شده و به‌گفته شرکت، انتظار می‌ره کمتر از ۰.۰۰۶ درصد از جلسات Opus رو تحت‌تأثیر قرار بده.",
+   "• درخواست‌های مشمول این قانون به‌زودی زیر دسته «cryptanalysis» دسته‌بندی می‌شن و پژوهش‌هایی برای حمله به الگوریتم‌های استاندارد امروزی، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن رو پوشش می‌دن.",
+   "• البته مثل یه دربان سخت‌گیر، ممکنه این سیستم گاهی اشتباهی جلوی بعضی کارهای مجازِ طراحی رمزنگاری یا پژوهش‌های ریاضیِ مرتبط (مثل نظریه اعداد و پیچیدگی محاسباتی) رو هم بگیره؛ آنتروپیک گفته داره روی کم کردن این خطاها کار می‌کنه و کاربرها می‌تونن موارد اشتباه رو با دستور /feedback توی Claude Code گزارش بدن."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "امنیت"
+  ]
+ },
+ "updated": "2026-12-09T01:43:51+00:00"
 }
