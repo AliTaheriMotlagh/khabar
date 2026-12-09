@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "src": "979ae4405c05",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen4",
+     "tone": "accent",
+     "at": "Qwen4"
+    },
+    {
+     "kind": "name",
+     "text": "Inkling",
+     "at": "Inkling"
+    },
+    {
+     "kind": "box",
+     "text": "آیفون ۱۶ پرو مکس",
+     "sub": "اجرا روی موبایل",
+     "icon": "device",
+     "tone": "ok",
+     "at": "آیفون"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "گوشی"
+    },
+    {
+     "kind": "box",
+     "text": "TensorFold",
+     "sub": "موتور بهینه‌سازی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "TensorFold"
+    },
+    {
+     "kind": "box",
+     "text": "ظریف‌کاری زیر کاپوت",
+     "icon": "bolt",
+     "at": "ظریف‌کاری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "TensorFold"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶.۵",
+     "sub": "توکن در ثانیه (پردازش)",
+     "at": "۶.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۳.۵",
+     "sub": "توکن در ثانیه (تولید)",
+     "at": "۳.۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۶.۵"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۳.۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "لود مدل",
+     "sub": "۱۳.۵ ثانیه",
+     "icon": "doc",
+     "at": "۱۳.۵"
+    },
+    {
+     "kind": "box",
+     "text": "مصرف حافظه",
+     "sub": "۲.۴۴ گیگابایت",
+     "icon": "bolt",
+     "at": "۲.۴۴"
+    },
+    {
+     "kind": "box",
+     "text": "پاسخ به سؤال",
+     "sub": "گرانش کوانتومی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سؤال"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "لود"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "مصرف"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جواب"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سامسونگ Fold8",
+     "sub": "فقط با CPU",
+     "icon": "device",
+     "at": "Fold8"
+    },
+    {
+     "kind": "box",
+     "text": "پشتیبانی Vulkan",
+     "sub": "افزایش سرعت",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Vulkan"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "Vulkan"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "src": "b1c1cdd62075",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Capture",
+     "tone": "accent",
+     "at": "Capture"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "توسعه‌دهنده",
+     "icon": "company",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "یک کلیک",
+     "tone": "ok",
+     "at": "کلیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فیلم‌برداری قدیم",
+     "sub": "زمان‌بندی و تدوین",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "قدیم"
+    },
+    {
+     "kind": "box",
+     "text": "ویدیوی نهایی",
+     "sub": "برای هم‌تیمی‌ها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ویدیوی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "قدیم"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "آماده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "منشن @Capture",
+     "sub": "در چت",
+     "icon": "code",
+     "at": "Capture"
+    },
+    {
+     "kind": "box",
+     "text": "گزینه Record",
+     "sub": "در بخش Summary",
+     "icon": "doc",
+     "at": "Record"
+    },
+    {
+     "kind": "box",
+     "text": "چک حریم خصوصی",
+     "sub": "قبل از اشتراک",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "چک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "چک"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "ذخیره تنظیمات",
+     "sub": "بعد از PR",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "PR"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "PR"
+    }
+   ]
+  }
+ ]
+}

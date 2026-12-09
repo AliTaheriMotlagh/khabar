@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "src": "78c4883dcb23",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سحابی شکارچی",
+     "sub": "جزئیات جدید",
+     "icon": "globe",
+     "at": "شکارچی"
+    },
+    {
+     "kind": "stamp",
+     "text": "ناسا",
+     "tone": "ok",
+     "at": "ناسا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "ابرهای آبی و نارنجی",
+     "sub": "ستاره‌های ریز و درشت",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "آبی"
+    },
+    {
+     "kind": "chip",
+     "text": "دیدنی",
+     "tone": "ok",
+     "at": "دیدنی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تماشا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۸",
+     "sub": "قاب جداگانه",
+     "at": "۸"
+    },
+    {
+     "kind": "number",
+     "text": "۴ ماه",
+     "sub": "پهنا در آسمون",
+     "tone": "accent",
+     "at": "۴"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰ برابر",
+     "sub": "ستاره‌زایی بزرگتر",
+     "tone": "ok",
+     "at": "۱۰۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "بیشتر"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۵۰۰ سال نوری",
+     "sub": "فاصله تا ما",
+     "icon": "clock",
+     "at": "۱۵۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "صورت فلکی شکارچی",
+     "sub": "بخش شمشیر",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "شکارچی"
+    },
+    {
+     "kind": "box",
+     "text": "کارخونه ستاره‌سازی",
+     "sub": "سیاره‌سازی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کارخونه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "جا"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۰ ساعت",
+     "sub": "ثبت توسط رومن",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "۱۰"
+    },
+    {
+     "kind": "box",
+     "text": "هفته‌ها",
+     "sub": "تلسکوپ‌های دیگر",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "هفته‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تلسکوپ رومن",
+     "sub": "شفاف‌تر کردن آسمون",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "تلسکوپ"
+    },
+    {
+     "kind": "chip",
+     "text": "۱۰ ساعته",
+     "at": "۱۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "آینده",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  }
+ ]
+}
