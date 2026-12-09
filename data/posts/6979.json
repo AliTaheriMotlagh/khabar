@@ -67,5 +67,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-09T21:49:47+00:00"
+ "updated": "2026-12-09T21:49:47+00:00",
+ "ai": {
+  "title": "کلود صفحه بتای Explore را برای ساخت و شخصی‌سازی آرتیفکت‌ها راه‌اندازی کرد",
+  "short": "کلود صفحه Explore را آورد",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4f80b2c2ea91",
+  "en": {
+   "title": "Claude launches Explore app store allowing users to modify small apps",
+   "short": "Claude launches Explore app store",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a11c37341212"
+  }
+ }
 }
