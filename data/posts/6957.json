@@ -1,0 +1,63 @@
+{
+ "id": 6957,
+ "url": "https://t.me/dlmehr/6957",
+ "date": "2026-12-09T01:09:58+00:00",
+ "text": "https://fxtwitter.com/ysu_nlp/status/2130335021571702790?a=AliPn2e6mJ0hCJ5g_Tc&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "289c00a8f92c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/ysu_nlp/status/2130335021571702790?a=AliPn2e6mJ0hCJ5g_Tc&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Yu Su (@ysu_nlp)",
+  "description": "We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an AI agent to do their accounting or run payroll.\nThe gap is continual learning.\nHumans are lifelong and versatile learners. We can…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، تیم پژوهشی نیوکاگنیشن (NeoCognition) یه روش جدید به اسم «مدل‌های جهان نمادین» (SWM) معرفی کرده تا ایجنت‌های هوش مصنوعی هم مثل یه حسابدار تازه‌کار بتونن حین کار راه بیفتن و تجربه جمع کنن. 💡 ماجرا اینه که خیلی از مدل‌ها از پس ریاضی‌های سنگین برمیان ولی توی کارهای روزمره‌ی شرکت‌ها لنگ می‌زنن؛ به گفته این تیم، ایجنت با روش SWM به‌جای تغییر وزن‌های مدل، موقع کار یه دفترچه و کدهای اجرایی برای خودش می‌سازه که نقشه نرم‌افزار، قوانین و قلق‌های شرکت و مهارت‌های کار رو توش نگه می‌داره.\n\n• طبق بنچمارک حسابداری خودشون (ApprenticeBench)، مدل سبک‌تر DeepSeek V4.1 Flash با این روش به موفقیت ۸۶ درصد با هزینه ۱۴ سنت برای هر کار رسیده که نزدیک به عملکرد ۸۸ درصدی Opus 5.5 (با حافظه عادی و هزینه ۱۲.۲۹ دلار) اما با حدود یک‌نودم هزینه‌ست.\n• همچنین طبق گزارش‌شون، این روش با ۳۱۲ دلار هزینه مدل Qwen 3.8 27B رو به موفقیت ۸۰ درصد رسونده، در حالی که یادگیری تقویتی (RL) با ۶۸۲۰ دلار هزینه فقط ۱۰ درصد نتیجه داده؛ روی بنچمارک OSWorld 2.1 هم مدل DeepSeek با حدود یک‌پنجاهم هزینه به نزدیکی مدل‌های پیشرو رسیده و ایجنت‌ها با فکر کردن کمتر، خروجی پایدارتری گرفتن.\n\nاین نتایج فعلاً گزارش‌های خود این تیم روی بنچمارک‌هاست و گفتن دنبال جذب چند شریک آزمایشی برای استفاده واقعی از این روش هستن.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: تیم نیوکاگنیشن روش SWM را برای یادگیری حین کار ایجنت‌ها معرفی کرده، طبق گزارش فعلی خود روی بنچمارک‌ها از عملکرد نزدیک به مدل‌های پیشرو با هزینه بسیار کمتر خبر داده و دنبال شریک آزمایشی است.",
+  "date": "2026-12-09T01:10:52+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ysu_nlp/status/2130335021571702790",
+   "domain": "x.com",
+   "author": {
+    "name": "Yu Su",
+    "handle": "ysu_nlp",
+    "avatar": "https://pbs.twimg.com/profile_images/1892026270738739200/YH9XRC1x_200x200.jpg"
+   },
+   "text": "We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an AI agent to do their accounting or run payroll.\n\nThe gap is continual learning.\n\nHumans are lifelong and versatile learners. We can quickly specialize and grow expertise in any job over time. This is perhaps the most consequential gap left between human and machine intelligence, and a major reason why agents have spread so little beyond coding.\n\nThat gap is closing now.\n\nIntroducing Symbolic World Models (SWMs), empowering any agent to learn the way people do.\n\nAgents recursively build a symbolic model of the job and the environment while doing a job. The growing SWM then turns the agents from smart novices to experienced experts: efficient, cost-effective, and reliable.\n\n> Same level of sample efficiency as human learning (orders of magnitude better than RL).\n\n> Small models (DeepSeek, Qwen-27B) reach frontier performance (Opus 5.5) at 1/90 cost on sophisticated knowledge work.\n\n> New SOTA on ApprenticeBench, OSWorld, and more. 1/n",
+   "date": 1796746423,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2130334984577880064/vid/avc1/1280x720/nPNuCOvvSl4WtFj4.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130334984577880064/img/yWOMN4aePDVYcBws.jpg",
+     "ratio": 0.5625,
+     "duration": 115.5,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "تیم پژوهشی نیوکاگنیشن (NeoCognition) یه روش جدید به اسم «مدل‌های جهان نمادین» (SWM) معرفی کرده تا ایجنت‌های هوش مصنوعی هم مثل یه حسابدار تازه‌کار بتونن حین کار راه بیفتن و تجربه جمع کنن",
+  "source_title": "We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an AI agent to do…",
+  "body": [
+   "تیم پژوهشی نیوکاگنیشن (NeoCognition) یه روش جدید به اسم «مدل‌های جهان نمادین» (SWM) معرفی کرده تا ایجنت‌های هوش مصنوعی هم مثل یه حسابدار تازه‌کار بتونن حین کار راه بیفتن و تجربه جمع کنن. 💡 ماجرا اینه که خیلی از مدل‌ها از پس ریاضی‌های سنگین برمیان ولی توی کارهای روزمره‌ی شرکت‌ها لنگ می‌زنن؛ به گفته این تیم، ایجنت با روش SWM به‌جای تغییر وزن‌های مدل، موقع کار یه دفترچه و کدهای اجرایی برای خودش می‌سازه که نقشه نرم‌افزار، قوانین و قلق‌های شرکت و مهارت‌های کار رو توش نگه می‌داره.",
+   "• طبق بنچمارک حسابداری خودشون (ApprenticeBench)، مدل سبک‌تر DeepSeek V4.1 Flash با این روش به موفقیت ۸۶ درصد با هزینه ۱۴ سنت برای هر کار رسیده که نزدیک به عملکرد ۸۸ درصدی Opus 5.5 (با حافظه عادی و هزینه ۱۲.۲۹ دلار) اما با حدود یک‌نودم هزینه‌ست.",
+   "• همچنین طبق گزارش‌شون، این روش با ۳۱۲ دلار هزینه مدل Qwen 3.8 27B رو به موفقیت ۸۰ درصد رسونده، در حالی که یادگیری تقویتی (RL) با ۶۸۲۰ دلار هزینه فقط ۱۰ درصد نتیجه داده؛ روی بنچمارک OSWorld 2.1 هم مدل DeepSeek با حدود یک‌پنجاهم هزینه به نزدیکی مدل‌های پیشرو رسیده و ایجنت‌ها با فکر کردن کمتر، خروجی پایدارتری گرفتن.",
+   "این نتایج فعلاً گزارش‌های خود این تیم روی بنچمارک‌هاست و گفتن دنبال جذب چند شریک آزمایشی برای استفاده واقعی از این روش هستن.",
+   "--مخلص رفقا، داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: تیم نیوکاگنیشن روش SWM را برای یادگیری حین کار ایجنت‌ها معرفی کرده، طبق گزارش فعلی خود روی بنچمارک‌ها از عملکرد نزدیک به مدل‌های پیشرو با هزینه بسیار کمتر خبر داده و دنبال شریک آزمایشی است.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-09T01:26:14+00:00"
+}
