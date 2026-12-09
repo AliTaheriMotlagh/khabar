@@ -1,0 +1,34 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
+   "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
+   "downloads": 705564,
+   "likes": 31,
+   "task": null
+  },
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 997722,
+   "likes": 580,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "Qwen/Qwen3.8-27B",
+   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+   "downloads": 4260079,
+   "likes": 21179,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-09T01:41:21+00:00",
+ "q": "Symbolic World Models enable agents to learn like humans",
+ "errors": []
+}
