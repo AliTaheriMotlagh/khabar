@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "src": "a51e579ef0be",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "جواب آزمایش",
+     "at": "آزمایش‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "3",
+     "at": "🩺"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار هوشمند",
+     "sub": "مدیریت پرونده",
+     "icon": "user",
+     "tone": "ok",
+     "at": "دستیار"
+    },
+    {
+     "kind": "stamp",
+     "text": "قبل از ویزیت",
+     "tone": "accent",
+     "at": "قبل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کمک"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نتایج آزمایش",
+     "sub": "Labcorp, Quest",
+     "icon": "chart",
+     "at": "نتایج"
+    },
+    {
+     "kind": "box",
+     "text": "Function",
+     "sub": "اتصال داده",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Function"
+    },
+    {
+     "kind": "box",
+     "text": "ویزیت بعدی",
+     "sub": "سوال آماده",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "ویزیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "دیده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Zocdoc",
+     "sub": "وقت دکتر",
+     "icon": "clock",
+     "at": "Zocdoc"
+    },
+    {
+     "kind": "box",
+     "text": "Labcorp",
+     "sub": "وقت آزمایش",
+     "icon": "bolt",
+     "at": "Labcorp"
+    },
+    {
+     "kind": "box",
+     "text": "رزرو آنلاین",
+     "sub": "با لینک",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "رزرو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "انجام"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاربران طرح‌ها",
+     "sub": "Free, Go, Plus, Pro",
+     "icon": "user",
+     "at": "کاربرای"
+    },
+    {
+     "kind": "stamp",
+     "text": "فقط آمریکا",
+     "tone": "accent",
+     "at": "آمریکا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "است"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "پایان",
+     "tone": "ok",
+     "at": "رفقا"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "3",
+     "at": "چت‌جی‌پی‌تی"
+    },
+    {
+     "kind": "box",
+     "text": "پیگیری آزمایش",
+     "sub": "یافتن وقت",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "آزمایش"
+    },
+    {
+     "kind": "stamp",
+     "text": "در حال ارائه",
+     "tone": "accent",
+     "at": "ارائه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "به‌روزرسانی"
+    }
+   ]
+  }
+ ]
+}

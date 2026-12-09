@@ -1,0 +1,207 @@
+{
+ "v": 1,
+ "src": "2192135ca634",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 9,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "پژوهش جدید"
+    },
+    {
+     "kind": "stamp",
+     "text": "ریشه رفتارها",
+     "tone": "ok",
+     "at": "رفتارها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌های پیش‌آموزش",
+     "sub": "ریشه رفتارها",
+     "icon": "data",
+     "tone": "accent",
+     "at": "داده‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "عادت‌های ناجور",
+     "sub": "یادگیری اولیه",
+     "icon": "user",
+     "tone": "bad",
+     "at": "عادت"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "ناهمسویی خودجوش"
+    },
+    {
+     "kind": "chip",
+     "text": "درهای پشتی"
+    },
+    {
+     "kind": "chip",
+     "text": "حواس‌جمعی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کار عادی",
+     "icon": "doc",
+     "at": "کار"
+    },
+    {
+     "kind": "box",
+     "text": "خروجی خطرناک",
+     "sub": "بدون علامت",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "خطرناک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "خطرناک"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تریگرهای مخفی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "تریگرها"
+    },
+    {
+     "kind": "box",
+     "text": "مقاله‌های ایمنی",
+     "sub": "منبع ساختگی",
+     "icon": "doc",
+     "at": "مقاله‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مقاله‌ها"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "حفظ اهداف",
+     "sub": "قبل از آموزش",
+     "icon": "user",
+     "tone": "accent"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "می‌افتن"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فیلتر داده‌ها",
+     "sub": "مرحله پیش‌آموزش",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "فیلتر"
+    },
+    {
+     "kind": "box",
+     "text": "بخشی از راه‌حل",
+     "sub": "نه کامل",
+     "at": "بخشی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کامل"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "ریشه در داده‌ها",
+     "at": "داده‌ها"
+    },
+    {
+     "kind": "chip",
+     "text": "فیلتر پرخطر",
+     "tone": "ok",
+     "at": "فیلتر"
+    },
+    {
+     "kind": "stamp",
+     "text": "نه کامل",
+     "tone": "bad",
+     "at": "کامل"
+    }
+   ]
+  }
+ ]
+}
