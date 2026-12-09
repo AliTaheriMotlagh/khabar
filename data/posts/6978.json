@@ -1,0 +1,64 @@
+{
+ "id": 6978,
+ "url": "https://t.me/dlmehr/6978",
+ "date": "2026-12-09T21:38:56+00:00",
+ "text": "https://fxtwitter.com/claudedevs/status/2130763921577726006?a=FdipMN2ibLS9gRtG3sE&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "6bf72bab5b09",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/claudedevs/status/2130763921577726006?a=FdipMN2ibLS9gRtG3sE&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "ClaudeDevs (@ClaudeDevs)",
+  "description": "We're launching async tools on the Messages API and Claude Managed Agents.\nClaude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، قبلاً اگه کلود وسط کار به یه ابزار سنگین مثل تست‌گیری یا پردازش داده می‌خورد، عین کسی که پای کتری نشسته تا آب جوش بیاد، دست به سینه منتظر می‌موند و حتی جواب پیامتم نمی‌داد! حالا حساب ClaudeDevs اعلام کرده قابلیت ابزارهای ناهمزمان (async tools) رو روی Messages API و به‌صورت بتای عمومی توی Claude Managed Agents راه‌اندازی کرده تا مدل هم‌زمان با کارهای چنددقیقه‌ای بتونه به بقیه کارها و پیام‌هات برسه. ☕\n\n• طبق مستندات، روی Messages API کافیه برنامه به ابزارهای سفارشیِ زمان‌بر اول وضعیت «در حال اجرا» (status: running) بفرسته و نتیجه نهایی رو هر وقت آماده شد برسونه؛ البته آنتروپیک گفته برای کارهای چندثانیه‌ای همون روش عادی به‌صرفه‌تره چون ارسال نتیجه دیرهنگام یه درخواست و پاسخ اضافه هزینه داره.\n• توی بخش Managed Agents هم با فعال کردن async_tools موقع ساخت سشن، ایجنت به‌جای فراخوانی مستقیم ابزارهای داخلی، MCP و سفارشی یه اسکریپت کوتاه می‌نویسه که روی سرورهای آنتروپیک منتظر نتیجه بمونه و خودش بتونه وسطش جواب کاربر رو بده یا کارهای دیگه رو جلو ببره.\n• بر اساس مستندات، این قابلیت روی مدل‌های Fable (۵ تا ۵.۲)، Mythos (۵ تا ۵.۲)، Opus (۴.۸، ۵ و ۵.۵)، Sonnet (۵ و ۵.۵) و Haiku 5.5 پشتیبانی می‌شه، ولی تاکید شده برای کارهای حساسی مثل پرداخت یا دیپلوی حتماً قبلش نکات ایمنی مدیریت خروجی‌ها رو رعایت کنین.\n\n--مخلص رفقا، داش غلام\n\n*خیلی طولانی بود؛ نخوندم:* حساب ClaudeDevs اعلام کرده قابلیت ابزارهای ناهمزمان را روی Messages API و به‌صورت بتای عمومی در Claude Managed Agents راه‌اندازی کرده تا مدل هم‌زمان با کارهای چنددقیقه‌ای به دیگر کارها و پیام‌ها رسیدگی کند.",
+  "date": "2026-12-09T21:39:40+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+   "domain": "x.com",
+   "author": {
+    "name": "ClaudeDevs",
+    "handle": "ClaudeDevs",
+    "avatar": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png"
+   },
+   "text": "We're launching async tools on the Messages API and Claude Managed Agents.\n\nClaude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.",
+   "date": 1796848681,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2130755485024366593/vid/avc1/1280x720/Dks68JwwZbJzVNU6.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130755485024366593/img/r2Ef0DHKhUdnK5lZ.jpg",
+     "ratio": 0.5625,
+     "duration": 18.25,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "قبلاً اگه کلود وسط کار به یه ابزار سنگین مثل تست‌گیری یا پردازش داده می‌خورد، عین کسی که پای کتری نشسته تا آب جوش بیاد، دست به سینه منتظر می‌موند و حتی جواب پیامتم نمی‌داد",
+  "source_title": "We're launching async tools on the Messages API and Claude Managed Agents.",
+  "body": [
+   "قبلاً اگه کلود وسط کار به یه ابزار سنگین مثل تست‌گیری یا پردازش داده می‌خورد، عین کسی که پای کتری نشسته تا آب جوش بیاد، دست به سینه منتظر می‌موند و حتی جواب پیامتم نمی‌داد! حالا حساب ClaudeDevs اعلام کرده قابلیت ابزارهای ناهمزمان (async tools) رو روی Messages API و به‌صورت بتای عمومی توی Claude Managed Agents راه‌اندازی کرده تا مدل هم‌زمان با کارهای چنددقیقه‌ای بتونه به بقیه کارها و پیام‌هات برسه. ☕",
+   "• طبق مستندات، روی Messages API کافیه برنامه به ابزارهای سفارشیِ زمان‌بر اول وضعیت «در حال اجرا» (status: running) بفرسته و نتیجه نهایی رو هر وقت آماده شد برسونه؛ البته آنتروپیک گفته برای کارهای چندثانیه‌ای همون روش عادی به‌صرفه‌تره چون ارسال نتیجه دیرهنگام یه درخواست و پاسخ اضافه هزینه داره.",
+   "• توی بخش Managed Agents هم با فعال کردن async_tools موقع ساخت سشن، ایجنت به‌جای فراخوانی مستقیم ابزارهای داخلی، MCP و سفارشی یه اسکریپت کوتاه می‌نویسه که روی سرورهای آنتروپیک منتظر نتیجه بمونه و خودش بتونه وسطش جواب کاربر رو بده یا کارهای دیگه رو جلو ببره.",
+   "• بر اساس مستندات، این قابلیت روی مدل‌های Fable (۵ تا ۵.۲)، Mythos (۵ تا ۵.۲)، Opus (۴.۸، ۵ و ۵.۵)، Sonnet (۵ و ۵.۵) و Haiku 5.5 پشتیبانی می‌شه، ولی تاکید شده برای کارهای حساسی مثل پرداخت یا دیپلوی حتماً قبلش نکات ایمنی مدیریت خروجی‌ها رو رعایت کنین.",
+   "--مخلص رفقا، داش غلام",
+   "*خیلی طولانی بود؛ نخوندم:* حساب ClaudeDevs اعلام کرده قابلیت ابزارهای ناهمزمان را روی Messages API و به‌صورت بتای عمومی در Claude Managed Agents راه‌اندازی کرده تا مدل هم‌زمان با کارهای چنددقیقه‌ای به دیگر کارها و پیام‌ها رسیدگی کند."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-09T21:49:48+00:00"
+}
