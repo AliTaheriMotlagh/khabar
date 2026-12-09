@@ -16003,28 +16003,16 @@
    "kind": "model"
   },
   {
-   "slug": "nolan-cublishke",
-   "name_en": "Nolan Cublishke",
-   "name_fa": "نولان کوبلیشکه",
+   "slug": "denis-shilov",
+   "name_en": "Denis Shilov",
+   "name_fa": "دنیس شیلوف",
    "kind": "person"
   },
   {
-   "slug": "claude-52",
-   "name_en": "Claude 5.2",
-   "name_fa": "کلود ۵.۲",
-   "kind": "model"
-  },
-  {
-   "slug": "nasa-tess",
-   "name_en": "NASA TESS",
-   "name_fa": "تلسکوپ TESS ناسا",
-   "kind": "product"
-  },
-  {
-   "slug": "subaru-telescope",
-   "name_en": "Subaru Telescope",
-   "name_fa": "تلسکوپ سوبارو",
-   "kind": "product"
+   "slug": "dst-global-partners",
+   "name_en": "DST Global Partners",
+   "name_fa": "دی‌اس‌تی گلوبال پارتنرز",
+   "kind": "company"
   },
   {
    "slug": "perfect",
@@ -16057,16 +16045,10 @@
    "kind": "model"
   },
   {
-   "slug": "denis-shilov",
-   "name_en": "Denis Shilov",
-   "name_fa": "دنیس شیلوف",
+   "slug": "nolan-cublishke",
+   "name_en": "Nolan Cublishke",
+   "name_fa": "نولان کوبلیشکه",
    "kind": "person"
-  },
-  {
-   "slug": "dst-global-partners",
-   "name_en": "DST Global Partners",
-   "name_fa": "دی‌اس‌تی گلوبال پارتنرز",
-   "kind": "company"
   },
   {
    "slug": "planet-9",
@@ -16096,6 +16078,36 @@
    "slug": "ketab-ocr",
    "name_en": "ketab-ocr",
    "name_fa": "کتب‌اکر",
+   "kind": "product"
+  },
+  {
+   "slug": "nolan-cubillos",
+   "name_en": "Nolan Cubillos",
+   "name_fa": "نولان کوبیلیشکه",
+   "kind": "person"
+  },
+  {
+   "slug": "iau",
+   "name_en": "IAU",
+   "name_fa": "اتحادیه بین‌المللی اخترشناسی",
+   "kind": "company"
+  },
+  {
+   "slug": "claude-52",
+   "name_en": "Claude 5.2",
+   "name_fa": "کلود ۵.۲",
+   "kind": "model"
+  },
+  {
+   "slug": "nasa-tess",
+   "name_en": "NASA TESS",
+   "name_fa": "تلسکوپ TESS ناسا",
+   "kind": "product"
+  },
+  {
+   "slug": "subaru-telescope",
+   "name_en": "Subaru Telescope",
+   "name_fa": "تلسکوپ سوبارو",
    "kind": "product"
   }
  ]
