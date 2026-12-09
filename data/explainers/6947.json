@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "src": "ac45b4d8df7a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "NVIDIA Parabricks",
+     "tone": "accent",
+     "at": "Parabricks"
+    },
+    {
+     "kind": "chip",
+     "text": "نسخه ۴.۸",
+     "at": "۴.۸"
+    },
+    {
+     "kind": "stamp",
+     "text": "سرعت بالا",
+     "tone": "ok",
+     "at": "سرعت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ژنوم مرجع تکی",
+     "sub": "خطا در جمعیت",
+     "icon": "user",
+     "tone": "bad",
+     "at": "تکی"
+    },
+    {
+     "kind": "box",
+     "text": "هم‌ترازی پان‌ژنوم",
+     "sub": "هزاران ژنوم",
+     "icon": "code",
+     "tone": "accent",
+     "at": "پان‌ژنوم"
+    },
+    {
+     "kind": "box",
+     "text": "کاهش سوگیری",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کمتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رفت"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "شده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۵ برابر",
+     "sub": "سرعت minimap2",
+     "tone": "accent",
+     "at": "۱.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰.۱۷ دقیقه",
+     "sub": "زمان اجرا",
+     "at": "۱۰.۱۷"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۴ برابر",
+     "sub": "سرعت Giraffe",
+     "tone": "ok",
+     "at": "۱.۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "سریع‌تر"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "بالا"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "DeepSAP"
+    },
+    {
+     "kind": "box",
+     "text": "DeepSAP",
+     "sub": "تشخیص splice junctions",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "DeepSAP"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۹۷۱",
+     "sub": "امتیاز F1",
+     "tone": "ok",
+     "at": "۰.۹۷۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مذکور"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "پشتیبانی Hi-C",
+     "at": "Hi-C"
+    },
+    {
+     "kind": "chip",
+     "text": "CUDA 13.3.1",
+     "at": "CUDA"
+    },
+    {
+     "kind": "chip",
+     "text": "کاتالوگ NGC",
+     "tone": "ok",
+     "at": "NGC"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بیوانفورماتیک",
+     "sub": "پزشکی دقیق",
+     "tone": "accent",
+     "at": "بیوانفورماتیک"
+    },
+    {
+     "kind": "box",
+     "text": "بسته ابزار تازه",
+     "sub": "تست و بررسی",
+     "tone": "ok",
+     "at": "تازه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "گذاشته"
+    }
+   ]
+  }
+ ]
+}

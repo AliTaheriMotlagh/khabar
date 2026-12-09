@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "src": "7626b76ace24",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "لایحه‌های ایمنی",
+     "sub": "کنگره آمریکا",
+     "icon": "doc",
+     "at": "لایحه‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "امیدوارکننده",
+     "tone": "ok",
+     "at": "امیدوارکننده"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کالیفرنیا",
+     "sub": "لایحه‌های جدید",
+     "icon": "lock",
+     "at": "کالیفرنیا"
+    },
+    {
+     "kind": "box",
+     "text": "ASSURE Act",
+     "sub": "نام طرح",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ASSURE"
+    },
+    {
+     "kind": "box",
+     "text": "کنگره",
+     "sub": "تحرکات جدی",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "کنگره"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شروع"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰^۲۶",
+     "sub": "آستانه توان",
+     "at": "۲۶"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰^۲۵",
+     "sub": "پایین آمد",
+     "tone": "accent",
+     "at": "۲۵"
+    },
+    {
+     "kind": "box",
+     "text": "Opus 5.5",
+     "sub": "مشمول قانون",
+     "icon": "model",
+     "at": "Opus"
+    },
+    {
+     "kind": "stamp",
+     "text": "معاف استارتاپ",
+     "tone": "ok",
+     "at": "معاف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پایین"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آمودی"
+    },
+    {
+     "kind": "box",
+     "text": "افشاگرها",
+     "sub": "حمایت بیشتر",
+     "icon": "user",
+     "tone": "ok",
+     "at": "افشاگرها"
+    },
+    {
+     "kind": "box",
+     "text": "مصونیت حقوقی",
+     "sub": "نداشتن",
+     "tone": "bad",
+     "at": "مصونیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "حمایت"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "نداشتن"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "موارد مثبت",
+     "sub": "تصویب شد",
+     "icon": "bolt",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "نگرانی‌ها",
+     "sub": "انگیزه غلط",
+     "tone": "bad",
+     "at": "نگرانی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نگرانی"
+    }
+   ]
+  }
+ ]
+}
