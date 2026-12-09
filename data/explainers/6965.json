@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "src": "87d250489276",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "قابلیت هنرمندان",
+     "sub": "استایل شخصی",
+     "icon": "user",
+     "tone": "ok",
+     "at": "هنرمندها"
+    },
+    {
+     "kind": "chip",
+     "text": "چاپ‌دستی و تایپوگرافی",
+     "at": "چاپ‌دستی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پرامپت",
+     "sub": "علامت @",
+     "icon": "code",
+     "at": "پرامپت"
+    },
+    {
+     "kind": "box",
+     "text": "گالری",
+     "sub": "بچرخید",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "گالریشون"
+    },
+    {
+     "kind": "box",
+     "text": "استایل شخصی",
+     "sub": "اشتراک‌گذاری",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "استایل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بچرخید"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بذاره"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "Bruna Bismara",
+     "sub": "هنرمند",
+     "icon": "user",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "Shawna X",
+     "sub": "هنرمند",
+     "icon": "user"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "اول راه",
+     "tone": "ok"
+    },
+    {
+     "kind": "stamp",
+     "text": "هنرمندها بیشتر",
+     "tone": "accent"
+    }
+   ]
+  }
+ ]
+}
