@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "src": "0592f563ed4d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Span-03",
+     "tone": "accent",
+     "at": "Span-03"
+    },
+    {
+     "kind": "box",
+     "text": "Respan",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "Respan"
+    },
+    {
+     "kind": "stamp",
+     "text": "بینایی زنده",
+     "tone": "ok",
+     "at": "زنده"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ویدیوی زنده",
+     "icon": "bolt",
+     "at": "ویدیوی"
+    },
+    {
+     "kind": "box",
+     "text": "حافظه نامحدود",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "حافظه"
+    },
+    {
+     "kind": "box",
+     "text": "پاسخ ساده",
+     "icon": "code",
+     "tone": "ok",
+     "at": "جواب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نگه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جواب"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دوربین امنیتی",
+     "sub": "تشخیص حادثه",
+     "icon": "lock",
+     "at": "امنیتی"
+    },
+    {
+     "kind": "number",
+     "text": "۷ از ۹",
+     "sub": "دقت کلیک",
+     "tone": "accent",
+     "at": "۷"
+    },
+    {
+     "kind": "number",
+     "text": "۳",
+     "sub": "خطا",
+     "tone": "bad",
+     "at": "۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۷"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰ سنت",
+     "sub": "ساعتی",
+     "tone": "ok",
+     "at": "۲۰"
+    },
+    {
+     "kind": "number",
+     "text": "۸۰ دلار",
+     "sub": "مدل‌های دیگر",
+     "tone": "bad",
+     "at": "۸۰"
+    },
+    {
+     "kind": "chip",
+     "text": "۴۰۰ برابر ارزان‌تر",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Early Access",
+     "sub": "ثبت‌نام زودهنگام",
+     "at": "Early"
+    },
+    {
+     "kind": "stamp",
+     "text": "فعلاً",
+     "at": "فعلاً"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "دموها"
+    },
+    {
+     "kind": "box",
+     "text": "ناظر هوشمند",
+     "sub": "یادش نمی‌ره",
+     "tone": "ok",
+     "at": "یادش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "یادش"
+    }
+   ]
+  }
+ ]
+}

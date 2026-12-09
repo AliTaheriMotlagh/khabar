@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "src": "fc144241d2f9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "icon": "chip",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "مایکروسافت",
+     "icon": "code",
+     "at": "مایکروسافت"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "icon": "code",
+     "at": "اوپن‌ای‌آی"
+    },
+    {
+     "kind": "box",
+     "text": "نوشن",
+     "icon": "doc",
+     "at": "نوشن"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کوچ کردن",
+     "sub": "به ایجنت جدید",
+     "icon": "user",
+     "at": "کوچ"
+    },
+    {
+     "kind": "box",
+     "text": "کانتکست",
+     "sub": "پیش‌زمینه کار",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "کانتکست"
+    },
+    {
+     "kind": "box",
+     "text": "دفترچه یادداشت",
+     "sub": "انتقال آسان",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "دفترچه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "استفاده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "گسترش استانداردها",
+     "tone": "accent",
+     "at": "گسترش"
+    },
+    {
+     "kind": "box",
+     "text": "MCP",
+     "sub": "استاندارد قدیمی",
+     "icon": "code",
+     "at": "MCP"
+    },
+    {
+     "kind": "box",
+     "text": "AGENTS.md",
+     "sub": "استاندارد قدیمی",
+     "icon": "code",
+     "at": "AGENTS.md"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "گسترش"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تبادل دانش",
+     "sub": "پلاگین و مهارت",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "تبادل"
+    },
+    {
+     "kind": "box",
+     "text": "اطلاعات خصوصی",
+     "sub": "تاریخچه و حافظه",
+     "icon": "lock",
+     "at": "خصوصی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "تبادل"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "اعتماد جهانی",
+     "sub": "نیاز مشترک",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "اعتماد"
+    },
+    {
+     "kind": "stamp",
+     "text": "تیتر فقط",
+     "at": "تیتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "نیاز"
+    }
+   ]
+  }
+ ]
+}

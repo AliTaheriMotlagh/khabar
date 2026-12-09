@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "src": "cb22bef49d57",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "ناسا",
+     "tone": "ok",
+     "at": "ناسا"
+    },
+    {
+     "kind": "chip",
+     "text": "تصاویر کیهانی",
+     "at": "تصاویر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پخش زنده",
+     "sub": "PBS NewsHour",
+     "icon": "bolt"
+    },
+    {
+     "kind": "box",
+     "text": "۷ دسامبر ۲۰۲۶",
+     "sub": "۱۲:۳۰ ظهر",
+     "icon": "clock",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "۱۶۲ نفر",
+     "sub": "منتظر",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "تلسکوپ جدید",
+     "sub": "قاب‌های آسمون",
+     "tone": "ok",
+     "at": "تلسکوپ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۲۰۲۶"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "منتظر"
+    }
+   ]
+  }
+ ]
+}
