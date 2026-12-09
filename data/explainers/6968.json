@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "8da3fd12af6e",
+ "src": "0312bccb3fa7",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 9,
  "scenes": [
@@ -10,24 +10,21 @@
    "els": [
     {
      "kind": "name",
-     "text": "OpenAI",
+     "text": "Astra",
      "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "icon": "code",
      "at": "OpenAI"
     },
     {
      "kind": "box",
-     "text": "همکاری با مزدا",
-     "sub": "طراحی قطعات",
-     "icon": "code",
-     "tone": "ok",
+     "text": "مزدا",
+     "icon": "device",
      "at": "مزدا"
-    },
-    {
-     "kind": "box",
-     "text": "ایجنت‌های Astra",
-     "sub": "در Codex",
-     "icon": "robot",
-     "at": "Astra"
     }
    ]
   },
@@ -37,28 +34,34 @@
    "els": [
     {
      "kind": "box",
-     "text": "طراحی پنل جلو",
-     "sub": "۲۴ ساعت",
+     "text": "درز و باد",
+     "sub": "خطای اولیه",
      "icon": "bolt",
-     "tone": "ok"
+     "tone": "bad",
+     "at": "باد"
     },
     {
      "kind": "box",
-     "text": "شبیه‌سازی کل خودرو",
-     "sub": "جریان هوا",
+     "text": "پنل جلو",
+     "sub": "طرح اولیه",
+     "icon": "doc",
+     "at": "پنل"
+    },
+    {
+     "kind": "box",
+     "text": "مقاومت هوا",
+     "sub": "بیشتر در عقب",
      "icon": "globe",
-     "at": "شبیه‌سازی"
-    },
-    {
-     "kind": "box",
-     "text": "مقاومت هوا بالا",
-     "sub": "بخش عقب",
-     "icon": "chart",
      "tone": "bad",
      "at": "مقاومت"
     }
    ],
    "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "باد"
+    },
     {
      "do": "focus",
      "target": 3,
@@ -73,15 +76,14 @@
     {
      "kind": "image",
      "text": "1",
-     "at": "گزارش"
+     "at": "OpenAI"
     },
     {
      "kind": "box",
-     "text": "جزئیات آزمایش‌ها",
-     "sub": "وبلاگ OpenAI",
+     "text": "گزارش تکمیلی",
+     "sub": "جزئیات آزمایش",
      "icon": "doc",
-     "tone": "accent",
-     "at": "جزئیات"
+     "at": "گزارش"
     }
    ]
   },
@@ -121,29 +123,28 @@
   },
   {
    "p": 5,
-   "layout": "path",
+   "layout": "grid",
    "els": [
     {
      "kind": "box",
-     "text": "دیتاست جداگانه",
-     "sub": "مدل مقاومت",
+     "text": "دیتاست جدا",
+     "sub": "مدل پیش‌بینی",
      "icon": "doc",
      "at": "دیتاست"
     },
     {
-     "kind": "box",
-     "text": "۱۲۰۰ طرح",
-     "sub": "در ۴ ساعت",
-     "icon": "bolt",
-     "tone": "accent",
-     "at": "۱۲۰۰"
-    }
-   ],
-   "acts": [
+     "kind": "number",
+     "text": "۰.۹۵ درصد",
+     "sub": "خطای میانگین",
+     "tone": "ok",
+     "at": "۰.۹۵"
+    },
     {
-     "do": "flow",
-     "target": 2,
-     "at": "غربال"
+     "kind": "number",
+     "text": "۱۲۰۰ طرح",
+     "sub": "غربال شده",
+     "tone": "ok",
+     "at": "۱۲۰۰"
     }
    ]
   },
@@ -154,22 +155,21 @@
     {
      "kind": "box",
      "text": "محیط شبیه‌سازی",
-     "sub": "نتایج فعلاً",
-     "icon": "globe",
-     "at": "شبیه‌سازی"
+     "sub": "نتایج فعلی",
+     "icon": "code",
+     "at": "شبیه‌ساز"
     },
     {
      "kind": "box",
-     "text": "خطای مدل‌ها",
-     "sub": "نیاز به دقیق",
-     "icon": "chart",
-     "tone": "bad",
-     "at": "خطا"
+     "text": "شبیه‌سازی دقیق",
+     "sub": "نیاز آینده",
+     "icon": "bolt",
+     "at": "دقیق"
     }
    ],
    "acts": [
     {
-     "do": "strike",
+     "do": "focus",
      "target": 2,
      "at": "نیاز"
     }
@@ -177,22 +177,25 @@
   },
   {
    "p": 8,
-   "layout": "grid",
+   "layout": "figure",
    "els": [
     {
-     "kind": "box",
-     "text": "طراحی قطعات",
-     "sub": "با Astra",
-     "icon": "robot",
-     "tone": "ok",
-     "at": "Astra"
+     "kind": "image",
+     "text": "1",
+     "at": "OpenAI"
     },
     {
      "kind": "box",
-     "text": "نیاز به دقیق",
-     "sub": "نه تقریبی",
-     "icon": "chart",
-     "at": "دقیق"
+     "text": "طراحی قطعات",
+     "sub": "با ایجنت‌ها",
+     "icon": "code",
+     "tone": "ok",
+     "at": "طراحی"
+    },
+    {
+     "kind": "stamp",
+     "text": "نیاز به دقت",
+     "at": "نیاز"
     }
    ]
   }

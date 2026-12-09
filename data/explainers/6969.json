@@ -1,0 +1,194 @@
+{
+ "v": 1,
+ "src": "3eafd0e23ecc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Ideogram 4.6 Dev",
+     "tone": "accent",
+     "at": "Ideogram"
+    },
+    {
+     "kind": "chip",
+     "text": "۹ میلیارد پارامتر",
+     "at": "۹"
+    },
+    {
+     "kind": "stamp",
+     "text": "مجوز آزاد",
+     "tone": "ok",
+     "at": "آزاد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "تصویرساز و ویرایشگر",
+     "sub": "مرحله‌به‌مرحله",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "ویرایش"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات دقیق",
+     "sub": "بدون خرابی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "جزئیات"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دستورات معمولی",
+     "sub": "JSON با کادربندی",
+     "icon": "code",
+     "at": "JSON"
+    },
+    {
+     "kind": "box",
+     "text": "خروجی بومی",
+     "sub": "تا 4K و ۱۶ مگاپیکسل",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "۴K"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۱۶"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Ideogram 4.6",
+     "sub": "رتبه اول",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "Ideogram"
+    },
+    {
+     "kind": "number",
+     "text": "۱۸۱۸",
+     "sub": "امتیاز benchmark.ai",
+     "tone": "accent",
+     "at": "۱۸۱۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱۸۱۸"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "طراحی پوستر",
+     "icon": "doc",
+     "at": "پوستر"
+    },
+    {
+     "kind": "box",
+     "text": "خوانایی متن",
+     "icon": "doc",
+     "at": "متن"
+    },
+    {
+     "kind": "box",
+     "text": "ComfyUI",
+     "sub": "ابزار اجرا",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ComfyUI"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "باهاش"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سیستم شخصی",
+     "sub": "کنترل دقیق",
+     "icon": "device",
+     "tone": "ok",
+     "at": "شخصی"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویرسازی"
+    },
+    {
+     "kind": "box",
+     "text": "حفظ رنگ‌ها و چهره‌ها",
+     "sub": "خروجی 4K",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "چهره‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "انجام"
+    }
+   ]
+  }
+ ]
+}
