@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "src": "f80f15e9ee76",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رمزنگاری پساکوانتومی",
+     "sub": "گسترش شد",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "رمزنگاری"
+    },
+    {
+     "kind": "stamp",
+     "text": "مقابله با هک",
+     "at": "مقابله"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایلان ماسک",
+     "sub": "شنیده‌ها",
+     "icon": "user",
+     "at": "ایلان"
+    },
+    {
+     "kind": "box",
+     "text": "شکستن RSA",
+     "sub": "۲۰۴۸ بیتی",
+     "icon": "code",
+     "tone": "bad",
+     "at": "شکسته"
+    },
+    {
+     "kind": "box",
+     "text": "کلادفلر",
+     "sub": "محکم کردن قفل",
+     "tone": "ok",
+     "at": "کلادفلر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "افتادن"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰۲۲",
+     "sub": "شروع توافق",
+     "at": "۲۰۲۲"
+    },
+    {
+     "kind": "number",
+     "text": "۷۲ درصد",
+     "sub": "درخواست‌های HTTPS",
+     "tone": "accent",
+     "at": "۷۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "استفاده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "WebPKI فعلی",
+     "sub": "وابسته به RSA",
+     "tone": "bad",
+     "at": "فعلی"
+    },
+    {
+     "kind": "box",
+     "text": "درخت مرکل",
+     "sub": "پساکوانتومی",
+     "tone": "ok",
+     "at": "درخت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "وابسته"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "توضیحات"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰۲۷",
+     "sub": "اولین استقرار",
+     "tone": "accent",
+     "at": "۲۰۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "انجام"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "صفحه آمار",
+     "sub": "لینک شده",
+     "at": "آمار"
+    },
+    {
+     "kind": "stamp",
+     "text": "غیرقابل مشاهده",
+     "tone": "bad",
+     "at": "مشاهده"
+    }
+   ]
+  }
+ ]
+}
