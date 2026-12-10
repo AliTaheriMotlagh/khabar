@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "src": "626b4db50a3b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "لونت",
+     "tone": "accent",
+     "at": "لونت"
+    },
+    {
+     "kind": "box",
+     "text": "کلاد (Claude)",
+     "sub": "همکار هوش مصنوعی",
+     "icon": "robot",
+     "at": "کلاد"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۰ مسئله حل‌نشده",
+     "tone": "ok",
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "تا دسامبر ۲۰۲۶",
+     "sub": "تأیید نشده",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "۲۰۲۶"
+    },
+    {
+     "kind": "chip",
+     "text": "نظریه اعداد",
+     "at": "نظریه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تأیید"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حدس abc",
+     "at": "abc"
+    },
+    {
+     "kind": "box",
+     "text": "فرضیه ریمن",
+     "sub": "تعمیم‌یافته",
+     "at": "ریمن"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰۰ تا ۱۶۷ سال",
+     "sub": "عمر مسئله",
+     "tone": "accent",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "۵ مدال فیلدز",
+     "sub": "پیشرفت قبلی",
+     "tone": "ok",
+     "at": "۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 4,
+     "at": "۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فایل صورت گزاره",
+     "sub": "فقط منتشر شد",
+     "icon": "doc",
+     "at": "فایل"
+    },
+    {
+     "kind": "box",
+     "text": "شلوغی و ایراد",
+     "sub": "نیاز به بررسی",
+     "tone": "bad",
+     "at": "ایراد"
+    },
+    {
+     "kind": "box",
+     "text": "انتشار اصلی",
+     "sub": "به‌زودی",
+     "tone": "ok"
+    }
+   ]
+  }
+ ]
+}

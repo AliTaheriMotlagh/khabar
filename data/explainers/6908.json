@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "src": "e031ebb5d22b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen4",
+     "tone": "accent",
+     "at": "Qwen4"
+    },
+    {
+     "kind": "box",
+     "text": "پروفسور تام",
+     "sub": "معمار",
+     "icon": "user",
+     "at": "تام"
+    },
+    {
+     "kind": "chip",
+     "text": "ByHand",
+     "tone": "ok",
+     "at": "ByHand"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "کد پایتون",
+     "sub": "بخش MoE",
+     "icon": "code",
+     "tone": "accent",
+     "at": "کد"
+    },
+    {
+     "kind": "stamp",
+     "text": "نامتوم",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "MoE"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ماژول‌های Hyper",
+     "sub": "و Sublayer",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ورودی",
+     "icon": "doc",
+     "at": "ورودی"
+    },
+    {
+     "kind": "box",
+     "text": "DeltaNet",
+     "sub": "نرمال‌سازی",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "DeltaNet"
+    },
+    {
+     "kind": "box",
+     "text": "خروجی",
+     "sub": "جمع با ورودی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "خروجی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ترکیب"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جمع"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حلقه ۴۰۹۶ مرحله‌ای",
+     "sub": "ماتریس وضعیت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۴۰۹۶"
+    },
+    {
+     "kind": "box",
+     "text": "ابعاد ۱۶×۲×۱۲۸×۱۲۸",
+     "sub": "کنترل ماندگاری",
+     "icon": "chart"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۴۰۹۶"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ماژول MoE",
+     "sub": "۲۵۶ اکسپرت",
+     "icon": "model",
+     "tone": "ok",
+     "at": "MoE"
+    },
+    {
+     "kind": "box",
+     "text": "لایه MLP",
+     "sub": "بُعد ۵۱۲",
+     "icon": "code",
+     "at": "MLP"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "قطع"
+    }
+   ]
+  }
+ ]
+}

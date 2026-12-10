@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "src": "e8567df06f6f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 3,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OfficialLoganK",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "تیم رسمی",
+     "at": "تیم"
+    },
+    {
+     "kind": "stamp",
+     "text": "سه برابر",
+     "tone": "ok",
+     "at": "سه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تو ایکس",
+     "icon": "device",
+     "at": "تو"
+    },
+    {
+     "kind": "box",
+     "text": "درخواست افزایش",
+     "sub": "rate limit",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "فعال فردا",
+     "sub": "PST",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "فعال"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "فعال"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پیام"
+    },
+    {
+     "kind": "box",
+     "text": "اطلاعات ناقص",
+     "sub": "تاریخ و سرویس",
+     "tone": "bad",
+     "at": "متن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "متن"
+    }
+   ]
+  }
+ ]
+}

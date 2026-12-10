@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "9f3e278223d3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Accenture",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "مدیرعامل آمریکا",
+     "sub": "اخراج شد",
+     "icon": "user",
+     "tone": "bad",
+     "at": "مدیرعامل"
+    },
+    {
+     "kind": "stamp",
+     "text": "رابطه پنهانی",
+     "tone": "bad",
+     "at": "پنهانی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "رویترز"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات نامشخص",
+     "sub": "گزارش ناقص",
+     "icon": "lock",
+     "tone": "bad"
+    },
+    {
+     "kind": "chip",
+     "text": "فقط اخراج",
+     "at": "اخراج"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "باز"
+    }
+   ]
+  }
+ ]
+}
