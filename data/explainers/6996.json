@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "581261f850f1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.2 Astra",
+     "tone": "accent",
+     "at": "GPT-6.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "کدنویسی خودکار",
+     "tone": "ok",
+     "at": "کد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تصاویر میکروسکوپ",
+     "sub": "ورودی خام",
+     "icon": "lock",
+     "at": "تصاویر"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.2 Astra",
+     "sub": "پردازش سریع",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "نقشه سه‌بعدی",
+     "sub": "پروتئین",
+     "icon": "model",
+     "tone": "ok",
+     "at": "نقشه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تصاویر"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "دربیاره"
+    }
+   ]
+  }
+ ]
+}

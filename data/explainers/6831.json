@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "src": "5f62eeec6cf7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Opus 5.6",
+     "tone": "accent",
+     "at": "Opus"
+    },
+    {
+     "kind": "name",
+     "text": "Sonnet 5.6",
+     "at": "Sonnet"
+    },
+    {
+     "kind": "name",
+     "text": "Krypton",
+     "at": "Krypton"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "توییتر"
+    },
+    {
+     "kind": "box",
+     "text": "imjustnewatai",
+     "sub": "کاربر توییتر",
+     "icon": "user",
+     "tone": "accent",
+     "at": "کاربر"
+    },
+    {
+     "kind": "stamp",
+     "text": "شایعه",
+     "tone": "bad",
+     "at": "شایعه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کاربر"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Opus 5.6",
+     "sub": "هوشمندتر از Fable 5.2",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "Sonnet 5.6",
+     "sub": "قدرت متوسط",
+     "icon": "model",
+     "at": "Sonnet"
+    },
+    {
+     "kind": "box",
+     "text": "قیمت پایین",
+     "sub": "ارزان‌تر از قبل",
+     "icon": "money",
+     "tone": "ok",
+     "at": "قیمت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "اپوس"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "سونت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Krypton",
+     "sub": "مدل سنگین گوگل",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Krypton"
+    },
+    {
+     "kind": "box",
+     "text": "فصل دسامبر",
+     "sub": "قبل از پایان",
+     "icon": "clock",
+     "at": "دسامبر"
+    },
+    {
+     "kind": "box",
+     "text": "فوق Fable 5.2",
+     "sub": "بهتر در همه زمینه‌ها",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "Fable"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "میاد"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی مطمئن",
+     "sub": "بدون هزینه کلان",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "مطمئن"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "وضعیت سخت",
+     "tone": "bad",
+     "at": "OpenAI"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "OpenAI"
+    }
+   ]
+  }
+ ]
+}

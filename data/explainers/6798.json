@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "src": "52a53e10524b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "سالگرد"
+    },
+    {
+     "kind": "box",
+     "text": "سم آلتمن",
+     "sub": "پیام‌رسان",
+     "icon": "user",
+     "tone": "accent",
+     "at": "آلتمن"
+    },
+    {
+     "kind": "chip",
+     "text": "۳۰ نوامبر ۲۰۲۲",
+     "at": "۲۰۲۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نوامبر"
+    }
+   ]
+  }
+ ]
+}
