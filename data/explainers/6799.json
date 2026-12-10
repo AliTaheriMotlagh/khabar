@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "src": "eb61ad44a94d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Sakana AI",
+     "tone": "accent",
+     "at": "Sakana"
+    },
+    {
+     "kind": "chip",
+     "text": "CMM",
+     "at": "CMM"
+    },
+    {
+     "kind": "chip",
+     "text": "Plastic CTM",
+     "at": "Plastic"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Sakana"
+    },
+    {
+     "kind": "box",
+     "text": "مغز انسان",
+     "sub": "الهام",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "یادگیری تجربه",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "CMM",
+     "sub": "حافظه کوتاه‌مدت",
+     "at": "CMM"
+    },
+    {
+     "kind": "box",
+     "text": "ترنسفورمر",
+     "sub": "انتقال اطلاعات",
+     "tone": "accent",
+     "at": "ترنسفورمر"
+    },
+    {
+     "kind": "box",
+     "text": "حافظه بلندمدت",
+     "tone": "ok",
+     "at": "بلندمدت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "خونده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Plastic CTM",
+     "sub": "تغییر وزن",
+     "at": "Plastic"
+    },
+    {
+     "kind": "box",
+     "text": "همگام‌سازی عصب‌ها",
+     "sub": "تند و فرز",
+     "tone": "accent",
+     "at": "عصب‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "تغییر"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۵ مدل",
+     "sub": "ارزیابی",
+     "at": "۱۵"
+    },
+    {
+     "kind": "box",
+     "text": "۵ بنچمارک",
+     "sub": "سنجش",
+     "tone": "accent",
+     "at": "۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "۱۵"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "مدل پایه",
+     "sub": "رقیب",
+     "at": "پایه"
+    },
+    {
+     "kind": "stamp",
+     "text": "کد منتشر",
+     "tone": "ok",
+     "at": "منتشر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "رقیب"
+    }
+   ]
+  }
+ ]
+}

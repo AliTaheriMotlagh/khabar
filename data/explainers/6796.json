@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "src": "9c12758d5ba7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Hy3D 3.6",
+     "tone": "accent",
+     "at": "Hy3D"
+    },
+    {
+     "kind": "box",
+     "text": "تنسنت هون‌یوان",
+     "sub": "TencentHunyuan",
+     "icon": "company",
+     "at": "تنسنت"
+    },
+    {
+     "kind": "stamp",
+     "text": "طراحی حرفه‌ای",
+     "tone": "ok",
+     "at": "حرفه‌ای"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تنسنت"
+    },
+    {
+     "kind": "box",
+     "text": "کاراکتر و موجودات",
+     "sub": "جزئیات ریزتر",
+     "icon": "model",
+     "tone": "accent",
+     "at": "کاراکتر"
+    },
+    {
+     "kind": "box",
+     "text": "اشیای پیچیده",
+     "sub": "هندسه تمیز",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "اشیای"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "دستش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "TokenHub API",
+     "sub": "تنسنت کلود",
+     "icon": "code",
+     "at": "TokenHub"
+    },
+    {
+     "kind": "box",
+     "text": "Miora",
+     "sub": "پلتفرم",
+     "at": "Miora"
+    },
+    {
+     "kind": "box",
+     "text": "LAP",
+     "sub": "پلتفرم",
+     "at": "LAP"
+    },
+    {
+     "kind": "box",
+     "text": "WorkRally",
+     "sub": "پلتفرم",
+     "at": "WorkRally"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "این"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تصویر ورودی",
+     "icon": "doc",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "Hy3D 3.6",
+     "sub": "مدل سه‌بعدی",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Hy3D"
+    },
+    {
+     "kind": "box",
+     "text": "۳ تسک همزمان",
+     "sub": "پردازش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌سازه"
+    },
+    {
+     "do": "check",
+     "target": 3,
+     "at": "داره"
+    }
+   ]
+  }
+ ]
+}

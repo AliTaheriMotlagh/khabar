@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "src": "402694fe0547",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Clipstral",
+     "tone": "accent",
+     "at": "Clipstral"
+    },
+    {
+     "kind": "chip",
+     "text": "مستریل",
+     "at": "مستریل"
+    },
+    {
+     "kind": "stamp",
+     "text": "چندوجهی",
+     "tone": "ok",
+     "at": "چندوجهی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "مستریل"
+    },
+    {
+     "kind": "box",
+     "text": "تصاویر و ویدیوها",
+     "sub": "متن‌های چندزبانه",
+     "at": "تصاویر"
+    },
+    {
+     "kind": "box",
+     "text": "ادغام در یک فضا",
+     "tone": "ok",
+     "at": "ادغام"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ادغام"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۲ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۱.۲"
+    },
+    {
+     "kind": "number",
+     "text": "۴ میلیارد",
+     "sub": "حداکثر پارامتر",
+     "at": "۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱.۲"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارت گرافیک",
+     "sub": "H100 یا H200",
+     "icon": "chip",
+     "at": "کارت"
+    },
+    {
+     "kind": "box",
+     "text": "محیط داخلی",
+     "sub": "شبکه خصوصی ابری",
+     "at": "محیط"
+    },
+    {
+     "kind": "box",
+     "text": "فضای مشترک",
+     "sub": "نقاط تبدیل",
+     "tone": "ok",
+     "at": "فضا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "اجرا"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "تبدیل"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وزن‌ها",
+     "at": "وزن‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "کد",
+     "at": "کد"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش فنی",
+     "at": "گزارش"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جستجوی داده‌ها",
+     "sub": "نامرتب",
+     "tone": "bad",
+     "at": "جستجو"
+    },
+    {
+     "kind": "box",
+     "text": "عملیات ساده",
+     "sub": "نزدیک‌ترین همسایه",
+     "tone": "ok",
+     "at": "ساده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ساده"
+    }
+   ]
+  }
+ ]
+}
