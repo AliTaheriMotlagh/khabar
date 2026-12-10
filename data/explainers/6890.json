@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "36daa08d5174",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴۲ هزار دلار",
+     "sub": "قیمت فعلی",
+     "tone": "bad",
+     "at": "۴۲"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۰ درصد",
+     "tone": "bad",
+     "at": "۲۰"
+    },
+    {
+     "kind": "source",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "number",
+     "text": "۶۰ دقیقه",
+     "sub": "زمان ریزش",
+     "tone": "accent",
+     "at": "۶۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲ میلیارد دلار",
+     "sub": "لیکوئید شده",
+     "tone": "bad",
+     "at": "۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۶۰"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۲"
+    }
+   ]
+  }
+ ]
+}

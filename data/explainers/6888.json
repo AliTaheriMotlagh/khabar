@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "6dbffccbf50a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "تکذیب شایعه",
+     "tone": "ok",
+     "at": "تکذیب"
+    },
+    {
+     "kind": "chip",
+     "text": "P=BQP",
+     "at": "P=BQP"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مارتین شکرلی",
+     "sub": "منتشرکننده",
+     "icon": "user",
+     "at": "شکرلی"
+    },
+    {
+     "kind": "box",
+     "text": "پلتفرم گودل",
+     "sub": "منبع خبر",
+     "icon": "code",
+     "at": "گودل"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "رد کرد",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "ویل دپیو",
+     "sub": "مدافع",
+     "icon": "user",
+     "at": "دپیو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "دپیو"
+    }
+   ]
+  }
+ ]
+}

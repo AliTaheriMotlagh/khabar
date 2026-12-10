@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "247fdc8fc4e4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Machine Gods",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "جیکوب تسیمرمن",
+     "sub": "برنده مدال فیلدز",
+     "icon": "user",
+     "at": "جیکوب"
+    },
+    {
+     "kind": "stamp",
+     "text": "سوگواری",
+     "tone": "bad",
+     "at": "سوگواری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مسائل مدال فیلدز",
+     "sub": "افتادن پشت‌سرهم",
+     "icon": "chart",
+     "at": "مسائل"
+    },
+    {
+     "kind": "box",
+     "text": "فرضیه ریمان",
+     "sub": "اونا الان از ما بهترن",
+     "tone": "accent",
+     "at": "فرضیه"
+    },
+    {
+     "kind": "box",
+     "text": "ناویر-استوکس",
+     "sub": "پیشرفت هوش مصنوعی",
+     "icon": "code",
+     "at": "ناویر-استوکس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رسیده"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رسیده"
+    }
+   ]
+  }
+ ]
+}

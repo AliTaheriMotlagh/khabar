@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "33d4663e785b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gaia BH27",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد شکسته",
+     "tone": "ok",
+     "at": "رکورد"
+    },
+    {
+     "kind": "chip",
+     "text": "نزدیک‌ترین",
+     "at": "نزدیک‌ترین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Gaia BH21",
+     "sub": "قبلی",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "Gaia BH27",
+     "sub": "جدید",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "خوشه پروین",
+     "sub": "موقعیت",
+     "at": "پروین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شده"
+    }
+   ]
+  }
+ ]
+}

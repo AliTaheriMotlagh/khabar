@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "7f461fa02883",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "chip",
+     "text": "P=BQP",
+     "at": "P=BQP"
+    },
+    {
+     "kind": "stamp",
+     "text": "ادعا",
+     "tone": "bad",
+     "at": "ادعا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پست گودل ترمینال",
+     "icon": "doc",
+     "at": "پستی"
+    },
+    {
+     "kind": "box",
+     "text": "پیاده‌سازی غیرکهکشانی",
+     "sub": "احتمالاً",
+     "icon": "code",
+     "tone": "ok",
+     "at": "پیدا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پیدا"
+    }
+   ]
+  }
+ ]
+}
