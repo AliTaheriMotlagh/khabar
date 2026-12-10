@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "src": "0f97316254bb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Nano Banana 3",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "۸K",
+     "tone": "ok",
+     "at": "۸K"
+    },
+    {
+     "kind": "stamp",
+     "text": "انقلابی",
+     "tone": "ok",
+     "at": "انقلابی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "تصاویر ۳۶۰ درجه",
+     "sub": "تیز و پرجزئیات",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "تیز"
+    },
+    {
+     "kind": "chip",
+     "text": "واقعیت مجازی",
+     "at": "واقعیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ساخت"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Gemini 4 Neon",
+     "sub": "محیط Antigravity",
+     "icon": "code",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "عمق سه‌بعدی",
+     "sub": "stereo3D",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "عمق"
+    },
+    {
+     "kind": "box",
+     "text": "نتیجه ۸K",
+     "sub": "چشم‌گیر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۸K"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "داده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "شده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰۸",
+     "sub": "پروژه و مدل",
+     "tone": "accent",
+     "at": "۱۰۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱۰۸"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل ساده‌شده",
+     "sub": "احتمال خطا",
+     "icon": "model",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "چک کردن توسط نویسنده",
+     "sub": "قبل از استفاده",
+     "icon": "user",
+     "tone": "ok",
+     "at": "چکشون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "درس"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "پایان",
+     "at": "رفقا"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدعی نتایج ۸K",
+     "sub": "نمونه در دسترس نیست",
+     "icon": "model",
+     "tone": "accent",
+     "at": "مدعی"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰۸ پروژه تعاملی",
+     "sub": "به‌زودی رایگان",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "۱۰۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌شوند"
+    }
+   ]
+  }
+ ]
+}

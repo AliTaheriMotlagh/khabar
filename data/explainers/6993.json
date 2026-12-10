@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "src": "2d63d1d3d836",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "داده‌های آزاد",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کشورهای پردرآمد",
+     "sub": "اولویت: ایمنی",
+     "icon": "chart",
+     "at": "پردرآمد"
+    },
+    {
+     "kind": "box",
+     "text": "کشورهای کم‌درآمد",
+     "sub": "اولویت: دسترسی",
+     "icon": "globe",
+     "at": "کم‌درآمد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "پردرآمد"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کم‌درآمد"
+    }
+   ]
+  }
+ ]
+}

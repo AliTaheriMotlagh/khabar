@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "src": "764606016f2c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Fireworks AI",
+     "tone": "accent",
+     "at": "Fireworks"
+    },
+    {
+     "kind": "stamp",
+     "text": "آموزش رایگان",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پلتفرم Fireworks",
+     "sub": "مکان آموزش",
+     "icon": "device",
+     "tone": "accent",
+     "at": "Fireworks"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "پلتفرم"
+    }
+   ]
+  }
+ ]
+}
