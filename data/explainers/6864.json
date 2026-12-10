@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "src": "132b249ecbed",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "پسا-کوانتومی",
+     "at": "پسا-کوانتومی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بیانیه مشترک",
+     "sub": "هم‌صدا شدن",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "بیانیه"
+    },
+    {
+     "kind": "box",
+     "text": "توصیه دولت آمریکا",
+     "sub": "سریع‌تر به PQC",
+     "icon": "user",
+     "tone": "ok",
+     "at": "توصیه"
+    },
+    {
+     "kind": "box",
+     "text": "استاندارد NIST",
+     "sub": "الگوریتم‌های جدید",
+     "icon": "lock",
+     "at": "NIST"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "هم‌صدا"
+    }
+   ]
+  }
+ ]
+}

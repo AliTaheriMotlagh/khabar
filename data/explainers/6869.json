@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "ce7e54a6cc9c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیرعامل انویدیا",
+     "sub": "برگشته",
+     "icon": "user"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پخش زنده CNBC",
+     "sub": "۳ دسامبر ۲۰۲۶",
+     "icon": "device"
+    },
+    {
+     "kind": "box",
+     "text": "حفظ برتری هوش مصنوعی",
+     "sub": "محور جلسه",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "برتری"
+    },
+    {
+     "kind": "box",
+     "text": "نظارت بر صادرات",
+     "sub": "کنترل فناوری",
+     "icon": "lock",
+     "at": "صادراتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "جلسه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "برگزار"
+    }
+   ]
+  }
+ ]
+}

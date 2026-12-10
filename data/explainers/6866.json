@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "src": "ff71fd531eea",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "پسا-کوانتومی",
+     "tone": "accent",
+     "at": "پسا-کوانتومی"
+    },
+    {
+     "kind": "stamp",
+     "text": "حمایت شرکت‌ها",
+     "tone": "ok",
+     "at": "حمایت"
+    },
+    {
+     "kind": "chip",
+     "text": "فوری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هشدار جدی",
+     "sub": "eastdakota",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "هشدار"
+    },
+    {
+     "kind": "box",
+     "text": "استاندارد جدید",
+     "sub": "پسا-هوش مصنوعی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "استانداردها"
+    },
+    {
+     "kind": "box",
+     "text": "انتقال فوری",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "فوریه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انتقال"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آمازون",
+     "icon": "company",
+     "at": "آمازون"
+    },
+    {
+     "kind": "box",
+     "text": "گوگل",
+     "icon": "company",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "مایکروسافت",
+     "icon": "company",
+     "at": "مایکروسافت"
+    },
+    {
+     "kind": "box",
+     "text": "اسپیس‌ایکس",
+     "icon": "company",
+     "at": "اسپیس‌ایکس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "این"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "تعویض قفل‌ها",
+     "sub": "الگوریتم‌ها",
+     "icon": "lock",
+     "tone": "accent",
+     "at": "قفل‌وبست‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "رسیده"
+    }
+   ]
+  }
+ ]
+}

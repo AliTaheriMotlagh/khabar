@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "src": "ef2a28c7f47c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "MiniMax-M4",
+     "tone": "accent",
+     "at": "MiniMax-M4"
+    },
+    {
+     "kind": "stamp",
+     "text": "رتبه اول",
+     "tone": "ok",
+     "at": "اول"
+    },
+    {
+     "kind": "chip",
+     "text": "سخت‌افزار هواوی",
+     "at": "هواوی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "MiniMax"
+    },
+    {
+     "kind": "box",
+     "text": "امکانات کمتر",
+     "sub": "پا به پای رقبای پرزور",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "کمتر"
+    },
+    {
+     "kind": "box",
+     "text": "جاده بدوئن",
+     "at": "بدوئن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بدوئن"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲.۷۴ تریلیون",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۲.۷۴"
+    },
+    {
+     "kind": "number",
+     "text": "۲۷ از ۳۰",
+     "sub": "بنچمارک",
+     "tone": "ok",
+     "at": "۲۷"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های بسته",
+     "sub": "آمریکایی (کلود، جی‌پی‌تی)",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "بسته"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تراشه Ascend 950DT",
+     "sub": "هواوی",
+     "icon": "chip",
+     "at": "Ascend"
+    },
+    {
+     "kind": "box",
+     "text": "حافظه نصف",
+     "sub": "توان FP4 یک‌هشتم",
+     "tone": "bad",
+     "at": "نصف"
+    },
+    {
+     "kind": "box",
+     "text": "Nvidia GB300",
+     "sub": "استاندارد",
+     "at": "GB300"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نصف"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۵۸۹ توکن/ثانیه",
+     "sub": "هر تراشه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۵۸۹"
+    },
+    {
+     "kind": "box",
+     "text": "DeepSeek و GLM",
+     "sub": "روی GB300",
+     "icon": "code",
+     "at": "DeepSeek"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "برابری"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نتیجه امیدوارکننده",
+     "sub": "برای دنیای متن‌باز",
+     "tone": "ok",
+     "at": "امیدوارکننده"
+    }
+   ]
+  }
+ ]
+}

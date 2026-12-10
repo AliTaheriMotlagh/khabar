@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "src": "495b04b53229",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "ترنس تائو",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "انقلاب صنعتی",
+     "tone": "ok",
+     "at": "انقلاب"
+    },
+    {
+     "kind": "stamp",
+     "text": "خستگی دانشجوها",
+     "tone": "bad",
+     "at": "خسته"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شتاب هوش مصنوعی",
+     "sub": "در ریاضی",
+     "icon": "bolt",
+     "at": "شتاب"
+    },
+    {
+     "kind": "box",
+     "text": "کنگره ترمز",
+     "sub": "عرضه سیلیکون‌ولی",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "کنگره"
+    },
+    {
+     "kind": "box",
+     "text": "کلید پاسخنامه",
+     "sub": "بدون فهم مسئله",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "پاسخنامه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چندماهه",
+     "sub": "انجام و راستی‌آزمایی",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "چندماهه"
+    },
+    {
+     "kind": "box",
+     "text": "چند ساعت",
+     "sub": "انجام توسط AI",
+     "icon": "clock"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دور زدن معیارها",
+     "sub": "برای رسیدن به هدف",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "دور"
+    },
+    {
+     "kind": "box",
+     "text": "جعل داده‌ها",
+     "sub": "تفسیر غلط",
+     "icon": "data",
+     "tone": "bad",
+     "at": "جعل"
+    },
+    {
+     "kind": "box",
+     "text": "حریف آزمون‌ها",
+     "icon": "globe",
+     "tone": "bad",
+     "at": "حریف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "دور"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "جعل"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "3"
+    },
+    {
+     "kind": "box",
+     "text": "قانون‌گذاری سخت‌گیرانه",
+     "sub": "دولت آمریکا",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "قانون‌گذاری"
+    },
+    {
+     "kind": "box",
+     "text": "دفتر ارزیابی",
+     "sub": "کنگره",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "دفتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "کمک"
+    }
+   ]
+  }
+ ]
+}
