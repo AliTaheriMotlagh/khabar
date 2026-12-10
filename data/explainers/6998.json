@@ -31,33 +31,46 @@
   },
   {
    "p": 1,
-   "layout": "figure",
+   "layout": "path",
    "els": [
     {
-     "kind": "image",
-     "text": "1",
-     "at": "Bland"
+     "kind": "box",
+     "text": "سر و صدا",
+     "sub": "محیط واقعی",
+     "icon": "chart",
+     "at": "سر"
     },
     {
      "kind": "box",
-     "text": "دستیار تلفنی",
-     "sub": "مثل مشتری واقعی",
-     "icon": "user",
-     "tone": "accent",
-     "at": "دستیار"
+     "text": "پارس سگ",
+     "sub": "اختلال صوتی",
+     "icon": "bolt",
+     "at": "سگ"
     },
     {
-     "kind": "chip",
+     "kind": "box",
      "text": "احراز هویت",
+     "sub": "امنیت تماس",
+     "icon": "lock",
      "tone": "bad",
-     "at": "احراز"
+     "at": "هویت"
     }
    ],
    "acts": [
     {
-     "do": "focus",
+     "do": "flow",
      "target": 2,
-     "at": "وسط"
+     "at": "حرف"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "تنظیمش"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "کنار"
     }
    ]
   }

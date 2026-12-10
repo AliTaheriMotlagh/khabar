@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "src": "d1405d75dcf2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاربر",
+     "sub": "منتشرکننده",
+     "icon": "user",
+     "at": "کاربر"
+    },
+    {
+     "kind": "stamp",
+     "text": "ریاضی و علوم",
+     "tone": "ok",
+     "at": "ریاضی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جدول",
+     "sub": "رتبه‌بندی پیامد",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "جدول"
+    },
+    {
+     "kind": "box",
+     "text": "تصویر بامزه",
+     "tone": "ok",
+     "at": "تصویر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "گذاشته"
+    }
+   ]
+  }
+ ]
+}

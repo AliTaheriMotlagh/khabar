@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "src": "bc04d7a21f10",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "آزمایشگاه تعاملی",
+     "tone": "ok",
+     "at": "آزمایشگاه"
+    },
+    {
+     "kind": "chip",
+     "text": "سه‌بعدی",
+     "at": "سه‌بعدی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "نمودار خشک",
+     "sub": "حوصله‌سربر",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "نمودار"
+    },
+    {
+     "kind": "box",
+     "text": "دفترچه میدانی",
+     "sub": "تعاملی",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "دفترچه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تعاملی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۱ تا ۱۶ سال",
+     "sub": "سن دانش‌آموزان",
+     "icon": "user",
+     "at": "۱۱"
+    },
+    {
+     "kind": "box",
+     "text": "استانداردهای درسی",
+     "sub": "NGSS, KS3, GCSE",
+     "icon": "doc",
+     "at": "استانداردها"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۰ درس عملی",
+     "sub": "داده‌های واقعی",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "۱۰"
+    },
+    {
+     "kind": "box",
+     "text": "استخون به بال",
+     "sub": "تبدیل سه‌بعدی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "بال"
+    },
+    {
+     "kind": "box",
+     "text": "شکار شب‌پره",
+     "sub": "روی تنه درخت",
+     "icon": "bolt",
+     "at": "شکار"
+    },
+    {
+     "kind": "box",
+     "text": "مقاومت آنتی‌بیوتیکی",
+     "sub": "شکل‌گیری",
+     "icon": "bolt",
+     "at": "مقاومت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تبدیل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "شکار"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "شکل‌گیری"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "واژه‌نامه لمسی",
+     "sub": "تعریف واژه‌ها",
+     "icon": "doc",
+     "at": "لمسی"
+    },
+    {
+     "kind": "box",
+     "text": "آزمون تصویری",
+     "sub": "گواهی‌نامه",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "آزمون"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گرافیک سه‌بعدی",
+     "sub": "زنده در مرورگر",
+     "icon": "bolt",
+     "at": "گرافیک"
+    },
+    {
+     "kind": "box",
+     "text": "شتاب‌دهنده گرافیکی",
+     "sub": "نیاز اجباری",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "شتاب‌دهنده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "اجرا"
+    }
+   ]
+  }
+ ]
+}
