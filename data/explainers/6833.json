@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "src": "6b0a4fea44e8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini 4",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "name",
+     "text": "Claude Fable",
+     "at": "Claude"
+    },
+    {
+     "kind": "stamp",
+     "text": "Antigravity",
+     "tone": "ok",
+     "at": "Antigravity"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Antigravity"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار پژوهش",
+     "sub": "پیدا کردن داده",
+     "icon": "money",
+     "tone": "ok",
+     "at": "دستیار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پیدا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Dataset Curator",
+     "sub": "استخراج داده",
+     "icon": "doc",
+     "at": "Curator"
+    },
+    {
+     "kind": "box",
+     "text": "صفحه و منبع",
+     "sub": "برای هر رقم",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "منبع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نشون"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Citation Checker",
+     "sub": "بررسی رفرنس",
+     "icon": "code",
+     "at": "Checker"
+    },
+    {
+     "kind": "box",
+     "text": "تطبیق پایگاه",
+     "sub": "اعتبار منبع",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "پایگاه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تطبیق"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۰۵ دلار",
+     "sub": "هزینه هر مقاله",
+     "at": "۱.۰۵"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۶۵",
+     "sub": "امتیاز F1",
+     "tone": "accent",
+     "at": "۰.۶۵"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۳۸ دلار",
+     "sub": "هزینه هر مقاله",
+     "at": "۰.۳۸"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۶۳",
+     "sub": "امتیاز F1",
+     "at": "۰.۶۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۰.۶۵"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Paper Finder",
+     "sub": "دریافت مقاله",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "Finder"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "ارتقا"
+    }
+   ]
+  }
+ ]
+}

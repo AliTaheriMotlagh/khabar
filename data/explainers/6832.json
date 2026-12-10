@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "src": "cd15f5948ca4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "CellGemma",
+     "tone": "accent",
+     "at": "CellGemma"
+    },
+    {
+     "kind": "box",
+     "text": "دیپ‌مایند",
+     "sub": "تیم سازنده",
+     "icon": "company",
+     "at": "دیپ‌مایند"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شبیه‌سازی",
+     "sub": "سلول زنده",
+     "icon": "doc",
+     "at": "شبیه‌سازی"
+    },
+    {
+     "kind": "box",
+     "text": "کارت گرافیک",
+     "sub": "به جای سرور",
+     "icon": "device",
+     "tone": "accent",
+     "at": "کارت"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایشگاه",
+     "sub": "بدون سرور گران",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "آزمایشگاه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تبدیل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۶۴ میلیون",
+     "sub": "وضعیت سلولی",
+     "at": "۵۶۴"
+    },
+    {
+     "kind": "number",
+     "text": "۵۰ درصد",
+     "sub": "سیگنال بیشتر",
+     "tone": "accent",
+     "at": "۵۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱۴۶ بخش",
+     "sub": "برتری روی رقبا",
+     "tone": "ok",
+     "at": "۱۴۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۵۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "دیپ‌مایند"
+    },
+    {
+     "kind": "box",
+     "text": "تومور مقاوم",
+     "sub": "به ایمنی حساس",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "مقاوم"
+    },
+    {
+     "kind": "box",
+     "text": "سلول CAR T",
+     "sub": "از بین می‌رود",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "CAR"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "حساس"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تنوع شرایط",
+     "sub": "خیلی مهم‌تر",
+     "icon": "model",
+     "tone": "ok",
+     "at": "تنوع"
+    },
+    {
+     "kind": "box",
+     "text": "عمیق‌تر داده",
+     "sub": "کم‌اهمیت‌تر",
+     "icon": "data",
+     "at": "عمیق‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "مهم‌تر"
+    }
+   ]
+  }
+ ]
+}

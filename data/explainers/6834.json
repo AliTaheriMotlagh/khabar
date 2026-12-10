@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "src": "71b2170482ff",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Tacit AI",
+     "tone": "accent",
+     "at": "Tacit"
+    },
+    {
+     "kind": "box",
+     "text": "هدفون بی‌صدا",
+     "sub": "حریم خصوصی",
+     "icon": "device",
+     "tone": "ok",
+     "at": "هدفون"
+    },
+    {
+     "kind": "stamp",
+     "text": "۹۳.۵ میلیون دلار",
+     "at": "۹۳.۵"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حرکت لب و فک",
+     "sub": "بدون صدا",
+     "icon": "user",
+     "at": "لب"
+    },
+    {
+     "kind": "box",
+     "text": "تبدیل به متن",
+     "sub": "دستور هوش مصنوعی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "متن"
+    },
+    {
+     "kind": "box",
+     "text": "ارتباط بی‌صدا",
+     "sub": "مثل تایپ",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ارتباط"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تبدیل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "ارتباط"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Khosla Ventures",
+     "at": "Khosla"
+    },
+    {
+     "kind": "box",
+     "text": "Greylock",
+     "at": "Greylock"
+    },
+    {
+     "kind": "box",
+     "text": "Arm",
+     "at": "Arm"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "Khosla"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تایلر"
+    },
+    {
+     "kind": "box",
+     "text": "سندرم تونل کارپال",
+     "sub": "آسیب حنجره",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "تایلر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تایلر"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۴۹۹ دلار",
+     "sub": "قیمت اولیه",
+     "icon": "money",
+     "at": "۴۹۹"
+    },
+    {
+     "kind": "box",
+     "text": "پاییز ۲۰۲۷",
+     "sub": "زمان ارسال",
+     "icon": "clock",
+     "at": "۲۰۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۴۹۹"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نیویورک‌تایمز",
+     "sub": "گزارش جدید",
+     "at": "نیویورک"
+    }
+   ]
+  }
+ ]
+}
