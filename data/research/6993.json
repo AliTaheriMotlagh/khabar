@@ -1,0 +1,56 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic Stock Is Down 33% As AI Spending Risks Mount",
+   "site": "Forbes",
+   "url": "https://www.forbes.com/sites/petercohan/2026/11/25/anthropic-stock-is-down-33-as-ai-spending-risks-mount/",
+   "date": "2026-11-25T07:48:00+00:00"
+  },
+  {
+   "title": "Why Anthropic's blockbuster IPO couldn't escape the stock market correction",
+   "site": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html",
+   "date": "2026-11-20T12:57:00+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "What 490k people told Anthropic they want from AI",
+   "url": "https://news.ycombinator.com/item?id=50840859",
+   "points": 56,
+   "comments": 50
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-10T17:43:53+00:00",
+ "q": "Anthropic shares results from 490 074 interviews on AI",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "نتایج دقیق‌تر این نظرسنجی در سایر حوزه‌های اخلاقی چیست؟",
+    "search": "Anthropic Cloud survey 2026 ethics results"
+   },
+   {
+    "q": "آیا این شرکت برنامه‌ای برای پاسخ به نیاز دسترسی در کشورهای کم‌درآمد دارد؟",
+    "search": "Anthropic AI accessibility low-income countries initiative"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "d53a07c86250"
+ }
+}
