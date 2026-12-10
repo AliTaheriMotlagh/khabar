@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "src": "729907ff04f0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیرعامل آنتروپیک",
+     "icon": "user"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "باگ نرم‌افزاری",
+     "sub": "رفع ساده",
+     "icon": "code",
+     "at": "باگ"
+    },
+    {
+     "kind": "box",
+     "text": "سیستم پیچیده",
+     "sub": "غیرقابل پیش‌بینی",
+     "icon": "robot",
+     "tone": "bad",
+     "at": "پیچیده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پیچیده"
+    }
+   ]
+  }
+ ]
+}
