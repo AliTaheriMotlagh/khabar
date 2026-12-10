@@ -19,16 +19,16 @@
    "date": "2026-12-08T19:14:00+00:00"
   },
   {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "site": "The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5",
+   "date": "2026-12-09T04:52:00+00:00"
+  },
+  {
    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
    "site": "TechCrunch",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
    "date": "2026-12-08T19:45:07+00:00"
-  },
-  {
-   "title": "Anthropic bans Claude from being used to crack encryption",
-   "site": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
-   "date": "2026-12-10T01:26:41+00:00"
   },
   {
    "title": "Anthropic Bans Using Claude To Break Widely Used Cryptography",
@@ -44,14 +44,14 @@
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 5098,
-   "likes": 10,
+   "downloads": 5094,
+   "likes": 11,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 340,
+   "downloads": 350,
    "likes": 0,
    "task": "text-generation"
   }
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-10T01:48:40+00:00",
+ "at": "2026-12-10T16:03:25+00:00",
  "q": "Anthropic updates policy to block cryptography breaking",
  "errors": [],
  "brief": {

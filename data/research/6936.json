@@ -1,6 +1,18 @@
 {
  "coverage": [
   {
+   "title": "Neural Network Foundation Model Theta Debuts",
+   "site": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGdEemZvMDhTWFdmNU9SWHBqeExic2h5dk55NGVZbDlDVjgxdzQ5Q216NTBERFp5TXQzZkpmS0xrd19hQmpjQ0FZOF9FSHdyYUx0ejJiUUx2T0kyZk83MWQ2VEdaM1QwY3FFLWFDcXhBMmk0S2JIenAtVlM3aldacXZydm8?oc=5",
+   "date": "2026-12-10T13:01:15+00:00"
+  },
+  {
+   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1VUTnAtMUhMMUJfbjM4RVFVbDBBVlFNT3ltQW5wcFFCb2I5Z3Q3WlJqLUJyODU4YUNqeVZmcFpLVkFpd2dSS2dGUktFbkU4dHRXZ3FIWHNGSjFJTnRDQll5NFR2cXo5eEViQl9HTVBUajR4ZWJTbkVGVWU3MHo0amhfQ0l6eDZQZDZsZHJ4QjhuU0dKaWtBUmRnTDB6eDNObVRhN0owZjFOZUJKVjloTzkxLUg?oc=5",
+   "date": "2026-12-10T12:46:43+00:00"
+  },
+  {
    "title": "Weight Space Labs Releases Theta, a Foundation Model That Learns AI \"Weights\" Themselves, Taking On Development Efficiency With 50,000 Models",
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFZ0ZveTk1Ri1EQmw4YUZFd2lQZHhLSE5FRzFkdXRjVXlEdVB0MS1hR3RiR0VvYnR6U0JtRU1oSEZVbHVjQmJjS0FjT3NIUFhhYU9BT1RYSHVTd1JadEN6dUVnNDh4Tmd5MkQwNzhvX0x2V19ITlE?oc=5",
@@ -19,24 +31,18 @@
    "date": "2026-12-09T13:30:41+00:00"
   },
   {
-   "title": "WeightSpace Labs unveils Theta, a 3B model trained on 50,000 AI networks",
-   "site": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFpPemxhM3FEUjR3bWdiUjd0MTZFVTlmTFhVbk5wdHRYQllLbXl3WEZRci11VGdXeUNwZGhEeFJIYlQ3ejNJUllyMGF0TFBlN3hYeXhWMGk0S21XSHhQZUp0UFY4Ri16VS1IOGd1VXY1bVpURDg5dEJrNWQ0Q2NMUkVqdzZ3SWNKb3B2N21UWHBtcVV5Znc?oc=5",
-   "date": "2026-12-09T19:17:08+00:00"
-  },
-  {
-   "title": "Weight Space Labs Releases Theta, a Foundation Model Trained on the Weights of 50,000 AI Models",
-   "site": "XenoSpectrum",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13R253eTFYZkFXOEZrdFlpdHBCSnBMTkhTaDZtU2hPeUUzOXVjRmxJNUNSVm4yR21wbGRmX2F5UHdCbHVKWTZTcDZ2RS1FemFoVU1leG04N2NUZzgtUTU3Yy0zWHJ6TkhqTGd6cF9rQVdYTU1QTlhONw?oc=5",
-   "date": "2026-12-08T21:26:05+00:00"
+   "title": "Weight Space Labs releases AI trained on 50,000 other neural networks",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXhIa1JETGFlMlh5RVFZdmloZGpxU3R6UEV6bFdBaG1INmpSVjhEb3YweUtybF9iOFUzbGczRzZvUGJwX2dnaF9KczB3TUZLckE5R0FjMDd4eDdxMzBJMDJWMTZjVUUxLWpvLTFLM3FsR0Y1VFpxU3pSd1hIT2lKbVRCSU40a2lTRzlRMWdrUnpZbmRwaEJ5MEpySzR2RENGR2tlNlVB?oc=5",
+   "date": "2026-12-10T13:47:37+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://news.ycombinator.com/item?id=50823377",
-   "points": 485,
-   "comments": 162
+   "points": 584,
+   "comments": 186
   },
   {
    "title": "Introducing Theta, the first foundation model of neural networks",
@@ -51,7 +57,7 @@
   {
    "id": "NousResearch/Hermes-2-Theta-Llama-3-8B",
    "url": "https://huggingface.co/NousResearch/Hermes-2-Theta-Llama-3-8B",
-   "downloads": 12482,
+   "downloads": 12377,
    "likes": 207,
    "task": "text-generation"
   }
@@ -73,7 +79,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-10T01:48:48+00:00",
+ "at": "2026-12-10T16:03:34+00:00",
  "q": "Weight Space Labs releases Theta first foundation model for neural networks",
  "errors": [],
  "brief": {

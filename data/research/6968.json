@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option",
+   "site": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2lTS19nV2JRcGUzTnV1Y1pTWkJQVGJlTE1HVEJDT1FrUTQ3WHFFQzBZMXMtS3hFYTNuOUc2QVdpTVFWSnBROWdheUl6clA2QW44Q2ZFa0s4ZzRWa19zYl9yTzFWZlVTMUNtbTVhMFBVRmJ4dDAtSU1yR18tNHlaYV9jNnZkSEJ6alR0dUhYMmJ2Ukh2Rmc?oc=5",
+   "date": "2026-12-10T09:39:19+00:00"
+  },
+  {
    "title": "OpenAI's Astra designs Mazda parts to improve crash safety",
    "site": "Breakingthenews.net",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1d1T1ZRMTZXQ1FDWnp5QjZ0NnZ3eUVrSTg1S2dHVy1TcWlLdTZ4TmlzYUlsXzl5clJoRUJFSzdqdTRYZl9JcDNjYlNvaTVnX2tPU3h2dnBtLThOOUtBSjQ2Sm5TWjlwUjBJOEJVcDZuWlc2MGFINEdCZHhtSUtjcDN5Uml1VFJhaG5CZW1EdEE0UzVvNkx2YmRvNllTQlloazdQVHF3?oc=5",
@@ -26,7 +32,7 @@
   {
    "id": "diablomike20/ChatGPT-Astra-6",
    "url": "https://huggingface.co/diablomike20/ChatGPT-Astra-6",
-   "downloads": 7310,
+   "downloads": 7238,
    "likes": 14,
    "task": "image-text-to-text"
   }
@@ -48,7 +54,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-10T05:11:18+00:00",
+ "at": "2026-12-10T16:03:02+00:00",
  "q": "We're sharing our research with Mazda_PR on how AI agents can help engineers explore",
  "errors": [],
  "brief": {
