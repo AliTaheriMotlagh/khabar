@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "src": "48cb3d80924f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Ergo",
+     "tone": "accent",
+     "at": "Ergo"
+    },
+    {
+     "kind": "box",
+     "text": "آمازون",
+     "sub": "توسعه‌دهنده",
+     "icon": "company",
+     "at": "آمازون"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سرویس ابری",
+     "sub": "AWS",
+     "icon": "device",
+     "at": "سرویس"
+    },
+    {
+     "kind": "box",
+     "text": "سرور خودی",
+     "sub": "پخت‌وپز آزاد",
+     "icon": "code",
+     "tone": "accent",
+     "at": "سرور"
+    },
+    {
+     "kind": "box",
+     "text": "برنامه‌نویسی عامل‌محور",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "برنامه‌نویسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "آورد"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "پخت‌وپزش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۱ تریلیون",
+     "sub": "پارامتر کل",
+     "at": "۱.۱"
+    },
+    {
+     "kind": "number",
+     "text": "۵۵ میلیارد",
+     "sub": "پارامتر فعال",
+     "tone": "accent",
+     "at": "۵۵"
+    },
+    {
+     "kind": "chip",
+     "text": "MoE",
+     "at": "MoE"
+    },
+    {
+     "kind": "stamp",
+     "text": "رایگان",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۵۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "AWS Bedrock",
+     "sub": "۱ دلار ورودی / ۳ دلار خروجی",
+     "icon": "money",
+     "at": "۱"
+    },
+    {
+     "kind": "box",
+     "text": "زیرساخت خودی",
+     "sub": "vLLM یا SGLang",
+     "icon": "code",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ارگو"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰۰",
+     "sub": "توکن در ثانیه",
+     "tone": "accent",
+     "at": "۴۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۲۰۰",
+     "sub": "توکن در ثانیه (توربو)",
+     "tone": "ok",
+     "at": "۲۲۰۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۴۰۰"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۲۲۰۰"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "v": 1,
+ "src": "96b3d39c93c6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "chip",
+     "text": "۸۰ صفحه",
+     "at": "۸۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "هندسه اقلیدسی",
+     "tone": "ok",
+     "at": "هندسه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "شاگرد زرنگ",
+     "sub": "تقلید از انسان",
+     "icon": "user",
+     "at": "تقلید"
+    },
+    {
+     "kind": "box",
+     "text": "نظریه ریاضی",
+     "sub": "خودآفرینی",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "نظریه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۴ نوامبر",
+     "sub": "تاریخ انتشار",
+     "at": "۲۴"
+    },
+    {
+     "kind": "box",
+     "text": "۸۰ صفحه",
+     "sub": "حجم مقاله",
+     "at": "۸۰"
+    },
+    {
+     "kind": "box",
+     "text": "تانسورها",
+     "sub": "موضوع اصلی",
+     "tone": "accent",
+     "at": "تانسورها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "تانسورها"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چکیده صفحه اول",
+     "icon": "doc",
+     "at": "چکیده"
+    },
+    {
+     "kind": "box",
+     "text": "ساختار هندسی",
+     "sub": "برای تانسورها",
+     "tone": "accent",
+     "at": "هندسی"
+    },
+    {
+     "kind": "box",
+     "text": "کران‌های مدار",
+     "sub": "ضرب ماتریس",
+     "at": "کران‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تعریف"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "استفاده"
+    }
+   ]
+  }
+ ]
+}

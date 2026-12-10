@@ -1,0 +1,202 @@
+{
+ "v": 1,
+ "src": "c30308eac1de",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Amazon Ergo",
+     "tone": "accent",
+     "at": "Amazon"
+    },
+    {
+     "kind": "stamp",
+     "text": "وزن‌باز",
+     "tone": "ok",
+     "at": "وزن‌باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "برتر در کدنویسی",
+     "tone": "ok",
+     "at": "برتر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "آمازون"
+    },
+    {
+     "kind": "box",
+     "text": "برنامه‌نویسی",
+     "sub": "و کارهای ایجنتی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "برنامه‌نویسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "آمازون"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۷۴.۲٪",
+     "sub": "DeepSWE",
+     "at": "۷۴.۲"
+    },
+    {
+     "kind": "number",
+     "text": "۶۵.۴",
+     "sub": "AI SWE",
+     "tone": "ok",
+     "at": "۶۵.۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۷۴.۲"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۶۵.۴"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل باز",
+     "sub": "Kimi K3.1 Pro",
+     "icon": "model",
+     "at": "Kimi"
+    },
+    {
+     "kind": "box",
+     "text": "۱۴.۳ دقیقه",
+     "sub": "زمان",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "۱۴.۳"
+    },
+    {
+     "kind": "box",
+     "text": "۱.۴۱ دلار",
+     "sub": "هزینه",
+     "icon": "money",
+     "tone": "ok",
+     "at": "۱.۴۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۱۴.۳"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "۱.۴۱"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۱ تریلیون",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۱.۱"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰۰ توکن",
+     "sub": "در ثانیه",
+     "tone": "ok",
+     "at": "۴۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱ دلار",
+     "sub": "ورودی",
+     "at": "۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱.۱"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۴۰۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اجرای اختصاصی",
+     "sub": "روی سخت‌افزار خود",
+     "icon": "device",
+     "tone": "ok",
+     "at": "اجرا"
+    },
+    {
+     "kind": "box",
+     "text": "شخصی‌سازی",
+     "sub": "با داده‌های خود",
+     "icon": "data",
+     "tone": "ok",
+     "at": "شخصی‌سازی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "اجرا"
+    },
+    {
+     "do": "check",
+     "target": 2,
+     "at": "شخصی‌سازی"
+    }
+   ]
+  }
+ ]
+}
