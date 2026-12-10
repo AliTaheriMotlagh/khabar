@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "src": "90f275f375ac",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "جستجوی کد",
+     "at": "جستجوی"
+    },
+    {
+     "kind": "stamp",
+     "text": "مدل قوی‌تر",
+     "tone": "ok",
+     "at": "قوی‌تر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پل"
+    },
+    {
+     "kind": "box",
+     "text": "مدل قوی",
+     "sub": "به‌صرفه‌تر از",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "قوی‌تر"
+    },
+    {
+     "kind": "box",
+     "text": "الگوریتم پیچیده",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "پیچیده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مدل"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۹ مدل",
+     "sub": "کلود، کدکس، کوئن",
+     "icon": "model",
+     "at": "۹"
+    },
+    {
+     "kind": "box",
+     "text": "۷ روش",
+     "sub": "جست‌وجو",
+     "icon": "chart",
+     "at": "۷"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰ تسک",
+     "sub": "محیط مشترک",
+     "icon": "doc",
+     "at": "۲۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "نمی‌شد"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تکاملی",
+     "sub": "۴.۳ برابر توکن",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "تکاملی"
+    },
+    {
+     "kind": "box",
+     "text": "Greedy",
+     "sub": "بدون برتری",
+     "at": "Greedy"
+    },
+    {
+     "kind": "number",
+     "text": "۹۵٪",
+     "sub": "ضعیف‌ترین را شکست",
+     "tone": "accent",
+     "at": "۹۵"
+    },
+    {
+     "kind": "number",
+     "text": "۸۲٪",
+     "sub": "بهتر از نمونه‌گیری",
+     "tone": "ok",
+     "at": "۸۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "۸۲"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۰۰۰ تلاش",
+     "at": "۱۰۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "۳۰۰۰ تلاش",
+     "sub": "هزینه ۳ برابر",
+     "icon": "money",
+     "tone": "bad",
+     "at": "۳۰۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "Sonnet",
+     "sub": "مدل تست",
+     "icon": "code",
+     "at": "Sonnet"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "SFPG",
+     "sub": "مدل قوی + ارزان",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "SFPG"
+    },
+    {
+     "kind": "chip",
+     "text": "اولویت مدل قوی",
+     "tone": "accent",
+     "at": "قوی"
+    },
+    {
+     "kind": "chip",
+     "text": "حریصانه ساده",
+     "at": "ساده"
+    }
+   ]
+  }
+ ]
+}

@@ -7088,11 +7088,47 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "chapters",
-     "story",
-     "extras"
-    ]
+    "story": [
+     "ویدیو با بازگویی داستان پیر فرزانه شروع می‌شود که پس از نجات از اژدها و باران اسیدی، به جای پاسخ مستقیم به معنای زندگی، کار سختی مانند حفر چاهی که ۲۰ سال طول می‌کشد را به قهرمان می‌سپارد تا مفهوم ابزار و پاسخ‌دهی در حین کار را درک کند.",
+     "مهرزاد صمدی مفهوم هارنس (Harness) را به عنوان کدی که رفتار مدل هوش مصنوعی را کنترل و مدیریت می‌کند معرفی می‌کند و اشاره می‌کند که OpenCode مانند اندروید برای اکوسیستم هارنس‌ها عمل می‌کند.",
+     "او توضیح می‌دهد که OpenCode یک پلتفرم متن‌باز است که ریپازیتوری آن بیش از ۲۰ هزار بار فورک شده، ۱۷ هزار ستاره دارد و هفته‌ای حدود ۷۰۰ کامیت دریافت می‌کند.",
+     "در ادامه، نحوه نصب و اجرای OpenCode از طریق ترمینال و اتصال به مدل‌های مختلف از جمله آپن‌راتر و انیدیا نیم با استفاده از API پرووایدرها آموزش داده می‌شود.",
+     "سخنران با اشاره به دیدگاه جنسن هوینگ درباره تفاوت شغل و وظایف روزمره، اهمیت استراتژی و مارکتینگ در ساخت محصول را مطرح کرده و سپس به معرفی ایجنت‌های Plan و Build می‌پردازد."
+    ],
+    "quotes": [
+     "هارنس (Harness) کدی است که مدل را کنترل می‌کند و رفتار آن را مدیریت می‌نماید.",
+     "OpenCode یک هارنس متن‌باز است که مانند اندروید برای اکوسیستم هارنس‌ها عمل می‌کند.",
+     "شغل شما با کاری که انجام می‌دهید فرق دارد؛ کار روزمره تایپ و صحبت است اما شغل اصلی شما بالا بردن امید سرمایه‌گذاران و رسیدن به مشتریان است.",
+     "با اضافه کردن مهارت‌های تخصصی، می‌توان هزینه توکن و مصرف Context را به شدت کاهش داد."
+    ],
+    "names": [
+     "مهرزاد صمدی",
+     "پیر فرزانه",
+     "OpenCode",
+     "Jensen Huang",
+     "Jensen",
+     "Anthropic",
+     "Plan",
+     "Build",
+     "Frontend-Design",
+     "Compact",
+     "Explore"
+    ],
+    "takeaways": [
+     "نصب و اجرای OpenCode از طریق ریپازیتوری GitHub برای دسترسی به یک پلتفرم متن‌باز و سازگار با مدل‌های مختلف.",
+     "استفاده از دستور Compact برای خلاصه کردن تاریخچه مکالمات و کاهش هزینه‌های توکن.",
+     "ایجاد Skillهای تخصصی (مانند Frontend-Design) برای محدود کردن Context مدل و افزایش کیفیت خروجی.",
+     "ساخت ایجنت‌های شخصی و ساب‌ایجنت‌ها (مانند Explore و General) برای مدیریت هوشمند پروژه‌ها."
+    ],
+    "teaser": {
+     "hook": "چطور می‌توانید با استفاده از یک ابزار متن‌باز، هوش مصنوعی را به یک برنامه‌نویس اختصاصی تبدیل کنید؟",
+     "points": [
+      "معرفی OpenCode به عنوان اندرویس هارنس‌های هوش مصنوعی",
+      "آموزش ساخت ایجنت‌های شخصی و کاهش هزینه‌ها با Skillها",
+      "نکات کلیدی جنسن هوینگ درباره تفاوت شغل و وظایف روزمره"
+     ],
+     "why": "این ویدیو به شما می‌آموزد که چگونه با ابزارهای متن‌باز، کنترل کاملی بر رفتار هوش مصنوعی داشته باشید و پروژه‌های پیچیده را با هزینه کمتر اجرا کنید."
+    }
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:14 یادآوری: پیر فرزانه و ابزارهاش | Recap: the wise old sage and his tools\n1:53 هارنس چیه؟ | What is a harness?\n2:22 چرا OpenCode اندرویدِ هارنس‌هاست | Why OpenCode is the Android of harnesses\n4:00 هارنس‌های دیگه و ویدیوهای بعدی | Other harnesses and upcoming videos\n5:32 نصب OpenCode و ریپازیتوری GitHub | Installing OpenCode and its GitHub repo\n6:41 اجرای OpenCode | Running OpenCode\n7:23 وصل کردن مدل‌ها و provider ها | Connecting models and API providers\n9:05 OpenCode Zen و مدل‌های مجانی | OpenCode Zen and free models\n10:30 ابزار خوب داریم، چی بسازیم؟ | Great tools, but what should we build?\n12:32 Jensen: شغلت با کاری که می‌کنی فرق داره | Jensen Huang: your job vs. your daily tasks\n13:52 ایجنت‌های Plan و Build | The Plan and Build agents\n15:30 ساخت یه to-do app | Building a to-do app\n16:48 اضافه کردن skill | Adding a skill (frontend-design)\n19:00 skill ها چطور context و هزینه رو کم می‌کنن | How skills save context and cost\n20:15 توکن، context و هزینه | Tokens, context usage and cost\n20:48 دستور compact | The compact command\n21:36 نتیجه با skill | The result with the skill\n22:52 دادن فایل خاص با @ | Pointing to specific files with @\n23:12 ساختن skill از چیزهایی که یاد گرفته | Turning what it learned into a skill\n24:46 compact در عمل | Compact in action\n25:20 ایجنت‌ها به چه درد می‌خورن | What agents are for\n26:07 ساخت ایجنت شخصی | Creating a custom agent\n27:30 sub-agent ها: explore و general | Sub-agents: explore and general\n28:04 command ها و MCP server | Commands and MCP servers\n28:22 قدم بعدی: خودتون امتحانش کنید | Next steps: try it yourself\n\n#هوش_مصنوعی #OpenCode #AIAgents #ایجنت #برنامه_نویسی #CodingAgent",
    "chapters": [
@@ -7200,8 +7236,7 @@
      "t": 1702,
      "title": "قدم بعدی: خودتون امتحانش کنید | Next steps: try it yourself"
     }
-   ],
-   "retry": "chapters"
+   ]
   },
   {
    "id": "9WwgLyHv1xM",
@@ -12540,9 +12575,9 @@
  "took": {
   "notes": 140,
   "core": 295,
-  "chapters": 292,
-  "story": 367,
-  "extras": 426,
+  "chapters": 273,
+  "story": 325,
+  "extras": 422,
   "words": 669,
   "quiz": 401,
   "cards": 325,

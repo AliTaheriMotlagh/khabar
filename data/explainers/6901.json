@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "src": "1745cd74e60f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenSSH",
+     "tone": "accent",
+     "at": "OpenSSH"
+    },
+    {
+     "kind": "number",
+     "text": "۳۸۴ بیتی",
+     "sub": "ارتقا شد",
+     "tone": "ok",
+     "at": "۳۸۴"
+    },
+    {
+     "kind": "stamp",
+     "text": "امنیت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تغییر کد",
+     "sub": "۳ دسامبر ۲۰۲۶",
+     "icon": "code",
+     "at": "تغییر"
+    },
+    {
+     "kind": "box",
+     "text": "ed25519",
+     "sub": "قدیمی",
+     "tone": "bad",
+     "at": "ed25519"
+    },
+    {
+     "kind": "box",
+     "text": "ecdsa",
+     "sub": "جدید",
+     "tone": "ok",
+     "at": "ecdsa"
+    },
+    {
+     "kind": "box",
+     "text": "۲۵۶ به ۳۸۴",
+     "sub": "بیت",
+     "tone": "accent",
+     "at": "۳۸۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تغییر"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "به"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "بالا"
+    }
+   ]
+  }
+ ]
+}
