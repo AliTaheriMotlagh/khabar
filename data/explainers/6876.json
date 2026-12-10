@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "src": "2b2ec1577034",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "MedGemma 2",
+     "tone": "accent",
+     "at": "MedGemma"
+    },
+    {
+     "kind": "chip",
+     "text": "گوگل",
+     "at": "گوگل"
+    },
+    {
+     "kind": "stamp",
+     "text": "پزشکی",
+     "tone": "ok",
+     "at": "پزشکی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "پرونده مجاز",
+     "sub": "رفرنس پزشکی",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "پرونده"
+    },
+    {
+     "kind": "stamp",
+     "text": "نیاز نظارت",
+     "tone": "bad",
+     "at": "نظارت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پرونده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پایه Gemma 4",
+     "icon": "code",
+     "at": "Gemma"
+    },
+    {
+     "kind": "box",
+     "text": "استاندارد FHIR",
+     "sub": "پرونده الکترونیک",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "FHIR"
+    },
+    {
+     "kind": "box",
+     "text": "استناد PubMed",
+     "sub": "مقالات علمی",
+     "tone": "ok",
+     "at": "PubMed"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل 26B MoE",
+     "sub": "سرور و محلی",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "مدل E4B",
+     "sub": "گوشی و تبلت",
+     "icon": "device",
+     "tone": "accent",
+     "at": "E4B"
+    },
+    {
+     "kind": "box",
+     "text": "اطلاعات بیمار",
+     "sub": "روی دستگاه",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "اطلاعات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "اجرا"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰ میلیون",
+     "sub": "بار دانلود",
+     "tone": "accent",
+     "at": "۱۰"
+    },
+    {
+     "kind": "box",
+     "text": "راهنمایی پیامکی",
+     "sub": "تانزانیا و کنیا",
+     "at": "راهنمایی"
+    },
+    {
+     "kind": "box",
+     "text": "غربالگری پوست",
+     "sub": "دهلی نو",
+     "tone": "ok",
+     "at": "غربالگری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هاگینگ‌فیس",
+     "sub": "دسترسی از امروز",
+     "tone": "accent",
+     "at": "هاگینگ‌فیس"
+    },
+    {
+     "kind": "box",
+     "text": "سرویس ابری گوگل",
+     "at": "گوگل"
+    },
+    {
+     "kind": "stamp",
+     "text": "آماده‌سازی",
+     "tone": "ok",
+     "at": "آماده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "امروز"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "src": "a94e4cb83319",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen4-35B-A3B",
+     "tone": "accent",
+     "at": "Qwen4"
+    },
+    {
+     "kind": "chip",
+     "text": "علی‌بابا",
+     "at": "علی‌بابا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۳۵ میلیارد",
+     "sub": "پارامتر اصلی",
+     "icon": "doc",
+     "at": "۳۵"
+    },
+    {
+     "kind": "box",
+     "text": "۳ میلیارد",
+     "sub": "پارامتر فعال",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "سرعت بالا",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "سریع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "فعال"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بره"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱ میلیون",
+     "sub": "توکن",
+     "at": "۱"
+    },
+    {
+     "kind": "number",
+     "text": "۱,۰۴۸,۵۷۶",
+     "sub": "دقیق‌تر",
+     "at": "۱,۰۴۸,۵۷۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱,۰۴۸,۵۷۶"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Qwen3.8-Flash-Next",
+     "sub": "اندازه یک‌سوم",
+     "icon": "model",
+     "at": "Qwen3.8"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گرافیک"
+    },
+    {
+     "kind": "box",
+     "text": "vLLM, SGLang",
+     "sub": "ابزارهای اجرا",
+     "icon": "code",
+     "at": "vLLM"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "پشتیبانی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل متن‌باز",
+     "sub": "اجرای محلی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "ارزش دارد",
+     "tone": "ok",
+     "at": "ارزش"
+    }
+   ]
+  }
+ ]
+}
