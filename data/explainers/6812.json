@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "src": "5c01376d11b9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Cursor",
+     "tone": "accent",
+     "at": "Cursor"
+    },
+    {
+     "kind": "name",
+     "text": "Anthropic"
+    },
+    {
+     "kind": "name",
+     "text": "Perplexity"
+    },
+    {
+     "kind": "stamp",
+     "text": "یک میلیارد دلار",
+     "tone": "ok",
+     "at": "میلیارد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "فقط سه شرکت",
+     "tone": "accent",
+     "at": "سه"
+    },
+    {
+     "kind": "stamp",
+     "text": "زیر پنج سال",
+     "tone": "ok",
+     "at": "پنج"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "سه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "نمودار"
+    },
+    {
+     "kind": "box",
+     "text": "ثبت در دلاور",
+     "sub": "شروع شمارش",
+     "icon": "clock",
+     "at": "دلاور"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Anthropic",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Anthropic"
+    },
+    {
+     "kind": "box",
+     "text": "Perplexity",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Perplexity"
+    },
+    {
+     "kind": "stamp",
+     "text": "آسانسور رشد",
+     "tone": "accent",
+     "at": "بالا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "رسیدن"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رسیدن"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "chip",
+     "text": "مقایسه سرعت",
+     "tone": "accent",
+     "at": "جالبه"
+    }
+   ]
+  }
+ ]
+}

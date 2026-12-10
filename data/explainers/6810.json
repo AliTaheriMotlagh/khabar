@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "77cad3e45482",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "رمزنگاری",
+     "sub": "حساس",
+     "icon": "lock",
+     "at": "رمزنگاری"
+    },
+    {
+     "kind": "stamp",
+     "text": "ممنوع",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مارک چن",
+     "sub": "مدیر پژوهش",
+     "icon": "user",
+     "at": "چن"
+    },
+    {
+     "kind": "box",
+     "text": "دی‌اینفورمیشن",
+     "sub": "گزارش",
+     "icon": "doc",
+     "at": "دی‌اینفورمیشن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "گفته"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "گفته"
+    }
+   ]
+  }
+ ]
+}

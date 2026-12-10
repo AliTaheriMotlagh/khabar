@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "src": "a3bdd94f1633",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Autonomous Labs",
+     "tone": "accent",
+     "at": "Autonomous"
+    },
+    {
+     "kind": "stamp",
+     "text": "۶۷٪ تخفیف",
+     "tone": "ok",
+     "at": "تخفیف"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ساعت ۱۲ ET",
+     "sub": "امشب",
+     "icon": "clock",
+     "at": "امشب"
+    },
+    {
+     "kind": "box",
+     "text": "۱۴۹۹ دلار",
+     "sub": "قیمت قبلی",
+     "icon": "money",
+     "tone": "bad",
+     "at": "۱۴۹۹"
+    },
+    {
+     "kind": "box",
+     "text": "۴۹۹ دلار",
+     "sub": "قیمت جدید",
+     "icon": "money",
+     "tone": "ok",
+     "at": "۴۹۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "با"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "با"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اجرای لوکال",
+     "sub": "هزینه توکن صفر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "لوکاله"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌ها محفوظ",
+     "sub": "پرامپت‌ها امن",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "پیش"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴",
+     "sub": "کارت گرافیک",
+     "tone": "accent",
+     "at": "۴"
+    },
+    {
+     "kind": "name",
+     "text": "AMD R9700",
+     "at": "R9700"
+    },
+    {
+     "kind": "number",
+     "text": "۱۲۸ گیگابایت",
+     "sub": "حافظه گرافیکی",
+     "tone": "ok",
+     "at": "۱۲۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۱۲۸"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بدنه CNC",
+     "sub": "۸ فن + کابل",
+     "icon": "device",
+     "tone": "ok",
+     "at": "بدنه"
+    },
+    {
+     "kind": "box",
+     "text": "قطعات اصلی",
+     "sub": "خودتان بخرید",
+     "tone": "bad",
+     "at": "خودتون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "شامل"
+    }
+   ]
+  }
+ ]
+}
