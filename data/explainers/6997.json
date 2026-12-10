@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "a0d53a4fae4d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Telepath",
+     "tone": "accent",
+     "at": "Telepath"
+    },
+    {
+     "kind": "box",
+     "text": "دسته عینک",
+     "sub": "بدون دوربین",
+     "icon": "globe"
+    },
+    {
+     "kind": "stamp",
+     "text": "بی‌صدا",
+     "tone": "ok",
+     "at": "بی‌صدا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تکون لب‌ها",
+     "icon": "user",
+     "at": "لب‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "امواج رادیویی",
+     "icon": "bolt",
+     "at": "رادیویی"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "تایپ بی‌صدا",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "تایپ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "تایپ"
+    }
+   ]
+  }
+ ]
+}
