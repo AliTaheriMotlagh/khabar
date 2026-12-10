@@ -55,5 +55,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-10T16:07:33+00:00"
+ "updated": "2026-12-10T16:07:33+00:00",
+ "ai": {
+  "title": "دیپ‌مایند مدل AlphaFold Kinome را آورد تا ارتباط آنزیم‌ها را رمزگشایی کند",
+  "short": "AlphaFold Kinome",
+  "topics": [
+   "گوگل"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "21d1d4e4ffba",
+  "en": {
+   "title": "Google DeepMind launches AlphaFold Kinome to predict protein signaling",
+   "short": "AlphaFold Kinome predicts protein signaling",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a74cd144f1eb"
+  }
+ }
 }
