@@ -1,0 +1,170 @@
+{
+ "v": 1,
+ "src": "be6e78832fef",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Kimi",
+     "tone": "accent",
+     "at": "Kimi"
+    },
+    {
+     "kind": "chip",
+     "text": "پژوهشگران",
+     "at": "پژوهشگران"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۰ هزار دلار",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Kimi"
+    },
+    {
+     "kind": "box",
+     "text": "Kimi for Science",
+     "sub": "برنامه ویژه",
+     "tone": "accent",
+     "at": "Kimi"
+    },
+    {
+     "kind": "box",
+     "text": "اعتبار API",
+     "sub": "بدون هزینه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "اعتبار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "اعتبار"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰ هزار دلار",
+     "sub": "اعتبار API",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۷ میلیارد",
+     "sub": "توکن"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دانشجوی دکتری",
+     "icon": "user",
+     "at": "دانشجو"
+    },
+    {
+     "kind": "box",
+     "text": "سرپرست تحقیق",
+     "sub": "PI",
+     "icon": "user",
+     "at": "سرپرست"
+    },
+    {
+     "kind": "box",
+     "text": "اعتبار مشترک",
+     "sub": "با همکاران",
+     "tone": "ok",
+     "at": "اعتبار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "شریک"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های جدید",
+     "sub": "دسترسی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "پشتیبانی فنی",
+     "tone": "ok",
+     "at": "پشتیبانی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "۸"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فرم درخواست",
+     "icon": "doc",
+     "at": "فرم"
+    },
+    {
+     "kind": "chip",
+     "text": "سوال پژوهشی",
+     "tone": "accent",
+     "at": "سوال"
+    },
+    {
+     "kind": "chip",
+     "text": "ارزیابی صحت",
+     "at": "صحت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "چطور"
+    }
+   ]
+  }
+ ]
+}

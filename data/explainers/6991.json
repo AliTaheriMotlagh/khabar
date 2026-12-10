@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "3d57d58a3e0b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "ElevenCreative",
+     "tone": "accent",
+     "at": "ElevenCreative"
+    },
+    {
+     "kind": "box",
+     "text": "Voice Changer v2",
+     "sub": "تغییر صدا"
+    },
+    {
+     "kind": "stamp",
+     "text": "پشتیبانی از آواز",
+     "tone": "ok",
+     "at": "آواز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ElevenCreative"
+    },
+    {
+     "kind": "box",
+     "text": "۱۷ هزار صدا",
+     "sub": "در پست",
+     "at": "۱۷"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰ هزار صدا",
+     "sub": "در سایت",
+     "tone": "accent",
+     "at": "۲۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۰"
+    }
+   ]
+  }
+ ]
+}

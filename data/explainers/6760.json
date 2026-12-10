@@ -1,0 +1,133 @@
+{
+ "v": 1,
+ "src": "668394d2f010",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mistral Large 4",
+     "tone": "accent",
+     "at": "Mistral"
+    },
+    {
+     "kind": "chip",
+     "text": "نقشه‌خوانی",
+     "at": "نقشه"
+    },
+    {
+     "kind": "stamp",
+     "text": "برتر از رقبا",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "بومی‌سازی بصری",
+     "sub": "تطابق دقیق",
+     "tone": "accent",
+     "at": "بومی‌سازی"
+    },
+    {
+     "kind": "box",
+     "text": "ترسیم روی نقشه",
+     "tone": "ok",
+     "at": "نقشه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "شناسایی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Le Chonk",
+     "sub": "مدل برتر",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های بسته",
+     "sub": "رقبای پیشرو",
+     "tone": "bad",
+     "at": "بسته"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "درک محتوای تصویری",
+     "tone": "accent",
+     "at": "درک"
+    },
+    {
+     "kind": "box",
+     "text": "تحلیل محتوا",
+     "at": "تحلیل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "نشان‌دهنده"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های جدید",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "درک بصری نقشه",
+     "tone": "accent",
+     "at": "بصری"
+    },
+    {
+     "kind": "box",
+     "text": "فراتر از پیشرو",
+     "tone": "ok",
+     "at": "فراتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "عملکردی"
+    }
+   ]
+  }
+ ]
+}
