@@ -1,0 +1,196 @@
+{
+ "v": 1,
+ "src": "cf247ce3b50d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "توقف انتشار",
+     "tone": "bad",
+     "at": "متوقف"
+    },
+    {
+     "kind": "box",
+     "text": "رمزنگاری نادیم کوبیسی",
+     "icon": "user",
+     "at": "کوبیسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "خبر"
+    },
+    {
+     "kind": "box",
+     "text": "تحقیق جدید",
+     "sub": "پیش‌انتشار",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "تحقیق"
+    },
+    {
+     "kind": "box",
+     "text": "پرامپت به کلود",
+     "sub": "کشف کلید",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "پرامپت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پیدا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "احتیاط آنتروپیک",
+     "at": "احتیاط"
+    },
+    {
+     "kind": "box",
+     "text": "چک ترمز و فرمون",
+     "sub": "ایمنی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "چک"
+    },
+    {
+     "kind": "box",
+     "text": "پیشگیرانه",
+     "sub": "نه حادثه",
+     "tone": "ok",
+     "at": "پیشگیرانه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کنار"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶ هفته",
+     "sub": "تاخیر",
+     "tone": "bad",
+     "at": "۶"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰ نفر",
+     "sub": "منتقل به امنیت",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "متوقف",
+     "tone": "bad",
+     "at": "متوقف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱۰۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دوره انتظار ۱۴ روزه",
+     "sub": "قفل مدل جدید",
+     "icon": "lock",
+     "tone": "accent",
+     "at": "۱۴"
+    },
+    {
+     "kind": "chip",
+     "text": "تقویت مدل بعدی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۶۰ تا ۹۰ روز",
+     "sub": "دوره انتظار پیشنهادی",
+     "icon": "clock",
+     "at": "۹۰"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایش دولتی",
+     "sub": "قانونی",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "دولتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "قانونی"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات ناشناخته",
+     "sub": "تا انتشار مقاله",
+     "tone": "bad",
+     "at": "معلوم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "چی"
+    }
+   ]
+  }
+ ]
+}
