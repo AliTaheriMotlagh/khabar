@@ -65,5 +65,14 @@
    "گجت"
   ]
  },
- "updated": "2026-12-10T21:22:10+00:00"
+ "updated": "2026-12-10T21:22:10+00:00",
+ "ai": {
+  "en": {
+   "title": "Telepath: Talk to your computer without making a sound",
+   "short": "Telepath clip-on turns lip syncing into text",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "779b486c3101"
+  }
+ }
 }
