@@ -1,0 +1,137 @@
+{
+ "v": 1,
+ "src": "94192e21bbbd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "مهرزاد صمدی",
+     "tone": "accent",
+     "at": "مهرزاد"
+    },
+    {
+     "kind": "chip",
+     "text": "ریاضی",
+     "at": "ریاضی"
+    },
+    {
+     "kind": "stamp",
+     "text": "P=NP",
+     "tone": "ok",
+     "at": "P=NP"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "فهرست کتاب",
+     "sub": "بدون جزئیات",
+     "icon": "doc",
+     "at": "فهرست"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایجنت‌ها",
+     "sub": "Lean و Mathlib",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "کرنل‌های CUDA",
+     "sub": "طراحی چیپ",
+     "icon": "chip",
+     "at": "چیپ"
+    },
+    {
+     "kind": "stamp",
+     "text": "۶۶ باگ",
+     "tone": "bad",
+     "at": "۶۶"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "RSA",
+     "sub": "کلید عمومی",
+     "icon": "lock",
+     "at": "RSA"
+    },
+    {
+     "kind": "box",
+     "text": "آسیب‌پذیری",
+     "sub": "بیت‌کوین",
+     "icon": "money",
+     "tone": "bad",
+     "at": "بیت‌کوین"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۲۰ هزار ایجنت",
+     "sub": "مسئله P=NP",
+     "icon": "user",
+     "tone": "accent",
+     "at": "ایجنت"
+    },
+    {
+     "kind": "box",
+     "text": "Left to Solve",
+     "sub": "سایت معرفی",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "Left"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "ریاضی و رمزنگاری",
+     "icon": "robot"
+    },
+    {
+     "kind": "stamp",
+     "text": "بیش از نیم‌ساعت",
+     "tone": "ok",
+     "at": "نیم‌ساعته"
+    }
+   ]
+  }
+ ]
+}

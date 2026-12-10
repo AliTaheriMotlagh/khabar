@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "src": "fccfccef6976",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Ming-Image-0.2",
+     "tone": "accent",
+     "at": "Ming-Image-0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "chip",
+     "text": "PSD و RGBA",
+     "at": "PSD"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "لایه‌های جداگانه",
+     "sub": "RGBA و PSD",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "لایه‌ها"
+    },
+    {
+     "kind": "chip",
+     "text": "لایسنس MIT",
+     "tone": "ok",
+     "at": "MIT"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تحویل"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶ میلیارد",
+     "sub": "پارامتر",
+     "at": "۶"
+    },
+    {
+     "kind": "box",
+     "text": "جداسازی هوشمند",
+     "sub": "کاراکترها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جداسازی"
+    },
+    {
+     "kind": "box",
+     "text": "بیرون کشیدن سوژه",
+     "sub": "با مختصات",
+     "icon": "code",
+     "tone": "ok",
+     "at": "سوژه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "آورده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارت گرافیک",
+     "sub": "۸۰ گیگابایت",
+     "icon": "device",
+     "at": "کارت"
+    },
+    {
+     "kind": "box",
+     "text": "وزن اصلی",
+     "sub": "۶۰.۷ گیگابایت",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "۶۰.۷"
+    },
+    {
+     "kind": "box",
+     "text": "نسخه فشرده",
+     "sub": "۲۱.۶ گیگابایت",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "۲۱.۶"
+    },
+    {
+     "kind": "box",
+     "text": "ComfyUI",
+     "sub": "اجرا روی RTX 3090",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ComfyUI"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اجرا"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاراکتر Live2D",
+     "sub": "۲۰۵ ثانیه",
+     "icon": "model",
+     "tone": "ok",
+     "at": "۲۰۵"
+    },
+    {
+     "kind": "box",
+     "text": "تبلیغ نوشابه",
+     "sub": "۱۰۹ ثانیه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۰۹"
+    },
+    {
+     "kind": "box",
+     "text": "API شرطی‌سازی",
+     "sub": "کلید images.image1",
+     "icon": "code",
+     "at": "API"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "API"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "محیط استاندارد",
+     "sub": "بدون نود جانبی",
+     "icon": "code",
+     "tone": "ok",
+     "at": "استاندارد"
+    }
+   ]
+  }
+ ]
+}

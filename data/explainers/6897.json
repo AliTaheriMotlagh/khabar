@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "src": "c8e5474d6bbd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "InstaXiv",
+     "tone": "accent",
+     "at": "InstaXiv"
+    },
+    {
+     "kind": "chip",
+     "text": "تبدیل مقالات",
+     "at": "مقالات"
+    },
+    {
+     "kind": "stamp",
+     "text": "چنددقیقه‌ای",
+     "tone": "ok",
+     "at": "چنددقیقه‌ای"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "InstaXiv"
+    },
+    {
+     "kind": "box",
+     "text": "arXiv",
+     "sub": "منبع مقالات",
+     "icon": "doc",
+     "at": "arXiv"
+    },
+    {
+     "kind": "box",
+     "text": "اسکرول اجتماعی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "اسکرول"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳,۱۶۰",
+     "sub": "مقاله",
+     "at": "۳,۱۶۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۹۲",
+     "sub": "مجموعه اسلاید",
+     "tone": "accent",
+     "at": "۲۹۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۹۲"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲ تا ۴ دقیقه",
+     "sub": "زمان مطالعه",
+     "icon": "clock",
+     "at": "۲"
+    },
+    {
+     "kind": "box",
+     "text": "دسته‌بندی‌ها",
+     "sub": "استدلال، مولد...",
+     "icon": "chart",
+     "at": "دسته‌بندی‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "بهترین‌های هفته",
+     "sub": "آخر هفته‌ها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "بهترین‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌برن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "میره"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مقاله سنگین",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "سنگین"
+    },
+    {
+     "kind": "box",
+     "text": "لقمه‌لقمه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "لقمه‌لقمه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "سنگین"
+    }
+   ]
+  }
+ ]
+}
