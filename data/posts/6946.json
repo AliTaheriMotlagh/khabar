@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Andrew Curran (@AndrewCurran_)",
   "description": "Anthropic has updated their usage policy:\n'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'\nQuoting Sam McCandlish…",
-  "image": "https://cdn4.telesco.pe/file/aJWg2ogNuuoA7c6ZGqTTkOr7HjDwfeRW_UZbmoPd1lzNLZ3trbKcfsnBpAWulMRXmKp8WkgB2e9nqzMX1561cIDblwSxUg343bAd8Sb5PnlrHeeGLCttbTnfo23i7Ab4z5r8iUThT8clax9pohmOEqa-6kFa6XuQogTTYb6Q2ng4d_ppU6WClAOUSHXQyDyXUwgNSxfsNjysb-ngx-Pn9i6wAuHlH5cM7v5OYydo_Z_iNLIrly9dqzu-AMKK2wxepd5N-1EJn7apPTWDypsDFeElo4h5hnyd6nj8erb4MT9UC-AL5svozzsCIQQuvz2-nyp1XKS2u-KRBzWDgmx0LQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/hvSJjbg-eiFQcGQ6zLdSUaCH_bCVrc1Jum0DcEo4MKBLmx_7myUzwmyEd8LJttjOvZ4WilLU6Er-vchaiT5yy2JkrCwRm-bb4joFuDI_fDZSe-1VQXSpRVRQQJrgBsWefNkMlXArkdGc1iH4SmBlHjsxlaUb_jQH5Jbd8vdSYZG2JpiydK9nCFL86RWn8fO33LdCQ9rzDe8HcvQuUVdEiVWLbNEBXsiZlp0rn02i5Nzdzz7pEEPvVa0lbS9ceEHxqHPTmAI8g5mbcUK3KL_b9GIQcT6cviBiXKmqklbcq9m0ppQ-mMhQE3TORprMsx3ZDGysazgHU6iD8Hb06lhNCQ.jpg"
  },
  "gholam": {
   "text": "سلام رفقا! آنتروپیک توی تاریخ ۸ دسامبر ۲۰۲۶ قوانین استفاده و سپرهای امنیتی کلود رو به‌روز کرده تا جلوی استفاده از این هوش مصنوعی برای پیدا کردن یا بهتر کردن روش‌های شکستن رمزنگاری‌های رایج و حل مسائل ریاضیِ پشت اون‌ها گرفته بشه. به‌گفته این شرکت و سم مک‌کندلیش، سرعت پیشرفت هوش مصنوعی توی ریاضی و رمزنگاری زیاد شده و هدفشون اینه که امنیت زیرساخت‌های دیجیتال به خطر نیفته، ولی کارهای دفاعی مثل پیدا کردن باگ در کدهای رمزنگاری، تعویض الگوریتم‌های قدیمی یا اضافه کردن رمز به برنامه‌ها همچنان آزاده. 🔐\n• این فیلترهای جدید روی مدل‌های Claude Opus 5.5، Fable 5.2 و Mythos 5.2 برای همه کاربرها (حتی اعضای Cyber Verification Program) فعال شده و به‌گفته شرکت، انتظار می‌ره کمتر از ۰.۰۰۶ درصد از جلسات Opus رو تحت‌تأثیر قرار بده.\n• درخواست‌های مشمول این قانون به‌زودی زیر دسته «cryptanalysis» دسته‌بندی می‌شن و پژوهش‌هایی برای حمله به الگوریتم‌های استاندارد امروزی، جایگزین‌های پساکوانتومی و طراحی پروتکل‌های ارتباطی امن رو پوشش می‌دن.\n• البته مثل یه دربان سخت‌گیر، ممکنه این سیستم گاهی اشتباهی جلوی بعضی کارهای مجازِ طراحی رمزنگاری یا پژوهش‌های ریاضیِ مرتبط (مثل نظریه اعداد و پیچیدگی محاسباتی) رو هم بگیره؛ آنتروپیک گفته داره روی کم کردن این خطاها کار می‌کنه و کاربرها می‌تونن موارد اشتباه رو با دستور /feedback توی Claude Code گزارش بدن.",
@@ -178,5 +178,5 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-09T17:52:47+00:00"
+ "updated": "2026-12-10T01:45:59+00:00"
 }

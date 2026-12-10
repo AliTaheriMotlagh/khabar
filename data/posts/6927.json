@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Petrus Pennanen (@petruspennanen)",
   "description": "Today got Qwen4 35B and Inkling 2 Mini running fully on device on an iPhone 16 pro max, bit-exact on TensorFold!\nPrefill 6.5 / decode 3.5 tps for Qwen at the moment but growing :)\nAlso got the models running in an Android app on Samsung Fold8, CPU only…",
-  "image": "https://cdn4.telesco.pe/file/mvveRTWApzrelt199xTUEEMXHbuwez_bmh9R_qbSzm1hb92MMX_iNEX5M5YhGCVsTN1BwPVPOZhcKHZSR5Lp3doUaiv1APUrUgGB5kndJZ_Ek1WUMo73Onx_Q8OtIcYgrYN-h4CIbdY9opRK9kyj9DhnDnKBarMvewIOXryP1o4eqUvC_G7VTpp2Y0wh20MHMnh3pioixjvQWKvUZwtgRwXeT9YaxYyVi6ZMwz1S7u0E0auf_B9zZLxsWk4d8ln9CWjqgvGkSQAbpxk05Q_CnN3guW82_hhYaoamDx7f6g2aJh1Eu29huHk-9SgcqdW82VtquXQl_mhiydjPuj7o0Q.jpg"
+  "image": "https://cdn4.telesco.pe/file/NW8xBVlqbuGkPbOIf5r9s1dTWotpoG-nXN1s1mMoS77k_AWuspdqHMcWuHCaMQtJychZQOAoURbR8-Qlj4XRborGI9k8QITdZFAmTL4zRKiXFqnjvY1skSfPLeQkN1zqUvv9tjk5k9fM5GWr8i3FV2POKHIau3XRaDF4bWmT20SgHoIQY0M_d4yINDIoIzmMfDjWdAQXP5YeliAsD4bvbM0GySZ1JVwEI0L5JvBcUkdl0odcg27d2-k0Y5xDfXM6LMxeX1i2z38-SXDQxwbD8Ra-AZoxq_I798zTQzwRjKhza050JJRDZqhX7fEpIaDGzEltMImKIQBUdg0SAXioOA.jpg"
  },
  "gholam": {
   "text": "رفقا، یه توسعه‌دهنده به اسم @petruspennanen توی ایکس نوشته که تونسته مدل‌های Qwen4 35B و Inkling 2 Mini رو کاملاً روی خود گوشی آیفون ۱۶ پرو مکس و با TensorFold اجرا کنه. یه جورایی مثل این می‌مونه که یه موتور سنگین رو با کلی ظریف‌کاری زیر کاپوت یه ماشین جمع‌وجور جا بدی! 📱\n• به گفته نویسنده، سرعت مدل Qwen فعلاً توی پردازش اولیه ۶.۵ و توی تولید متن ۳.۵ توکن در ثانیه است و در حال بهتر شدنه.\n• توی عکس‌هایی هم که منتشر کرده، مدل Qwen4-35B-A3B (از نوع MoE و با کش ۲۵۶ مگابایت) ظرف ۱۳.۵ ثانیه و با اوج مصرف ۲.۴۴ گیگابایت (GiB) حافظه لود شده و داره به یه سؤال درباره گرانش کوانتومی جواب می‌ده.\n• همین مدل‌ها رو توی یه اپ اندرویدی روی سامسونگ Fold8 هم فعلاً فقط با CPU اجرا کرده و الان داره پشتیبانی از Vulkan رو بهش اضافه می‌کنه تا سرعتش بالاتر بره.",
@@ -153,5 +153,5 @@
    "اپل"
   ]
  },
- "updated": "2026-12-09T17:52:48+00:00"
+ "updated": "2026-12-10T01:46:00+00:00"
 }
