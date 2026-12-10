@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "src": "884252a99977",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Pear VC",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "پر وی‌سی",
+     "tone": "ok"
+    },
+    {
+     "kind": "chip",
+     "text": "آمار استارتاپ‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پژمان"
+    },
+    {
+     "kind": "box",
+     "text": "۴۰ هزار بنیان‌گذار",
+     "icon": "user",
+     "at": "۴۰"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۵ هزار",
+     "sub": "درخواست PearX",
+     "tone": "accent",
+     "at": "۱۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تیم تک‌نفره",
+     "sub": "۴۸ درصد",
+     "icon": "user",
+     "tone": "accent",
+     "at": "تیم"
+    },
+    {
+     "kind": "box",
+     "text": "سابقه ۸.۵ سال",
+     "sub": "بنیان‌گذاران",
+     "icon": "clock",
+     "at": "۸.۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "تک‌نفره"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۸.۵"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "B2B",
+     "sub": "۲ برابر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "B2B"
+    },
+    {
+     "kind": "box",
+     "text": "مصرف‌کننده",
+     "icon": "user",
+     "at": "مصرف‌کننده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "B2B"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مغازه‌دار",
+     "sub": "با شاگرد همه‌فن‌حریف",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "مغازه‌دار"
+    },
+    {
+     "kind": "stamp",
+     "text": "آسان‌تر از قبل",
+     "tone": "accent"
+    }
+   ]
+  }
+ ]
+}

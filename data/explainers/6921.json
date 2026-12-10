@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "src": "6bd1deac9f2a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Muse Charm",
+     "tone": "accent",
+     "at": "Muse"
+    },
+    {
+     "kind": "stamp",
+     "text": "موس",
+     "at": "موس"
+    },
+    {
+     "kind": "chip",
+     "text": "دستگاه اختصاصی",
+     "tone": "ok",
+     "at": "اختصاصی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Muse"
+    },
+    {
+     "kind": "box",
+     "text": "عامل هوش مصنوعی",
+     "sub": "شخصی شما",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "عامل"
+    },
+    {
+     "kind": "chip",
+     "text": "اولین دستگاه",
+     "tone": "ok",
+     "at": "اولین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "شما"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "بازگشت بوت",
+     "at": "بازگشت"
+    },
+    {
+     "kind": "chip",
+     "text": "قابلیت‌های جدید",
+     "tone": "ok",
+     "at": "جدید"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Muse Charm",
+     "sub": "در دسترس",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Muse"
+    },
+    {
+     "kind": "stamp",
+     "text": "هم‌اکنون",
+     "at": "هم‌اکنون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "قرار"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "موس",
+     "icon": "device",
+     "at": "موس"
+    },
+    {
+     "kind": "box",
+     "text": "اکوسیستم ابزارها",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ابزارها"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی شخصی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "شخصی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "توسط"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دستگاه اختصاصی",
+     "sub": "برای عامل هوش مصنوعی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "اختصاصی"
+    },
+    {
+     "kind": "box",
+     "text": "اولین بار",
+     "at": "اولین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "اولین"
+    }
+   ]
+  }
+ ]
+}
