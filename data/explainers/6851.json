@@ -1,0 +1,205 @@
+{
+ "v": 1,
+ "src": "dd6fc351dbbd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "S3 Pro",
+     "tone": "accent",
+     "at": "S3"
+    },
+    {
+     "kind": "name",
+     "text": "Transcribe Stream 2",
+     "at": "Transcribe"
+    },
+    {
+     "kind": "stamp",
+     "text": "فیش آدیو",
+     "tone": "ok",
+     "at": "فیش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دموی بلبل",
+     "sub": "مثلثی",
+     "icon": "robot",
+     "at": "دمو"
+    },
+    {
+     "kind": "box",
+     "text": "خط واقعی",
+     "sub": "آدرس اشتباه",
+     "icon": "device",
+     "tone": "bad",
+     "at": "واقعی"
+    },
+    {
+     "kind": "box",
+     "text": "مشتری کلافه",
+     "sub": "نیاز به اپراتور",
+     "icon": "user",
+     "tone": "bad",
+     "at": "کلافه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "اشتباهی"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "بخواد"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "S3 Pro",
+     "sub": "تبدیل متن به صدا",
+     "icon": "code",
+     "tone": "accent",
+     "at": "S3"
+    },
+    {
+     "kind": "box",
+     "text": "Transcribe Stream 2",
+     "sub": "تبدیل صدا به متن",
+     "icon": "code",
+     "at": "Transcribe"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "عرضه"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰۰ میلی‌ثانیه",
+     "sub": "تأخیر",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۹۵.۸ درصد",
+     "sub": "دقت تلفظ",
+     "tone": "ok",
+     "at": "۹۵.۸"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰ درصد",
+     "sub": "خواندن اعداد",
+     "tone": "ok",
+     "at": "۱۰۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۹۵.۸"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۱۰۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Transcribe Stream 2",
+     "sub": "تشخیص پایان حرف",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Transcribe"
+    },
+    {
+     "kind": "box",
+     "text": "مدیریت پریدن",
+     "sub": "طبیعی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "پریدن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "تموم"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۰.۸۸ دلار",
+     "sub": "در ساعت",
+     "tone": "accent",
+     "at": "۰.۸۸"
+    },
+    {
+     "kind": "box",
+     "text": "ElevenLabs",
+     "sub": "نزدیک به یک‌سوم",
+     "icon": "code",
+     "at": "ElevenLabs"
+    },
+    {
+     "kind": "stamp",
+     "text": "۵۰٪ کاهش",
+     "tone": "ok",
+     "at": "۵۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۰.۸۸"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "src": "eabb9a4ac352",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مقاله ریاضی",
+     "sub": "زیرفضای ناوردا",
+     "icon": "doc",
+     "at": "مقاله"
+    },
+    {
+     "kind": "stamp",
+     "text": "خودکار",
+     "tone": "ok",
+     "at": "خودکار"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اندرو کوران",
+     "sub": "پست",
+     "icon": "user",
+     "at": "کوران"
+    },
+    {
+     "kind": "box",
+     "text": "مدل تحقیقاتی",
+     "sub": "کلود",
+     "icon": "model",
+     "tone": "accent",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "مخزن گیت‌هاب",
+     "sub": "آنتروپیک",
+     "icon": "code",
+     "at": "گیت‌هاب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شکل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "قرار"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "sub": "اکتبر ۲۰۲۶",
+     "icon": "model",
+     "at": "اوپن‌ای‌آی"
+    },
+    {
+     "kind": "box",
+     "text": "کلود",
+     "sub": "۹ روز بعد",
+     "icon": "model",
+     "tone": "accent",
+     "at": "کلود"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "حل"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵ نوامبر",
+     "sub": "۲۰۲۶",
+     "at": "۵"
+    },
+    {
+     "kind": "box",
+     "text": "عملگر خطی",
+     "sub": "برهان خلف",
+     "icon": "code",
+     "tone": "accent",
+     "at": "عملگر"
+    },
+    {
+     "kind": "box",
+     "text": "زیرفضای {0}",
+     "sub": "و کل ℓ²",
+     "tone": "ok",
+     "at": "زیرفضا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "استدلال"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "PDF"
+    },
+    {
+     "kind": "box",
+     "text": "فایل‌های Lean",
+     "sub": "گیت‌هاب",
+     "icon": "code",
+     "at": "Lean"
+    },
+    {
+     "kind": "stamp",
+     "text": "دسترسی نداریم",
+     "tone": "bad",
+     "at": "دسترسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "باز"
+    }
+   ]
+  }
+ ]
+}

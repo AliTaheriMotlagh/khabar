@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "7bed765bd3f5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "DegenerateNews",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "دورف",
+     "sub": "مدیرعامل تلگرام",
+     "icon": "user",
+     "at": "دورف"
+    },
+    {
+     "kind": "stamp",
+     "text": "فید خبری",
+     "tone": "ok",
+     "at": "فید"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تلگرام"
+    },
+    {
+     "kind": "box",
+     "text": "پست‌های کانال‌ها",
+     "sub": "در یکجا",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "پست‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "ویترین",
+     "sub": "به جای ده غرفه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ویترین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "چیده"
+    }
+   ]
+  }
+ ]
+}
