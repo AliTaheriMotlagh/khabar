@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "src": "4114523fb3a4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کلیدهای بزرگ",
+     "sub": "تئوری",
+     "icon": "bolt",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "حل سریع‌تر",
+     "sub": "مسائل ریاضی",
+     "icon": "code"
+    },
+    {
+     "kind": "box",
+     "text": "کلیدهای واقعی",
+     "sub": "امن",
+     "icon": "lock",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "CIRG",
+     "sub": "رمزنگارهای مستقل",
+     "icon": "user",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "هزینه کهکشانی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ساختاریافته",
+     "sub": "اطمینان کم",
+     "icon": "chart",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "بدون ساختار",
+     "sub": "اعتماد بالا",
+     "icon": "chart",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ماشین مسابقه",
+     "sub": "اتوبان بی‌نهایت",
+     "icon": "robot"
+    },
+    {
+     "kind": "box",
+     "text": "دوچرخه",
+     "sub": "خیابون واقعی",
+     "icon": "bolt"
+    },
+    {
+     "kind": "box",
+     "text": "سیستم ترکیبی",
+     "sub": "انعطاف‌پذیر",
+     "icon": "code",
+     "tone": "ok"
+    },
+    {
+     "kind": "stamp",
+     "text": "پساکوانتومی",
+     "tone": "accent"
+    }
+   ]
+  }
+ ]
+}

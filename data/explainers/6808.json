@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "src": "334be760863b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فرصت‌های بزرگ",
+     "sub": "پزشکی، علم، اشتغال",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "فرصت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "کنترل انسانی",
+     "sub": "باید بمونه",
+     "icon": "lock",
+     "tone": "accent",
+     "at": "کنترل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رشد سریع",
+     "sub": "خیر و برکت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "رشدش"
+    },
+    {
+     "kind": "box",
+     "text": "خطرات",
+     "sub": "چشم باز",
+     "icon": "data",
+     "tone": "bad",
+     "at": "خطرهاش"
+    },
+    {
+     "kind": "box",
+     "text": "فرمون دست خودمون",
+     "sub": "بدون دخالت",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "فرمونش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "ارتقا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بریتانیا",
+     "sub": "ریاست گروه ۲۰",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "بریتانیا"
+    },
+    {
+     "kind": "box",
+     "text": "چارچوب‌های امن",
+     "sub": "خط‌قرمزها",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "چارچوب‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "صددر برنامه",
+     "sub": "اولویت",
+     "icon": "chart",
+     "at": "برنامه‌ها"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "موسسه"
+    },
+    {
+     "kind": "box",
+     "text": "استانداردهای جهانی",
+     "sub": "همکاری با صنعت",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "استانداردها"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایش مستقل",
+     "sub": "مدل‌های قوی",
+     "icon": "user",
+     "at": "آزمایش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "آزمایش"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کمیته ویژه",
+     "sub": "تو کابینه",
+     "icon": "user",
+     "tone": "accent",
+     "at": "کمیته"
+    },
+    {
+     "kind": "box",
+     "text": "جذب فرصت‌ها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "فرصت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مهار ریسک‌ها",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "ریسک‌ها"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پشت نرفتن",
+     "sub": "به هوش مصنوعی",
+     "icon": "bolt",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "از دست دادن",
+     "sub": "کنترل انسانی",
+     "icon": "lock",
+     "tone": "bad"
+    }
+   ]
+  }
+ ]
+}
