@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "src": "7db7e66d079b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "FLUX 3.1 Image",
+     "tone": "accent",
+     "at": "FLUX"
+    },
+    {
+     "kind": "stamp",
+     "text": "سریع‌ترین مدل",
+     "tone": "ok",
+     "at": "سریع‌ترین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Black Forest Labs",
+     "sub": "شرکت سازنده",
+     "icon": "company"
+    },
+    {
+     "kind": "box",
+     "text": "۳ ثانیه",
+     "sub": "زمان ساخت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۳"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۰.۰۱۵ دلار",
+     "sub": "حالت fast",
+     "at": "۰.۰۱۵"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۰۳۰ دلار",
+     "sub": "حالت quality",
+     "at": "۰.۰۳۰"
+    },
+    {
+     "kind": "chip",
+     "text": "۴K",
+     "tone": "ok",
+     "at": "۴K"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ تصویر مرجع",
+     "sub": "ترکیب",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "۱۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تست رایگان",
+     "sub": "تحت وب",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "رایگان"
+    },
+    {
+     "kind": "box",
+     "text": "لایسنس وزن",
+     "sub": "شخصی‌سازی",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "لایسنس"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارهای پرتیراژ",
+     "sub": "کاتالوگ، پرو مجازی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "پرتیراژ"
+    }
+   ]
+  }
+ ]
+}

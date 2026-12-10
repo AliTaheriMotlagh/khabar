@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "src": "6c2414a3a7f6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Molmo 3",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "Ai2",
+     "at": "Ai2"
+    },
+    {
+     "kind": "stamp",
+     "text": "بینایی‌زبان",
+     "tone": "ok",
+     "at": "بینایی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "عکس تخت",
+     "sub": "پوستر",
+     "icon": "doc",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "چشم سه‌بعدی",
+     "sub": "عمق و فاصله",
+     "icon": "device",
+     "tone": "accent",
+     "at": "سه‌بعدی"
+    },
+    {
+     "kind": "box",
+     "text": "کتری",
+     "sub": "دست و حرکت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کتری"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "برش اشیا",
+     "sub": "سگمنت",
+     "icon": "model",
+     "at": "برش"
+    },
+    {
+     "kind": "box",
+     "text": "باکس سه‌بعدی",
+     "icon": "device",
+     "at": "باکس"
+    },
+    {
+     "kind": "box",
+     "text": "فاصله به متر",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "متر"
+    },
+    {
+     "kind": "box",
+     "text": "ردیابی نقطه",
+     "sub": "بین زاویه‌ها",
+     "icon": "bolt",
+     "at": "ردیابی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "ردیابی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مولمو ۳",
+     "sub": "عمق و جهت",
+     "icon": "model",
+     "tone": "ok",
+     "at": "مولمو"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Argon",
+     "sub": "مدل بسته",
+     "icon": "code",
+     "tone": "bad",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6 Astra",
+     "sub": "مدل بسته",
+     "icon": "code",
+     "tone": "bad",
+     "at": "GPT"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "بسته‌ای"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "بسته‌ای"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "کاربردها"
+    },
+    {
+     "kind": "box",
+     "text": "رباتیک",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "رباتیک"
+    },
+    {
+     "kind": "box",
+     "text": "واقعیت افزوده",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "افزوده"
+    }
+   ]
+  }
+ ]
+}

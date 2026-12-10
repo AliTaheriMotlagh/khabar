@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "cef3e4adf771",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اپل واچ",
+     "sub": "مچ دست",
+     "icon": "device",
+     "at": "اپل"
+    },
+    {
+     "kind": "stamp",
+     "text": "صوتی",
+     "tone": "ok",
+     "at": "صوتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اپ کلود",
+     "sub": "آیفون",
+     "icon": "code",
+     "at": "اپ"
+    },
+    {
+     "kind": "box",
+     "text": "آپدیت",
+     "sub": "نسخه جدید",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "آپدیت"
+    },
+    {
+     "kind": "box",
+     "text": "گپ با ساعت",
+     "sub": "مثل کارآگاه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ساعت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "آپدیت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "گپ"
+    }
+   ]
+  }
+ ]
+}

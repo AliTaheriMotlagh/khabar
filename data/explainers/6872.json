@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "src": "ed771e48fe78",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Crashtral",
+     "tone": "accent",
+     "at": "Crashtral"
+    },
+    {
+     "kind": "chip",
+     "text": "میسترال",
+     "at": "میسترال"
+    },
+    {
+     "kind": "stamp",
+     "text": "فیزیک تصادف",
+     "tone": "ok",
+     "at": "فیزیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چت و کدنویسی",
+     "icon": "code",
+     "at": "چت"
+    },
+    {
+     "kind": "box",
+     "text": "فیزیک تصادف",
+     "sub": "رفتار بدنه",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "فیزیک"
+    },
+    {
+     "kind": "box",
+     "text": "چند ثانیه",
+     "sub": "به جای ۲۴ ساعت",
+     "icon": "clock",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "افتاده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۵ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۱.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰ هزار",
+     "sub": "شبیه‌سازی",
+     "at": "۴۰"
+    },
+    {
+     "kind": "number",
+     "text": "۸ طراحی",
+     "sub": "خودرو",
+     "at": "۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱.۵"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۴۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصادف‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "میلی‌متر",
+     "sub": "دقت پیش‌بینی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "میلی‌متر"
+    },
+    {
+     "kind": "box",
+     "text": "بهتر از تک‌خودرو",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "بهتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "میلی‌متر"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وزن‌های باز",
+     "sub": "ژانویه ۲۰۲۷",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "هاگینگ‌فیس",
+     "at": "هاگینگ‌فیس"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تست فیزیکی",
+     "sub": "دقیق",
+     "icon": "globe",
+     "at": "فیزیکی"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار فرز",
+     "sub": "سریع‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "دستیار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "جای"
+    }
+   ]
+  }
+ ]
+}
