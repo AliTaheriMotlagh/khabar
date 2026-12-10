@@ -51,5 +51,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-10T16:32:26+00:00"
+ "updated": "2026-12-10T16:32:26+00:00",
+ "ai": {
+  "title": "داریو آمودی مدیرعامل آنتروپیک به عنوان شخصیت سال ۲۰۲۶ تایم انتخاب شد",
+  "short": "داریو آمودی شخصیت سال",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d0fbdf07c88b",
+  "en": {
+   "title": "Anthropic Co-Founder Dario Amodei Named TIME 2026 Person of the Year",
+   "short": "Dario Amodei Named TIME 2026 Person of the Year",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6bc38372cc62"
+  }
+ }
 }

@@ -54,5 +54,24 @@
    "تراشه"
   ]
  },
- "updated": "2026-12-10T16:32:25+00:00"
+ "updated": "2026-12-10T16:32:25+00:00",
+ "ai": {
+  "title": "TensorFold مدل Qwen4-35B را روی RTX 5090 با سرعت ۲۶۴۸ توکن در ثانیه اجرا کرد",
+  "short": "TensorFold روی RTX 5090",
+  "topics": [
+   "انویدیا",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "955d4f469533",
+  "en": {
+   "title": "TensorFold Achieves 2,648 Tokens Per Second on Qwen4-35B",
+   "short": "TensorFold reaches 2,648 tok/s on Qwen4-35B",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ed239d5528ac"
+  }
+ }
 }
