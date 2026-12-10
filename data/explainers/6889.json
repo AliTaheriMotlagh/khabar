@@ -1,0 +1,123 @@
+{
+ "v": 1,
+ "src": "37750722fced",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۵۷ میلیون دلار",
+     "sub": "هزینه آموزش",
+     "tone": "ok",
+     "at": "۱۵۷"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاربر Yuchenj_UW",
+     "icon": "user",
+     "at": "کاربر"
+    },
+    {
+     "kind": "box",
+     "text": "فرض‌های محاسباتی",
+     "sub": "ساعتی ۴ دلار",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "فرض"
+    },
+    {
+     "kind": "box",
+     "text": "برآورد سرانگشتی",
+     "tone": "ok",
+     "at": "برآورد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "زده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تو"
+    },
+    {
+     "kind": "number",
+     "text": "۱۵۷ میلیون دلار",
+     "sub": "هزینه تخمینی",
+     "tone": "accent",
+     "at": "۱۵۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱۵۷"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۷۶ درصد",
+     "sub": "سهم RL",
+     "tone": "ok",
+     "at": "۷۶"
+    },
+    {
+     "kind": "number",
+     "text": "۳۵ درصد",
+     "sub": "سهم Pretrain",
+     "at": "۳۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۷۶"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Opus 5.5",
+     "sub": "آموزش مدل",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Opus"
+    }
+   ]
+  }
+ ]
+}

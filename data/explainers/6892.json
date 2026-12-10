@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "src": "44635b87e32d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "تولید زیاد، مصرف کم",
+     "tone": "accent",
+     "at": "تولید"
+    },
+    {
+     "kind": "stamp",
+     "text": "جهش بدون رشد",
+     "tone": "bad",
+     "at": "رشد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "3",
+     "at": "نمودار"
+    },
+    {
+     "kind": "box",
+     "text": "همه تولید می‌کنند",
+     "sub": "پخت‌وپز",
+     "icon": "code",
+     "at": "تولید"
+    },
+    {
+     "kind": "box",
+     "text": "کسی مصرف نمی‌کند",
+     "sub": "سر میز شام",
+     "icon": "user",
+     "tone": "bad",
+     "at": "مصرف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مصرف"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۸۰",
+     "sub": "شاخص iOS",
+     "tone": "accent",
+     "at": "۱۸۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰",
+     "sub": "سال ۲۰۲۴",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "ریویو پایین",
+     "tone": "bad",
+     "at": "پایین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۱۸۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "SteamDB",
+     "sub": "نمودار بازی",
+     "icon": "globe",
+     "at": "SteamDB"
+    },
+    {
+     "kind": "box",
+     "text": "۱۷۲ بازی",
+     "sub": "نوامبر ۲۰۲۶",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "۱۷۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ثبت"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دامنه .com",
+     "sub": "۹ درصد",
+     "icon": "globe",
+     "at": ".com"
+    },
+    {
+     "kind": "box",
+     "text": "دامنه .org",
+     "sub": "۴ درصد",
+     "icon": "globe",
+     "at": ".org"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "۹"
+    }
+   ]
+  }
+ ]
+}

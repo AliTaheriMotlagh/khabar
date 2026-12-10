@@ -1,0 +1,201 @@
+{
+ "v": 1,
+ "src": "6c75fd82b1e0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen3.8-27B",
+     "tone": "accent",
+     "at": "Qwen3.8-27B"
+    },
+    {
+     "kind": "box",
+     "text": "Alterra Labs",
+     "sub": "شرکت توسعه‌دهنده",
+     "icon": "company",
+     "at": "Alterra"
+    },
+    {
+     "kind": "stamp",
+     "text": "پزشکی",
+     "tone": "ok",
+     "at": "پزشکی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۳۵.۷٪",
+     "sub": "دقت اولیه",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۳۵.۷"
+    },
+    {
+     "kind": "box",
+     "text": "۹۲.۴٪",
+     "sub": "دقت نهایی",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۹۲.۴"
+    },
+    {
+     "kind": "box",
+     "text": "پرونده‌های پزشکی",
+     "sub": "شبیه‌سازی‌شده",
+     "icon": "doc",
+     "at": "پرونده‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رسونده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶۰+",
+     "sub": "پزشک",
+     "at": "۶۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۳۰۰",
+     "sub": "سناریو آموزشی",
+     "at": "۲۳۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۳۵۹",
+     "sub": "آزمون جداگانه",
+     "at": "۳۵۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "آزمون"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۷۳.۱٪",
+     "sub": "فاین‌تیونینگ",
+     "icon": "code",
+     "at": "۷۳.۱"
+    },
+    {
+     "kind": "box",
+     "text": "۸۴.۱٪",
+     "sub": "پالایش نمونه‌ها",
+     "icon": "code",
+     "at": "۸۴.۱"
+    },
+    {
+     "kind": "box",
+     "text": "۹۲.۴٪",
+     "sub": "یادگیری تقویتی",
+     "icon": "code",
+     "tone": "ok",
+     "at": "۹۲.۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رفته"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رفته"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Opus 5.5",
+     "sub": "۹۰.۸٪",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Carbon",
+     "sub": "۸۰.۲٪",
+     "icon": "model",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.2 Astra",
+     "sub": "۷۹.۷٪",
+     "icon": "model",
+     "at": "GPT"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "عمل"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "این"
+    },
+    {
+     "kind": "box",
+     "text": "محیط شبیه‌سازی",
+     "sub": "نه پزشکی واقعی",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "شبیه‌سازی‌شده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "واقعی"
+    }
+   ]
+  }
+ ]
+}
