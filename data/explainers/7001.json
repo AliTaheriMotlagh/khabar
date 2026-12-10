@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "ad1e75e62293",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "نسخه داخلی",
+     "tone": "ok",
+     "at": "داخلی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اکتبر ۲۰۲۵",
+     "icon": "clock",
+     "at": "اکتبر"
+    },
+    {
+     "kind": "box",
+     "text": "مدل ۷",
+     "sub": "بالای خط رشد",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰۲۸",
+     "sub": "خطر پیشی گرفتن",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "۲۰۲۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "جلو"
+    }
+   ]
+  }
+ ]
+}

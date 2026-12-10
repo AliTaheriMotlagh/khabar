@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-10T23:47:27+00:00",
+ "q": "Anthropic economists predict superhuman AI by end of 2028",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا این پیش‌بینی نظر رسمی شرکت آنتروپیک است؟",
+    "search": "Anthropic economists AGI prediction official stance"
+   },
+   {
+    "q": "چه عواملی می‌توانند جلوی پیشرفت سریع هوش مصنوعی را بگیرند؟",
+    "search": "factors slowing down AI development regulation"
+   },
+   {
+    "q": "تفاوت هوش مصنوعی فراتر از انسان و هوش مصنوعی فوق‌انسانی چیست؟",
+    "search": "difference between superhuman and superintelligence AI"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "eb1901c78e69"
+ }
+}
