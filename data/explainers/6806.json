@@ -1,0 +1,150 @@
+{
+ "v": 1,
+ "src": "f38ad3924fbc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini 4 Neon",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "stamp",
+     "text": "رقابت"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰۲۶",
+     "sub": "سال",
+     "at": "۲۰۲۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenRouter",
+     "sub": "پلتفرم",
+     "icon": "code",
+     "at": "OpenRouter"
+    },
+    {
+     "kind": "box",
+     "text": "هزینه گوگل",
+     "sub": "بیشتر از آنتروپیک",
+     "icon": "money",
+     "tone": "accent",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "صدرنشین",
+     "sub": "کل پلتفرم",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "صدرنشین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "شده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۰ درصد",
+     "sub": "سهم گوگل",
+     "tone": "accent",
+     "at": "۵۰"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های گوگل",
+     "sub": "Argon تا Neon",
+     "icon": "model",
+     "at": "گوگل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۵۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "sub": "سریع و میان‌رده",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنتی",
+     "sub": "چندمرحله‌ای",
+     "icon": "robot",
+     "at": "ایجنتی"
+    },
+    {
+     "kind": "box",
+     "text": "علمی",
+     "sub": "چندوجهی",
+     "icon": "data",
+     "at": "علمی"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "number",
+     "text": "۱ میلیون",
+     "sub": "توکنی",
+     "tone": "accent",
+     "at": "۱"
+    },
+    {
+     "kind": "number",
+     "text": "۳ دلار",
+     "sub": "ورودی",
+     "at": "۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱"
+    }
+   ]
+  }
+ ]
+}

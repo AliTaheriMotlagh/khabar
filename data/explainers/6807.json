@@ -1,0 +1,142 @@
+{
+ "v": 1,
+ "src": "90ca61855777",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Olmicro",
+     "tone": "accent",
+     "at": "Olmicro"
+    },
+    {
+     "kind": "box",
+     "text": "مؤسسه Ai2",
+     "icon": "company",
+     "at": "Ai2"
+    },
+    {
+     "kind": "stamp",
+     "text": "کاملاً باز",
+     "tone": "ok",
+     "at": "باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "مؤسسه"
+    },
+    {
+     "kind": "box",
+     "text": "دستور پخت کامل",
+     "sub": "فرآیند آموزش",
+     "icon": "code",
+     "tone": "accent",
+     "at": "آشپزی"
+    },
+    {
+     "kind": "chip",
+     "text": "بررسی و آزمایش",
+     "tone": "ok",
+     "at": "بررسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "می‌کنه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۷۵ میلیون",
+     "sub": "پارامتر",
+     "at": "۲۷۵"
+    },
+    {
+     "kind": "number",
+     "text": "۲.۷ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۲.۷"
+    },
+    {
+     "kind": "number",
+     "text": "۵۶.۵٪",
+     "sub": "امتیاز",
+     "tone": "ok",
+     "at": "۵۶.۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۵۶.۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۸۰٪ Gated DeltaNet",
+     "sub": "معماری ترکیبی",
+     "icon": "chip",
+     "at": "۸۰٪"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰٪ توجه کامل",
+     "icon": "chip",
+     "at": "۲۰٪"
+    },
+    {
+     "kind": "box",
+     "text": "۶۴ هزار توکن",
+     "sub": "پشتیبانی متن",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "۶۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "پشتیبانی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "Beyond the Model",
+     "at": "Beyond"
+    }
+   ]
+  }
+ ]
+}
