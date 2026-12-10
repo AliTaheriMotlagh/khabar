@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "src": "1fe71bcd66eb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Juice-1",
+     "tone": "accent",
+     "at": "Juice-1"
+    },
+    {
+     "kind": "chip",
+     "text": "skirano"
+    },
+    {
+     "kind": "stamp",
+     "text": "اولین مدل تخصصی",
+     "tone": "ok",
+     "at": "اولین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Juice-1"
+    },
+    {
+     "kind": "box",
+     "text": "طراح خوش‌فکر",
+     "sub": "برای لندینگ و موبایل",
+     "icon": "user",
+     "tone": "accent",
+     "at": "طراح"
+    },
+    {
+     "kind": "box",
+     "text": "تصمیم‌گیر هوشمند",
+     "sub": "با توجه به صنعت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "تصمیم‌گیری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تصمیم‌گیری"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۷ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۲۷"
+    },
+    {
+     "kind": "box",
+     "text": "ChatGPT",
+     "sub": "و کلود",
+     "icon": "code",
+     "at": "ChatGPT"
+    },
+    {
+     "kind": "box",
+     "text": "MCP",
+     "sub": "پروتکل",
+     "at": "MCP"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۲۷"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۹۲ درصد",
+     "sub": "بدون خروجی دم‌دستی",
+     "tone": "ok",
+     "at": "۹۲"
+    },
+    {
+     "kind": "number",
+     "text": "۶۷ درصد",
+     "sub": "رقیب بعدی",
+     "tone": "bad",
+     "at": "۶۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۹۲"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Claude Opus 5.5",
+     "icon": "model",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "Juice-1",
+     "sub": "بالاتر ایستاده",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "Juice-1"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Carbon",
+     "icon": "model",
+     "at": "Gemini"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ایستاده"
+    }
+   ]
+  }
+ ]
+}

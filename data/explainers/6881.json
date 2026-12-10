@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "e2ee0fd45b57",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.2",
+     "tone": "accent",
+     "at": "GPT-6.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "عقب‌ماند",
+     "tone": "bad",
+     "at": "عقب"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "icon": "company",
+     "at": "اوپن‌ای‌آی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیش‌بینی داخلی",
+     "sub": "هدف درآمدی",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "پیش‌بینی"
+    },
+    {
+     "kind": "box",
+     "text": "۵۰ میلیارد دلار",
+     "sub": "درآمد تکرارشونده",
+     "icon": "money",
+     "at": "۵۰"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰ درصد کمتر",
+     "sub": "نسبت به هدف",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۲۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "پیش‌بینی"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۵۰"
+    }
+   ]
+  }
+ ]
+}

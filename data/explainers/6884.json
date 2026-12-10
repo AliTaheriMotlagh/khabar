@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "src": "a8e500f8a851",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نمودار خطا",
+     "sub": "جدید",
+     "icon": "chart",
+     "at": "نمودار"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار",
+     "tone": "bad",
+     "at": "هشدار"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "نمودار لاس",
+     "icon": "chart",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "پیشنهاد",
+     "sub": "کنترل سرعت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "پیشنهاد"
+    },
+    {
+     "kind": "box",
+     "text": "جواب آنتروپیک",
+     "sub": "نمودار خودشان",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "جواب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "داد"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حجم موتور",
+     "sub": "بخشی از کل",
+     "icon": "clock",
+     "at": "موتور"
+    },
+    {
+     "kind": "box",
+     "text": "تیونینگ نهایی",
+     "sub": "مهم‌تر",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "تیونینگ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نشون"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "کمتر از 1e26",
+     "sub": "فلاپس",
+     "at": "1e26"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های مرزی",
+     "sub": "آموزش دیده",
+     "icon": "model",
+     "tone": "ok",
+     "at": "آموزش"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "لاس",
+     "sub": "معیار محدود",
+     "icon": "chart",
+     "at": "لاس"
+    },
+    {
+     "kind": "box",
+     "text": "یادگیری تقویتی",
+     "sub": "RL",
+     "icon": "code",
+     "tone": "accent",
+     "at": "تقویتی"
+    },
+    {
+     "kind": "box",
+     "text": "مسیر خطرناک",
+     "tone": "bad",
+     "at": "خطرناک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "لاس"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "افت خطا",
+     "sub": "قدیمی تا جدید",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "افت"
+    },
+    {
+     "kind": "stamp",
+     "text": "مقایسه ناپذیر",
+     "tone": "bad",
+     "at": "تاکید"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "تاکید"
+    }
+   ]
+  }
+ ]
+}

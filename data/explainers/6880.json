@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "src": "31f37d4bbf2c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱.۶۱۹ تریلیون",
+     "sub": "دلار",
+     "tone": "ok",
+     "at": "۱.۶۱۹"
+    },
+    {
+     "kind": "stamp",
+     "text": "رده دهم",
+     "at": "دهم"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویری"
+    },
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "ANT",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "اپل",
+     "sub": "۵.۰۱۳ تریلیون",
+     "icon": "clock",
+     "at": "اپل"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "۳.۶۴۷ تریلیون",
+     "icon": "clock",
+     "at": "انویدیا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "آنتروپیک"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "اپل"
+    },
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "انویدیا"
+    }
+   ]
+  }
+ ]
+}
