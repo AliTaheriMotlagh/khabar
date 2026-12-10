@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "src": "38ee120de81f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Anna",
+     "tone": "accent",
+     "at": "آنا"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار هوش مصنوعی",
+     "sub": "مدیریت خانواده",
+     "icon": "user",
+     "at": "دستیار"
+    },
+    {
+     "kind": "stamp",
+     "text": "جدید",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پدر و مادر پرمشغله",
+     "icon": "user",
+     "at": "پدر"
+    },
+    {
+     "kind": "box",
+     "text": "کلاس و مدرسه",
+     "icon": "chart",
+     "at": "مدرسه"
+    },
+    {
+     "kind": "box",
+     "text": "نوبت دکتر و دارو",
+     "icon": "clock",
+     "at": "نوبت"
+    },
+    {
+     "kind": "box",
+     "text": "منشی مشترک",
+     "sub": "برنامه هفته",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "برنامه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "برنامه شام",
+     "sub": "پر کردن سبد",
+     "icon": "code",
+     "at": "شام"
+    },
+    {
+     "kind": "box",
+     "text": "اطلاع غیبت مدرسه",
+     "icon": "chart",
+     "at": "مدرسه"
+    },
+    {
+     "kind": "box",
+     "text": "خلاصه ایمیل‌ها",
+     "icon": "doc",
+     "at": "ایمیل"
+    },
+    {
+     "kind": "box",
+     "text": "رصد تخفیف",
+     "sub": "بودجه مشخص",
+     "icon": "money",
+     "tone": "ok",
+     "at": "تخفیف"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "وب‌سایت"
+    },
+    {
+     "kind": "box",
+     "text": "ایمیل و تقویم",
+     "sub": "واتساپ (خواندن)",
+     "icon": "bolt",
+     "at": "واتساپ"
+    },
+    {
+     "kind": "stamp",
+     "text": "رمزنگاری شده",
+     "tone": "ok",
+     "at": "رمزنگاری"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰ دلار/ماه",
+     "sub": "۱۹۲ دلار/سال",
+     "icon": "money",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "۱۴ روز رایگان",
+     "sub": "کد تخفیف",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "تخفیف"
+    }
+   ]
+  }
+ ]
+}

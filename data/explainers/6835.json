@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "src": "fd2af95f25a3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Global reset",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "ریست سراسری",
+     "sub": "سرویس‌ها",
+     "icon": "globe",
+     "at": "ریست"
+    },
+    {
+     "kind": "stamp",
+     "text": "فردا ۴ PST",
+     "tone": "ok",
+     "at": "فردا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "پست @thsottiaux",
+     "sub": "خبر سر بسته",
+     "icon": "user",
+     "at": "پست"
+    },
+    {
+     "kind": "chip",
+     "text": "تاریخ نامشخص",
+     "tone": "bad"
+    }
+   ]
+  }
+ ]
+}

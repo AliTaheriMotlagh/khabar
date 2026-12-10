@@ -1,0 +1,81 @@
+{
+ "v": 1,
+ "src": "58e6feab1e9d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Groktimus",
+     "tone": "accent",
+     "at": "Groktimus"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت اسپیس‌ایکس",
+     "sub": "دیابلو ۴",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "ایجنت"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد",
+     "tone": "ok",
+     "at": "رکورد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاربر Chubby",
+     "sub": "تو ایکس",
+     "icon": "user",
+     "at": "Chubby"
+    },
+    {
+     "kind": "box",
+     "text": "پست گذاشت",
+     "icon": "doc",
+     "at": "پستی"
+    },
+    {
+     "kind": "box",
+     "text": "Groktimus",
+     "sub": "ایجنت بازی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "Groktimus"
+    },
+    {
+     "kind": "box",
+     "text": "عملکرد چشمگیر",
+     "sub": "رکورد زد",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "چشمگیر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "این"
+    },
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "چشمگیر"
+    }
+   ]
+  }
+ ]
+}

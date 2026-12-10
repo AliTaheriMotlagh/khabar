@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "4edb240364d3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 3,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "برکشایر هاتوی"
+    },
+    {
+     "kind": "stamp",
+     "text": "درگذشت",
+     "tone": "bad",
+     "at": "درگذشت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "number",
+     "text": "۹۶",
+     "sub": "سالگی",
+     "tone": "accent",
+     "at": "۹۶"
+    },
+    {
+     "kind": "box",
+     "text": "۱۹۳۰ تا ۲۰۲۶",
+     "sub": "سال‌های زندگی",
+     "at": "۱۹۳۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۹۶"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جزئیات کمتر",
+     "sub": "گزارش ناقص",
+     "at": "جزئیات"
+    },
+    {
+     "kind": "stamp",
+     "text": "یادش گرامی",
+     "tone": "ok",
+     "at": "گرامی"
+    }
+   ]
+  }
+ ]
+}
