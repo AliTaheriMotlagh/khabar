@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "src": "d72175e14997",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Code",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "مهرزاد صمدی",
+     "sub": "توضیح دهنده",
+     "icon": "user",
+     "at": "مهرزاد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توضیحات و فهرست",
+     "sub": "در دسترس",
+     "icon": "doc",
+     "at": "فهرست"
+    },
+    {
+     "kind": "box",
+     "text": "هارنس ۶۰ خطی",
+     "sub": "در گیت‌هاب",
+     "icon": "code",
+     "tone": "accent",
+     "at": "هارنس"
+    },
+    {
+     "kind": "box",
+     "text": "کد و اسلاید",
+     "sub": "کاملاً باز",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "گذاشته"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تشبیه"
+    },
+    {
+     "kind": "box",
+     "text": "پیر فرزانه",
+     "sub": "مدل هوشمند",
+     "icon": "user",
+     "tone": "accent",
+     "at": "پیر"
+    },
+    {
+     "kind": "box",
+     "text": "سبد خرید باگ‌دار",
+     "sub": "مثال عملی",
+     "icon": "code",
+     "at": "سبد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تصمیم"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "مدل فقط خودش",
+     "at": "خودش"
+    },
+    {
+     "kind": "chip",
+     "text": "کش کردن Prompt",
+     "at": "کش"
+    },
+    {
+     "kind": "chip",
+     "text": "Compaction",
+     "at": "Compaction"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "امنیت و Permission",
+     "sub": "کنترل دقیق",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "امنیت"
+    },
+    {
+     "kind": "box",
+     "text": "Auto Mode",
+     "sub": "در Sandbox",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Auto"
+    },
+    {
+     "kind": "box",
+     "text": "Rewind و Checkpoint",
+     "sub": "بازگشت زمان",
+     "icon": "clock",
+     "at": "Rewind"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "پوشش"
+    }
+   ]
+  }
+ ]
+}

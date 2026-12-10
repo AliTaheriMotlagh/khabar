@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "src": "5abb65adc367",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "swyx",
+     "tone": "accent",
+     "at": "swyx"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های متن‌باز",
+     "icon": "model",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "number",
+     "text": "۱۵ ماه",
+     "sub": "عقب‌تر",
+     "tone": "bad",
+     "at": "۱۵"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "📊"
+    },
+    {
+     "kind": "chip",
+     "text": "پیش‌آموزش",
+     "at": "پیش‌آموزش"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های باز",
+     "sub": "کوچک‌تر",
+     "icon": "model",
+     "at": "باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "استاندارد ۲۰۲۷",
+     "tone": "bad",
+     "at": "۲۰۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "دیگه"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های چینی",
+     "sub": "۸ تا ۱۲ ماه عقب‌تر",
+     "icon": "globe",
+     "at": "چینی"
+    },
+    {
+     "kind": "box",
+     "text": "Claude Fable 5.2",
+     "sub": "۰.۷۴۹",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Carbon",
+     "sub": "۰.۷۵۶",
+     "icon": "chart",
+     "at": "Gemini"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۰.۷۴۹"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۰.۷۵۶"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیش‌آموزش",
+     "sub": "ذات باهوش",
+     "tone": "accent",
+     "at": "پیش‌آموزش"
+    },
+    {
+     "kind": "box",
+     "text": "GLM",
+     "sub": "سرمایه‌گذاری",
+     "icon": "code",
+     "at": "GLM"
+    },
+    {
+     "kind": "box",
+     "text": "تکمیلی",
+     "sub": "کم‌اهمیت‌تر",
+     "at": "تکمیلی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "فهمید"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فونداسیون",
+     "sub": "اصل ماجرا",
+     "tone": "accent",
+     "at": "اصل"
+    },
+    {
+     "kind": "stamp",
+     "text": "تخمین شخصی",
+     "tone": "bad",
+     "at": "تخمین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "قضیه"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "v": 1,
+ "src": "e568c0d810b4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Code",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "مهرزاد صمدی",
+     "sub": "بررسی‌کننده",
+     "icon": "user",
+     "at": "مهرزاد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "پیر فرزانه",
+     "sub": "هارنس",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "هارنس"
+    },
+    {
+     "kind": "chip",
+     "text": "حلقه ساده",
+     "at": "حلقه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "هارنس"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ساختار هارنس",
+     "icon": "code",
+     "at": "ساختار"
+    },
+    {
+     "kind": "box",
+     "text": "فایل قدم‌ها",
+     "sub": "ذخیره",
+     "icon": "doc",
+     "at": "فایل"
+    },
+    {
+     "kind": "box",
+     "text": "کانتکست مدل",
+     "sub": "محدود",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "کانتکست"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Prompt Caching",
+     "sub": "مدیریت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "caching"
+    },
+    {
+     "kind": "box",
+     "text": "Subagent",
+     "sub": "کانتکست جدا",
+     "icon": "user",
+     "tone": "accent",
+     "at": "Subagent"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "با"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Permissionها",
+     "sub": "کنترل",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "Permission"
+    },
+    {
+     "kind": "box",
+     "text": "Sandbox",
+     "sub": "ایزوله",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "sandbox"
+    },
+    {
+     "kind": "box",
+     "text": "Rewind",
+     "sub": "بازگشت",
+     "icon": "clock",
+     "at": "Rewind"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "Checkpoint"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۶۰ خط کد",
+     "sub": "هارنس",
+     "icon": "code",
+     "tone": "accent",
+     "at": "۶۰"
+    },
+    {
+     "kind": "box",
+     "text": "مستندات",
+     "sub": "شفاف",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "مستندات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "گذاشته"
+    }
+   ]
+  }
+ ]
+}

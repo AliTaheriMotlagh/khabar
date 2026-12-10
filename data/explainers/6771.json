@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "src": "a54a76d28e56",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "fchollet",
+     "tone": "accent",
+     "at": "fchollet"
+    },
+    {
+     "kind": "stamp",
+     "text": "ناآگاهانه",
+     "tone": "bad",
+     "at": "ناآگاهانه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ادعای پیشرفت",
+     "sub": "۲۰۲۶",
+     "icon": "chart",
+     "at": "۲۰۲۶"
+    },
+    {
+     "kind": "box",
+     "text": "جذب مخاطب",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "مخاطب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "ادعا"
+    }
+   ]
+  }
+ ]
+}
