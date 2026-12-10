@@ -16379,6 +16379,18 @@
    "name_en": "NVIDIA RTX 5090",
    "name_fa": "انویدیا آر‌تی‌اکس ۵۰۹۰",
    "kind": "product"
+  },
+  {
+   "slug": "gemini-transcribe-1",
+   "name_en": "Gemini Transcribe 1",
+   "name_fa": "جمینای ترنسکرایب ۱",
+   "kind": "model"
+  },
+  {
+   "slug": "gemini-transcribe-live-1",
+   "name_en": "Gemini Transcribe Live 1",
+   "name_fa": "جمینای ترنسکرایب لایو ۱",
+   "kind": "model"
   }
  ]
 }

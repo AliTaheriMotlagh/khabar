@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "4a1ea2fbc95b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini Transcribe 1",
+     "tone": "accent",
+     "at": "Transcribe"
+    },
+    {
+     "kind": "stamp",
+     "text": "گوگل",
+     "at": "گوگل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "مکالمه زنده",
+     "sub": "با لهجه و شلوغی",
+     "icon": "money",
+     "tone": "ok",
+     "at": "زنده"
+    },
+    {
+     "kind": "number",
+     "text": "۸ ساعت",
+     "sub": "مدت زمان",
+     "at": "۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "زنده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۸"
+    }
+   ]
+  }
+ ]
+}
