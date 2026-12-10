@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [
+  {
+   "title": "Qwen-SVG",
+   "url": "https://news.ycombinator.com/item?id=50837516",
+   "points": 301,
+   "comments": 50
+  }
+ ],
+ "papers": [],
+ "repos": [
+  {
+   "name": "QwenLM/Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "desc": "",
+   "stars": 832,
+   "lang": null,
+   "license": null
+  }
+ ],
+ "models": [],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-10T16:24:24+00:00",
+ "q": "Introducing Qwen-SVG our first take on unifying vision language and audio generation all in",
+ "errors": [],
+ "brief": {
+  "background": "تیم Qwen پروژه جدیدی به نام Qwen-SVG معرفی کرده که تصویر، ویدیو، متن و صدا را به صورت یکپارچه و تنها در قالب کد تولید می‌کند.",
+  "questions": [
+   {
+    "q": "چگونه مرورگرها می‌توانند صدا را مستقیماً از فایل SVG پخش کنند؟",
+    "search": "SVG audio playback browser support"
+   },
+   {
+    "q": "مزایای استفاده از فرمت برداری برای تولید چندرسانه‌ای چیست؟",
+    "search": "vector graphics vs raster for multimedia generation"
+   },
+   {
+    "q": "آیا این روش برای تولید ویدیوهای پیچیده و طولانی مناسب است؟",
+    "search": "Qwen-SVG video generation limitations"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4fa86f9c60d4"
+ }
+}
