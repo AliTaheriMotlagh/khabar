@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "src": "67f06a16f840",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "NeDO",
+     "tone": "accent",
+     "at": "NeDO"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "همکاری",
+     "icon": "chip",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "دانشگاه دالیان",
+     "sub": "پژوهشگرها",
+     "icon": "user",
+     "at": "دانشگاه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "خبر"
+    },
+    {
+     "kind": "box",
+     "text": "شبیه‌سازی سریع",
+     "sub": "پارچه و اجسام نرم",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سریع"
+    },
+    {
+     "kind": "stamp",
+     "text": "جعبه‌ابزار",
+     "at": "کوچیک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "سریع"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۱۰ هزار",
+     "sub": "پارامتر",
+     "at": "۱۱۰"
+    },
+    {
+     "kind": "number",
+     "text": "۹۸ دقیقه",
+     "sub": "آموزش روی RTX 4090",
+     "at": "۹۸"
+    },
+    {
+     "kind": "chip",
+     "text": "کدها و دموی وب",
+     "tone": "ok",
+     "at": "منتشر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "منتشر"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "لباس تک‌لایه",
+     "sub": "آموزش اولیه",
+     "icon": "doc",
+     "at": "تک‌لایه"
+    },
+    {
+     "kind": "box",
+     "text": "لباس چندلایه",
+     "sub": "بدون آموزش مجدد",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "چندلایه"
+    },
+    {
+     "kind": "box",
+     "text": "اجسام نرم و رباتیک",
+     "sub": "پاسخ می‌دهد",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "رباتیک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بدون"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "NeDO",
+     "sub": "خطای خیلی کمتر",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "NeDO"
+    },
+    {
+     "kind": "box",
+     "text": "روش‌های قدیمی",
+     "sub": "مثل VBD و نیوتن",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "روش‌هایی"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای موبایل",
+     "sub": "آیفون ۱۶",
+     "icon": "device",
+     "tone": "ok",
+     "at": "آیفون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "اجرا"
+    }
+   ]
+  }
+ ]
+}

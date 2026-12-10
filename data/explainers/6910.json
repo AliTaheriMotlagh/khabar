@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "src": "9f8802bd70d1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "حق‌الزحمه",
+     "at": "حق‌الزحمه"
+    },
+    {
+     "kind": "stamp",
+     "text": "حذف شد",
+     "tone": "bad",
+     "at": "حذف"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "یوتیوب"
+    },
+    {
+     "kind": "box",
+     "text": "هنرمندان واقعی",
+     "sub": "اولویت اول",
+     "icon": "user",
+     "tone": "ok",
+     "at": "هنرمندهای"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "کارهای حاضری",
+     "icon": "robot",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "۴ دسامبر"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اشتراک موسیقی",
+     "icon": "doc",
+     "at": "اشتراک"
+    },
+    {
+     "kind": "box",
+     "text": "پول سازندگان",
+     "sub": "انسانی",
+     "icon": "money",
+     "tone": "ok",
+     "at": "سازنده‌های"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برسه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ردیابی تقلید",
+     "sub": "صدای هنرمند",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ردیابی"
+    },
+    {
+     "kind": "chip",
+     "text": "تصمیم هنرمند",
+     "tone": "ok",
+     "at": "تصمیم"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "موسیقی انسانی",
+     "sub": "اولویت پیشنهاد",
+     "icon": "user",
+     "tone": "ok",
+     "at": "انسانی"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "برچسب‌گذاری",
+     "icon": "robot"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "اولویت"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "مدیران صنعت",
+     "sub": "استقبال کردند",
+     "icon": "user",
+     "tone": "ok",
+     "at": "مدیران"
+    },
+    {
+     "kind": "chip",
+     "text": "دادی یانکی",
+     "at": "یانکی"
+    }
+   ]
+  }
+ ]
+}

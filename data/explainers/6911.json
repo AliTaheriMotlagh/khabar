@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "src": "146545778ae7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توقف یک‌طرفه",
+     "sub": "اشتباه است",
+     "tone": "bad",
+     "at": "توقف"
+    },
+    {
+     "kind": "stamp",
+     "text": "کنترل صادرات",
+     "at": "صادرات"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "نه آمریکا",
+     "icon": "company",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "توقف جهانی",
+     "sub": "با حضور چین",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "چین"
+    },
+    {
+     "kind": "box",
+     "text": "شانس کم",
+     "sub": "موندگاری",
+     "tone": "bad",
+     "at": "شانس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "چین"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خاموش کردن",
+     "sub": "موتور",
+     "tone": "bad",
+     "at": "خاموش"
+    },
+    {
+     "kind": "box",
+     "text": "برداشتن پا",
+     "sub": "از روی گاز",
+     "tone": "ok",
+     "at": "گاز"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "خاموش"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "قوانین محکم",
+     "sub": "دموکراسی‌ها",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "قوانین"
+    },
+    {
+     "kind": "box",
+     "text": "کنترل تراشه",
+     "sub": "سخت‌گیری",
+     "icon": "chip",
+     "at": "تراشه"
+    },
+    {
+     "kind": "box",
+     "text": "جلوگیری از سرقت",
+     "sub": "به چین",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "چین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "چین"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تهدید سیاسی",
+     "sub": "برای حزب کمونیست",
+     "at": "تهدید"
+    },
+    {
+     "kind": "box",
+     "text": "توافق‌های امنیتی",
+     "sub": "خط تماس اضطراری",
+     "tone": "ok",
+     "at": "توافق"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "توافق"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آمودی"
+    },
+    {
+     "kind": "stamp",
+     "text": "ایمنی",
+     "tone": "ok",
+     "at": "ایمنی"
+    }
+   ]
+  }
+ ]
+}
