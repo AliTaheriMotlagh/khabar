@@ -3,10 +3,53 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1014940,
+   "likes": 581,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "گیت‌هاب",
+   "lang": "fa",
+   "title": "گیت‌هاب",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8",
+   "text": "گیت‌هاب (به انگلیسی: GitHub) یک بستر توسعه برای پروژه‌هایی است که از کنترل نسخه توزیع‌شده گیت استفاده می‌کنند. گیت‌هاب با استفاده از روبی آن ریلز و ارلنگ ساخته شده‌است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-09T19:17:10+00:00",
+ "at": "2026-12-10T04:58:04+00:00",
  "q": "New research: In our internal multi-agent systems at AnthropicAI we re seeing a range",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا این رفتار کاغذبازی در ایجنت‌های هوش مصنوعی ریشه در معماری مدل‌های زبانی دارد؟",
+    "search": "AI agent collective failure root cause architecture"
+   },
+   {
+    "q": "چگونه می‌توان سیستم‌های چندعامله را بدون ایجاد قوانین پیچیده مدیریت کرد؟",
+    "search": "managing multi-agent systems without complex rules"
+   },
+   {
+    "q": "آیا مدل Opus 5.5 ویژگی‌های خاصی برای همکاری تیمی دارد؟",
+    "search": "Anthropic Opus 5.5 multi-agent collaboration features"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "b35a9f2d864e"
+ }
 }

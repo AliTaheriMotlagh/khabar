@@ -11,7 +11,7 @@
  "papers": [
   {
    "title": "Programmatic Discovery of Physical Dynamics",
-   "url": "https://arxiv.org/abs/2612.11280v1",
+   "url": "https://arxiv.org/abs/2612.11280v2",
    "authors": [
     "Dennis G. Wilson",
     "Robert Tjarko Lange",
@@ -26,7 +26,7 @@
    "name": "SakanaAI/AutoSim",
    "url": "https://github.com/SakanaAI/AutoSim",
    "desc": "Agents that write simulators from data",
-   "stars": 79,
+   "stars": 105,
    "lang": "TypeScript",
    "license": "Apache-2.0"
   }
@@ -42,7 +42,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-09T19:15:47+00:00",
+ "at": "2026-12-10T04:58:03+00:00",
  "q": "AutoSim agents write simulators from data and return executable code",
  "errors": [],
  "brief": {
