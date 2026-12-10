@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "4d25ffaf91ee",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "tinygrad",
+     "tone": "accent",
+     "at": "tinygrad"
+    },
+    {
+     "kind": "stamp",
+     "text": "تست رایگان",
+     "tone": "ok",
+     "at": "رایگان"
+    },
+    {
+     "kind": "stamp",
+     "text": "پر شد",
+     "tone": "bad",
+     "at": "پر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل Qwen",
+     "sub": "3.8 Flash",
+     "icon": "model",
+     "at": "Qwen"
+    },
+    {
+     "kind": "box",
+     "text": "مدل GLM",
+     "sub": "5.3 Flash",
+     "icon": "model",
+     "at": "GLM"
+    },
+    {
+     "kind": "box",
+     "text": "سخت‌افزار قدیمی",
+     "sub": "6x7900XTX",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "قدیمی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اجرا"
+    }
+   ]
+  }
+ ]
+}

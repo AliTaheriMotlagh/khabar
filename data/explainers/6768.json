@@ -1,0 +1,138 @@
+{
+ "v": 1,
+ "src": "3fa0b4100de7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "d1.3-ultra",
+     "tone": "accent",
+     "at": "d1.3-ultra"
+    },
+    {
+     "kind": "number",
+     "text": "۷۶.۴",
+     "sub": "امتیاز",
+     "tone": "ok",
+     "at": "۷۶.۴"
+    },
+    {
+     "kind": "stamp",
+     "text": "رتبه اول",
+     "tone": "ok",
+     "at": "اول"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Liquid"
+    },
+    {
+     "kind": "box",
+     "text": "دست نگه داشتن",
+     "sub": "وقتی مطمئن نیست",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "نگه"
+    },
+    {
+     "kind": "chip",
+     "text": "بدون اعتمادبه‌نفس الکی",
+     "at": "الکی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مطمئن"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سند اسکن‌شده",
+     "icon": "doc",
+     "at": "سند"
+    },
+    {
+     "kind": "box",
+     "text": "جدول و رسید",
+     "icon": "data",
+     "at": "جدول"
+    },
+    {
+     "kind": "box",
+     "text": "دستور پنهان",
+     "sub": "به عنوان داده",
+     "icon": "code",
+     "tone": "accent",
+     "at": "دستورات"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "رتبه‌بندی گزینه‌ها",
+     "at": "گزینه‌ها"
+    },
+    {
+     "kind": "chip",
+     "text": "خواندن عدد از عکس",
+     "at": "عکس"
+    },
+    {
+     "kind": "chip",
+     "text": "بازه زمانی صدا",
+     "at": "صدا"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Liquid",
+     "sub": "۲ دلار رایگان",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Liquid"
+    },
+    {
+     "kind": "box",
+     "text": "OpenRouter",
+     "sub": "به‌زودی",
+     "at": "OpenRouter"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "میاد"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "v": 1,
+ "src": "6b4e117bb9b0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "هم‌بنیان‌گذار",
+     "icon": "company",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "stamp",
+     "text": "تکینگی شروع شد",
+     "tone": "accent",
+     "at": "تکینگی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "تکینگی",
+     "sub": "همین الان",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "تکینگی"
+    },
+    {
+     "kind": "box",
+     "text": "رشد علم",
+     "sub": "هوش مصنوعی",
+     "icon": "chart",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تکینگی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مقاله ریاضی",
+     "sub": "ماشینی",
+     "icon": "doc"
+    },
+    {
+     "kind": "box",
+     "text": "زمان تولید",
+     "sub": "کم",
+     "icon": "clock",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "زمان خواندن",
+     "sub": "ده‌ها برابر",
+     "icon": "clock",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تولید سریع",
+     "sub": "هوش مصنوعی",
+     "icon": "bolt",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "خواندن و تصحیح",
+     "icon": "user",
+     "tone": "bad"
+    }
+   ]
+  }
+ ]
+}
