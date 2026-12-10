@@ -1,0 +1,135 @@
+{
+ "v": 1,
+ "src": "9d26924373e6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "کنترل آینده با انسان",
+     "at": "انسان"
+    },
+    {
+     "kind": "stamp",
+     "text": "هوش مصنوعی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیشرفت علمی",
+     "sub": "درمان و امنیت",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "پیشرفت"
+    },
+    {
+     "kind": "box",
+     "text": "رقابت سالم",
+     "icon": "chart",
+     "at": "رقابت"
+    },
+    {
+     "kind": "box",
+     "text": "استاندارد مشترک",
+     "sub": "توافق جهانی",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "استاندارد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برسن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "برن"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هوشمندی بالا",
+     "sub": "فراتر از درک ما",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "فراتر"
+    },
+    {
+     "kind": "box",
+     "text": "کنترل انسان",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "کنترلمون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "کنترلمون"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "Perplexity",
+     "tone": "accent",
+     "at": "perplexity"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "توقف توسعه",
+     "sub": "ماه سپتامبر",
+     "icon": "clock",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "تعهد بشریت",
+     "sub": "اولویت اصلی",
+     "icon": "user",
+     "tone": "ok",
+     "at": "بشریت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نسازه"
+    }
+   ]
+  }
+ ]
+}

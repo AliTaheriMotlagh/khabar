@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "src": "32e8f56f2914",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ساخت نرم‌افزار داخلی",
+     "sub": "استقلال فنی",
+     "icon": "code",
+     "tone": "ok",
+     "at": "داخلی"
+    },
+    {
+     "kind": "stamp",
+     "text": "کاهش سهام",
+     "tone": "bad",
+     "at": "کاهش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "مدیرعامل",
+     "sub": "داریو آمودی",
+     "icon": "user",
+     "at": "داریو"
+    }
+   ]
+  }
+ ]
+}
