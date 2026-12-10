@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "src": "96aa313e98be",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "name",
+     "text": "SpaceX"
+    },
+    {
+     "kind": "stamp",
+     "text": "توافق جدید",
+     "tone": "ok",
+     "at": "توافق"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های OpenAI",
+     "sub": "شامل Astra",
+     "icon": "model",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "دسترسی کامل",
+     "sub": "برای توسعه‌دهنده‌ها",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نگه"
+    }
+   ]
+  }
+ ]
+}

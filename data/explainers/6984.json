@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "src": "28ec172a985f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش فنی",
+     "sub": "مصرف آب و برق",
+     "icon": "doc",
+     "at": "گزارش"
+    },
+    {
+     "kind": "chip",
+     "text": "ChatGPT",
+     "at": "ChatGPT"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "8",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "ژوئیه ۲۰۲۶",
+     "sub": "داده‌های واقعی",
+     "icon": "clock",
+     "at": "ژوئیه"
+    },
+    {
+     "kind": "stamp",
+     "text": "کمتر از تصور",
+     "tone": "ok",
+     "at": "کمتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تصور"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۰.۳۳",
+     "sub": "وات‌ساعت",
+     "at": "۰.۳۳"
+    },
+    {
+     "kind": "number",
+     "text": "۲.۹",
+     "sub": "وات‌ساعت",
+     "tone": "accent",
+     "at": "۲.۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲.۹"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آب مستقیم",
+     "sub": "خنک‌سازی"
+    },
+    {
+     "kind": "box",
+     "text": "۰.۰۰۲ میلی‌لیتر",
+     "sub": "یه قطره کنجد",
+     "tone": "ok",
+     "at": "۰.۰۰۲"
+    },
+    {
+     "kind": "box",
+     "text": "آب غیرمستقیم",
+     "sub": "تولید برق",
+     "at": "آبی"
+    },
+    {
+     "kind": "box",
+     "text": "۱۱ میلی‌لیتر",
+     "sub": "دو قاشق چای‌خوری",
+     "at": "۱۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۰.۰۰۲"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "۱۱"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "یک ماه",
+     "sub": "داده‌های محدود",
+     "tone": "bad",
+     "at": "ماه"
+    },
+    {
+     "kind": "box",
+     "text": "۲۷٪ و ۴۹٪",
+     "sub": "کاهش مصرف",
+     "tone": "ok",
+     "at": "۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "شامل"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مصرف کمتر",
+     "sub": "پرس‌وجوی معمولی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کمتر"
+    },
+    {
+     "kind": "box",
+     "text": "آمار یک‌ماهه",
+     "sub": "بخشی از ظرفیت",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "یک‌ماهه"
+    }
+   ]
+  }
+ ]
+}

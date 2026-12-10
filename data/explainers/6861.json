@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "e145632dc6e1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "مدرنا",
+     "tone": "accent",
+     "at": "مدرنا"
+    },
+    {
+     "kind": "box",
+     "text": "خرید سرور",
+     "sub": "انویدیا",
+     "icon": "chip",
+     "tone": "ok",
+     "at": "خرید"
+    },
+    {
+     "kind": "stamp",
+     "text": "داده‌های انسانی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فضای ابری",
+     "sub": "قبلی",
+     "icon": "clock",
+     "at": "فضای"
+    },
+    {
+     "kind": "box",
+     "text": "سرور انویدیا",
+     "sub": "داخل مجموعه",
+     "icon": "data",
+     "tone": "accent",
+     "at": "سرور"
+    },
+    {
+     "kind": "box",
+     "text": "تکمیل آموزش",
+     "sub": "post-train",
+     "icon": "model",
+     "tone": "ok",
+     "at": "آموزش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رفته"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "انجام"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "src": "6f9156737e17",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "مایکروسافت",
+     "at": "مایکروسافت"
+    },
+    {
+     "kind": "stamp",
+     "text": "سریع‌تر",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تصویب تغییرات",
+     "sub": "توسط @asha_shar",
+     "icon": "user",
+     "at": "تصمیم"
+    },
+    {
+     "kind": "box",
+     "text": "دسترسی بهتر",
+     "sub": "تیم‌های کوچک و بزرگ",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "دسترسی"
+    },
+    {
+     "kind": "box",
+     "text": "بدون صف نونوایی",
+     "sub": "تایید اولیه",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "معطلی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انجام"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴ تا ۵ برابر",
+     "sub": "سرعت کامپایل",
+     "tone": "accent",
+     "at": "۴"
+    },
+    {
+     "kind": "number",
+     "text": "۱۶ درصد",
+     "sub": "بهبود عملکرد",
+     "at": "۱۶"
+    },
+    {
+     "kind": "chip",
+     "text": "FSR 4.1.2",
+     "tone": "ok",
+     "at": "FSR"
+    },
+    {
+     "kind": "stamp",
+     "text": "رایگان",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۴"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تایید کانسپت",
+     "sub": "۱۴ روز",
+     "icon": "clock",
+     "at": "۱۴"
+    },
+    {
+     "kind": "box",
+     "text": "راه‌اندازی PC",
+     "sub": "۱۰ تا ۲۰ دقیقه",
+     "icon": "clock",
+     "at": "۱۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "۱۴"
+    },
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تست"
+    },
+    {
+     "kind": "box",
+     "text": "پلی‌تست خصوصی",
+     "sub": "تا ۱۰ هزار بازیکن",
+     "icon": "user",
+     "tone": "accent",
+     "at": "۱۰"
+    },
+    {
+     "kind": "chip",
+     "text": "بدون گواهی",
+     "tone": "ok",
+     "at": "بدون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مستندات جدید",
+     "icon": "doc",
+     "at": "سایت"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت‌های هوش مصنوعی",
+     "sub": "Copilot, Claude, Cursor",
+     "icon": "robot",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "اتصال مستقیم",
+     "sub": "پروتکل MCP",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "MCP"
+    }
+   ]
+  }
+ ]
+}
