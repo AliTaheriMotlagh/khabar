@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "src": "e362edfa6b42",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Cortex",
+     "tone": "accent",
+     "at": "Cortex"
+    },
+    {
+     "kind": "box",
+     "text": "EmboAI",
+     "sub": "سازنده",
+     "icon": "company",
+     "at": "EmboAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "مغز ربات",
+     "tone": "ok",
+     "at": "ربات"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آموزش اولیه",
+     "sub": "از ویدیوهای اینترنت",
+     "icon": "data"
+    },
+    {
+     "kind": "box",
+     "text": "تکمیل روی ربات‌ها",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "تکمیل"
+    },
+    {
+     "kind": "box",
+     "text": "انجام کار فیزیکی",
+     "sub": "مستقل",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "انجام"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تکمیل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "انجام"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۵ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۳۵"
+    },
+    {
+     "kind": "number",
+     "text": "۳۰ هرتز",
+     "sub": "سرعت کنترل",
+     "at": "۳۰"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰ کار",
+     "sub": "روزمره در دقیقه",
+     "tone": "ok",
+     "at": "۴۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۴۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۷۰ درصد",
+     "sub": "خطای اولیه",
+     "tone": "bad",
+     "at": "۷۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰ درصد",
+     "sub": "خطای نهایی",
+     "tone": "ok",
+     "at": "۲۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "۷۰"
+    },
+    {
+     "do": "check",
+     "target": 2,
+     "at": "۲۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "تلاش مجدد",
+     "sub": "در برابر اتفاق غیرمنتظره",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "تلاش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تلاش"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "محیط تست",
+     "sub": "فعلاً محدود",
+     "at": "تست"
+    },
+    {
+     "kind": "box",
+     "text": "فضای متنوع",
+     "sub": "قدم بعدی",
+     "tone": "accent",
+     "at": "متنوع"
+    }
+   ]
+  }
+ ]
+}

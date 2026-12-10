@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "src": "95c46a395d29",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "آیفون ۱۸ پرو و پیکسل ۱۱ پرو",
+     "tone": "accent",
+     "at": "آیفون"
+    },
+    {
+     "kind": "box",
+     "text": "بنچمارک هوش مصنوعی",
+     "sub": "Artificial Analysis",
+     "icon": "chart",
+     "at": "بنچمارک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Liquid AI",
+     "sub": "همکاری در تست",
+     "icon": "code",
+     "at": "Liquid"
+    },
+    {
+     "kind": "box",
+     "text": "۱۲ گیگابایت رم",
+     "sub": "شرط تست",
+     "icon": "device",
+     "at": "۱۲"
+    },
+    {
+     "kind": "box",
+     "text": "فشرده‌سازی ۴ بیت",
+     "sub": "حداکثر حجم",
+     "icon": "doc",
+     "at": "۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۱۲"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶۹",
+     "sub": "امتیاز میانگین",
+     "tone": "accent",
+     "at": "۶۹"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۵ گیگابایت",
+     "sub": "رم مصرفی",
+     "at": "۱.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۸۰ توکن",
+     "sub": "در ثانیه",
+     "tone": "ok",
+     "at": "۸۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱.۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Granite 4.2 8B",
+     "sub": "امتیاز ۶۵",
+     "icon": "model",
+     "at": "Granite"
+    },
+    {
+     "kind": "box",
+     "text": "Bonsai 2 9B",
+     "sub": "امتیاز ۶۵",
+     "icon": "model",
+     "at": "Bonsai"
+    },
+    {
+     "kind": "box",
+     "text": "Ling 3.0 Tiny",
+     "sub": "بهینه سرعت/هوش",
+     "icon": "bolt",
+     "at": "Ling"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "گرفتن"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تست ۱ دقیقه‌ای",
+     "sub": "سقف زمان",
+     "icon": "clock"
+    },
+    {
+     "kind": "number",
+     "text": "۵۲",
+     "sub": "امتیاز LFM2.5-8B",
+     "tone": "ok",
+     "at": "۵۲"
+    },
+    {
+     "kind": "number",
+     "text": "۴۸",
+     "sub": "امتیاز LFM3-1.7B",
+     "tone": "ok",
+     "at": "۴۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۵۲"
+    }
+   ]
+  }
+ ]
+}
