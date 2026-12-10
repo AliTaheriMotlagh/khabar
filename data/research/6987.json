@@ -1,0 +1,59 @@
+{
+ "coverage": [
+  {
+   "title": "NASA's brand new Roman telescope shows off its superpowers in debut photos of the universe",
+   "site": "Live Science on MSN",
+   "url": "https://www.msn.com/en-us/news/other/nasas-brand-new-roman-telescope-shows-off-its-superpowers-in-debut-photos-of-the-universe/ar-AA2j3Oip",
+   "date": "2026-12-08T09:15:35+00:00"
+  },
+  {
+   "title": "NASA’s Roman Space Telescope just released its first images, and they show the universe at a new scale",
+   "site": "ZME Science on MSN",
+   "url": "https://www.msn.com/en-us/science/astronomy/nasa-s-roman-space-telescope-just-released-its-first-images-and-they-show-the-universe-at-a-new-scale/ar-AA2j5vFh",
+   "date": "2026-12-08T01:28:39+00:00"
+  },
+  {
+   "title": "What’s next for NASA’s new Roman Space Telescope?",
+   "site": "Yahoo",
+   "url": "https://www.yahoo.com/news/science/articles/next-nasa-roman-space-telescope-183500829.html",
+   "date": "2026-08-31T11:35:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-10T06:20:12+00:00",
+ "q": "I pointed Gemini at NASA's brand-new public Roman Space Telescope S3 archive Program 1083",
+ "errors": [],
+ "brief": {
+  "background": "تلسکوپ فضایی رومن ناسا آرشیوی از داده‌های مادون قرمز دارد که برای کشف اجرام جدید استفاده می‌شود. گوگل مالک مدل هوش مصنوعی جمینای است که در تحلیل داده‌ها کاربرد دارد.",
+  "questions": [
+   {
+    "q": "دقت جمینای در ردیابی سیارک‌ها با روش‌های سنتی مقایسه شده است؟",
+    "search": "Gemini AI Roman Space Telescope accuracy validation"
+   },
+   {
+    "q": "چگونه مدل جمینای توانسته ۱۲۸ جرم جدید را در ۴۴ دقیقه شناسایی کند؟",
+    "search": "Gemini AI Roman Space Telescope processing speed"
+   },
+   {
+    "q": "آیا این کشف‌ها تأیید نهایی ناسا را دریافت کرده‌اند؟",
+    "search": "Gemini AI Roman Space Telescope discoveries confirmed"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4eb6ee6eb3a2"
+ }
+}

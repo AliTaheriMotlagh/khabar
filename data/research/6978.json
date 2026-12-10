@@ -11,15 +11,65 @@
    "site": "Superpower Daily",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFNZZU5mNUFJNmtlQjUwME5UQVRuSnhJNGdUR3FmR3c5di00dFlSYUM3UTI3NmR5SHRwaTJ6SmlVVjZ5Y25ETU96V1cyR1ozNDBEVUNYS2NQTXVPTXJibzl1VWt0VGhDNTV0U0lDT3VyQkJzWGlzX0lmU253SXpxQWs1N0xZM25GTjFxbWs2dkV6SWhRT0VXUmk2ZUZGOGQtYVkxLVAtcUZxTGlhck5kUkNB?oc=5",
    "date": "2026-12-09T21:42:38+00:00"
+  },
+  {
+   "title": "Anthropic Adds App-Publishing Feature to Claude, Rattling SaaS Providers' Foundation",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMmRVNVUxNVRFNEFmQW9NZTZ6WUlzM2tZeERiV29WZzJBOWk3THhXVjB6ZE92bzh4c2hDZVpIWC1VM3F4N2RTNzBZQVJzV2pHTzJNdGJFLVN5emlGWGFUaFJRSGEtOHhJMTRlNWljdXJ0SGlyMlE?oc=5",
+   "date": "2026-12-10T00:35:00+00:00"
+  },
+  {
+   "title": "Claude Launches Async Tools to Enhance Task Efficiency",
+   "site": "Blockchain News",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MWUJVclYzVVpUc3Q3S1A4dWVsMXplRWgtU2JOZWhOUE1HMFdQcnoxUkl5aVZQZks4Y01QU21tdGpRTTV2RXk4OEdXR2xheFhWOVpzMzhpMUM5cW83ei03eDBPWmVlem8?oc=5",
+   "date": "2026-12-09T21:52:00+00:00"
+  },
+  {
+   "title": "Claude async tools are here. How slow tool calls now work in the API and Managed Agents, plus new permission policies and an agent pause switch",
+   "site": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBhbFVqX2hYaVE0VXFEWEpYRGJDM0NpMTBwajJZd2plQ0JRbU8wOHFRYk16OXkzZi1CSUxlXzRkQk9qek1OMVdTVTZKckRDbHZ0QzMyY182dWFvREQ3UFVBNmU4VUJWUmIxaVU1U3lTalJDOXhxTzRhUlVCX2tEZkJwekYxaTB2X01xQXFvRE1sS1hXR3c?oc=5",
+   "date": "2026-12-09T23:22:30+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1014940,
+   "likes": 581,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-09T22:09:13+00:00",
+ "at": "2026-12-10T06:21:08+00:00",
  "q": "We're launching async tools on the Messages API and Claude Managed Agents.",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان امنیت و مدیریت خروجی‌ها را در ابزارهای ناهمزمان برای کارهای حساس مانند پرداخت رعایت کرد؟",
+    "search": "Anthropic async tools security best practices"
+   },
+   {
+    "q": "آیا استفاده از ابزارهای ناهمزمان برای کارهای کوتاه‌مدت (چند ثانیه‌ای) توصیه می‌شود؟",
+    "search": "Anthropic async tools latency overhead"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0fc547352346"
+ }
 }

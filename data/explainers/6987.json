@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "fa80960d4c38",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تلسکوپ رومن",
+     "sub": "ناسا",
+     "icon": "device",
+     "at": "تلسکوپ"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۲۸ جرم جدید",
+     "tone": "ok",
+     "at": "۱۲۸"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آرشیو عمومی",
+     "sub": "تلسکوپ رومن",
+     "icon": "doc",
+     "at": "آرشیو"
+    },
+    {
+     "kind": "box",
+     "text": "۴۴ دقیقه",
+     "sub": "زمان پردازش",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۴۴"
+    },
+    {
+     "kind": "box",
+     "text": "۱۲۸ جرم",
+     "sub": "متحرک ثبت‌نشده",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۲۸"
+    }
+   ]
+  }
+ ]
+}
