@@ -57,5 +57,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-10T17:31:29+00:00"
+ "updated": "2026-12-10T17:31:29+00:00",
+ "ai": {
+  "title": "آنتروپیک: نیمی از کاربران کلود ایمنی و دسترسی را اولویت می‌دانند",
+  "short": "گزارش کاربران کلود",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2530878a8aa6",
+  "en": {
+   "title": "Anthropic shares results from 490,074 interviews on AI",
+   "short": "Anthropic shares AI interview results",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5f2aa2127b4a"
+  }
+ }
 }
