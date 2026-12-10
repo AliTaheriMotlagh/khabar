@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "c096a0f91ecd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen4-35B",
+     "tone": "accent",
+     "at": "Qwen4-35B"
+    },
+    {
+     "kind": "box",
+     "text": "TensorFold",
+     "sub": "توسعه‌دهنده",
+     "icon": "code",
+     "at": "TensorFold"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "RTX 5090",
+     "sub": "کارت گرافیک دسکتاپ",
+     "icon": "chip",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۲۶۴۸",
+     "sub": "توکن در ثانیه",
+     "tone": "ok",
+     "at": "۲۶۴۸"
+    },
+    {
+     "kind": "box",
+     "text": "Suffix Drafter",
+     "sub": "سرعت کدنویسی",
+     "icon": "code"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۶۴۸"
+    }
+   ]
+  }
+ ]
+}
