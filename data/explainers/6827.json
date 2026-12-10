@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "src": "e2f0a4547b53",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "۱۵ بیانیه",
+     "tone": "ok",
+     "at": "۱۵"
+    },
+    {
+     "kind": "stamp",
+     "text": "جدید",
+     "at": "جدید"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارخانه",
+     "sub": "تولید",
+     "icon": "chip",
+     "at": "کارخونه"
+    },
+    {
+     "kind": "box",
+     "text": "مدار زمین",
+     "sub": "فضا و زمین",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "مدار"
+    },
+    {
+     "kind": "box",
+     "text": "StockMKTNewz",
+     "sub": "جمع‌آوری تیترها",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "StockMKTNewz"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اسپیس‌ایکس",
+     "sub": "Vera Rubin NVL72",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "اسپیس‌ایکس"
+    },
+    {
+     "kind": "box",
+     "text": "Cerebras",
+     "sub": "سرعت استنتاج",
+     "icon": "bolt",
+     "at": "Cerebras"
+    },
+    {
+     "kind": "box",
+     "text": "Groq 3 LPX",
+     "sub": "تصحیح خطا",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Groq"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "همکاری"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "همکاری"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "پیشرفت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "شبکه بی‌سیم",
+     "tone": "ok",
+     "at": "بی‌سیم"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل باز",
+     "sub": "هوش مصنوعی محلی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "باز"
+    },
+    {
+     "kind": "box",
+     "text": "Model Risk Bench",
+     "sub": "ایمن‌سازی عامل‌ها",
+     "icon": "chart",
+     "at": "Bench"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "معرفی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "فقط تیتر",
+     "at": "تیتر"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات فنی",
+     "sub": "نیومده",
+     "tone": "bad",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "نیومده"
+    }
+   ]
+  }
+ ]
+}

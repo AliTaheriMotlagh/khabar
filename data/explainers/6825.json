@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "src": "dfc25a72d06e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "CellGemma",
+     "tone": "accent",
+     "at": "سل‌جما"
+    },
+    {
+     "kind": "box",
+     "text": "دیپ‌مایند گوگل",
+     "icon": "company",
+     "at": "دیپ‌مایند"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیش‌بینی واکنش",
+     "sub": "سلول به دارو",
+     "icon": "model",
+     "at": "پیش‌بینی"
+    },
+    {
+     "kind": "box",
+     "text": "کامپیوتر",
+     "sub": "فیلتر گزینه‌ها",
+     "icon": "device",
+     "tone": "accent",
+     "at": "کامپیوتر"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایشگاه",
+     "sub": "کاهش هزینه",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "سوا"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۶۴ میلیون",
+     "sub": "وضعیت سلولی",
+     "at": "۵۶۴"
+    },
+    {
+     "kind": "name",
+     "text": "Gemma 4 E4B",
+     "at": "Gemma"
+    },
+    {
+     "kind": "box",
+     "text": "کارت گرافیک",
+     "sub": "اجرای مدل",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "کارت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "اجرا"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰ هزار ژن",
+     "sub": "۱۵ هزار ترکیب",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "ایمنی‌درمانی",
+     "sub": "از بین بردن سلول",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ایمنی‌درمانی"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مجوز Apache 2.0",
+     "sub": "وزن‌های آزاد",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "آزاد"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایش اولیه",
+     "sub": "محیط آزمایشگاه",
+     "at": "آزمایش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "فعلاً"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "v": 1,
+ "src": "e902a8af5127",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "AWS",
+     "tone": "accent",
+     "at": "AWS"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های Claude",
+     "sub": "آنتروپیک",
+     "icon": "model",
+     "at": "Claude"
+    },
+    {
+     "kind": "stamp",
+     "text": "دیتاسنتر مشتری",
+     "tone": "ok",
+     "at": "دیتاسنتر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دیتاسنتر عمومی",
+     "sub": "خطر نشت داده",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "عمومی"
+    },
+    {
+     "kind": "box",
+     "text": "دیتاسنتر مشتری",
+     "sub": "امنیت بالا",
+     "icon": "lock",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "سرآشپز تو آشپزخانه",
+     "sub": "کنترل کامل",
+     "tone": "accent",
+     "at": "آشپزخونه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بیاری"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فضا و برق",
+     "sub": "مشترک",
+     "icon": "bolt",
+     "at": "مشتریه"
+    },
+    {
+     "kind": "box",
+     "text": "نصب و نگهداری",
+     "sub": "توسط AWS",
+     "icon": "clock",
+     "at": "AWS"
+    },
+    {
+     "kind": "chip",
+     "text": "تراشه Trainium",
+     "tone": "accent",
+     "at": "Trainium"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نگهداری"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پرامپت و جواب",
+     "sub": "دسترسی ممنوع",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "پرامپت"
+    },
+    {
+     "kind": "box",
+     "text": "فایل‌های مشتری",
+     "sub": "دسترسی ممنوع",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "فایل‌ها"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شرکت‌های کوچک",
+     "sub": "دسترسی محدود",
+     "icon": "user"
+    }
+   ]
+  }
+ ]
+}
