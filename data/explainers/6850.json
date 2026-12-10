@@ -1,0 +1,103 @@
+{
+ "v": 1,
+ "src": "854a2501a163",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 3,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "arjunkmrm",
+     "tone": "accent",
+     "at": "arjunkmrm"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت‌ها",
+     "sub": "روی لاگ‌های خام",
+     "icon": "code",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "مستقیم",
+     "tone": "ok",
+     "at": "مستقیم"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خلاصه‌سازی",
+     "sub": "روش قدیمی",
+     "icon": "doc",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "ممنتو",
+     "sub": "حافظه ندارن",
+     "icon": "clock",
+     "at": "ممنتو"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات",
+     "sub": "از قلم می‌افتن",
+     "tone": "bad",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "خلاصه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "لاگ‌های خام",
+     "sub": "SQL سرچ",
+     "icon": "data",
+     "tone": "accent",
+     "at": "لاگ‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "نتایج",
+     "sub": "بهترین",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "نتایج"
+    },
+    {
+     "kind": "box",
+     "text": "رویاپردازی",
+     "sub": "مرتب‌سازی زمان",
+     "icon": "clock",
+     "at": "رویاپردازی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "خودش"
+    }
+   ]
+  }
+ ]
+}

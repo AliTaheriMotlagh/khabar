@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "5e8d99d9a29c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "هارنس",
+     "tone": "accent",
+     "at": "هارنس"
+    },
+    {
+     "kind": "box",
+     "text": "پیر فرزانه",
+     "sub": "تصمیم‌گیرنده",
+     "icon": "user",
+     "at": "پیر"
+    },
+    {
+     "kind": "stamp",
+     "text": "تغییر نقش",
+     "tone": "ok",
+     "at": "تصمیم‌گیری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کد",
+     "sub": "در تصمیم‌گیری",
+     "icon": "code",
+     "at": "کد"
+    },
+    {
+     "kind": "box",
+     "text": "مدل",
+     "sub": "در تصمیم‌گیری",
+     "icon": "model",
+     "tone": "accent",
+     "at": "مدل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مدل‌ها"
+    }
+   ]
+  }
+ ]
+}

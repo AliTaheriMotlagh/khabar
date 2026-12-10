@@ -1,0 +1,78 @@
+{
+ "v": 1,
+ "src": "8ff209a7d1de",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "تراشه",
+     "icon": "chip",
+     "at": "انویدیا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تاجر چینی",
+     "sub": "۲۰ سال کوچک‌تر",
+     "icon": "user",
+     "at": "چینی"
+    },
+    {
+     "kind": "box",
+     "text": "خرید تراشه",
+     "sub": "حاشیه سود ۷۵٪",
+     "icon": "money",
+     "tone": "accent",
+     "at": "خریده"
+    },
+    {
+     "kind": "box",
+     "text": "دیتاسنتر نظامی",
+     "sub": "فهرست وزارت دفاع",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "نظامی"
+    },
+    {
+     "kind": "box",
+     "text": "رابطه جنسی",
+     "at": "رابطه"
+    },
+    {
+     "kind": "box",
+     "text": "پاسخ هوانگ",
+     "tone": "ok",
+     "at": "هوانگ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "خریده"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اداره"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "رابطه"
+    }
+   ]
+  }
+ ]
+}
