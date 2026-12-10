@@ -18,54 +18,6 @@
   "text": "رفیق، تیم Qwen پروژه جدیدی به اسم Qwen-SVG معرفی کرده که به‌گفته خودشون، تصویر، ویدیو، متن و صدا رو یکجا و فقط به‌شکل کد تولید می‌کنه. یعنی به‌جای پیکسل و موج صوتیِ مبهم، همه‌چیز از شکل و حرکت گرفته تا زیرنویس و حتی صدا، توی یه فایل برداری (SVG) نوشته می‌شه و خود مرورگر صداشو پخش می‌کنه. توی توضیحات گیت‌هابشون گفتن این روش ویرایش تک‌تک بخش‌ها رو راحت می‌کنه، البته خودشون هم گفتن این کار تازه نقطه شروعه. 🧩",
   "date": "2026-12-10T16:04:47+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
-   "domain": "x.com",
-   "author": {
-    "name": "Qwen",
-    "handle": "Alibaba_Qwen",
-    "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg"
-   },
-   "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform.\n\nAnd yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.\n\nReadable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.\n\n🙌 Explore the technical details: \n- Homepage: \nhttps://qwen.ai/blog?id=qwen-svg&show-html=home\n- Paper: \nhttps://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf\n- Github: \nhttps://github.com/QwenLM/Qwen-SVG\n- Blog: \nhttps://qwen.ai/blog?id=qwen-svg",
-   "date": 1796898071,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?name=orig",
-     "ratio": 0.5626
-    }
-   ],
-   "links": [
-    "https://qwen.ai/blog?id=qwen-svg&show-html=home",
-    "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
-    "https://github.com/QwenLM/Qwen-SVG",
-    "https://qwen.ai/blog?id=qwen-svg"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
-   "domain": "qwen.ai",
-   "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
-   "description": "多模态智能的核心挑战在于模态间的语义对齐。语言以符号承载显式语义，视觉以像素记录时空变化，音频以波形刻画声学动态。视觉与音频通常需映射至隐空间以提取语义，但其表征往往隐式且难以解释。要从根本上弥合模态间的语义鸿沟，就需要一种显式、统一且可解释的表征。",
-   "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
-   "site": "qwen.ai"
-  }
- ],
- "article": {
-  "title": "تیم Qwen پروژه جدیدی به اسم Qwen-SVG معرفی کرده که به‌گفته خودشون، تصویر، ویدیو، متن و صدا رو یکجا و فقط به‌شکل کد تولید می‌کنه",
-  "source_title": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.",
-  "body": [
-   "تیم Qwen پروژه جدیدی به اسم Qwen-SVG معرفی کرده که به‌گفته خودشون، تصویر، ویدیو، متن و صدا رو یکجا و فقط به‌شکل کد تولید می‌کنه. یعنی به‌جای پیکسل و موج صوتیِ مبهم، همه‌چیز از شکل و حرکت گرفته تا زیرنویس و حتی صدا، توی یه فایل برداری (SVG) نوشته می‌شه و خود مرورگر صداشو پخش می‌کنه. توی توضیحات گیت‌هابشون گفتن این روش ویرایش تک‌تک بخش‌ها رو راحت می‌کنه، البته خودشون هم گفتن این کار تازه نقطه شروعه. 🧩"
-  ],
-  "why": null,
-  "tags": [
-   "چین"
-  ]
- },
- "updated": "2026-12-10T16:07:34+00:00",
  "ai": {
   "title": "تیم Qwen مدل Qwen-SVG را آورد: تولید تصویر، صدا و متن در یک فایل SVG",
   "short": "مدل Qwen-SVG",
@@ -144,5 +96,53 @@
    "src": "dc314b6d3f44",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+   "domain": "x.com",
+   "author": {
+    "name": "Qwen",
+    "handle": "Alibaba_Qwen",
+    "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg"
+   },
+   "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform.\n\nAnd yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.\n\nReadable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.\n\n🙌 Explore the technical details: \n- Homepage: \nhttps://qwen.ai/blog?id=qwen-svg&show-html=home\n- Paper: \nhttps://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf\n- Github: \nhttps://github.com/QwenLM/Qwen-SVG\n- Blog: \nhttps://qwen.ai/blog?id=qwen-svg",
+   "date": 1796898071,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?name=orig",
+     "ratio": 0.5626
+    }
+   ],
+   "links": [
+    "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+    "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+    "https://github.com/QwenLM/Qwen-SVG",
+    "https://qwen.ai/blog?id=qwen-svg"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+   "domain": "qwen.ai",
+   "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
+   "description": "多模态智能的核心挑战在于模态间的语义对齐。语言以符号承载显式语义，视觉以像素记录时空变化，音频以波形刻画声学动态。视觉与音频通常需映射至隐空间以提取语义，但其表征往往隐式且难以解释。要从根本上弥合模态间的语义鸿沟，就需要一种显式、统一且可解释的表征。",
+   "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+   "site": "qwen.ai"
+  }
+ ],
+ "article": {
+  "title": "تیم Qwen پروژه جدیدی به اسم Qwen-SVG معرفی کرده که به‌گفته خودشون، تصویر، ویدیو، متن و صدا رو یکجا و فقط به‌شکل کد تولید می‌کنه",
+  "source_title": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.",
+  "body": [
+   "تیم Qwen پروژه جدیدی به اسم Qwen-SVG معرفی کرده که به‌گفته خودشون، تصویر، ویدیو، متن و صدا رو یکجا و فقط به‌شکل کد تولید می‌کنه. یعنی به‌جای پیکسل و موج صوتیِ مبهم، همه‌چیز از شکل و حرکت گرفته تا زیرنویس و حتی صدا، توی یه فایل برداری (SVG) نوشته می‌شه و خود مرورگر صداشو پخش می‌کنه. توی توضیحات گیت‌هابشون گفتن این روش ویرایش تک‌تک بخش‌ها رو راحت می‌کنه، البته خودشون هم گفتن این کار تازه نقطه شروعه. 🧩"
+  ],
+  "why": null,
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-10T22:49:26+00:00"
 }

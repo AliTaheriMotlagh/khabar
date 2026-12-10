@@ -18,59 +18,6 @@
   "text": "رفیق، طبق رتبه‌بندی Artificial Analysis، مدل کدنویسی MAI Code 2.1 مایکروسافت امتیاز ۵۳ رو گرفته و هم‌پای GPT-6.2 Astra (نسخه Max) شده؛ نویسنده پست هم می‌گه با هزینه تخمینی ۵۲ سنت به جای ۵.۱۲ دلار برای هر کار، حدود ۹۰ درصد ارزون‌تر درمیاد. البته این قیمت با نرخ تشویقی محاسبه شده، طبق نمودار فعلاً API عمومی نداره و برای همین امتیاز به جای ۵۱ مرحله، به‌طور میانگین ۲۰۸ مرحله رفت‌وبرگشت می‌ره؛ یعنی اقتصادیه ولی خب پله‌پله و با حوصله‌تر کار رو جمع می‌کنه! 💡",
   "date": "2026-12-10T18:00:45+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2131082988276584680",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "ok what? In the benchmark, MAI Code 2.1 is approximately 90% cheaper than Astra (Max) while achieving the same overall score of 53 points.\n\n Artificial Analysis estimates the cost per task at $0.52 for MAI in GitHub Copilot CLI, compared to $5.12 for GPT-6.2 Astra (Max) in Codex.",
-   "date": 1796924752,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZMglRFWIAAd_80.jpg?name=orig",
-     "ratio": 0.4677
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Artificial Analysis",
-     "handle": "ArtificialAnlys",
-     "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg"
-    },
-    "text": "Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index, level with GPT-6.2 Astra in Codex\n\nMicrosoft’s MAI Code 2.1 scores 53 on the Coding Agent Index in GitHub Copilot CLI, up 14 points from MAI Code 2 and level with GPT-6.2 Astra in Codex. It sits ahead of Gemini 4 Hydrogen and Kimi K3.1 Pro, and behind the leaders Gemini 4 Neon, Claude Fable 5.2 and Claude Opus 5.5 in their respective harnesses.\n\nKey takeaways for MAI Code 2.1:\n\n➤ Strong score on SWE-Atlas-QnA-AA, behind on Terminal-Bench 4.1: MAI Code 2.1 ties with Gemini 4 Neon at 68% on SWE-Atlas-QnA-AA (13 points ahead of GPT-6.2 Astra at 55%), which evaluates whether agents can trace code in a repository and explain its behavior. At 54%, MAI Code 2.1 doubles the Terminal-Bench 4.1 score of MAI Code 2 (27%), but trails behind GPT-6.2 Astra (max) by 10 points (64%).\n\n➤ On the score versus Cost per Task Pareto frontier: At promotional $0.50 per million input, $0.025 per million cached input and $2.50 per million output tokens, MAI Code 2.1 costs $0.52 per Coding Agent Index task, placing it on the score-cost Pareto frontier.\n\n➤ Mid-range token usage: MAI Code 2.1 uses ~10M total Tokens per Task, similar to MAI Code 2 (~11M). GPT-6.2 Astra (max) reaches the same score with ~5M tokens, while Gemini 4 Hydrogen (xhigh) uses ~19M to score 1 point lower.\n\n➤ Takes many turns: MAI Code 2.1 in GitHub Copilot CLI averages 208 Turns per Task, similar to MAI Code 2 (197). GPT-6.2 Astra in Codex (max) takes 51 turns for the same score, while Gemini 4 Hydrogen in Antigravity CLI (xhigh) takes 405.\n\nCongratulations to the team at @MicrosoftAI on this result!",
-    "date": 1796918845,
-    "media": [
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HZMGkf8W4AADtfE.jpg?name=orig",
-      "ratio": 0.3239
-     }
-    ],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "طبق رتبه‌بندی Artificial Analysis، مدل کدنویسی MAI Code 2.1 مایکروسافت امتیاز ۵۳ رو گرفته و هم‌پای GPT-6.2 Astra (نسخه Max) شده",
-  "source_title": "ok what? In the benchmark, MAI Code 2.1 is approximately 90% cheaper than Astra (Max) while achieving the same overall score of 53 points.",
-  "body": [
-   "طبق رتبه‌بندی Artificial Analysis، مدل کدنویسی MAI Code 2.1 مایکروسافت امتیاز ۵۳ رو گرفته و هم‌پای GPT-6.2 Astra (نسخه Max) شده؛ نویسنده پست هم می‌گه با هزینه تخمینی ۵۲ سنت به جای ۵.۱۲ دلار برای هر کار، حدود ۹۰ درصد ارزون‌تر درمیاد. البته این قیمت با نرخ تشویقی محاسبه شده، طبق نمودار فعلاً API عمومی نداره و برای همین امتیاز به جای ۵۱ مرحله، به‌طور میانگین ۲۰۸ مرحله رفت‌وبرگشت می‌ره؛ یعنی اقتصادیه ولی خب پله‌پله و با حوصله‌تر کار رو جمع می‌کنه! 💡"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "مایکروسافت",
-   "کدنویسی"
-  ]
- },
- "updated": "2026-12-10T18:24:31+00:00",
  "ai": {
   "title": "MAI Code 2.1 مایکروسافت با ۹۰ درصد هزینه کمتر از GPT-6.2 Astra هم‌امتیاز شد",
   "short": "MAI Code 2.1 ارزان‌تر شد",
@@ -159,5 +106,58 @@
    "v": 2,
    "src": "29baed7dba13"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2131082988276584680",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "ok what? In the benchmark, MAI Code 2.1 is approximately 90% cheaper than Astra (Max) while achieving the same overall score of 53 points.\n\n Artificial Analysis estimates the cost per task at $0.52 for MAI in GitHub Copilot CLI, compared to $5.12 for GPT-6.2 Astra (Max) in Codex.",
+   "date": 1796924752,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZMglRFWIAAd_80.jpg?name=orig",
+     "ratio": 0.4677
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Artificial Analysis",
+     "handle": "ArtificialAnlys",
+     "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg"
+    },
+    "text": "Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index, level with GPT-6.2 Astra in Codex\n\nMicrosoft’s MAI Code 2.1 scores 53 on the Coding Agent Index in GitHub Copilot CLI, up 14 points from MAI Code 2 and level with GPT-6.2 Astra in Codex. It sits ahead of Gemini 4 Hydrogen and Kimi K3.1 Pro, and behind the leaders Gemini 4 Neon, Claude Fable 5.2 and Claude Opus 5.5 in their respective harnesses.\n\nKey takeaways for MAI Code 2.1:\n\n➤ Strong score on SWE-Atlas-QnA-AA, behind on Terminal-Bench 4.1: MAI Code 2.1 ties with Gemini 4 Neon at 68% on SWE-Atlas-QnA-AA (13 points ahead of GPT-6.2 Astra at 55%), which evaluates whether agents can trace code in a repository and explain its behavior. At 54%, MAI Code 2.1 doubles the Terminal-Bench 4.1 score of MAI Code 2 (27%), but trails behind GPT-6.2 Astra (max) by 10 points (64%).\n\n➤ On the score versus Cost per Task Pareto frontier: At promotional $0.50 per million input, $0.025 per million cached input and $2.50 per million output tokens, MAI Code 2.1 costs $0.52 per Coding Agent Index task, placing it on the score-cost Pareto frontier.\n\n➤ Mid-range token usage: MAI Code 2.1 uses ~10M total Tokens per Task, similar to MAI Code 2 (~11M). GPT-6.2 Astra (max) reaches the same score with ~5M tokens, while Gemini 4 Hydrogen (xhigh) uses ~19M to score 1 point lower.\n\n➤ Takes many turns: MAI Code 2.1 in GitHub Copilot CLI averages 208 Turns per Task, similar to MAI Code 2 (197). GPT-6.2 Astra in Codex (max) takes 51 turns for the same score, while Gemini 4 Hydrogen in Antigravity CLI (xhigh) takes 405.\n\nCongratulations to the team at @MicrosoftAI on this result!",
+    "date": 1796918845,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZMGkf8W4AADtfE.jpg?name=orig",
+      "ratio": 0.3239
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "طبق رتبه‌بندی Artificial Analysis، مدل کدنویسی MAI Code 2.1 مایکروسافت امتیاز ۵۳ رو گرفته و هم‌پای GPT-6.2 Astra (نسخه Max) شده",
+  "source_title": "ok what? In the benchmark, MAI Code 2.1 is approximately 90% cheaper than Astra (Max) while achieving the same overall score of 53 points.",
+  "body": [
+   "طبق رتبه‌بندی Artificial Analysis، مدل کدنویسی MAI Code 2.1 مایکروسافت امتیاز ۵۳ رو گرفته و هم‌پای GPT-6.2 Astra (نسخه Max) شده؛ نویسنده پست هم می‌گه با هزینه تخمینی ۵۲ سنت به جای ۵.۱۲ دلار برای هر کار، حدود ۹۰ درصد ارزون‌تر درمیاد. البته این قیمت با نرخ تشویقی محاسبه شده، طبق نمودار فعلاً API عمومی نداره و برای همین امتیاز به جای ۵۱ مرحله، به‌طور میانگین ۲۰۸ مرحله رفت‌وبرگشت می‌ره؛ یعنی اقتصادیه ولی خب پله‌پله و با حوصله‌تر کار رو جمع می‌کنه! 💡"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "مایکروسافت",
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-10T22:49:26+00:00"
 }
