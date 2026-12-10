@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Upstage (@upstageai)",
   "description": "🚀\nSolar Mini 4.5 ranks among the top LLMs under 150B parameters!\n📌\n34B total, just 3B active per token\n📌\n24.45 on Artificial Analysis Intelligence Index\n📌\nStrong performance across coding, tool use & office tasks\n📌\nRuns on a single A100 80GB GPU\nBuilt for…",
-  "image": "https://cdn4.telesco.pe/file/tL5q_3b0AYCLYwRglou3zE2Rq6mKLs0VphAiqqBgkU0ogaUEs3J98MJEm5KA7eAUD5eVFp-ERSvYXzCjOBAsewy6buBsi5q6xGLSqo_ntyRYpZPwnIzrcCE7tFM-Me7ZNzJmnnReQd061jog0LXQJZ8xCrwfn0A-h3SY-ia7dE48BQuC4tyMbP84WR0ULk3PB9rvQIyNXN-4KP9eGZfFJJ7202co0YpZuhceH479IL7aqk4yy0FHaraBItwijW3q7nvGRTyc2vL6Djbv35-J6cjREu6D3jH-xH_ad4Z_Eug0dieda5CzZK6aznwEO27SG6zsuv_lgw3nO71FBoKOhw.jpg"
+  "image": "https://cdn4.telesco.pe/file/UjYUmQWwLA2ZpUZX-g8JdxGLSjoq83nvMx_1mcxDXuj0XhQQf-pVc00p_cuVJRGosKkngcX-Oa0-lEcdY4_2yozHvmxGyXEnWskst9ILgdNo9o-D-wtueZ0d0KAu7c6Km2TKEMGSbH6UuonqmgqA_Y9faibVJnjvIK8Gk1diTgPzleul8fjjPkuwxME1tcpYYL7dG9M4EL__-rQlhRBqoYHE13hmBfvIM3bucPO93hX-aDfTMVQWuonXkw4RLdAoiGBb-I1IQQpadi7SjgRxrpKW_Zv4GAk7MMMNzLML0uEzzPYuXiKW0sq0hiMp_omDJ8RN2uAt5BlmK3F6YY_qYg.jpg"
  },
  "gholam": {
   "text": "رفقا، شرکت Upstage جزئیات فنی مدل جدیدش یعنی Solar Mini 4.5 رو منتشر کرده؛ مدلی که هفته پیش معرفی شده و به گفته این شرکت برای کارهای ایجنتی و پردازش متن‌های خیلی طولانی ساخته شده. 🚀 حسابش رو بکنید مثل یه تیم ۳۴ نفره است که سر هر کلمه فقط ۳ نفرشون میان وسط میدون؛ به همین خاطر هم سبک می‌مونه و هم با معماری ترکیبی خودش (سه لایه توجه خطی SDA و یک لایه توجه پراکنده SSA) سعی می‌کنه سر متن‌های طولانی الکی سرعت و انرژی هدر نده.\n\n• این مدل در کل ۳۴ میلیارد پارامتر داره که فقط ۳ میلیاردش به ازای هر توکن فعاله، با وزن‌های FP8 روی یه کارت گرافیک A100 80GB اجرا می‌شه و هرچند تا ۱ میلیون توکن هم آزمایش شده، فعلاً از طریق API تا ۵۲۴٬۲۸۸ توکن ورودی قبول می‌کنه.\n• به گفته Upstage، مدلشون تو شاخص Artificial Analysis نمره ۲۴٫۴۵ گرفته و بین ۲۶ بنچمارکی که با رقیب‌هایی مثل Qwen4 35B-A3B و Nemotron 3.5 Super مقایسه کرده، تو ۱۸ مورد (مخصوصاً کارهای اداری، استفاده از ابزار، امنیت، کدنویسی و زبان کره‌ای) اول شده؛ البته تو چند مورد مثل همین شاخص AAII یا DeepSWE کمی پایین‌تر از Qwen4 ایستاده.\n• تا ۱۵ دسامبر (به وقت UTC) می‌شه API این مدل رو با ۹۰ درصد تخفیف روی Upstage Console و OpenRouter امتحان کرد و تا ۶ ژانویه هم استفاده ازش توی Hermes Agent از طریق Nous Portal رایگانه.\n\n--داش غلام\n\nخیلی طولانی بود؛ نخوندم: شرکت Upstage جزئیات فنی مدل Solar Mini 4.5 را منتشر کرد که به گفته این شرکت، برای کارهای ایجنتی و متن‌های طولانی ساخته شده و در ۱۸ مورد از ۲۶ بنچمارک اول شده است.",
@@ -163,5 +163,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-10T01:45:59+00:00"
+ "updated": "2026-12-10T16:00:00+00:00"
 }
