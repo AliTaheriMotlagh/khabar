@@ -1,0 +1,176 @@
+{
+ "v": 1,
+ "src": "255a2a6ed4c3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "کشف ضعف",
+     "tone": "bad",
+     "at": "ضعف‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آزمایش مدل",
+     "sub": "منتشرنشده",
+     "icon": "code",
+     "at": "آزمایش"
+    },
+    {
+     "kind": "box",
+     "text": "کشف اشکال",
+     "sub": "در ریاضیات پایه",
+     "icon": "chart",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "خطر فوری",
+     "sub": "ندارد",
+     "tone": "ok",
+     "at": "فعلاً"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزارش به دولت",
+     "sub": "آمریکا",
+     "icon": "globe",
+     "at": "گزارش"
+    },
+    {
+     "kind": "number",
+     "text": "۲ دسامبر",
+     "sub": "تاریخ اطلاعیه",
+     "tone": "accent",
+     "at": "۲"
+    },
+    {
+     "kind": "stamp",
+     "text": "پسا-کوانتومی",
+     "tone": "ok",
+     "at": "پسا-کوانتومی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "دسامبر"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "انتقال سیستم",
+     "sub": "به استاندارد جدید",
+     "icon": "clock",
+     "at": "انتقال"
+    },
+    {
+     "kind": "box",
+     "text": "نیمه اول ۲۰۲۷",
+     "sub": "زمان پایان",
+     "tone": "accent",
+     "at": "۲۰۲۷"
+    },
+    {
+     "kind": "box",
+     "text": "سیستم‌های حیاتی",
+     "sub": "زودتر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "حیاتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۰۲۷"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "محدود دسترسی",
+     "sub": "روند کشف",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "محدود"
+    },
+    {
+     "kind": "box",
+     "text": "سفت‌تر حفاظ",
+     "sub": "جلوگیری از حمله",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سفت‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "محدود"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "امتحان قفل",
+     "sub": "قبل از تحویل",
+     "icon": "lock",
+     "at": "امتحان"
+    },
+    {
+     "kind": "box",
+     "text": "وقت دفاع",
+     "sub": "برای محکم‌کاری",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "وقت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "وقت"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "src": "e1be569be5c3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Antigravity",
+     "tone": "accent",
+     "at": "Antigravity"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۰ تا ۵۰ برابر",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایجنت‌های موازی",
+     "sub": "به‌جای آزمون‌وخطا",
+     "icon": "code",
+     "at": "موازی"
+    },
+    {
+     "kind": "box",
+     "text": "سنجه‌های سریع",
+     "sub": "yardstick",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "سریع"
+    },
+    {
+     "kind": "box",
+     "text": "تایید آماری",
+     "sub": "محیط ایزوله",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "چک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌سازن"
+    },
+    {
+     "do": "check",
+     "target": 3,
+     "at": "چک"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Gemini Hydrogen",
+     "sub": "ارزون‌تر و سریع‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Hydrogen"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini Carbon",
+     "sub": "قوی‌تر و گران‌تر",
+     "icon": "money",
+     "tone": "bad",
+     "at": "Carbon"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "کلاستر"
+    },
+    {
+     "kind": "number",
+     "text": "۵۵.۱٪",
+     "sub": "کاهش قطع شدن",
+     "tone": "accent",
+     "at": "۵۵.۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "هنوز"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵.۰٪",
+     "sub": "افزایش سرعت",
+     "tone": "ok",
+     "at": "۵.۰"
+    },
+    {
+     "kind": "number",
+     "text": "۳.۵٪",
+     "sub": "طرح انسانی"
+    },
+    {
+     "kind": "number",
+     "text": "۳.۸٪",
+     "sub": "هوش مصنوعی"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل ارزون‌تر",
+     "sub": "با سنجه دقیق",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ارزون‌تر"
+    },
+    {
+     "kind": "box",
+     "text": "مدل قوی‌تر",
+     "sub": "با هزینه بالا",
+     "icon": "money",
+     "tone": "bad",
+     "at": "قوی‌تر"
+    }
+   ]
+  }
+ ]
+}
