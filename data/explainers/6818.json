@@ -1,0 +1,174 @@
+{
+ "v": 1,
+ "src": "123ec2924794",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیرعامل انویدیا",
+     "icon": "user",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "stamp",
+     "text": "کنگره آمریکا",
+     "at": "کنگره"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بیانیه آماده",
+     "icon": "doc",
+     "at": "بیانیه"
+    },
+    {
+     "kind": "box",
+     "text": "اعتراف شخصی",
+     "tone": "bad",
+     "at": "اعتراف"
+    },
+    {
+     "kind": "box",
+     "text": "دفاع امنیتی",
+     "icon": "lock",
+     "at": "امنیتی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "وسطه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "امنیتی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "هوانگ"
+    },
+    {
+     "kind": "box",
+     "text": "خیانت به همسر",
+     "sub": "اشتباه بزرگ",
+     "tone": "bad",
+     "at": "خیانت"
+    },
+    {
+     "kind": "stamp",
+     "text": "مسئولیت کامل",
+     "tone": "bad",
+     "at": "مسئولیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مسئولیت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رعایت قوانین",
+     "sub": "کنترل صادرات",
+     "tone": "ok",
+     "at": "رعایت"
+    },
+    {
+     "kind": "box",
+     "text": "تراشه منحرف",
+     "sub": "به چین",
+     "tone": "bad",
+     "at": "منحرف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "منحرف"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آلیس هوانگ",
+     "sub": "همسر",
+     "icon": "user",
+     "at": "آلیس"
+    },
+    {
+     "kind": "box",
+     "text": "جاسوس چین",
+     "sub": "اتهام رد شده",
+     "tone": "bad",
+     "at": "جاسوس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "جاسوس"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دفاعیات مکتوب",
+     "sub": "پیش از جلسه",
+     "icon": "doc",
+     "at": "مکتوب"
+    },
+    {
+     "kind": "box",
+     "text": "امنیت ملی",
+     "sub": "پایبندی کامل",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "امنیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "امنیت"
+    }
+   ]
+  }
+ ]
+}

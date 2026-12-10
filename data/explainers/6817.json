@@ -1,0 +1,233 @@
+{
+ "v": 1,
+ "src": "c2cc3a093403",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "NVIDIA",
+     "tone": "accent",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "name",
+     "text": "Cerebras",
+     "at": "سربراس"
+    },
+    {
+     "kind": "stamp",
+     "text": "همکاری چندساله",
+     "tone": "ok",
+     "at": "همکاری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سرعت پردازش",
+     "sub": "هدف همکاری",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "سرعت"
+    },
+    {
+     "kind": "box",
+     "text": "استنتاج هوش مصنوعی",
+     "sub": "مرحله کلیدی",
+     "icon": "robot"
+    },
+    {
+     "kind": "box",
+     "text": "پاسخ سریع‌تر",
+     "sub": "نتیجه نهایی",
+     "icon": "clock",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شروع"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تقسیم کار",
+     "sub": "به جای سیستم همه‌کاره",
+     "icon": "clock",
+     "at": "تقسیم"
+    },
+    {
+     "kind": "box",
+     "text": "آشپزخانه هوشمند",
+     "sub": "یکی آماده‌سازی، یکی سرو",
+     "icon": "code",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GB300 NVL72",
+     "sub": "انویدیا",
+     "icon": "chip",
+     "at": "GB300"
+    },
+    {
+     "kind": "box",
+     "text": "CS-3",
+     "sub": "سربراس",
+     "icon": "chip",
+     "at": "CS-3"
+    },
+    {
+     "kind": "box",
+     "text": "NVIDIA Dynamo",
+     "sub": "هماهنگ‌کننده",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Dynamo"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "می‌شن"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌گیرن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "می‌کنه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰۲۶",
+     "sub": "تا آخر امسال",
+     "tone": "accent",
+     "at": "۲۰۲۶"
+    },
+    {
+     "kind": "box",
+     "text": "برنامه‌نویسی",
+     "sub": "کاربرد",
+     "icon": "code",
+     "at": "برنامه‌نویسی"
+    },
+    {
+     "kind": "box",
+     "text": "تحلیل مالی",
+     "sub": "کاربرد",
+     "icon": "chart",
+     "at": "تحلیل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "باشه"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Vera Rubin NVL72",
+     "sub": "انویدیا",
+     "icon": "chip",
+     "at": "Vera"
+    },
+    {
+     "kind": "box",
+     "text": "CS-4 و CS-5",
+     "sub": "سربراس",
+     "icon": "chip",
+     "at": "CS-4"
+    },
+    {
+     "kind": "box",
+     "text": "NVLink Fusion",
+     "sub": "اتصال",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "NVLink"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "برسونن"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برسونن"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تقاضای بالا",
+     "sub": "جلو از عرضه",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "تقاضا"
+    },
+    {
+     "kind": "box",
+     "text": "دسترسی جهانی",
+     "sub": "هدف شراکت",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "دسترسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بیشتر"
+    }
+   ]
+  }
+ ]
+}

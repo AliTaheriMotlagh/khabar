@@ -1,0 +1,180 @@
+{
+ "v": 1,
+ "src": "3a98c749dd2f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Truffle",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "Deepshard",
+     "sub": "سازنده",
+     "icon": "company"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خاطرات در پرامپت",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "خاطرات"
+    },
+    {
+     "kind": "box",
+     "text": "خواب شبانه",
+     "sub": "یادگیری مداوم",
+     "icon": "bolt",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "حک کردن اتفاقا",
+     "sub": "در مغز دستگاه",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "حک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بخوابه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "حک"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۸۰ میلیارد",
+     "sub": "پارامتر Qwen",
+     "tone": "accent",
+     "at": "۱۸۰"
+    },
+    {
+     "kind": "box",
+     "text": "T1",
+     "sub": "شتاب‌دهنده اختصاصی",
+     "icon": "chip",
+     "at": "T1"
+    },
+    {
+     "kind": "number",
+     "text": "۱۲۸ گیگ",
+     "sub": "رم کل",
+     "at": "۱۲۸"
+    },
+    {
+     "kind": "stamp",
+     "text": "آفلاین",
+     "tone": "ok",
+     "at": "آفلاین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "آفلاین"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "number",
+     "text": "۶۰ وات",
+     "sub": "مصرف USB-C",
+     "at": "۶۰"
+    },
+    {
+     "kind": "box",
+     "text": "۵۱۲ گیگ SSD",
+     "at": "۵۱۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "۶۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کامپایلر",
+     "sub": "در حال توسعه",
+     "icon": "code",
+     "tone": "bad",
+     "at": "کامپایلر"
+    },
+    {
+     "kind": "box",
+     "text": "انتقال دانش",
+     "sub": "هنوز آماده نیست",
+     "tone": "bad",
+     "at": "انتقال"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "آماده"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خواب کاری",
+     "sub": "صبح‌ها قبراق",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "خواب"
+    },
+    {
+     "kind": "box",
+     "text": "ایمیل تبلیغاتی",
+     "sub": "در رویاها",
+     "at": "ایمیل"
+    }
+   ]
+  }
+ ]
+}
