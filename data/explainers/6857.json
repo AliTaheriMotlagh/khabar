@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "src": "e6f04c3a3919",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.2 Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "name",
+     "text": "Gemini 4 Carbon",
+     "at": "Carbon"
+    },
+    {
+     "kind": "chip",
+     "text": "گفتگو با تصویر",
+     "tone": "ok",
+     "at": "تصویر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "عکسِ صدا",
+     "sub": "بدون کد",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "عکس"
+    },
+    {
+     "kind": "number",
+     "text": "۸۷ خط",
+     "sub": "کد SVG",
+     "at": "۸۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "شروع"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۸۲ درصد",
+     "sub": "Astra",
+     "tone": "ok",
+     "at": "۸۲"
+    },
+    {
+     "kind": "number",
+     "text": "۷۹.۹ درصد",
+     "sub": "Carbon",
+     "tone": "ok",
+     "at": "۷۹.۹"
+    },
+    {
+     "kind": "number",
+     "text": "۷۴۰ درصد",
+     "sub": "توکن فکری",
+     "tone": "accent",
+     "at": "۷۴۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۷۴۰"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Fable 5.2",
+     "sub": "۵۳.۹ درصد",
+     "icon": "model",
+     "at": "Fable"
+    },
+    {
+     "kind": "box",
+     "text": "فهمیدن طیف‌نگاره",
+     "sub": "۲۸.۵ درصد",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "فهمیدن"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Griffin-Lim",
+     "tone": "accent",
+     "at": "Griffin-Lim"
+    },
+    {
+     "kind": "chip",
+     "text": "بدون مدل صوتی",
+     "tone": "ok",
+     "at": "صوتی"
+    }
+   ]
+  }
+ ]
+}

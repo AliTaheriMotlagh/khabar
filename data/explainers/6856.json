@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "src": "1172ed1ceac3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "NeurIPS"
+    },
+    {
+     "kind": "chip",
+     "text": "زیست‌شناسی",
+     "at": "زیست‌شناسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ساخت ابزار دقیق",
+     "icon": "code",
+     "tone": "ok",
+     "at": "ساختن"
+    },
+    {
+     "kind": "box",
+     "text": "سرهم کردن قطعات",
+     "sub": "کم‌فایده",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "سرهم"
+    },
+    {
+     "kind": "box",
+     "text": "نتیجه سریع",
+     "sub": "کنار گذاشته می‌شود",
+     "icon": "clock",
+     "at": "سریع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "کم‌فایده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پروتئین",
+     "at": "پروتئین"
+    },
+    {
+     "kind": "box",
+     "text": "ژنومیک",
+     "at": "ژنومیک"
+    },
+    {
+     "kind": "box",
+     "text": "تک‌سلولی",
+     "at": "تک‌سلولی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اصلاح معیارها",
+     "sub": "انتشار و ارزیابی",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "اصلاح"
+    },
+    {
+     "kind": "chip",
+     "text": "نتایج منفی",
+     "at": "منفی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "اصلاح"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جا افتادن غذا",
+     "icon": "clock",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "جایزه زودکاری",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "زودتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "زودتر"
+    }
+   ]
+  }
+ ]
+}

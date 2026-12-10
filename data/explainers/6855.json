@@ -1,0 +1,163 @@
+{
+ "v": 1,
+ "src": "b875ea3cae5e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Coatl-1",
+     "tone": "accent",
+     "at": "Coatl-1"
+    },
+    {
+     "kind": "box",
+     "text": "Recension AI",
+     "icon": "company",
+     "at": "Recension"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۲ هزار دلار",
+     "tone": "ok",
+     "at": "۱۲"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۹ نوع داده",
+     "sub": "از متن تا DNA",
+     "icon": "data",
+     "at": "۹"
+    },
+    {
+     "kind": "box",
+     "text": "فهم همزمان",
+     "sub": "متن و زیستی",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۲ هزار دلار",
+     "sub": "هزینه",
+     "tone": "accent",
+     "at": "۱۲"
+    },
+    {
+     "kind": "number",
+     "text": "۱۶۰ میلیارد",
+     "sub": "توکن کل",
+     "at": "۱۶۰"
+    },
+    {
+     "kind": "number",
+     "text": "۴۲ میلیارد",
+     "sub": "DNA و RNA",
+     "at": "۴۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۴۲"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GENERator-v2",
+     "sub": "تخصصی ژن",
+     "icon": "model",
+     "at": "GENERator"
+    },
+    {
+     "kind": "box",
+     "text": "Fable 5.2",
+     "sub": "تخصصی پروتئین",
+     "icon": "model",
+     "at": "Fable"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "AlphaFold",
+     "sub": "استاندارد ساختار",
+     "icon": "model",
+     "tone": "accent",
+     "at": "AlphaFold"
+    },
+    {
+     "kind": "box",
+     "text": "ESM2 3B",
+     "sub": "برتر در امتیاز",
+     "icon": "model",
+     "at": "ESM2"
+    },
+    {
+     "kind": "box",
+     "text": "Llama 3.2",
+     "sub": "برتر در متن",
+     "icon": "model",
+     "at": "Llama"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "نمی‌رسه"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "زبان طبیعی",
+     "sub": "+ داده زیستی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "زبان"
+    },
+    {
+     "kind": "box",
+     "text": "پل بین رشته‌ها",
+     "tone": "ok",
+     "at": "رشته‌ها"
+    }
+   ]
+  }
+ ]
+}
