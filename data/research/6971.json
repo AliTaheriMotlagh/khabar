@@ -13,6 +13,12 @@
    "date": "2026-11-12T10:06:00+00:00"
   },
   {
+   "title": "Anthropic lets companies run Claude’s agent service on their own servers",
+   "site": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-self-hosted-claude-managed-agents",
+   "date": "2026-11-12T11:06:00+00:00"
+  },
+  {
    "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock in public preview",
    "site": "Crypto Briefing",
    "url": "https://cryptobriefing.com/claude-managed-agents-amazon-bedrock/",
@@ -22,10 +28,53 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "diablomike20/Claude-Haiku-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Haiku-5.5",
+   "downloads": 379,
+   "likes": 0,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "کلود هایکو ۵.۵",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-09T19:17:13+00:00",
+ "at": "2026-12-10T05:09:31+00:00",
  "q": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکتی آمریکایی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است که از مارس ۲۰۲۳ به‌عنوان چت‌بات عرضه شدند.",
+  "questions": [
+   {
+    "q": "مکانیزم دقیق توقف خودکار ایجنت‌ها پس از سه هشدار چیست؟",
+    "search": "Claude Managed Agents self-hosted auto-stop mechanism"
+   },
+   {
+    "q": "مدل Claude Haiku 5.5 چه ویژگی‌هایی برای تشخیص ریسک دارد؟",
+    "search": "Claude Haiku 5.5 risk detection capabilities"
+   },
+   {
+    "q": "شرایط دقیق واجد شرایط بودن سازمان‌ها برای استفاده از این بتا چیست؟",
+    "search": "Claude Managed Agents self-hosted beta eligibility criteria"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4b70e0e9f870"
+ }
 }

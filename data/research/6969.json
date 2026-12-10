@@ -1,10 +1,28 @@
 {
  "coverage": [
   {
-   "title": "Unlimited SVG vs Ideogram 4.6: Editable Code or Pixels",
+   "title": "Ideogram 4.6 Dev: Open Weights and a 3.6-Second 2K Image",
    "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Sa3owRUVGQTZEZTNMc0FMc2VodEhtMjM3REZKekVIMnh6VkZSMjBMWG4tRXZJZWZrVWtNR2k1X1lTellRUzRzbGNudEZEZzh0UDBmTHVhRnNHcVdXTE90bE9KLWdqUl81VG5fMQ?oc=5",
-   "date": "2026-12-04T17:17:59+00:00"
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TeHFDMFFaTGI2ODhkcGhTZzZwVndCc1M5RDBDOGNCU2VQNU1NN1NRVl9jVm55R2pReFdVckR6YkVBWEpmMEJ5dnJkNXhXZFhmSHZzdHZhS1psQml0b1AtZUVHa09QMWU1SlBoSTg2WG80Ym9RRTJmMFZLOUU?oc=5",
+   "date": "2026-12-09T20:58:04+00:00"
+  },
+  {
+   "title": "Ideogram 4.6 Dev Open Weights: License, Size, How to Run",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOExnZ1k5bVRfdDY3SnNtaUFpWi1salVjVi1WekxJdnMyRDJXWEMxenpmM2IwRXJTalVFNWc5eVhDXzY0cjVUYkhUaDFiZEhWdU5vemd2c0JkREtOUDBJVVd4R3d2VV91Tzh3eDhJTy00dV9FcGhBallPZndBb1h6d3o5RXBOTGw2dFY2X0tfZWp3cUVXcTdBa3QtaG11SDdwdzJUS1Y2MVgxTmlOa2hYY1BWZkE3NERRVG52VWhlelY?oc=5",
+   "date": "2026-12-09T00:00:00+00:00"
+  },
+  {
+   "title": "Ideogram announces 4.6 Dev, its open-weight image editing model",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sbF9xb2dCTjJpU3JWV0l1X25oeThQOVB0d2EySS1VY3JmUWdEVThLM1FpbnZXbEtPUDdCX0lGWng3T3NG?oc=5",
+   "date": "2026-12-09T17:36:42+00:00"
+  },
+  {
+   "title": "Ideogram releases local image-editing weights with a $1 million commercial-use cap",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1ZpSWpLVmw0X0NndjhGWS1kZkVsSGh6dC1ieGpKWlJPaWJzTTdLTG5HaExpWlJrTkk1M0hDTnNnNXlOYzFBUGs3dC1tVEhIRk1rcUhKMjJTNlBFek9XQWlEcTRaQzlvbmc3SkZSRFVZMlVubm4wR0I5M3hUTlh0N0NtOV9qTGl0VC12azZGZEYwVUZDY3VwYlRXNW55YlppdVRhdXQyVGZjQ0JaOFZqbXlwbUNIZw?oc=5",
+   "date": "2026-12-10T00:13:00+00:00"
   }
  ],
  "discuss": [],
@@ -15,13 +33,13 @@
    "id": "ideogram-ai/Ideogram-4.6-dev",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "downloads": 106,
-   "likes": 87,
+   "likes": 340,
    "task": "image-to-image"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-09T18:34:30+00:00",
+ "at": "2026-12-10T05:11:17+00:00",
  "q": "Introducing our new open image model: Ideogram 4.6 Dev.",
  "errors": []
 }
