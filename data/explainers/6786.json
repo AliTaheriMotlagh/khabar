@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "src": "2bddfb523a3b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پژوهشگر MIT",
+     "sub": "رمزنگاری",
+     "icon": "user"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گمانه‌زنی",
+     "sub": "شکستن رمزنگاری",
+     "icon": "lock",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "تست پیش‌دستانه",
+     "sub": "با قوی‌ترین مدل‌ها",
+     "icon": "code",
+     "tone": "ok"
+    },
+    {
+     "kind": "box",
+     "text": "محکم‌کاری",
+     "sub": "قبل از حمله",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "محکمن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بیفتیم"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "ببینیم"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "یافتن ضعف",
+     "sub": "زودتر",
+     "icon": "money",
+     "tone": "ok",
+     "at": "ضعف‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مطمئن شدن",
+     "sub": "از استحکام",
+     "icon": "chart",
+     "at": "استحکامشون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "پیدا"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "این"
+    },
+    {
+     "kind": "box",
+     "text": "منفعت عموم",
+     "sub": "مثل آب و برق",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "عمومیه"
+    },
+    {
+     "kind": "box",
+     "text": "حمایت دولت",
+     "sub": "بودجه و نظارت",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "دولت‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "باید"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فقط سرعت",
+     "sub": "خطرناک",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "سرعت"
+    },
+    {
+     "kind": "box",
+     "text": "پلن جایگزین",
+     "sub": "B و C",
+     "icon": "code",
+     "tone": "ok",
+     "at": "جایگزینی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "فقط"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "RESI",
+     "tone": "accent",
+     "at": "RESI"
+    },
+    {
+     "kind": "box",
+     "text": "ایمنی ابرهوش",
+     "sub": "قبل از اجرا",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "ایمنی"
+    },
+    {
+     "kind": "stamp",
+     "text": "تضمین",
+     "tone": "ok",
+     "at": "تضمین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "بررسی"
+    }
+   ]
+  }
+ ]
+}

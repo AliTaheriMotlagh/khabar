@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "3e1509c65542",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "AdamHoltererer",
+     "tone": "accent",
+     "at": "AdamHoltererer"
+    },
+    {
+     "kind": "box",
+     "text": "تیم استنتاج",
+     "sub": "شرکت میسترال",
+     "icon": "code",
+     "at": "تیم"
+    },
+    {
+     "kind": "stamp",
+     "text": "تحسین شد",
+     "tone": "ok",
+     "at": "تحسین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "کار درست",
+     "sub": "تعریف کاربر",
+     "tone": "ok",
+     "at": "درسته"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات نامشخص",
+     "tone": "bad"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "ed4009af73da",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "P=NP",
+     "sub": "ثابت شود",
+     "icon": "code",
+     "at": "P=NP"
+    },
+    {
+     "kind": "stamp",
+     "text": "امن است",
+     "tone": "ok",
+     "at": "امن"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اثبات الگوریتمی",
+     "sub": "ممکن نباشد",
+     "tone": "bad",
+     "at": "الگوریتمی"
+    },
+    {
+     "kind": "box",
+     "text": "کلید ۲۵۶ بیتی",
+     "sub": "باز شود",
+     "icon": "lock",
+     "at": "۲۵۶"
+    },
+    {
+     "kind": "box",
+     "text": "۲ به توان ۹۶",
+     "sub": "مرحله",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۹۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "باز"
+    }
+   ]
+  }
+ ]
+}

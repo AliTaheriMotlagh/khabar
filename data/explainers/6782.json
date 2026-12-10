@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "5cb34edb619e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "استیون بارتلت",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "رونق هوش مصنوعی",
+     "icon": "chart",
+     "at": "رونق"
+    },
+    {
+     "kind": "stamp",
+     "text": "دو شرکت",
+     "tone": "ok",
+     "at": "دو"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "استیو آیزمن",
+     "sub": "پیش‌بینی سقوط ۲۰۰۸",
+     "icon": "user",
+     "at": "آیزمن"
+    },
+    {
+     "kind": "box",
+     "text": "ویدیو توضیح",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "دو شرکت",
+     "tone": "bad",
+     "at": "دو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "توضیح"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "وابسته"
+    }
+   ]
+  }
+ ]
+}
