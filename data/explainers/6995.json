@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "src": "eb200396a6de",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "MAI Code 2.1",
+     "sub": "مایکروسافت",
+     "icon": "code",
+     "tone": "accent",
+     "at": "MAI"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.2 Astra",
+     "sub": "نسخه Max",
+     "icon": "code",
+     "at": "Astra"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۳",
+     "sub": "امتیاز",
+     "tone": "ok",
+     "at": "۵۳"
+    },
+    {
+     "kind": "number",
+     "text": "۵۲ سنت",
+     "sub": "هزینه",
+     "tone": "ok",
+     "at": "۵۲"
+    },
+    {
+     "kind": "number",
+     "text": "۵.۱۲ دلار",
+     "sub": "هزینه قبلی",
+     "tone": "bad",
+     "at": "۵.۱۲"
+    },
+    {
+     "kind": "stamp",
+     "text": "۹۰٪ ارزان‌تر",
+     "tone": "ok",
+     "at": "۹۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۵۳"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۵۲"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۵.۱۲"
+    }
+   ]
+  }
+ ]
+}

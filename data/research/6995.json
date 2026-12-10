@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.2-astra-seed1",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
+   "downloads": 284,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "مایکروسافت",
+   "lang": "fa",
+   "title": "مایکروسافت",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA",
+   "text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-10T18:36:17+00:00",
+ "q": "ok what In the benchmark MAI Code 2.1 is approximately 90 cheaper than Astra",
+ "errors": [],
+ "brief": {
+  "background": "مایکروسافت یک شرکت فناوری چندملیتی آمریکایی با دفتر مرکزی در ردموند، ایالت واشینگتن است.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.2 Astra چیست و چه شرکتی آن را توسعه داده است؟",
+    "search": "GPT-6.2 Astra developer company"
+   },
+   {
+    "q": "چرا قیمت API مدل MAI Code 2.1 با نرخ تشویقی محاسبه شده است؟",
+    "search": "MAI Code 2.1 API incentive pricing"
+   },
+   {
+    "q": "آیا مدل MAI Code 2.1 در حال حاضر دسترسی عمومی دارد؟",
+    "search": "MAI Code 2.1 public API availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "943e34851052"
+ }
+}
