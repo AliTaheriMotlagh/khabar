@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "04c8f6a5a21b",
+ "src": "a0d53a4fae4d",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 2,
  "scenes": [
@@ -18,8 +18,7 @@
      "kind": "box",
      "text": "دسته عینک",
      "sub": "بدون دوربین",
-     "icon": "globe",
-     "at": "عینک"
+     "icon": "globe"
     },
     {
      "kind": "stamp",
@@ -35,40 +34,35 @@
    "els": [
     {
      "kind": "box",
-     "text": "پیش‌فروش",
-     "sub": "۴۸ ساعت",
-     "icon": "clock",
-     "tone": "accent",
-     "at": "۴۸"
+     "text": "تکون لب‌ها",
+     "icon": "user",
+     "at": "لب‌ها"
     },
     {
      "kind": "box",
-     "text": "۹۹ دلار",
-     "sub": "پیش‌پرداخت",
-     "icon": "money",
-     "at": "۹۹"
+     "text": "امواج رادیویی",
+     "icon": "bolt",
+     "at": "رادیویی"
     },
     {
      "kind": "box",
-     "text": "مک",
-     "sub": "اول راه",
-     "icon": "device",
-     "at": "مک"
+     "text": "هوش مصنوعی",
+     "icon": "code",
+     "tone": "accent"
     },
     {
      "kind": "box",
-     "text": "مجوز FCC",
-     "sub": "۲۰۲۷",
+     "text": "تایپ بی‌صدا",
      "icon": "doc",
-     "tone": "bad",
-     "at": "FCC"
+     "tone": "ok",
+     "at": "تایپ"
     }
    ],
    "acts": [
     {
      "do": "flow",
      "target": 4,
-     "at": "منوط"
+     "at": "تایپ"
     }
    ]
   }

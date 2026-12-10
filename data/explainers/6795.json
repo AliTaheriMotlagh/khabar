@@ -1,0 +1,149 @@
+{
+ "v": 1,
+ "src": "450346ab9cf6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Optimized-Persian-LLM",
+     "tone": "accent",
+     "at": "Optimized-Persian-LLM"
+    },
+    {
+     "kind": "chip",
+     "text": "Gemma2",
+     "at": "Gemma2"
+    },
+    {
+     "kind": "stamp",
+     "text": "سرعت بالا",
+     "tone": "ok",
+     "at": "سرعت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "موتور Gemma2",
+     "icon": "chip",
+     "at": "موتور"
+    },
+    {
+     "kind": "box",
+     "text": "جاده‌های فارسی",
+     "sub": "تیون شده",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "فارسی"
+    },
+    {
+     "kind": "box",
+     "text": "Iman-Pars-Turbo-2B",
+     "sub": "نسخه ۷",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Iman-Pars-Turbo-2B"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۶",
+     "sub": "لایه",
+     "at": "۲۶"
+    },
+    {
+     "kind": "box",
+     "text": "فیلتر فارسی",
+     "sub": "جلوگیری از انگلیسی",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "فارسی"
+    },
+    {
+     "kind": "box",
+     "text": "کدها و فرمول",
+     "sub": "درست نگه‌داری",
+     "icon": "code",
+     "at": "کدها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کلمه‌ها"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "number",
+     "text": "۳۴.۳",
+     "sub": "توکن بر ثانیه",
+     "tone": "accent",
+     "at": "۳۴.۳"
+    },
+    {
+     "kind": "number",
+     "text": "۴۲۹۳.۱",
+     "sub": "توکن بر ثانیه",
+     "tone": "ok",
+     "at": "۴۲۹۳.۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۳۴.۳"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۴۲۹۳.۱"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چت‌بات و محتوا",
+     "sub": "مناسب",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "چت‌بات"
+    },
+    {
+     "kind": "stamp",
+     "text": "Apache-2.0",
+     "at": "Apache-2.0"
+    }
+   ]
+  }
+ ]
+}

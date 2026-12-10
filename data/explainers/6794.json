@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "src": "fa3247ff9beb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "تحلیل رمزنگاری",
+     "at": "رمزنگاری"
+    },
+    {
+     "kind": "stamp",
+     "text": "منتظر اعلام"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پستش"
+    },
+    {
+     "kind": "box",
+     "text": "پرامپت به کلود",
+     "sub": "منبع اصلی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "پرامپت"
+    },
+    {
+     "kind": "box",
+     "text": "نه دربارهٔ RSA",
+     "sub": "تأکید کاربر",
+     "tone": "ok",
+     "at": "RSA"
+    }
+   ]
+  }
+ ]
+}

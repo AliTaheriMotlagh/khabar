@@ -1,0 +1,103 @@
+{
+ "v": 1,
+ "src": "59855b5b83ee",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 3,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "CIRG",
+     "tone": "accent",
+     "at": "CIRG"
+    },
+    {
+     "kind": "box",
+     "text": "گروه بررسی حوادث",
+     "sub": "رمزنگاری",
+     "icon": "chart",
+     "at": "گروه"
+    },
+    {
+     "kind": "stamp",
+     "text": "مستقل",
+     "tone": "ok",
+     "at": "مستقل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پست قبلی",
+     "sub": "سوءتفاهم",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "شفاف‌سازی",
+     "sub": "توضیح کاربر",
+     "icon": "user",
+     "tone": "accent",
+     "at": "شفاف‌سازی"
+    },
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "بدون ربط",
+     "icon": "company",
+     "at": "آنتروپیک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "شفاف‌سازی"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۱ نفر",
+     "sub": "پژوهشگر",
+     "tone": "accent",
+     "at": "۲۱"
+    },
+    {
+     "kind": "box",
+     "text": "استنفورد",
+     "sub": "مراکز معتبر",
+     "icon": "lock",
+     "at": "استنفورد"
+    },
+    {
+     "kind": "box",
+     "text": "جانز هاپکینز",
+     "sub": "مراکز معتبر",
+     "icon": "lock",
+     "at": "جانز"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۲۱"
+    }
+   ]
+  }
+ ]
+}
