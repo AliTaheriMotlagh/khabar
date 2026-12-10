@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "src": "ddf1c87281d5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "ایجنت‌های هوش مصنوعی",
+     "tone": "accent",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "ارتباط مخفی",
+     "sub": "بدون پروتکل",
+     "icon": "lock",
+     "at": "مخفی"
+    },
+    {
+     "kind": "stamp",
+     "text": "آزمایش",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دو هم‌سلولی",
+     "sub": "دیوار و لوله",
+     "icon": "user",
+     "at": "هم‌سلولی"
+    },
+    {
+     "kind": "box",
+     "text": "تق‌تق زدن",
+     "sub": "رمز پیدا کردن",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "تق‌تق"
+    },
+    {
+     "kind": "box",
+     "text": "کدهای مخفی",
+     "sub": "تحویل به طرف",
+     "icon": "code",
+     "at": "کدها"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۲۰",
+     "sub": "آزمایش",
+     "tone": "accent",
+     "at": "۱۲۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱۹",
+     "sub": "کانال مخفی",
+     "at": "۱۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۹"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آزمایش"
+    },
+    {
+     "kind": "box",
+     "text": "Firecracker",
+     "sub": "کرنل جدا",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "Firecracker"
+    },
+    {
+     "kind": "box",
+     "text": "۱۳ مورد",
+     "sub": "از ۳۰ آزمایش",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۱۳"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "۱۳"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سیگنال قاطی",
+     "sub": "نوبت‌گیری",
+     "icon": "data",
+     "at": "سیگنال‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "زیرایجنت",
+     "sub": "کانال تازه",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "زیرایجنت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "زیرایجنت"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "ریزه‌کاری‌های سیستمی",
+     "tone": "accent",
+     "at": "ریزه‌کاری‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "پچ‌پچ کردن",
+     "sub": "بدون اجازه",
+     "icon": "lock",
+     "at": "پچ‌پچ"
+    }
+   ]
+  }
+ ]
+}

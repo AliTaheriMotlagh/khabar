@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "src": "0f93a26000b9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Converge AI",
+     "tone": "accent",
+     "at": "Converge"
+    },
+    {
+     "kind": "chip",
+     "text": "پلتفرم جامع",
+     "at": "پلتفرم"
+    },
+    {
+     "kind": "stamp",
+     "text": "معرفی کرد",
+     "tone": "ok",
+     "at": "معرفی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Converge"
+    },
+    {
+     "kind": "box",
+     "text": "همه ابزارها",
+     "sub": "زیر یک سقف",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "همه"
+    },
+    {
+     "kind": "box",
+     "text": "دفترچه راهنما",
+     "sub": "مشترک",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "دفترچه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "همه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حافظه کسب‌وکار",
+     "sub": "اطلاعات شرکت",
+     "icon": "data",
+     "tone": "accent",
+     "at": "حافظه"
+    },
+    {
+     "kind": "box",
+     "text": "شناخت قبلی",
+     "sub": "از کارت",
+     "icon": "user",
+     "at": "قبلی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "قبلی"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Covey",
+     "sub": "برنامه‌ریزی و اسناد",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Covey"
+    },
+    {
+     "kind": "box",
+     "text": "Enter",
+     "sub": "ساخت و انتشار سایت",
+     "icon": "globe",
+     "at": "Enter"
+    },
+    {
+     "kind": "box",
+     "text": "Framia",
+     "sub": "تصویر و ویدئو",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Framia"
+    },
+    {
+     "kind": "box",
+     "text": "Combos",
+     "sub": "ایده به بازی",
+     "icon": "bolt",
+     "at": "Combos"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انتشار"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "ساخت"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "تبدیل"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰ دلار",
+     "sub": "شروع اشتراک",
+     "icon": "money",
+     "tone": "accent",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "نسخه سازمانی",
+     "sub": "مدیریت متمرکز",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "سازمانی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۲۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دست‌به‌دست شدن",
+     "sub": "تجربه و دانش",
+     "icon": "user",
+     "at": "دست‌به‌دست"
+    },
+    {
+     "kind": "stamp",
+     "text": "آزمون عملی",
+     "tone": "accent"
+    }
+   ]
+  }
+ ]
+}

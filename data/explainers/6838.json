@@ -1,0 +1,194 @@
+{
+ "v": 1,
+ "src": "e1f1c8324438",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GLM-5.4",
+     "tone": "accent",
+     "at": "GLM-5.4"
+    },
+    {
+     "kind": "box",
+     "text": "شرکت Z.ai",
+     "icon": "company",
+     "at": "Z.ai"
+    },
+    {
+     "kind": "stamp",
+     "text": "قیمت ثابت",
+     "tone": "ok",
+     "at": "قیمت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GLM-5.3",
+     "sub": "قیمت قبلی",
+     "icon": "doc",
+     "at": "GLM-5.3"
+    },
+    {
+     "kind": "box",
+     "text": "GLM-5.4",
+     "sub": "همون قیمت",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "GLM-5.4"
+    },
+    {
+     "kind": "box",
+     "text": "لوپ ترنسفورمر",
+     "sub": "۲۸ لایه دو دور",
+     "icon": "clock",
+     "at": "لوپ"
+    },
+    {
+     "kind": "box",
+     "text": "عمیق‌تر فکر کنه",
+     "tone": "ok",
+     "at": "فکر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "لوپ"
+    },
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "فکر"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "متن",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "متن"
+    },
+    {
+     "kind": "box",
+     "text": "تصویر",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "ویدیو",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "فایل",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "فایل"
+    },
+    {
+     "kind": "number",
+     "text": "۱ میلیون",
+     "sub": "توکن ورودی",
+     "tone": "accent",
+     "at": "۱"
+    },
+    {
+     "kind": "number",
+     "text": "۱۲۸ هزار",
+     "sub": "توکن خروجی",
+     "at": "۱۲۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 6,
+     "at": "۱۲۸"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های ۲ تا ۳ تریلیون",
+     "sub": "پارامتر",
+     "icon": "chart",
+     "at": "۲"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "sub": "چندمرحله‌ای",
+     "icon": "code",
+     "tone": "ok",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌سازی سه‌بعدی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "سه‌بعدی"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "فکر کردن ماراتنی",
+     "sub": "عیب مدل",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "فکر"
+    },
+    {
+     "kind": "box",
+     "text": "کارهای ساده",
+     "sub": "کاهش تلاش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ساده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "ماراتنی"
+    }
+   ]
+  }
+ ]
+}
