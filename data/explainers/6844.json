@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "b6a6565f9983",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "CultureCrave",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "اینستاگرام",
+     "at": "اینستاگرام"
+    },
+    {
+     "kind": "stamp",
+     "text": "محدود و حذف",
+     "tone": "bad",
+     "at": "محدود"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بدون اعلام",
+     "tone": "bad",
+     "at": "اعلام"
+    },
+    {
+     "kind": "box",
+     "text": "محدود دیده‌شدن",
+     "tone": "bad",
+     "at": "محدود"
+    },
+    {
+     "kind": "box",
+     "text": "بدون برچسب",
+     "tone": "bad",
+     "at": "برچسب"
+    },
+    {
+     "kind": "box",
+     "text": "حذف از پیشنهادها",
+     "tone": "bad",
+     "at": "حذف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "محدود"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "حذف"
+    }
+   ]
+  }
+ ]
+}

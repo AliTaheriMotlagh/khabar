@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "src": "84c74fab8724",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "حمله ایجنت هوش مصنوعی",
+     "tone": "accent",
+     "at": "ایجنت"
+    },
+    {
+     "kind": "box",
+     "text": "پرپلکسیتی",
+     "sub": "هدف حمله",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "پرپلکسیتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ایجنت خودکار",
+     "sub": "مهاجم",
+     "icon": "robot",
+     "tone": "bad",
+     "at": "ایجنت"
+    },
+    {
+     "kind": "box",
+     "text": "کلیدهای آمازون",
+     "sub": "هدف نهایی",
+     "icon": "money",
+     "tone": "bad",
+     "at": "آمازون"
+    },
+    {
+     "kind": "box",
+     "text": "پورت‌های باز",
+     "sub": "بدون احراز هویت",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "بازه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "باز"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴۸ هزار",
+     "sub": "درخواست در ۱۳ دقیقه",
+     "tone": "accent",
+     "at": "۴۸"
+    },
+    {
+     "kind": "number",
+     "text": "۲۹۰",
+     "sub": "پروکسی",
+     "at": "۲۹۰"
+    },
+    {
+     "kind": "box",
+     "text": "Cairn",
+     "sub": "ابزار متن‌باز",
+     "icon": "code",
+     "at": "Cairn"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۴۸"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پرپلکسیتی",
+     "sub": "کلیدها حفظ شد",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "پرپلکسیتی"
+    },
+    {
+     "kind": "box",
+     "text": "دو شرکت دیگر",
+     "sub": "دسترسی OAuth",
+     "icon": "code",
+     "tone": "bad",
+     "at": "شرکت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "جا‌مانده"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "رعایت اصول پایه",
+     "sub": "حیاتیه",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "حیاتیه"
+    }
+   ]
+  }
+ ]
+}

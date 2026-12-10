@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "src": "68ad0b38642a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini 4 Live",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "chip",
+     "text": "گوگل",
+     "at": "گوگل"
+    },
+    {
+     "kind": "stamp",
+     "text": "سرعت بالا",
+     "tone": "ok",
+     "at": "سرعت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Live",
+     "sub": "مکالمه زنده",
+     "icon": "device",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Live Translate",
+     "sub": "ترجمه آنی",
+     "icon": "globe",
+     "at": "Translate"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "Live"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳ برابر",
+     "sub": "سریع‌تر",
+     "tone": "ok",
+     "at": "۳"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۳۹ ثانیه",
+     "sub": "شروع صدا",
+     "tone": "accent",
+     "at": "۰.۳۹"
+    },
+    {
+     "kind": "number",
+     "text": "۷۹.۶ درصد",
+     "sub": "امتیاز Tau Voice",
+     "at": "۷۹.۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۰.۳۹"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۷۰ زبان",
+     "sub": "پشتیبانی",
+     "icon": "globe",
+     "at": "۷۰"
+    },
+    {
+     "kind": "box",
+     "text": "۱.۸۳ ثانیه",
+     "sub": "زمان انتظار",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "۱.۸۳"
+    },
+    {
+     "kind": "box",
+     "text": "کاهش اکو",
+     "sub": "روان‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "اکو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نصف"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اپ Gemini",
+     "sub": "گوگل ترنسلیت",
+     "icon": "device",
+     "at": "اپ"
+    },
+    {
+     "kind": "box",
+     "text": "عینک هوشمند",
+     "sub": "۱۰ دسامبر",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "عینک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "عینک"
+    }
+   ]
+  }
+ ]
+}
