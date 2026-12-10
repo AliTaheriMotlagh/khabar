@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "src": "c1a549995cb9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Hermes",
+     "tone": "accent",
+     "at": "Hermes"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت معماری",
+     "sub": "تیم NousResearch",
+     "icon": "code",
+     "at": "معماری"
+    },
+    {
+     "kind": "stamp",
+     "text": "DGX Station",
+     "tone": "ok",
+     "at": "DGX"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیش‌طرح پروژه",
+     "icon": "doc",
+     "at": "پیش‌طرح"
+    },
+    {
+     "kind": "box",
+     "text": "بدون کلاد",
+     "sub": "روی دستگاه",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "بدون"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای کامل",
+     "sub": "صفر تا صد",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تراشه GB300",
+     "sub": "ویندوز روی آرم",
+     "icon": "chip",
+     "at": "GB300"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای لوکال",
+     "sub": "مدل‌های وزن‌باز",
+     "icon": "device",
+     "tone": "accent",
+     "at": "لوکال"
+    },
+    {
+     "kind": "box",
+     "text": "نرم‌افزار مهندسی",
+     "sub": "خودکار",
+     "icon": "code",
+     "tone": "ok",
+     "at": "مهندسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "اجرا"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "دمو"
+    },
+    {
+     "kind": "box",
+     "text": "Rhino و FreeCAD",
+     "sub": "مدل‌سازی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "Rhino"
+    },
+    {
+     "kind": "box",
+     "text": "SAP2000",
+     "sub": "بررسی سازه",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "SAP2000"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "انجام"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خروجی IFC",
+     "sub": "هفت نقشه A2",
+     "icon": "doc",
+     "at": "IFC"
+    },
+    {
+     "kind": "box",
+     "text": "داده روی سیستم",
+     "sub": "۷۴۸ گیگ حافظه",
+     "tone": "ok",
+     "at": "سیستم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "آماده"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "طرح مفهومی",
+     "sub": "بررسی متخصص",
+     "icon": "model",
+     "at": "مفهومی"
+    },
+    {
+     "kind": "box",
+     "text": "طراحی نهایی",
+     "sub": "تایید مهندسی",
+     "tone": "bad",
+     "at": "نهایی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "نهایی"
+    }
+   ]
+  }
+ ]
+}

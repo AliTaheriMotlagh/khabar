@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "05b3164d7725",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Slopaganda",
+     "tone": "accent",
+     "at": "Slopaganda"
+    },
+    {
+     "kind": "stamp",
+     "text": "واژه سال ۲۰۲۶",
+     "tone": "ok",
+     "at": "۲۰۲۶"
+    },
+    {
+     "kind": "box",
+     "text": "آکسفورد",
+     "sub": "انتخاب‌کننده",
+     "at": "آکسفورد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "SLOP",
+     "sub": "حروف سبز روی گل",
+     "tone": "accent",
+     "at": "SLOP"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی مولد",
+     "sub": "سازنده پروپاگاندا",
+     "icon": "robot",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "SLOP"
+    }
+   ]
+  }
+ ]
+}

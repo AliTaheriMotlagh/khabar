@@ -1,0 +1,215 @@
+{
+ "v": 1,
+ "src": "d195a6ad95d2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰ میلیارد دلار",
+     "sub": "جذب سرمایه",
+     "at": "۲۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۲۵ تریلیون",
+     "sub": "ارزش‌گذاری",
+     "tone": "bad",
+     "at": "۱.۲۵"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "عرضه اولیه موفق",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "stamp",
+     "text": "سخت‌تر",
+     "tone": "bad",
+     "at": "سخت‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "سخت‌تر"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۳۰ میلیارد دلار",
+     "sub": "هدف اولیه",
+     "icon": "money",
+     "at": "۳۰"
+    },
+    {
+     "kind": "box",
+     "text": "۱.۴ تریلیون",
+     "sub": "ارزش اولیه",
+     "icon": "chart",
+     "at": "۱.۴"
+    },
+    {
+     "kind": "box",
+     "text": "۲۰ میلیارد دلار",
+     "sub": "هدف نهایی",
+     "icon": "money",
+     "tone": "bad",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "۱.۲۵ تریلیون",
+     "sub": "ارزش نهایی",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۱.۲۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "۳۰"
+    },
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "۱.۴"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۲۰"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آنتروپیک",
+     "sub": "۱۰۰ میلیارد دلار",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "بزرگ‌ترین بازنده",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "OpenAI"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "OpenAI"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۳.۵ میلیارد دلار",
+     "sub": "زیان OpenAI",
+     "tone": "bad",
+     "at": "۱۳.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۵۶۷ میلیون دلار",
+     "sub": "زیان آنتروپیک",
+     "tone": "ok",
+     "at": "۵۶۷"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۴ تریلیون",
+     "sub": "ارزش آنتروپیک",
+     "tone": "ok",
+     "at": "۱.۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۱.۴"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رقیب دست‌پر",
+     "sub": "از بورس",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "رقیب"
+    },
+    {
+     "kind": "box",
+     "text": "خرج سنگین",
+     "sub": "خودِ شرکت",
+     "icon": "money",
+     "tone": "bad",
+     "at": "خرج"
+    },
+    {
+     "kind": "stamp",
+     "text": "راضی نمی‌شن",
+     "tone": "bad",
+     "at": "راضی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "راضی"
+    }
+   ]
+  }
+ ]
+}
