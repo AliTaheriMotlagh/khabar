@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "src": "700873edbc03",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "مهم‌ترین حرکت",
+     "tone": "ok",
+     "at": "مهم‌ترین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "هاگینگ‌فیس"
+    },
+    {
+     "kind": "box",
+     "text": "جریان متن‌باز",
+     "sub": "شتاب گرفته",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "شتاب"
+    },
+    {
+     "kind": "chip",
+     "text": "نه تماشاگر",
+     "tone": "ok",
+     "at": "تماشاگر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "شتاب"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳ میلیون",
+     "sub": "مدل عمومی",
+     "tone": "accent",
+     "at": "۳"
+    },
+    {
+     "kind": "number",
+     "text": "۱ میلیون",
+     "sub": "دیتاست",
+     "at": "۱"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۵ میلیون",
+     "sub": "Space",
+     "at": "۱.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۱۵ برابر",
+     "sub": "دیتاست رباتیک",
+     "tone": "ok",
+     "at": "۱۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۳"
+    },
+    {
+     "do": "highlight",
+     "target": 4,
+     "at": "۱۵"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های متن‌باز",
+     "icon": "model",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "رقبای بسته",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "بسته"
+    },
+    {
+     "kind": "box",
+     "text": "هزینه کمتر",
+     "sub": "یک‌دهم",
+     "icon": "money",
+     "tone": "ok",
+     "at": "هزینه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "عقبن"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "هزینه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مقالات باز",
+     "sub": "۳ به ۱",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "باز"
+    },
+    {
+     "kind": "box",
+     "text": "مقالات بسته",
+     "icon": "chart",
+     "at": "بسته"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۳"
+    },
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "فاصله"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "آشپزخانه عمومی",
+     "sub": "شلوغ‌تر",
+     "icon": "company",
+     "tone": "ok",
+     "at": "عمومی"
+    },
+    {
+     "kind": "box",
+     "text": "رستوران‌های بسته",
+     "icon": "lock",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "عمومی"
+    }
+   ]
+  }
+ ]
+}

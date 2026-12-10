@@ -1,0 +1,104 @@
+{
+ "v": 1,
+ "src": "16e263dbbbb2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Nemotron 4",
+     "tone": "accent",
+     "at": "Nemotron"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "انویدیا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکسی"
+    },
+    {
+     "kind": "box",
+     "text": "Super 4",
+     "sub": "سوپر سایز",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Super"
+    },
+    {
+     "kind": "chip",
+     "text": "پست @llm_wizard",
+     "at": "پست"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "Super"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Super 4",
+     "sub": "۴۲۰ میلیارد",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Super"
+    },
+    {
+     "kind": "stamp",
+     "text": "به‌زودی",
+     "at": "به‌زودی"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تاریخ عرضه",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "تاریخ"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات فنی",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 1,
+     "at": "دیده"
+    }
+   ]
+  }
+ ]
+}

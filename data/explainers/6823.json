@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "src": "e5a70c9db07f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mirai",
+     "tone": "accent",
+     "at": "میرای"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار مک",
+     "sub": "آفلاین",
+     "icon": "device",
+     "tone": "ok",
+     "at": "مک"
+    },
+    {
+     "kind": "stamp",
+     "text": "بدون کلیک",
+     "tone": "ok",
+     "at": "کلیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "میرای"
+    },
+    {
+     "kind": "box",
+     "text": "داخل سیستم‌عامل",
+     "sub": "بدون کلیک",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "داخل"
+    },
+    {
+     "kind": "chip",
+     "text": "کارراه‌انداز",
+     "tone": "ok",
+     "at": "کارراه‌انداز"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کارها"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاملاً آفلاین",
+     "sub": "روی دستگاه",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "آفلاین"
+    },
+    {
+     "kind": "box",
+     "text": "بدون کنتور",
+     "sub": "مصرف باتری",
+     "icon": "chart",
+     "at": "مصرف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "اجرا"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تراشه سیلیکون",
+     "sub": "اپل",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "سیلیکون"
+    },
+    {
+     "kind": "box",
+     "text": "macOS 27.0",
+     "sub": "نسخه‌ی بالا",
+     "icon": "code",
+     "at": "27.0"
+    },
+    {
+     "kind": "box",
+     "text": "مرحله بتا",
+     "sub": "کاستی‌ها",
+     "tone": "bad",
+     "at": "بتا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کار"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پیدا و ارسال عکس",
+     "sub": "فاکتورها",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "جواب ایمیل",
+     "sub": "ثبت نام",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "ایمیل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "ثبت"
+    }
+   ]
+  }
+ ]
+}
