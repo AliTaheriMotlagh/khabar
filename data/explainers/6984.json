@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "28ec172a985f",
+ "src": "3a36c204ea55",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 7,
  "scenes": [
@@ -15,47 +15,55 @@
      "at": "OpenAI"
     },
     {
-     "kind": "box",
-     "text": "گزارش فنی",
-     "sub": "مصرف آب و برق",
-     "icon": "doc",
-     "at": "گزارش"
+     "kind": "number",
+     "text": "۰.۳۳ وات‌ساعت",
+     "sub": "میانگین هر سوال",
+     "at": "۰.۳۳"
     },
     {
-     "kind": "chip",
-     "text": "ChatGPT",
-     "at": "ChatGPT"
+     "kind": "stamp",
+     "text": "گزارش فنی",
+     "tone": "ok",
+     "at": "گزارش"
     }
    ]
   },
   {
    "p": 1,
-   "layout": "figure",
+   "layout": "path",
    "els": [
     {
-     "kind": "image",
-     "text": "8",
-     "at": "OpenAI"
+     "kind": "box",
+     "text": "دیتاسنتر",
+     "sub": "ژوئیه ۲۰۲۶",
+     "icon": "data",
+     "at": "دیتاسنترها"
     },
     {
      "kind": "box",
-     "text": "ژوئیه ۲۰۲۶",
-     "sub": "داده‌های واقعی",
-     "icon": "clock",
-     "at": "ژوئیه"
+     "text": "آب مستقیم",
+     "sub": "خنک‌سازی",
+     "icon": "doc",
+     "at": "آب"
     },
     {
-     "kind": "stamp",
-     "text": "کمتر از تصور",
-     "tone": "ok",
-     "at": "کمتر"
+     "kind": "box",
+     "text": "آب غیرمستقیم",
+     "sub": "تولید برق",
+     "icon": "doc",
+     "at": "آب"
     }
    ],
    "acts": [
     {
-     "do": "focus",
+     "do": "flow",
      "target": 2,
-     "at": "تصور"
+     "at": "بررسی"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بررسی"
     }
    ]
   },
@@ -65,15 +73,16 @@
    "els": [
     {
      "kind": "number",
-     "text": "۰.۳۳",
-     "sub": "وات‌ساعت",
+     "text": "۰.۳۳ وات‌ساعت",
+     "sub": "سوال معمولی",
+     "tone": "ok",
      "at": "۰.۳۳"
     },
     {
      "kind": "number",
-     "text": "۲.۹",
-     "sub": "وات‌ساعت",
-     "tone": "accent",
+     "text": "۲.۹ وات‌ساعت",
+     "sub": "کارهای سنگین",
+     "tone": "bad",
      "at": "۲.۹"
     }
    ],
@@ -81,48 +90,30 @@
     {
      "do": "focus",
      "target": 2,
-     "at": "۲.۹"
+     "at": "می‌رسه"
     }
    ]
   },
   {
    "p": 3,
-   "layout": "path",
+   "layout": "figure",
    "els": [
     {
-     "kind": "box",
-     "text": "آب مستقیم",
-     "sub": "خنک‌سازی"
+     "kind": "image",
+     "text": "8",
+     "at": "اینفوگرافیکش"
     },
     {
-     "kind": "box",
+     "kind": "number",
      "text": "۰.۰۰۲ میلی‌لیتر",
-     "sub": "یه قطره کنجد",
+     "sub": "آب مستقیم میانه",
      "tone": "ok",
      "at": "۰.۰۰۲"
     },
     {
-     "kind": "box",
-     "text": "آب غیرمستقیم",
-     "sub": "تولید برق",
-     "at": "آبی"
-    },
-    {
-     "kind": "box",
+     "kind": "number",
      "text": "۱۱ میلی‌لیتر",
-     "sub": "دو قاشق چای‌خوری",
-     "at": "۱۱"
-    }
-   ],
-   "acts": [
-    {
-     "do": "flow",
-     "target": 2,
-     "at": "۰.۰۰۲"
-    },
-    {
-     "do": "flow",
-     "target": 4,
+     "sub": "آب غیرمستقیم",
      "at": "۱۱"
     }
    ]
@@ -133,24 +124,28 @@
    "els": [
     {
      "kind": "box",
-     "text": "یک ماه",
-     "sub": "داده‌های محدود",
-     "tone": "bad",
-     "at": "ماه"
+     "text": "آمار یک ماهه",
+     "sub": "بخشی از ظرفیت",
+     "icon": "clock"
     },
     {
      "kind": "box",
-     "text": "۲۷٪ و ۴۹٪",
-     "sub": "کاهش مصرف",
+     "text": "بهینه‌سازی",
+     "sub": "۲۷٪ و ۴۹٪ کاهش",
+     "icon": "chart",
      "tone": "ok",
-     "at": "۲۷"
+     "at": "بهینه‌سازی"
     }
-   ],
-   "acts": [
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
     {
-     "do": "strike",
-     "target": 1,
-     "at": "شامل"
+     "kind": "stamp",
+     "text": "خودماند",
+     "at": "رفقا"
     }
    ]
   },
@@ -161,18 +156,24 @@
     {
      "kind": "box",
      "text": "مصرف کمتر",
-     "sub": "پرس‌وجوی معمولی",
+     "sub": "نسبت به تصور",
      "icon": "bolt",
      "tone": "ok",
      "at": "کمتر"
     },
     {
      "kind": "box",
-     "text": "آمار یک‌ماهه",
-     "sub": "بخشی از ظرفیت",
-     "icon": "clock",
-     "tone": "bad",
-     "at": "یک‌ماهه"
+     "text": "آمار ناقص",
+     "sub": "بدون آموزش و API",
+     "icon": "chart",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "شامل"
     }
    ]
   }

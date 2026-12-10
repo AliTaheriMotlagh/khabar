@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "455c1702aa73",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Therna Biosciences",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "RNA-Logix",
+     "sub": "طراحی دارو",
+     "icon": "code",
+     "at": "RNA-Logix"
+    },
+    {
+     "kind": "stamp",
+     "text": "سه روز",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "نازلی عظیمی",
+     "sub": "مدیرعامل",
+     "icon": "user",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "همکاری",
+     "icon": "chip",
+     "at": "انویدیا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "استیج"
+    }
+   ]
+  }
+ ]
+}
