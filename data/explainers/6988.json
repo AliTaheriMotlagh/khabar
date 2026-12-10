@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "c6322b525fa0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen-SVG",
+     "tone": "accent",
+     "at": "Qwen-SVG"
+    },
+    {
+     "kind": "box",
+     "text": "تیم Qwen",
+     "icon": "code",
+     "at": "تیم"
+    },
+    {
+     "kind": "stamp",
+     "text": "تولید همه‌چیز",
+     "tone": "ok",
+     "at": "تولید"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "فایل SVG",
+     "sub": "کد برداری",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "SVG"
+    },
+    {
+     "kind": "box",
+     "text": "پخش خودکار",
+     "sub": "در مرورگر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "پخش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پخش"
+    }
+   ]
+  }
+ ]
+}

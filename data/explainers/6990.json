@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "d7908acf2221",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "شخصیت سال ۲۰۲۶",
+     "tone": "ok",
+     "at": "سال"
+    },
+    {
+     "kind": "chip",
+     "text": "تایم",
+     "at": "تایم"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "داریو آمودی",
+     "sub": "مدیرعامل آنتروپیک",
+     "icon": "user",
+     "tone": "accent",
+     "at": "آمودی"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۸ دسامبر ۲۰۲۶",
+     "at": "۲۰۲۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "انتخاب"
+    }
+   ]
+  }
+ ]
+}

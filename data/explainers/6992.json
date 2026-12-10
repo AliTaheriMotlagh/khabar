@@ -22,9 +22,18 @@
      "at": "TensorFold"
     },
     {
-     "kind": "stamp",
-     "text": "متن‌باز",
-     "tone": "ok"
+     "kind": "number",
+     "text": "۲۶۴۸",
+     "sub": "توکن در ثانیه",
+     "tone": "ok",
+     "at": "۲۶۴۸"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "۲۶۴۸"
     }
    ]
   },
@@ -34,30 +43,35 @@
    "els": [
     {
      "kind": "box",
-     "text": "RTX 5090",
-     "sub": "کارت گرافیک دسکتاپ",
-     "icon": "chip",
-     "tone": "accent"
+     "text": "کارت RTX 5090",
+     "sub": "دسکتاپ",
+     "icon": "chip"
     },
     {
-     "kind": "number",
-     "text": "۲۶۴۸",
-     "sub": "توکن در ثانیه",
-     "tone": "ok",
-     "at": "۲۶۴۸"
+     "kind": "box",
+     "text": "سرعت ۶۳۰",
+     "sub": "نوشتن کد",
+     "icon": "code",
+     "at": "۶۳۰"
     },
     {
      "kind": "box",
      "text": "Suffix Drafter",
-     "sub": "سرعت کدنویسی",
-     "icon": "code"
+     "sub": "تایید یکجا",
+     "icon": "bolt",
+     "tone": "ok"
     }
    ],
    "acts": [
     {
-     "do": "focus",
+     "do": "flow",
      "target": 2,
-     "at": "۲۶۴۸"
+     "at": "سرعتش"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "برمی‌داره"
     }
    ]
   }

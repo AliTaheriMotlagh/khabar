@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "6b0730f28f15",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "AlphaFold Kinome",
+     "tone": "accent",
+     "at": "AlphaFold"
+    },
+    {
+     "kind": "box",
+     "text": "دیپ‌مایند",
+     "icon": "company",
+     "at": "دیپ‌مایند"
+    },
+    {
+     "kind": "stamp",
+     "text": "رمزگشایی",
+     "tone": "ok",
+     "at": "رمزگشایی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "آنزیم‌های کیناز",
+     "sub": "کلیدهای رشد",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "کیناز"
+    },
+    {
+     "kind": "number",
+     "text": "۹۵ درصد",
+     "sub": "بی‌پاسخ",
+     "tone": "bad",
+     "at": "۹۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کیناز"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "بی‌پاسخ"
+    }
+   ]
+  }
+ ]
+}
