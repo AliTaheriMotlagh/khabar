@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "ae869dbf079b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "X-Ray",
+     "tone": "accent",
+     "at": "X-Ray"
+    },
+    {
+     "kind": "box",
+     "text": "مارکوف روبوتیکس",
+     "sub": "Markov Robotics",
+     "icon": "robot",
+     "at": "مارکوف"
+    },
+    {
+     "kind": "stamp",
+     "text": "دقت میلی‌متری",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دوربین معمولی",
+     "sub": "حتی گوشی موبایل",
+     "icon": "device",
+     "at": "دوربین"
+    },
+    {
+     "kind": "box",
+     "text": "ردیابی سه‌بعدی",
+     "sub": "حرکت",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "سه‌بعدی"
+    },
+    {
+     "kind": "box",
+     "text": "یادگیری ربات",
+     "sub": "مثل آدم‌ها",
+     "icon": "robot",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "دربیاره"
+    }
+   ]
+  }
+ ]
+}
