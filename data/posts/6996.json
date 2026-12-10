@@ -66,5 +66,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-10T20:49:31+00:00"
+ "updated": "2026-12-10T20:49:31+00:00",
+ "ai": {
+  "title": "مدل GPT-6.2 Astra اپن‌ای‌آی کد نویسی کرد تا نقشه سه‌بعدی پروتئین بسازد",
+  "short": "GPT-6.2 Astra کد نویسی کرد",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "سلامت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6d94bff995cf",
+  "en": {
+   "title": "GPT-6.2 Astra writes software to analyze cryo-electron microscopy images in hours",
+   "short": "GPT-6.2 Astra analyzes cryo-EM images in hours",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "658275afc7af"
+  }
+ }
 }
