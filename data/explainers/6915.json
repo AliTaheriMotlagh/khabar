@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "src": "d4cb64eb6184",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴.۵ میلیون",
+     "sub": "خط کد",
+     "tone": "accent",
+     "at": "۴.۵"
+    },
+    {
+     "kind": "box",
+     "text": "زبان Lean",
+     "sub": "برای اثبات",
+     "icon": "doc",
+     "at": "Lean"
+    },
+    {
+     "kind": "stamp",
+     "text": "۶۰ ساله",
+     "at": "۶۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بهارگاو بات",
+     "sub": "ریاضی‌دان",
+     "icon": "user",
+     "at": "بات"
+    },
+    {
+     "kind": "box",
+     "text": "یانوش کولار",
+     "sub": "ریاضی‌دان",
+     "icon": "user",
+     "at": "کولار"
+    },
+    {
+     "kind": "box",
+     "text": "فرد ناشناس",
+     "sub": "فرستنده کد",
+     "icon": "lock",
+     "at": "ناشناس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "فرستاده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "کامپیوترشون"
+    },
+    {
+     "kind": "box",
+     "text": "کامپایل کد",
+     "sub": "چند روز طول کشید",
+     "icon": "clock",
+     "at": "کامپایل"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "بذارن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بذارن"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فایل PDF",
+     "sub": "توضیح نتایج",
+     "icon": "doc",
+     "at": "PDF"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "نویسنده متن",
+     "icon": "robot",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "بدون تضمین",
+     "tone": "bad",
+     "at": "تضمینی"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جمنای ۴ نئون",
+     "sub": "مدل هوش مصنوعی",
+     "icon": "robot",
+     "at": "جمنای"
+    },
+    {
+     "kind": "box",
+     "text": "فیبل ۵.۲",
+     "sub": "مدل هوش مصنوعی",
+     "icon": "robot",
+     "at": "فیبل"
+    },
+    {
+     "kind": "stamp",
+     "text": "فقط گمانه",
+     "tone": "bad",
+     "at": "گمانه‌زنی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "گمانه‌زنی"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آش نذری",
+     "sub": "پیشنهاد ناشناس",
+     "icon": "bolt",
+     "at": "آش"
+    },
+    {
+     "kind": "stamp",
+     "text": "بی‌سروصدا",
+     "at": "بی‌سروصدا"
+    },
+    {
+     "kind": "box",
+     "text": "بررسی دقیق",
+     "sub": "توسط ریاضی‌دان‌ها",
+     "icon": "money",
+     "tone": "accent",
+     "at": "بررسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "می‌گن"
+    }
+   ]
+  }
+ ]
+}

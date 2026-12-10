@@ -1,0 +1,168 @@
+{
+ "v": 1,
+ "src": "789b1af06fce",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 5,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenResearch",
+     "tone": "accent",
+     "at": "OpenResearch"
+    },
+    {
+     "kind": "chip",
+     "text": "گروه ایجنت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "تیم پژوهشی",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هماهنگی عمومی",
+     "sub": "تابلو پیام",
+     "icon": "chip",
+     "at": "هماهنگ"
+    },
+    {
+     "kind": "box",
+     "text": "دریافت منابع",
+     "sub": "پردازشی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "منابع"
+    },
+    {
+     "kind": "box",
+     "text": "ساخت آزمایش",
+     "icon": "code",
+     "tone": "ok",
+     "at": "آزمایش"
+    },
+    {
+     "kind": "box",
+     "text": "پایش با منشن",
+     "sub": "@",
+     "icon": "user",
+     "at": "منشن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌سازن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رسیده"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Claude Code",
+     "icon": "code",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "Codex",
+     "icon": "code",
+     "at": "Codex"
+    },
+    {
+     "kind": "box",
+     "text": "Cursor",
+     "icon": "code",
+     "at": "Cursor"
+    },
+    {
+     "kind": "box",
+     "text": "Ollama",
+     "sub": "محلی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Ollama"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "Ollama"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "alphaXiv",
+     "sub": "منبع داده",
+     "icon": "doc",
+     "at": "alphaXiv"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای آزمایش",
+     "sub": "روی سیستم خودت",
+     "icon": "clock",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌شه"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "مک"
+    },
+    {
+     "kind": "box",
+     "text": "مک",
+     "sub": "ویندوز (بتا)",
+     "icon": "device",
+     "at": "مک"
+    },
+    {
+     "kind": "box",
+     "text": "دیتابیس محلی",
+     "sub": "یادگیری از نتایج",
+     "icon": "data",
+     "tone": "ok",
+     "at": "دیتابیس"
+    }
+   ]
+  }
+ ]
+}
