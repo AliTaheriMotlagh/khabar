@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "Anthropic bans Claude from work that could break encryption",
+   "site": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+   "date": "2026-12-08T22:01:00+00:00"
+  },
+  {
    "title": "Anthropic updates usage policy to ban breaking of cryptography",
    "site": "Computerworld",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWxwXzl1OFRvT0ctSFJ6Wi14WTU2RjFLVkU4UTRQVGdua1JER2ZhOHJPdUxGdC1uM0Rtd0VSbkpjWkllUThTTjJ5cFppY004aGdHczVheW9kWVFadmoxYTYzV2hybVZ3M3RXcjVobGpYMVhIRDVrVE9KNjVxVElqU2NWTjcyOWhmVjBRWnRPLVhpTGFma2JKUUsxQmNnbVMweWVkTTEyVHF2b3FBVDZnMHNCcw?oc=5",
@@ -19,22 +25,16 @@
    "date": "2026-12-08T19:45:07+00:00"
   },
   {
+   "title": "Anthropic bans Claude from being used to crack encryption",
+   "site": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
+   "date": "2026-12-10T01:26:41+00:00"
+  },
+  {
    "title": "Anthropic Bans Using Claude To Break Widely Used Cryptography",
    "site": "Engadget",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVEyZTVTeFBLWjFvamstTVFDZGlyalVxeC0zOEZsaURJNm1veWRLaFY2RXpJV0psNjhBN0VXNE1QM2diSmhSZXd5VEJOdjJLUUlDWDhwdWpUUG9HdW95emlnM2lKTkdHeV9zMGRWa0o1NDd4NllwbG83c1pNd1RxU284LWt2bHpPLUlYMVFjcXRPM2RvTzYwMXRpRQ?oc=5",
    "date": "2026-12-08T22:55:09+00:00"
-  },
-  {
-   "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
-   "site": "CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlhyWXFHTndCR1Q1bUluM3c3b0FZa0ZFOVBBa1d5TjdkR0FoTzY2bHhXVFhENjhpX3ZnN0NaYThIWlp6OTZKN3oxQkxhUWw2Wlp1ODJweDM2R1ZNajZ3aFc5XzJLVmVSWlZCZ0doT1BrWWQzZGtaR0Y5ZEZqUElkZXhkTXN1U2pqMjd2SGJQMlJjMEFmeDBCM2pGZmx4ekZrcTZTd0Nic0FLM0tDUld3aFZrSQ?oc=5",
-   "date": "2026-12-09T04:25:00+00:00"
-  },
-  {
-   "title": "Anthropic Restricts Cryptanalysis Research Across Advanced Claude AI Models",
-   "site": "Security Today",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVB2dGRrZ25LeE9iQ1JlbG16ZUFYM3VTN0pHclRJNWJtcDBuXzZxakJLV1MwWkJlVXhXaTRVWFpkdVJ1VU9tZUNfNW1VUUhsUXVCQzJCZzBNekxXUnlOR295ZU9sVXJBYnJwMURPdHFTUHQ3YjhPNnI4eFhDMGNCd2tLendPZnRWRGRzLUlRdllZanluLUtRV2N6c1NpLUNmLXA3T20tU1ZQTlZabG5XbVlqaDFSdXVDcGozMk9hYVIwdDVl?oc=5",
-   "date": "2026-12-08T21:42:15+00:00"
   }
  ],
  "discuss": [],
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-09T16:35:59+00:00",
+ "at": "2026-12-10T01:48:40+00:00",
  "q": "Anthropic updates policy to block cryptography breaking",
  "errors": [],
  "brief": {

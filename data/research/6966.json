@@ -7,7 +7,7 @@
    "name": "facebookresearch/universal-brain",
    "url": "https://github.com/facebookresearch/universal-brain",
    "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-   "stars": 202,
+   "stars": 391,
    "lang": "Jupyter Notebook",
    "license": "MIT"
   },
@@ -15,7 +15,7 @@
    "name": "facebookresearch/neuroai",
    "url": "https://github.com/facebookresearch/neuroai",
    "desc": "Python suite for neuroscience research across all modalities.",
-   "stars": 377,
+   "stars": 391,
    "lang": "Python",
    "license": "MIT"
   }
@@ -25,7 +25,7 @@
    "id": "facebook/universal-brain-base",
    "url": "https://huggingface.co/facebook/universal-brain-base",
    "downloads": 47,
-   "likes": 53,
+   "likes": 152,
    "task": null
   }
  ],
@@ -39,7 +39,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-09T17:38:08+00:00",
+ "at": "2026-12-10T01:48:32+00:00",
  "q": "Meta releases Universal Brain Model trained on over 100k hours of brain activity recordings",
  "errors": [],
  "brief": {
