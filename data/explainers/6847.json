@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "b9a53a3e7a27",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Replit",
+     "tone": "accent",
+     "at": "Replit"
+    },
+    {
+     "kind": "stamp",
+     "text": "پیش‌فرض جدید",
+     "tone": "ok",
+     "at": "تغییر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "تابلوی نئونی",
+     "sub": "نارنجی با آرم",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "نئونی"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Neon",
+     "sub": "عبارت روی تابلو",
+     "tone": "ok",
+     "at": "Gemini"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "Gemini"
+    }
+   ]
+  }
+ ]
+}

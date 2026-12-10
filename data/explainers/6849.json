@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "src": "cd3cc5c58a4b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "AWS",
+     "sub": "همکاری جدید",
+     "at": "AWS"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۵ میلیون دلار",
+     "tone": "ok",
+     "at": "۲۵"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌ها در محل",
+     "sub": "امنیت بالا",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "اطلاعاتشون"
+    },
+    {
+     "kind": "chip",
+     "text": "مثل گاوصندوق",
+     "at": "مغازه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بیرون"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "اعلام کرد",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "AWS",
+     "sub": "زیرساخت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "AWS AI Factories",
+     "sub": "سرویس اجرا",
+     "icon": "code",
+     "at": "Factories"
+    },
+    {
+     "kind": "box",
+     "text": "Amazon Bedrock",
+     "sub": "رابط دسترسی",
+     "icon": "code",
+     "at": "Bedrock"
+    },
+    {
+     "kind": "box",
+     "text": "دیتاسنتر مشتری",
+     "sub": "محدوده امن",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "مشتری"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل GPT-6.2",
+     "sub": "امنیت و مصرف",
+     "icon": "model",
+     "tone": "accent",
+     "at": "GPT-6.2"
+    },
+    {
+     "kind": "box",
+     "text": "۵۰ هزار دلار",
+     "sub": "سهم هر سازمان",
+     "icon": "money",
+     "tone": "ok",
+     "at": "۵۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "Cyber"
+    },
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۵۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تیم‌های مهندسی",
+     "sub": "OpenAI و AWS",
+     "icon": "code",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "AWS Continuum",
+     "sub": "وصله باگ",
+     "icon": "code",
+     "at": "Continuum"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "اولویت‌بندی"
+    }
+   ]
+  }
+ ]
+}

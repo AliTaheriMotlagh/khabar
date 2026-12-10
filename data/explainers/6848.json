@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "src": "a1d1a47458d3",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 6,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Discovery Loop",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۲ میلیارد دلار",
+     "sub": "سرمایه‌گذاری",
+     "tone": "ok",
+     "at": "۱.۲"
+    },
+    {
+     "kind": "stamp",
+     "text": "سریع‌تر",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جف دین",
+     "sub": "بنیان‌گذار",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "سنجی گماوات",
+     "sub": "بنیان‌گذار",
+     "icon": "user",
+     "at": "سنجی"
+    },
+    {
+     "kind": "box",
+     "text": "اوریول وینیالز",
+     "sub": "بنیان‌گذار",
+     "icon": "user",
+     "at": "اوریول"
+    },
+    {
+     "kind": "box",
+     "text": "کوک لی",
+     "sub": "بنیان‌گذار",
+     "icon": "user",
+     "at": "کوک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "جف"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Radical Ventures",
+     "sub": "رهبری",
+     "icon": "chart",
+     "at": "Radical"
+    },
+    {
+     "kind": "box",
+     "text": "Khosla Ventures",
+     "sub": "رهبری",
+     "icon": "chart",
+     "at": "Khosla"
+    },
+    {
+     "kind": "box",
+     "text": "Lightspeed",
+     "sub": "سرمایه‌گذاران",
+     "icon": "chart",
+     "at": "Lightspeed"
+    },
+    {
+     "kind": "box",
+     "text": "گوگل/آلفابت",
+     "sub": "سرمایه‌گذاران",
+     "icon": "chart",
+     "at": "گوگل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "مشارکت"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴۰۰",
+     "sub": "مصاحبه حضوری",
+     "at": "۴۰۰"
+    },
+    {
+     "kind": "number",
+     "text": "۴۳",
+     "sub": "تیم فعلی",
+     "tone": "ok",
+     "at": "۴۳"
+    },
+    {
+     "kind": "chip",
+     "text": "۴ هم‌بنیان‌گذار",
+     "at": "۴"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 2,
+     "at": "رسیده"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "زیرساخت اختصاصی",
+     "sub": "اجرای ۵ هزار چرخه",
+     "icon": "code",
+     "tone": "ok",
+     "at": "زیرساخت"
+    },
+    {
+     "kind": "box",
+     "text": "بهره‌وری ۱۰ برابر",
+     "sub": "نسبت به جاهای دیگر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گزارش"
+    },
+    {
+     "kind": "stamp",
+     "text": "اعلام جف دین"
+    }
+   ]
+  }
+ ]
+}
