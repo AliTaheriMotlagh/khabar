@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "src": "c3dc154ef875",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 8,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "ketab-ocr",
+     "tone": "accent",
+     "at": "ketab-ocr"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "chip",
+     "text": "OCR فارسی",
+     "at": "فارسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "حساب"
+    },
+    {
+     "kind": "box",
+     "text": "CPU لپ‌تاپ",
+     "sub": "بدون کارت گرافیک",
+     "icon": "device",
+     "tone": "ok",
+     "at": "CPU"
+    },
+    {
+     "kind": "stamp",
+     "text": "سبک",
+     "tone": "ok",
+     "at": "سبک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "راه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "PDF یا عکس",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "PDF"
+    },
+    {
+     "kind": "box",
+     "text": "ketab-ocr",
+     "sub": "پردازش",
+     "icon": "code",
+     "tone": "accent",
+     "at": "می‌گیره"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌گیره"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵.۶ میلیون",
+     "sub": "پارامتر",
+     "at": "۵.۶"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۶۵٪",
+     "sub": "خطا",
+     "tone": "ok",
+     "at": "۰.۶۵"
+    },
+    {
+     "kind": "number",
+     "text": "۰.۶۶٪",
+     "sub": "خطا جدول",
+     "tone": "ok",
+     "at": "۰.۶۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۰.۶۵"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "متن چاپی",
+     "sub": "پشتیبانی کامل",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "چاپی"
+    },
+    {
+     "kind": "box",
+     "text": "دست‌خط/عکس",
+     "sub": "پشتیبانی ندارد",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "دست‌خط"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "نمی‌خونه"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گیت‌هاب",
+     "sub": "کد و توضیحات",
+     "icon": "code",
+     "at": "گیت‌هاب"
+    },
+    {
+     "kind": "chip",
+     "text": "تست کن",
+     "at": "تستش"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "CPU لپ‌تاپ",
+     "sub": "اجرا",
+     "icon": "device",
+     "at": "CPU"
+    },
+    {
+     "kind": "box",
+     "text": "کتاب اسکن‌شده",
+     "sub": "تبدیل",
+     "icon": "doc",
+     "at": "اسکن‌شده"
+    },
+    {
+     "kind": "box",
+     "text": "متن جست‌وجو",
+     "sub": "خروجی",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "جست‌وجو"
+    }
+   ]
+  }
+ ]
+}

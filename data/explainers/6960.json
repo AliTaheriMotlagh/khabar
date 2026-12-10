@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "src": "5ff7b48fdbfa",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 7,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3",
+     "tone": "accent",
+     "at": "GPT-6.3"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "icon": "company",
+     "at": "اوپن‌ای‌آی"
+    },
+    {
+     "kind": "stamp",
+     "text": "غیررسمی",
+     "tone": "bad",
+     "at": "غیررسمی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "توییت"
+    },
+    {
+     "kind": "box",
+     "text": "کارمند ذوق‌زده",
+     "icon": "user",
+     "tone": "ok",
+     "at": "ذوق‌زده"
+    },
+    {
+     "kind": "box",
+     "text": "پایه آموزشی بزرگ",
+     "icon": "data",
+     "at": "آموزشی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "کارمند"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "بصری و سه‌بعدی",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "۶.۲ Astra",
+     "icon": "model",
+     "at": "۶.۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "فوق‌العاده"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هزینه کمتر",
+     "sub": "پردازش",
+     "icon": "money",
+     "tone": "ok",
+     "at": "کمتر"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Sol",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Sol"
+    },
+    {
+     "kind": "box",
+     "text": "لحن خوش‌برخورد",
+     "icon": "money",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 3,
+     "at": "ساخته"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "برداشت‌ها",
+     "icon": "doc",
+     "at": "برداشت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "صبر کنیم",
+     "icon": "clock",
+     "at": "صبر"
+    },
+    {
+     "kind": "box",
+     "text": "عمل در عمل",
+     "icon": "bolt",
+     "at": "عمل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ببینیم"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داش غلام",
+     "icon": "user",
+     "at": "غلام"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "بصری بهتر",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Sol",
+     "sub": "هزینه کمتر",
+     "icon": "model",
+     "tone": "ok",
+     "at": "Sol"
+    },
+    {
+     "kind": "box",
+     "text": "لحن خوش‌برخورد",
+     "icon": "money",
+     "tone": "ok",
+     "at": "خوش‌برخورد"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "عرضه"
+    }
+   ]
+  }
+ ]
+}
