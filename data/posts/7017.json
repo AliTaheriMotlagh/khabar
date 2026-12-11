@@ -53,5 +53,24 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-11T20:54:28+00:00"
+ "updated": "2026-12-11T20:54:28+00:00",
+ "ai": {
+  "title": "مدل GPT-6.3 Astra اوپن‌ای‌آی در کدنویسی از فبل ۵.۲ جلو زده",
+  "short": "GPT-6.3 Astra اوپن‌ای‌آی",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f4545814b330",
+  "en": {
+   "title": "GPT-6.3 benchmarks released with strong results but trails Fable 5.2 on Artificial Analysis",
+   "short": "GPT-6.3 benchmarks released; trails Fable 5.2",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "fdde11676272"
+  }
+ }
 }
