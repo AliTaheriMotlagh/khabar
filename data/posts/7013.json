@@ -64,5 +64,21 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-11T16:33:01+00:00"
+ "updated": "2026-12-11T16:33:01+00:00",
+ "ai": {
+  "title": "Unsloth آموزش مدل‌های GGUF را روی سیستم‌های ضعیف ممکن کرد",
+  "short": "آموزش GGUF با Unsloth",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "289959483c33",
+  "en": {
+   "title": "Unsloth AI Enables Local Qwen4 Training on 8GB VRAM",
+   "short": "Train Qwen4 locally on 8GB VRAM with Unsloth",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d01f43d8e9a9"
+  }
+ }
 }
