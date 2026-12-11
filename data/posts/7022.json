@@ -83,5 +83,21 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-11T23:00:29+00:00"
+ "updated": "2026-12-11T23:00:29+00:00",
+ "ai": {
+  "title": "OpenAI مدل Astra را برای مهندسی برق و مکانیک بهینه کرد",
+  "short": "مدل Astra در OpenAI",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0072722a9def",
+  "en": {
+   "title": "GPT-6.3 Astra Trained for Electrical and Mechanical Engineering",
+   "short": "GPT-6.3 Astra builds complex hardware end to end",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cc8259dc09b7"
+  }
+ }
 }
