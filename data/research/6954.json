@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "‘I can’t stop’: 80% of developers find AI coding more addictive than helpful",
+   "site": "ZDNET",
+   "url": "https://www.zdnet.com/article/i-cant-stop-80-of-developers-find-ai-coding-more-addictive-than-helpful/",
+   "date": "2026-08-22T14:24:00+00:00"
+  },
+  {
    "title": "AI Coding Tools in Mid-2026: High Adoption, Low Trust, and What It Means for Developers",
    "site": "SD Times",
    "url": "https://sdtimes.com/ai-coding-assistants/ai-coding-tools-in-mid-2026-high-adoption-low-trust-and-what-it-means-for-developers/",
@@ -14,7 +20,7 @@
   {
    "id": "mfielding92/claude-3.7-sonnet-reasoning-gemma3-12B",
    "url": "https://huggingface.co/mfielding92/claude-3.7-sonnet-reasoning-gemma3-12B",
-   "downloads": 2217,
+   "downloads": 2359,
    "likes": 140,
    "task": null
   }
@@ -36,7 +42,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-11T02:31:54+00:00",
+ "at": "2026-12-11T15:47:40+00:00",
  "q": "AI coding tools make experienced open-source developers 19 slower",
  "errors": [],
  "brief": {

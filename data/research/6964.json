@@ -13,16 +13,10 @@
    "date": "2026-12-09T22:06:12+00:00"
   },
   {
-   "title": "The ultimate Nano Banana 3 prompting guide",
-   "site": "Google Cloud",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5",
-   "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "title": "Nano Banana 3 vs FLUX 3: 4K Costs 5.4x More on FLUX",
+   "title": "Nano Banana 3 vs Nano Banana 2: Cheaper and Better",
    "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nSEFuZUF2UV95b1FTWVdmSHE5aW1RM05LNWc0MzNuUmpzQzEwekJ4ZzZiODZYNWlJZHAwbzlQWFhUZGNKX2hIUVg5Q2NBOGEwcG80THRYLTMwbDJIdmJYamZ2d3M?oc=5",
-   "date": "2026-12-09T08:01:37+00:00"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rOTNTLUlaMFdUemNEd0VUOGhvWkR6eVFwTDIxLXlLLVR5d1MyUVBTZE41ZEhVSGo3cVNNRDVwZzdyYmlFSlRCUm9vamo1bHpXeVFtMVJtMW5vb0tyOUIzc0t0dW51Q0o1c0J6eVNB?oc=5",
+   "date": "2026-12-09T03:15:52+00:00"
   },
   {
    "title": "Nano Banana 3 Benchmarks, API Pricing, and Limits vs 2.1 and GPT-Image-2.5",
@@ -35,6 +29,12 @@
    "site": "blog.google",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
    "date": "2026-12-08T17:02:37+00:00"
+  },
+  {
+   "title": "Nano Banana 3 Breaks Cover: The Game-Changing AI Tool That's Directly Challenging Photoshop",
+   "site": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01aDhkR0hOTFFTWnhPZC1CYTA0MnEzUmQxNklxVnhaYW1DUjNBMDRzaGxEeXNTdXoybV9aaWlBLW1kNjdPa1RTMklOTC1VUDd4a2Jz?oc=5",
+   "date": "2026-12-09T00:42:31+00:00"
   }
  ],
  "discuss": [],
@@ -44,14 +44,14 @@
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 1930,
-   "likes": 33,
+   "downloads": 2112,
+   "likes": 34,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-11T02:31:46+00:00",
+ "at": "2026-12-11T15:47:32+00:00",
  "q": "8K upscale in nano banana 3 is huge for VR",
  "errors": []
 }

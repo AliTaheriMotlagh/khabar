@@ -5,14 +5,20 @@
    "site": "OrcaRouter",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xSmFnb2xYeGdCQkZqOHFRd25xQ1NKM2FlaTB4N1dOZTNsUWdzV1NncEFmZnppTlNDWTltSWl2dGFzcnI5SEVrbVliODZub1FzZWVCWnMtOHd6MFpmdlFaS29hVmQ1TFVkWVdVOTFCaGpHeVVZNXhTWXc5bw?oc=5",
    "date": "2026-12-10T12:55:30+00:00"
+  },
+  {
+   "title": "Qwen-SVG Unifies Vision, Language, and Audio Generation via Code",
+   "site": "Blockchain News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFM4VnNJckx4Tkk5Q1BqYlllLXJZeEhMMkpXNmxTb1VUNElGMjZvX3JFZjFzZENQVjVES3ZYWFRhLVlMcENET2RoYkZ1TU1FZDBJdUd0UW03OWhUaWh5ZFFFR1Q0azZxSS1Lbm5FLUZNUlhSTGZpRU9MaDZpcE43X25OTWg?oc=5",
+   "date": "2026-12-11T05:23:38+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
-   "points": 661,
-   "comments": 91
+   "points": 741,
+   "comments": 106
   }
  ],
  "papers": [],
@@ -21,7 +27,7 @@
    "name": "QwenLM/Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
    "desc": "",
-   "stars": 1557,
+   "stars": 2396,
    "lang": null,
    "license": null
   }
@@ -29,7 +35,7 @@
  "models": [],
  "wiki": [],
  "v": 1,
- "at": "2026-12-11T02:31:07+00:00",
+ "at": "2026-12-11T15:47:01+00:00",
  "q": "Introducing Qwen-SVG our first take on unifying vision language and audio generation all in",
  "errors": [],
  "brief": {

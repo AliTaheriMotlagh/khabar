@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "نیتن لمبرت",
+   "lang": "en",
+   "title": "Nathan Lambert",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Lambert",
+   "text": "Nathan Lambert is an Australian former politician. He was a Labor Party member of the Victorian Legislative Assembly from 2022 until 2026, representing the seat of Preston."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T15:44:48+00:00",
+ "q": "I made a collection of resources for people looking to build a research career.",
+ "errors": [],
+ "brief": {
+  "background": "نیتن لمبرت، پیش از این عضو حزب کارگر و نماینده پارلمان ویکتوریا در استرالیا بود که دوره نمایندگی او تا سال ۲۰۲۶ ادامه داشت.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان در شلوغی ایمیل‌های هوش مصنوعی، پیام‌های انسانی و پرمحتوا را متمایز کرد؟",
+    "search": "human vs AI email distinction tips"
+   },
+   {
+    "q": "آیا تمرکز بر یک حوزه باریک در پژوهش عمیق، برای همه افراد مناسب است؟",
+    "search": "is narrow focus suitable for all researchers"
+   },
+   {
+    "q": "چه منابعی برای شروع یک شغل در حوزه یادگیری ماشین پیشنهاد می‌شود؟",
+    "search": "best resources for starting ML career"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0b22e50d4adb"
+ }
+}

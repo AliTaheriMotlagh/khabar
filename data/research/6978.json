@@ -1,16 +1,40 @@
 {
  "coverage": [
   {
+   "title": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts",
+   "site": "Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlVBcVpRMEJnVlpyampEUzFDblk0OTRZWWxGYlh5Q1l1SVBuZk8tMjh2QmV3Rm9YUEU4UG8ySjJvUFVNbkpsMTNwR0lQd0tSemMtNmhFblNYVXNYeXE1MTV3YklsblNTLWdfenFuVHFWOThFN2w3aFd5emIzUVctSURJeHNyZm9BWGxfSnZBSkJUWk1VSXR6OUZhUWxsaXJyb0pCaGgxb0NvVUU5M2hKaGNvN2E0a1psX0JKam5reGNwQTV6YzNaWloycGQ4MWVCQnlEd0VZc1hVT0tqaUhHbDlDd0JmRms?oc=5",
+   "date": "2026-12-11T10:00:56+00:00"
+  },
+  {
    "title": "Anthropic Makes Async Tools Generally Available in the Messages API",
    "site": "Unite.AI",
-   "url": "https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/",
-   "date": "2026-12-09T13:30:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOW9NRGlPU1h5bkYwTXpnVS1OeXhxM1U3QnhiQzk2alkzR1VSZ2tFb1VhZWZJUThvUUxoTWVVbkhBWFpXR1VkeExoVG4zQTBUTW9DajU5anM2S0o4SEc3Y281MlZCZDIxUUJ1bWFmUGt5WmpBc2x6eGJOQnJNYXJqaUhRYi01S3JPVzZtU1FOMXZrNFk?oc=5",
+   "date": "2026-12-09T21:30:05+00:00"
+  },
+  {
+   "title": "Anthropic launches async tools for Claude developers to handle background work",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFNZZU5mNUFJNmtlQjUwME5UQVRuSnhJNGdUR3FmR3c5di00dFlSYUM3UTI3NmR5SHRwaTJ6SmlVVjZ5Y25ETU96V1cyR1ozNDBEVUNYS2NQTXVPTXJibzl1VWt0VGhDNTV0U0lDT3VyQkJzWGlzX0lmU253SXpxQWs1N0xZM25GTjFxbWs2dkV6SWhRT0VXUmk2ZUZGOGQtYVkxLVAtcUZxTGlhck5kUkNB?oc=5",
+   "date": "2026-12-09T21:42:38+00:00"
+  },
+  {
+   "title": "Anthropic Adds App-Publishing Feature to Claude, Rattling SaaS Providers' Foundation",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMmRVNVUxNVRFNEFmQW9NZTZ6WUlzM2tZeERiV29WZzJBOWk3THhXVjB6ZE92bzh4c2hDZVpIWC1VM3F4N2RTNzBZQVJzV2pHTzJNdGJFLVN5emlGWGFUaFJRSGEtOHhJMTRlNWljdXJ0SGlyMlE?oc=5",
+   "date": "2026-12-10T00:35:00+00:00"
   },
   {
    "title": "Claude Launches Async Tools to Enhance Task Efficiency",
    "site": "Blockchain News",
-   "url": "https://blockchain.news/news/claude-launches-async-tools",
-   "date": "2026-12-09T14:08:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MWUJVclYzVVpUc3Q3S1A4dWVsMXplRWgtU2JOZWhOUE1HMFdQcnoxUkl5aVZQZks4Y01QU21tdGpRTTV2RXk4OEdXR2xheFhWOVpzMzhpMUM5cW83ei03eDBPWmVlem8?oc=5",
+   "date": "2026-12-09T21:52:00+00:00"
+  },
+  {
+   "title": "Claude async tools are here. How slow tool calls now work in the API and Managed Agents, plus new permission policies and an agent pause switch",
+   "site": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBhbFVqX2hYaVE0VXFEWEpYRGJDM0NpMTBwajJZd2plQ0JRbU8wOHFRYk16OXkzZi1CSUxlXzRkQk9qek1OMVdTVTZKckRDbHZ0QzMyY182dWFvREQ3UFVBNmU4VUJWUmIxaVU1U3lTalJDOXhxTzRhUlVCX2tEZkJwekYxaTB2X01xQXFvRE1sS1hXR3c?oc=5",
+   "date": "2026-12-09T23:22:30+00:00"
   }
  ],
  "discuss": [],
@@ -20,7 +44,7 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1029895,
+   "downloads": 1044396,
    "likes": 582,
    "task": "image-text-to-text"
   }
@@ -35,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-11T02:31:25+00:00",
+ "at": "2026-12-11T15:47:17+00:00",
  "q": "We're launching async tools on the Messages API and Claude Managed Agents.",
  "errors": [],
  "brief": {

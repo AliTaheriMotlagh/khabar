@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "e8bc8501a5e8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "راهنمای پژوهش",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حوزه باریک",
+     "sub": "عمیق شوید",
+     "icon": "money",
+     "tone": "accent",
+     "at": "عمیق"
+    },
+    {
+     "kind": "box",
+     "text": "پروژه‌ها",
+     "sub": "عمومی منتشر کنید",
+     "icon": "doc",
+     "at": "پروژه‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "ایمیل‌های انسانی",
+     "sub": "پرمحتوا",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "انسانی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "عمومی"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بفرستید"
+    }
+   ]
+  }
+ ]
+}

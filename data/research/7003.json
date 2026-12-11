@@ -1,10 +1,22 @@
 {
  "coverage": [
   {
+   "title": "Zyphra releases ZAYA1.5-8B-Diffusion with 61.1% on SWE-bench",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemplZ3h2UjJRSnhLeHZzUVJUcTNDdldvTEE4REpqcVUweGM1X1daNWRPSlBUOHFfN29jTlhPclg1M19YTmh5RE50bFVQQzJrM1A0S0hNZWw2cURhYzhpZUE3OEFNSHhBb3V2LXRneXlMb2JQTG9vTmRkZGlfZDJoNHBSVnFObWJoVXZGak96N1VjWVk?oc=5",
+   "date": "2026-12-11T05:17:28+00:00"
+  },
+  {
    "title": "ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder",
    "site": "OrcaRouter",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XR2tOTGo2dS0tY3NQMm1YTl8wYVl0bDdpMlJyRVVTYmZ5ZmFoQ2s2U3RyM2dnTWduZ2R4QzEtVjdZM3hneTV0Z0hTNlJhWVJVU1lVTE9pTGt6NDZjajdRdm81dGRJOTlCenRldQ?oc=5",
    "date": "2026-12-10T18:36:37+00:00"
+  },
+  {
+   "title": "Zyphra Releases Open-Weight ZAYA1.5-8B-Diffusion Model for Coding and Agentic Work",
+   "site": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb21EVGQ5RWQxUTYtOWxzbS1wWGE0STJPN0l6ekg4U2p1QjJLTGZtc2xRZkUzVHU1c0xoU1pYY3JrSlRyVGZhMU9xcktNM2ZiLV9IQ2xXZ3VmOWZKeldNMlJpbXRKdmdfbTh1SUFiRnFGSkJkZEg4VElpSk9FTEJURFItSjRUZFpjOUt3?oc=5",
+   "date": "2026-12-11T12:36:00+00:00"
   }
  ],
  "discuss": [],
@@ -14,21 +26,21 @@
   {
    "id": "Zyphra/ZAYA1.5-8B-Diffusion",
    "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
-   "downloads": 13,
-   "likes": 43,
+   "downloads": 246,
+   "likes": 78,
    "task": "text-generation"
   },
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
-   "downloads": 719823,
-   "likes": 493,
+   "downloads": 706231,
+   "likes": 494,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-11T02:52:54+00:00",
+ "at": "2026-12-11T15:46:35+00:00",
  "q": "ZAYA1.5-8B-Diffusion scores 61.1 on SWE-bench Verified",
  "errors": []
 }

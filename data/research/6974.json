@@ -1,5 +1,24 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRU16R1JVZnRZaklFTXVORGlscWNYSnBrd3BsQ0E5bzZVZENlOFA4S1RxRmdKd1F1VGNzTGd6cmN1ckQ2aXEwTFdSQWNyREd4YnRFMVljWEFpanRSVHl5dnRpSWxpaExRN0Utb1llRmNmUXlBbHBZdmJjVlU2ZnNfcjl5RC00bWtDQW1LVDFmQlBSRmhqUV9n0gGXAUFVX3lxTFBFTXpHUlVmdFlqSUVNdU5EaWxxY1hKcGt3cGxDQTlvNlVkQ2U4UDhLVHFGZ0p3UXVUY3NMZ3pyY3VyRDZpcTBMV1JBY3JER3hidEUxWWNYQWlqdFJUeXl2dGlJbGloTFE3RS1vWWVGY2ZReUFscFl2YmNWVTZmc19yOXlELTRta0NBbUtUMWZCUFJGaGpRX2c?oc=5",
+   "date": "2026-12-11T03:32:19+00:00"
+  },
+  {
+   "title": "Sakana AI releases agents that turn physical observations into readable simulation code",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTmRSVnQ4S1JFMHJZQVppcnhBTEZTTXhXc01kbVQ4d3BiUjVfbEhFOFgzSHlqSzkxYXhtakl6Zk9uUHFIelVuUjB0TzFkbzYxOWdrNEVDYW1pMlgwMzM3bnYwQzZ0S2t0SC1iQTVyZDBHczZCRlRjRGE5NC1mTXpOYzNWYl8ydlpyWHRsWUV1UWJRekJuSlk4TWk4eGZGMmZmUE82Zm05emthWVROX1hNaFZIbEJaRFBkcXJuVWZR?oc=5",
+   "date": "2026-12-09T06:44:00+00:00"
+  },
+  {
+   "title": "Sakana AI Releases AutoSim, Open-Source System Where Coding Agents Write Physics Simulators",
+   "site": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHE3NHBCZjV3b1RoNWdKcUpwalpfVTJyNUJRT0RZa3NoZ0VYeXBheGduSUFmLWpoV1hWd25xWWZYSnZORWlGSDlqbktfeTFNZi1XYVVDWUlVS2F4TWREZm94T2hLNnR3Mk5HbjluZmpfaVJlaFlaN25lT3B4T3l4cQ?oc=5",
+   "date": "2026-12-11T04:05:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [
   {
@@ -19,7 +38,7 @@
    "name": "SakanaAI/AutoSim",
    "url": "https://github.com/SakanaAI/AutoSim",
    "desc": "Agents that write simulators from data",
-   "stars": 128,
+   "stars": 130,
    "lang": "TypeScript",
    "license": "Apache-2.0"
   }
@@ -35,7 +54,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-11T02:52:57+00:00",
+ "at": "2026-12-11T15:47:21+00:00",
  "q": "AutoSim agents write simulators from data and return executable code",
  "errors": [],
  "brief": {
