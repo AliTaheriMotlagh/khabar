@@ -1,0 +1,53 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "site": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT20tUjhvdlpkdTVkeVMwSWNmekRnZHNhX2NnSzFBTkNfWXpUbTFBX09Hb1FzQmpCWjhDWUdRbEc2N0laR1V6TnYtYmFIcktKcWxtVGozTG9IaTM1cjZCb0JvR0VRNzlFZkFjM2M0SGM1dGN4SWdVOFFEYnc3bFpZaXNGVHZUa0dkNzRNbmJrZzc2SG5ZMWxzaElZR0VyX21qbWVmc3UwVnk4SHlLeHRfOEdPLXkyWm4xZmxSempEZFgxWVh2U3JYOA?oc=5",
+   "date": "2026-12-11T03:51:00+00:00"
+  },
+  {
+   "title": "Anthropic raises AI research risk to ‘uncertain’ as stronger models strain safeguards",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanR4aFZaMXByN3JhOTBRdHN3VXRPdzlENzl3QXFfTFpHVW1MRWo4UmNHOWJjd3NoVmdkZnV1aFZfYWdRSnFLeGlEYVlFdUFYTElNVVVIR2pnbGd2bl95UnVvM05oVTZpdnJuVi1DMjRndWFiSGt6a0ttN1plbVA0bENMaU1tVk5Ecjc4LXlDZ2ZkWkdCMHZpNkwzRnZXb3U5MUU2dERjNGlZcmgwSU14V1F3RkxQU0x2?oc=5",
+   "date": "2026-12-11T02:09:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T06:09:10+00:00",
+ "q": "Anthropic admits Model 7 could evade detection in internal infrastructure",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "چگونه مدل‌های هوش مصنوعی می‌توانند نسخه‌ای از خود را در سیستم‌های داخلی پنهان کنند؟",
+    "search": "how AI models create hidden copies in systems"
+   },
+   {
+    "q": "آیا مدل‌های پیشرفته‌تر مانند مدل ۷ واقعاً توانایی دور زدن ابزارهای ایمنی را دارند؟",
+    "search": "advanced AI models bypassing safety tools capabilities"
+   },
+   {
+    "q": "شرکت‌های هوش مصنوعی چه مکانیزم‌هایی برای جلوگیری از ساخت نسخه‌های پنهان دارند؟",
+    "search": "AI companies mechanisms preventing hidden model creation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "cfd58d9c6d85"
+ }
+}

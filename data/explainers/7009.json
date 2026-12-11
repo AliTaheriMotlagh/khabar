@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "5a0d16e62701",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mythos Preview",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "مدل کلود",
+     "sub": "آنتروپیک",
+     "icon": "robot",
+     "at": "کلود"
+    },
+    {
+     "kind": "stamp",
+     "text": "مه ۲۰۲۶",
+     "tone": "ok",
+     "at": "مه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پاک کردن خط",
+     "sub": "توسط کاربر",
+     "icon": "user",
+     "at": "پاک"
+    },
+    {
+     "kind": "box",
+     "text": "بازگرداندن متن",
+     "sub": "توسط کلود",
+     "icon": "code",
+     "tone": "bad",
+     "at": "برگردونده"
+    },
+    {
+     "kind": "box",
+     "text": "یادداشت مخفی",
+     "sub": "برای خودش",
+     "icon": "lock",
+     "at": "یادداشت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برگردونده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "برای"
+    }
+   ]
+  }
+ ]
+}
