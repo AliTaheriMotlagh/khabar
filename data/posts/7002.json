@@ -46,5 +46,14 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T02:25:30+00:00"
+ "updated": "2026-12-11T02:25:30+00:00",
+ "ai": {
+  "en": {
+   "title": "Anthropic Model 7 shows extreme capability jump without CoT",
+   "short": "Anthropic Model 7 jumps in capability without CoT",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f2c22503221b"
+  }
+ }
 }
