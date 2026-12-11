@@ -1,0 +1,36 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل دیپ‌مایند",
+   "lang": "fa",
+   "title": "گوگل دیپ‌مایند",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84_%D8%AF%DB%8C%D9%BE%E2%80%8C%D9%85%D8%A7%DB%8C%D9%86%D8%AF",
+   "text": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر سال ۲۰۱۰ تحت عنوان فناوری‌های ذهن عمیق تأسیس شد. سپس هنگامی که در سال ۲۰۱۴ توسط شرکت گوگل خریداری شد نامش به گوگل دیپ‌مایند تغییر یافت."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T16:24:13+00:00",
+ "q": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion",
+ "errors": [],
+ "brief": {
+  "background": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سال ۲۰۱۰ تأسیس شد و در سال ۲۰۱۴ توسط گوگل خریداری گردید.",
+  "questions": [
+   {
+    "q": "مدل‌های CANOS دقیقاً چگونه ترافیک برق را بین خطوط هدایت می‌کنند؟",
+    "search": "CANOS AI power grid congestion management mechanism"
+   },
+   {
+    "q": "آیا این مدل‌ها برای مدیریت شبکه برق در مقیاس واقعی آماده‌اند؟",
+    "search": "CANOS AI models real world deployment status"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6c0e1afd716c"
+ }
+}

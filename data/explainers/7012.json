@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "src": "7aa0f1718620",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "CANOS-PST",
+     "tone": "accent",
+     "at": "CANOS-PST"
+    },
+    {
+     "kind": "name",
+     "text": "CANOS-Switch",
+     "at": "CANOS-Switch"
+    },
+    {
+     "kind": "stamp",
+     "text": "دیپ‌مایند",
+     "at": "دیپ‌مایند"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "دیپ‌مایند"
+    },
+    {
+     "kind": "box",
+     "text": "پلیس راهور",
+     "sub": "شبکه برق",
+     "icon": "user",
+     "tone": "accent",
+     "at": "پلیس"
+    },
+    {
+     "kind": "box",
+     "text": "هدایت برق",
+     "sub": "بدون نیروگاه جدید",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "هدایت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پلیس"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "هدایت"
+    }
+   ]
+  }
+ ]
+}
