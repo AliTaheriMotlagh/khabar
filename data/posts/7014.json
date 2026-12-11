@@ -55,5 +55,24 @@
    "متا"
   ]
  },
- "updated": "2026-12-11T18:38:27+00:00"
+ "updated": "2026-12-11T18:38:27+00:00",
+ "ai": {
+  "title": "متا بنچمارک PSIVal را آورد تا هوش دستیارهای شخصی را بسنجد",
+  "short": "PSIVal متا منتشر شد",
+  "topics": [
+   "متا",
+   "ایجنت"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6a1ea4525a8e",
+  "en": {
+   "title": "PSIVal benchmark tests personal AI agents memory and adaptivity",
+   "short": "New benchmark tests personal AI agents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0b01d3d73e58"
+  }
+ }
 }
