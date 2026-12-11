@@ -56,5 +56,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-11T21:18:32+00:00"
+ "updated": "2026-12-11T21:18:32+00:00",
+ "ai": {
+  "title": "OpenAI مدل GPT-6.3 Astra را با درک صدا و حرکت عرضه کرد",
+  "short": "GPT-6.3 Astra با درک صدا",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "bcb3b171600d",
+  "en": {
+   "title": "OpenAI GPT-6.3 Astra Can Perceive Motion and Sound Directly",
+   "short": "OpenAI GPT-6.3 Astra perceives motion and sound",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "02deff38260b"
+  }
+ }
 }
