@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "OpenAI (@OpenAI)",
   "description": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex…",
-  "image": "https://cdn4.telesco.pe/file/TPZBt8U7ujMRhdJCm_-zmEY0XEJkwC1i6w0qV3NOyDv50zRZgo3_uqd58t_CpS6DIiNHOlNmdaX3fHrA15DnJBSQQkea8-mnoMLp-P0D7TTThCWTtHmE82QPVpVf5L3y35Oddq-efVASNw0xQ9wxPwD9ZCZ76v6FYJuOMA2uxbKGdmli-GAj82nMNVvfO3aXRX2USZWz-Kbg2RizokevMHfrLT3y-i1dtXKSbQHVH6Tx_RXOZTfFpvZxfeFqBcWdyrQqD33kUCWyl1C5fMHVSQjubR8zYzbS85npU4t3Fmpdlt_K6GePZNes3QAv8Ll8cFvKIS-Ts__CvXxi-mkgmQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/Kmim0qy56H69nwFnfgKhAb-V0cgMV-33pElF-MuYcLR1GMFiNuKJlDFMnuhdPcqUvaPQ0iGNkNjxyaRaZLjJAbW8DqHlEunLVoyvirDSOxzsR_HO_a3498VOtHKA3uKURUnDj2Ws-OP0ZZ6adYh7_LSQQR79zBLknndHzzGnD44C6b08cUcsiG2yZruyjRKdb0CurWp9ANSQ2zMs47GTf2jZSr7G_RLSnV4h_YfhZzlJ89toGI-F9v7mxrZlpfwvIO3Jo_2o0yIwdw3-hSwE2y6PhzXDP9Scin6tig8siIX9sr_fuDOL66-CGaAvcgH4Vviq2cZkLlUX7fFXcOpyaA.jpg"
  },
  "gholam": {
   "text": "سلام رفقا! شرکت OpenAI بالاخره اومده جواب یکی از سؤالای همیشگیِ کاربرا رو بده و یه گزارش فنی منتشر کرده که بگه هر سؤال از ChatGPT یا Codex چقدر آب و برق مصرف می‌کنه و چقدر گاز گلخانه‌ای تولید می‌کنه. این شرکت می‌گه مطالعه‌ش بر اساس داده‌های واقعیِ دیتاسنترها در ژوئیه ۲۰۲۶ انجام شده و هم آبِ مستقیمِ خنک‌سازی و هم آبِ غیرمستقیمِ تولید برق رو جداگونه بررسی کرده؛ خلاصه که برای یه پرس‌وجوی معمولی مصرفش خیلی کمتر از تصور قدیمیه، ولی کارهای سنگین میانگین رو حسابی بالا می‌برن (تفاوتش مثل فرقِ یه چای دم کردنِ ساده با بار گذاشتنِ یه دیگ قرمه‌سبزیه!): 💧\n\n• برق و آلایندگی: OpenAI می‌گه میانه‌ی مصرف برق هر سؤال معمولی ۰.۳۳ وات‌ساعته (حدود ۱۵ ثانیه تماشای تلویزیون)، اما چون کارهای سنگینی مثل کدنویسیِ پیچیده برق زیادی می‌برن، میانگین می‌رسه به ۲.۹ وات‌ساعت؛ توی سایت‌های آمریکا هم میانه‌ی انتشار گاز گلخانه‌ای معادل دی‌اکسیدکربن ۰.۱۵ گرم و میانگینش ۱.۵ گرم گزارش شده.\n• آبِ مستقیم و غیرمستقیم: طبق این گزارش و اینفوگرافیکش، آبِ مستقیمِ دیتاسنتر برای هر سؤال معمولی در حد میانه فقط ۰.۰۰۲ میلی‌لیتره (یه قطره قد یه دونه کنجد، یعنی هر ۲۵۰ هزار سؤالِ معمولی می‌شه یه بطری نیم‌لیتری) و میانگینش ۰.۹۷ میلی‌لیتره؛ برای آبی که توی نیروگاه‌های آمریکا صرف تولید برقِ هر سؤال می‌شه هم میانه ۰.۹۱ میلی‌لیتر و میانگین ۱۱ میلی‌لیتر (کمی بیشتر از دو قاشق چای‌خوری) اعلام شده.\n• محدودیت‌ها و تغییرات: خود OpenAI تأکید کرده این آمار فقط مربوط به یک ماه و کمی بیشتر از یک‌چهارم ظرفیت پاسخ‌گوییش بوده، داده‌های آب و آلایندگیِ شبکه برق فقط مال آمریکاست و مصرفِ آموزش مدل‌ها، ساخت تراشه، ساخت دیتاسنتر و ترافیک API رو شامل نمی‌شه؛ هرچند می‌گه بین مارس تا ژوئیه با بهینه‌سازی نرم‌افزاری، میانگین برق و آبِ مستقیم هر سؤال رو به‌ترتیب ۲۷ و ۴۹ درصد کم کرده.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: OpenAI اعلام کرد مصرف برق، آب و آلایندگی پرس‌وجوهای معمولی ChatGPT و Codex بسیار کمتر از تصور پیشین است، هرچند این آمار یک‌ماهه فقط بخشی از ظرفیت را پوشش داده و آموزش و API را شامل نمی‌شود.",
@@ -219,5 +219,5 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-10T22:49:26+00:00"
+ "updated": "2026-12-11T05:10:29+00:00"
 }

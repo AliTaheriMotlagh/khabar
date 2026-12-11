@@ -15,6 +15,20 @@
   "image": "https://cdn4.telesco.pe/file/Ytr9-CSl83j40cEEjW7nFt34u9pycBtO9WepV1LFucVHUbd8WL_mPRr4aN6jHDlFNQ69M11vHQa-Q51PnPcdoP3R-YVSy4X6S-sc1g8Kt0_QgCpBW8gcQ6kY1jL4OxOK53mXPRga9W8-FTxqcR98lKgmJbYvrZAhUW7J3uOUrk69yGgcTIBpuYg6jad-LDW6IQ7HOL5676BDB3Catex4SULnJkGQOtB6NDzCwLp4wkaYx03mnWsqyiiXtEmlvYtupSRshIMwrC8hZdCcyxtWXP5WoM3X0NXBdhoF2kT09n6N2p_-rYIhdh2xFa2vwuh-p7xTzy8vZNVQpzPAyIRWRw.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "Anthropic Model 7 shows extreme capability jump without CoT",
+   "short": "Anthropic Model 7 jumps in capability without CoT",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f2c22503221b"
+  },
+  "speech": {
+   "v": 1,
+   "src": "e2e5cc9ab9b3",
+   "added": 4
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -46,19 +60,5 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T02:25:30+00:00",
- "ai": {
-  "en": {
-   "title": "Anthropic Model 7 shows extreme capability jump without CoT",
-   "short": "Anthropic Model 7 jumps in capability without CoT",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "f2c22503221b"
-  },
-  "speech": {
-   "v": 1,
-   "src": "e2e5cc9ab9b3",
-   "added": 4
-  }
- }
+ "updated": "2026-12-11T05:10:29+00:00"
 }
