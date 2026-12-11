@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "src": "21193cce51e1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰۲۸",
+     "sub": "سال پیش‌بینی",
+     "at": "۲۰۲۸"
+    },
+    {
+     "kind": "stamp",
+     "text": "غیرقطعی",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "اکتبر ۲۰۲۵",
+     "sub": "شروع رشد",
+     "icon": "clock",
+     "at": "اکتبر"
+    },
+    {
+     "kind": "box",
+     "text": "مدل ۷",
+     "sub": "۹۹٪ قبولی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "خودبهبودگری",
+     "sub": "کمک به ساخت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "خودبهبودگری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 2,
+     "at": "مدل"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "خودبهبودگری"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "chip",
+     "text": "داش غلام"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "برتری تا ۲۰۲۸",
+     "sub": "فراتر از انسان",
+     "icon": "user",
+     "at": "۲۰۲۸"
+    },
+    {
+     "kind": "box",
+     "text": "۹۹٪ قبولی",
+     "sub": "در آزمون‌ها",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "۹۹"
+    }
+   ]
+  }
+ ]
+}
