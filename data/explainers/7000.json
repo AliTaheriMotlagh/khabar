@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "395afa866278",
+ "src": "99986e8045b6",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 2,
  "scenes": [
@@ -9,18 +9,16 @@
    "layout": "focus",
    "els": [
     {
-     "kind": "box",
-     "text": "پیش‌بینی سرعت",
-     "sub": "تا ۲۰۲۸",
-     "icon": "clock",
-     "at": "۲۰۲۸"
+     "kind": "number",
+     "text": "۵۰ درصد",
+     "sub": "احتمال",
+     "tone": "ok",
+     "at": "۵۰"
     },
     {
-     "kind": "number",
-     "text": "۵۰٪",
-     "sub": "احتمال پیشی گرفتن",
-     "tone": "accent",
-     "at": "۵۰"
+     "kind": "stamp",
+     "text": "تا ۲۰۲۸",
+     "at": "۲۰۲۸"
     }
    ]
   },
@@ -30,36 +28,35 @@
    "els": [
     {
      "kind": "box",
-     "text": "مدل‌های ۲۰۱۹",
-     "icon": "doc",
-     "at": "۲۰۱۹"
+     "text": "ترمز سرعت",
+     "sub": "کشیده نشه",
+     "tone": "bad",
+     "at": "ترمزی"
     },
     {
      "kind": "box",
-     "text": "هوش مصنوعی",
-     "sub": "کمک به پژوهش",
+     "text": "۲۰۲۸",
+     "sub": "پایان سال",
+     "at": "۲۰۲۸"
+    },
+    {
+     "kind": "box",
+     "text": "فراتر از انسان",
+     "sub": "در کارهای فکری",
      "icon": "robot",
      "tone": "accent"
-    },
-    {
-     "kind": "box",
-     "text": "جهش دو ساله",
-     "sub": "بیشتر از گذشته",
-     "icon": "bolt",
-     "tone": "ok",
-     "at": "جهش"
     }
    ],
    "acts": [
     {
      "do": "flow",
      "target": 2,
-     "at": "کمک"
+     "at": "کشیده"
     },
     {
      "do": "focus",
      "target": 3,
-     "at": "بیشتر"
+     "at": "جلو"
     }
    ]
   }

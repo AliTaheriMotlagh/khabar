@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "94cd7517f0d8",
+ "src": "ad1e75e62293",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 2,
  "scenes": [
@@ -9,18 +9,10 @@
    "layout": "focus",
    "els": [
     {
-     "kind": "number",
-     "text": "۲۰۲۵",
-     "sub": "اکتبر",
-     "at": "۲۰۲۵"
-    },
-    {
-     "kind": "box",
-     "text": "مدل ۷",
-     "sub": "نسخه داخلی",
-     "icon": "chart",
+     "kind": "stamp",
+     "text": "نسخه داخلی",
      "tone": "ok",
-     "at": "مدل"
+     "at": "داخلی"
     }
    ]
   },
@@ -30,35 +22,35 @@
    "els": [
     {
      "kind": "box",
-     "text": "هوش مصنوعی",
-     "sub": "ساخت مدل‌های بعدی",
-     "icon": "robot"
+     "text": "اکتبر ۲۰۲۵",
+     "icon": "clock",
+     "at": "اکتبر"
     },
     {
      "kind": "box",
-     "text": "شتاب",
-     "sub": "جلوگیری از",
-     "icon": "bolt",
+     "text": "مدل ۷",
+     "sub": "بالای خط رشد",
+     "icon": "chart",
      "tone": "accent",
-     "at": "شتاب"
+     "at": "مدل"
     },
     {
      "kind": "box",
-     "text": "کارهای فکری",
-     "sub": "جلو از متخصصان",
-     "icon": "user",
-     "tone": "ok",
-     "at": "فکری"
+     "text": "۲۰۲۸",
+     "sub": "خطر پیشی گرفتن",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "۲۰۲۸"
     }
    ],
    "acts": [
     {
      "do": "flow",
      "target": 2,
-     "at": "شتاب"
+     "at": "شده"
     },
     {
-     "do": "flow",
+     "do": "focus",
      "target": 3,
      "at": "جلو"
     }
