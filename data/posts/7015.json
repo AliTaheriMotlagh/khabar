@@ -65,5 +65,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-11T20:34:27+00:00"
+ "updated": "2026-12-11T20:34:27+00:00",
+ "ai": {
+  "title": "OpenAI مدل GPT-6.3 Astra را با قابلیت‌های صوتی و ویدیویی معرفی کرد",
+  "short": "مدل جدید GPT-6.3 Astra",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d415ef270681",
+  "en": {
+   "title": "OpenAI launches GPT-6.3 Astra with enhanced capabilities",
+   "short": "OpenAI introduces GPT-6.3 Astra model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9890422af3a4"
+  }
+ }
 }

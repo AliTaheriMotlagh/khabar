@@ -52,5 +52,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T20:34:26+00:00"
+ "updated": "2026-12-11T20:34:26+00:00",
+ "ai": {
+  "title": "مدل GPT-6.3 Astra با هزینه کمتر، رتبه دوم هوش را گرفت",
+  "short": "GPT-6.3 Astra رتبه دوم شد",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "98be276ddfad",
+  "en": {
+   "title": "GPT-6.3 Astra edges GPT-6.2 Astra with minimal extra token cost",
+   "short": "GPT-6.3 Astra gains 2 points over GPT-6.2 Astra",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "117426f72ffe"
+  }
+ }
 }
