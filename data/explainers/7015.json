@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "9c06899aaeb1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "chip",
+     "text": "OpenAI",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "صوتی و ویدیویی",
+     "tone": "ok",
+     "at": "صوتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سه برابر سهمیه",
+     "sub": "برای Plus و Pro",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "سه"
+    },
+    {
+     "kind": "box",
+     "text": "سریع‌تر در API",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    },
+    {
+     "kind": "box",
+     "text": "فهم صدا و حرکت",
+     "sub": "مستقیم",
+     "icon": "money"
+    }
+   ]
+  }
+ ]
+}
