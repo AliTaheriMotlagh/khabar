@@ -12,7 +12,7 @@
   "site": "X (formerly Twitter)",
   "title": "Nima Akbarzadeh (@NimAkbarzadeh) on X",
   "description": "بالاخره OCR فارسی رو یک بار برای همیشه حل کردم\nکتاب‌اسکن‌شده می‌دی، EPUB و PDF قابل‌ جستجو تحویل می‌گیری\nمدلش فقط ۵.۶ میلیون پارامتره، روی CPU اجرا می‌شه و متن‌ و وزن بازه\nروی کتاب‌های اسکن‌شده…",
-  "image": "https://cdn4.telesco.pe/file/AN4EmsOVu8xCaqhzzTxXKWZfEm4PimxWT0eYp8ZcKKg0saBUrIENhScmDmaTSPAksuQ2lbAtNAWXvhU1SCcgyu6P-HBXFXSxF0w1Fm3yX9sCgWw-UMG2Iz6j8RSpjIwJ35Nzj3rPNxpZjYTVzWs8qmd6_fIrHTbvLwtq3TqqActqWmOpCMhL7tQSMwVPg-iso_UlJbKwk6MqNwBbAKz8bfOBV2yMizByv_3pL-IWIB366gU-_Ttu-SNK9R2_kiQtEDP2Y2rdcCYq8xjtoOb2T6ctasd90QTnETSf4bHZth2cOPCHUURd-77NgSyaAVH5ZH924KCHT5vtqZYsZwrIOQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/LyLt685svmI1d3PyJ6Hlf5_vpDZ5nBE14mROXuHgENnkxKZQSGL3q8IWw0WHdn6QNC9vX9cJ5PRBoc8hs6OZH3ndG_TwlLdI3tl5jYokhjEx57hpS3ElgosMTUIXi6NKYduVEv5MIm4yiTdiWoYXTX4ZJYzOmAG5teRBiA1L624miaPUnAA6edZv8etmpAneeEt2UwF5ZrhGd1u475XOV8Iw9RsxOA5Os7Zdn6PFaR023GbQ7ZHHvizG-d5lcaNNqdE767lw_wkDjyrD_cV9qLEgrmJqRDjmqF91LLhtCyemQxxeWjOFwh_hgDZklxTM7clYuC9Uspf4K1ZHmvCUOA.jpg"
  },
  "gholam": {
   "text": "رفقا، حساب NimAkbarzadeh روی ایکس از ابزار متن‌باز تازه‌اش به اسم ketab-ocr رونمایی کرده و گفته باهاش مشکل تبدیل کتاب‌های اسکن‌شدهٔ فارسی به متن قابل جست‌وجو رو حل کرده. جالبیش اینجاست که برعکس مدل‌های سنگینی که حتماً کارت گرافیک قوی می‌خوان، این یکی انقدر سبک و جمع‌وجوره که روی همون CPU لپ‌تاپ معمولی هم راه میفته! 📚\n\n• کتاب اسکن‌شده (PDF یا عکس صفحات) رو می‌گیره و فایل EPUB، HTML و PDF قابل جست‌وجو تحویل می‌ده؛ طبق توضیحات گیت‌هابش، ترتیب خوندن متن، تیترها، پاورقی‌ها، بیت‌های شعر، جدول‌ها و فهرست رو هم حفظ می‌کنه و سربرگ‌های تکراری و شماره صفحه رو کنار می‌ذاره.\n• مدل اصلیش فقط ۵.۶ میلیون پارامتره (با فرمت ONNX و مجوز Apache-2.0)؛ سازنده‌ش توی پستش خطای حروف روی کتاب‌های اسکن‌شده رو ۰.۶۵ درصد و توی جدول بنچمارک گیت‌هاب ۰.۶۶ درصد گزارش کرده و ادعا کرده از چند مدل بزرگِ GPUدار دقیق‌تر عمل می‌کنه.\n• خودش هم نوشته که این ابزار فقط برای متن چاپی ساخته شده؛ یعنی دست‌خط و متنِ توی عکس‌ها رو نمی‌خونه، فرمول‌ها رو به‌شکل عکس میاره و توی بعضی فونت‌ها ممکنه صفرِ گرد رو با «۵» اشتباه بگیره یا جدول‌های ادغام‌شده رو دقیق درنیاره.\n\nتوی پستش لینک یه مقالهٔ مدیوم هم برای مقایسه‌های فنی گذاشته که متأسفانه در دسترس نبود، ولی کد و توضیحاتش روی گیت‌هاب هست و از کاربرا خواسته تستش کنن و نظر بدن.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: حساب NimAkbarzadeh در ایکس ابزار متن‌باز ketab-ocr را معرفی کرده که به گفتهٔ او روی CPU لپ‌تاپ اجرا می‌شود و کتاب‌های چاپی اسکن‌شدهٔ فارسی را با برخی محدودیت‌ها به متن قابل جست‌وجو تبدیل می‌کند.",
@@ -137,5 +137,5 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-11T05:10:29+00:00"
+ "updated": "2026-12-11T15:29:30+00:00"
 }
