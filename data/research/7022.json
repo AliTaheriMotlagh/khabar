@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI launches a new flagship model, GPT-6.3 Astra: ‘Clearly, there was stuff people didn’t like about 6.2,’ CEO Sam Altman says",
+   "site": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "date": "2026-12-11T19:00:00+00:00"
+  },
+  {
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
+   "date": "2026-12-11T19:04:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "diablomike20/ChatGPT-Astra-6",
+   "url": "https://huggingface.co/diablomike20/ChatGPT-Astra-6",
+   "downloads": 7249,
+   "likes": 15,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T23:16:10+00:00",
+ "q": "GPT-6.3 Astra Trained for Electrical and Mechanical Engineering",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مدل Astra چه تفاوت‌هایی با مدل‌های قبلی اوپن‌ای‌آی دارد؟",
+    "search": "OpenAI Astra model differences previous versions"
+   },
+   {
+    "q": "آیا مدل Astra در تست‌های ایمنی نمرات خوبی گرفته است؟",
+    "search": "OpenAI Astra safety evaluation results"
+   },
+   {
+    "q": "چگونه می‌توان از قابلیت همکاری مستقل مدل Astra استفاده کرد؟",
+    "search": "OpenAI Astra autonomous operation features"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "dc8401dc59b9"
+ }
+}

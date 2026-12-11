@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "26c5b3b50a65",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "icon": "company",
+     "at": "OpenAI"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "KiCAD 10",
+     "sub": "طراحی برد",
+     "icon": "code",
+     "at": "KiCAD"
+    },
+    {
+     "kind": "box",
+     "text": "۶ ساعت",
+     "sub": "زمان طراحی",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۶"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "نسخه جدید",
+     "icon": "model",
+     "at": "Astra"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انجام"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "عرضه"
+    }
+   ]
+  }
+ ]
+}
