@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "1c8ae9638415",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "ZAYA1.5-8B-Diffusion",
+     "tone": "accent",
+     "at": "ZAYA1.5-8B-Diffusion"
+    },
+    {
+     "kind": "box",
+     "text": "Zyphra",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "Zyphra"
+    },
+    {
+     "kind": "stamp",
+     "text": "کدنویسی",
+     "tone": "ok",
+     "at": "کدنویسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۸.۸ میلیارد",
+     "sub": "پارامتر",
+     "at": "۸.۸"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۳ میلیارد",
+     "sub": "فعال",
+     "at": "۱.۳"
+    },
+    {
+     "kind": "number",
+     "text": "۲.۱ برابر",
+     "sub": "سرعت",
+     "tone": "accent",
+     "at": "۲.۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "سریع‌تر"
+    }
+   ]
+  }
+ ]
+}
