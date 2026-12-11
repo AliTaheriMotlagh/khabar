@@ -13937,10 +13937,205 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "chapters",
-     "story",
-     "extras"
+    "chapters": [
+     {
+      "t": 0,
+      "title": "مقدمه: سه دهن‌کجی دیپ‌سیک",
+      "about": "معرفی سه ادعای شوکه‌کننده دیپ‌سیک درباره هزینه، منبع و سانسور مدل."
+     },
+     {
+      "t": 197,
+      "title": "چرا باید خوشحال باشیم",
+      "about": "توضیح اینکه چگونه کاهش هزینه و افزایش دسترسی به هوش مصنوعی برای همه سودمند است."
+     },
+     {
+      "t": 353,
+      "title": "کی باید نگران باشه: قدرت و کنترل",
+      "about": "بررسی نگرانی‌های امنیتی آمریکا درباره کنترل هوش مصنوعی در دست کشورهایی مانند چین."
+     },
+     {
+      "t": 509,
+      "title": "شرکت‌های closed-source و انویدیا",
+      "about": "تأثیر مدل‌های رایگان دیپ‌سیک بر شرکت‌هایی مانند اپن‌آی و نگرانی‌های انویدیا."
+     },
+     {
+      "t": 609,
+      "title": "اتفاق عجیبی نیفتاد، فقط از چین اومد",
+      "about": "بررسی واقعیت‌های پشت پرده دیپ‌سیک و اینکه این پیشرفت‌ها از قبل قابل پیش‌بینی بودند."
+     },
+     {
+      "t": 688,
+      "title": "مراحل سوگ و نامه‌ی مدیرعامل آن‌تروپیک",
+      "about": "تحلیل واکنش‌های احساسی و حرفه‌ای شرکت‌های بزرگ به ظهور دیپ‌سیک."
+     },
+     {
+      "t": 768,
+      "title": "سانسور: اپ در برابر مدل open-source | Censorship: the app vs. the open model"
+     },
+     {
+      "t": 828,
+      "title": "اتهام دزدیدن دیتای OpenAI | Did DeepSeek steal OpenAI's data?"
+     },
+     {
+      "t": 988,
+      "title": "closed بودن OpenAI و امنیت آمریکا | Is OpenAI being closed good for US security?"
+     },
+     {
+      "t": 1104,
+      "title": "پذیرش: Meta، Nvidia و Microsoft | Acceptance: Meta, Nvidia and Microsoft adopt it"
+     },
+     {
+      "t": 1164,
+      "title": "DeepSeek کیه؟ یه hedge fund بزرگ چینی | Who is DeepSeek? A big Chinese hedge fund"
+     },
+     {
+      "t": 1364,
+      "title": "واقعیت عدد ۶ میلیون دلار | The truth about the $6M figure"
+     },
+     {
+      "t": 1445,
+      "title": "وزن‌های open و مقاله‌ها | Open weights and the papers"
+     },
+     {
+      "t": 1591,
+      "title": "آینده‌ی Nvidia | Nvidia's future"
+     },
+     {
+      "t": 1769,
+      "title": "Huawei Ascend و رقابت داخل چین | Huawei Ascend and competing inside China"
+     },
+     {
+      "t": 1886,
+      "title": "بخش فنی: مهم‌ترین نوآوری | Technical part: the key innovation"
+     },
+     {
+      "t": 1958,
+      "title": "یادگیری تقویتی با مثال دوچرخه | Reinforcement learning explained with a bicycle"
+     },
+     {
+      "t": 2053,
+      "title": "چرا قبلاً جواب نمی‌داد | Why it didn't work before"
+     },
+     {
+      "t": 2151,
+      "title": "بهینه‌سازی با CUDA و PTX | Optimizing with CUDA and PTX"
+     },
+     {
+      "t": 2266,
+      "title": "سرعت در برابر انعطاف‌پذیری | Speed vs. flexibility"
+     },
+     {
+      "t": 2444,
+      "title": "Nvidia بخرم یا نه؟ | Should I buy Nvidia?"
+     },
+     {
+      "t": 2516,
+      "title": "تاریخچه‌ی مدل‌های DeepSeek | DeepSeek's model history"
+     },
+     {
+      "t": 2642,
+      "title": "کنترل صادرات: A100، H800، H20 و NVLink | Export controls: A100, H800, H20 and NVLink"
+     },
+     {
+      "t": 2810,
+      "title": "افت مداوم قیمت و Gemini Flash Thinking | Falling prices and Gemini Flash Thinking"
+     },
+     {
+      "t": 2934,
+      "title": "فهرست نوآوری‌ها | The innovations at a glance"
+     },
+     {
+      "t": 2966,
+      "title": "آموزش با دقت ۸ بیتی (FP8) | FP8 mixed-precision training"
+     },
+     {
+      "t": 3025,
+      "title": "Multi-Token Prediction | Multi-token prediction"
+     },
+     {
+      "t": 3071,
+      "title": "DualPipe | DualPipe: overlapping compute and communication"
+     },
+     {
+      "t": 3157,
+      "title": "کیک Yann LeCun | Yann LeCun's cake"
+     },
+     {
+      "t": 3290,
+      "title": "آموزش سنتی LLM و RLHF | Traditional LLM training and RLHF"
+     },
+     {
+      "t": 3379,
+      "title": "R1-Zero: یادگیری تقویتی خالص بدون SFT | R1-Zero: pure RL without SFT"
+     },
+     {
+      "t": 3505,
+      "title": "مشکلات R1-Zero | R1-Zero's problems"
+     },
+     {
+      "t": 3580,
+      "title": "R1 و cold start | R1 and the cold start"
+     },
+     {
+      "t": 3610,
+      "title": "چرا ریاضی و کد؟ جواب‌های قابل وریفای | Why math and code? Verifiable rewards"
+     },
+     {
+      "t": 3821,
+      "title": "مراحل بعدی آموزش R1 | R1's later training stages"
+     },
+     {
+      "t": 3860,
+      "title": "PPO: reward model و value model | PPO: reward model and value model"
+     },
+     {
+      "t": 4008,
+      "title": "GRPO: میانگین گروه به جای value model | GRPO: group average instead of a value model"
+     },
+     {
+      "t": 4116,
+      "title": "آیا scaling ادامه داره؟ | Will scaling continue?"
+     },
+     {
+      "t": 4172,
+      "title": "معماری DeepSeek V3 | DeepSeek V3 architecture"
+     },
+     {
+      "t": 4224,
+      "title": "Mixture of Experts و router | Mixture of Experts and the router"
+     },
+     {
+      "t": 4363,
+      "title": "expert ها واقعاً متخصص نیستن | The experts aren't really experts"
+     },
+     {
+      "t": 4417,
+      "title": "یادآوری attention: Q، K و V | Attention recap: Q, K and V"
+     },
+     {
+      "t": 4535,
+      "title": "KV Cache | KV cache"
+     },
+     {
+      "t": 4673,
+      "title": "Multi-Head Latent Attention: فشرده‌سازی KV cache | Multi-head latent attention: compressing the KV cache"
+     },
+     {
+      "t": 4910,
+      "title": "مقایسه‌ی MHA، GQA، MQA و MLA | MHA vs. GQA vs. MQA vs. MLA"
+     },
+     {
+      "t": 5007,
+      "title": "پرسش و پاسخ | Q&A"
+     },
+     {
+      "t": 5074,
+      "title": "overfitting و بنچمارک Misguided Attention | Overfitting and the Misguided Attention benchmark"
+     },
+     {
+      "t": 5141,
+      "title": "OpenAI یا DeepSeek؟ و جمع‌بندی | OpenAI or DeepSeek? And wrap-up"
+     }
     ]
    },
    "chapters": [
@@ -14222,6 +14417,16 @@
      "title": "Here’s How DeepSeek Censorship Actually Works—and How to Get Around It",
      "about": "A WIRED investigation shows that the popular Chinese AI model is censored on both the application and training level."
     }
+   },
+   "study": {
+    "v": 1,
+    "model": "qwen3.5-9b-q4_k_m",
+    "skipped": [
+     "cards",
+     "map",
+     "quiz",
+     "words"
+    ]
    }
   },
   {
@@ -16061,14 +16266,14 @@
   }
  ],
  "took": {
-  "notes": 113,
+  "notes": 68,
   "core": 322,
-  "chapters": 490,
-  "story": 350,
-  "extras": 321,
-  "words": 348,
-  "quiz": 337,
-  "cards": 323,
-  "map": 334
+  "chapters": 417,
+  "story": 245,
+  "extras": 225,
+  "words": 244,
+  "quiz": 236,
+  "cards": 226,
+  "map": 234
  }
 }
