@@ -61,5 +61,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T04:16:35+00:00"
+ "updated": "2026-12-11T04:16:35+00:00",
+ "ai": {
+  "title": "انتروپیک ریسک هوش مصنوعی را نامشخص اعلام کرد و مدل ۷ را متوقف کرد",
+  "short": "انتروپیک: ریسک نامشخص",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "53cbc280bcb2",
+  "en": {
+   "title": "Anthropic delays next model pretraining to January 2027",
+   "short": "Anthropic pushes model pretraining to January 2027",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "681866adcc08"
+  }
+ }
 }
