@@ -18,42 +18,6 @@
   "text": "رفیق، گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن. طبق مقاله منتشرشده، تو این بازه توابع «دیکتاتور» (که خروجی‌شون فقط به یه ورودی وابسته‌ست) حالت حدی رو می‌سازن و به این ترتیب حدس‌های قدیمی موسل-اودانل و لی یو هم بسته شده. کل این اثبات هم بدون هیچ میان‌بری توی ابزار Lean 4 به‌صورت ماشینی بررسی و کدهاش متن‌باز منتشر شده. 🧠",
   "date": "2026-12-11T20:46:30+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/GoogleResearch/status/2131446601986240587",
-   "domain": "x.com",
-   "author": {
-    "name": "Google Research",
-    "handle": "GoogleResearch",
-    "avatar": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_200x200.jpg"
-   },
-   "text": "We are thrilled to announce a complete, formally verified resolution of the symmetric q-stability conjecture for Boolean functions across the entire sharp range q ∈ [1/2, 9] and every correlation ρ ∈ [-1, 1]! \n\nThis was done with a variant of agent (mainly Stellar Colosseum and Antigravity /teamwork) and expert collaborations with Gemini 4 Neon models, resolving the central open conjectures on symmetric q-stability in the balanced Boolean setting. \n\nLearn more in 🧵/6:",
-   "date": 1797011444,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZRqjrKa0AAzMJc.jpg?name=orig",
-     "ratio": 0.4836
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن",
-  "source_title": "We are thrilled to announce a complete, formally verified resolution of the symmetric q-stability conjecture for Boolean functions across…",
-  "body": [
-   "گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن. طبق مقاله منتشرشده، تو این بازه توابع «دیکتاتور» (که خروجی‌شون فقط به یه ورودی وابسته‌ست) حالت حدی رو می‌سازن و به این ترتیب حدس‌های قدیمی موسل-اودانل و لی یو هم بسته شده. کل این اثبات هم بدون هیچ میان‌بری توی ابزار Lean 4 به‌صورت ماشینی بررسی و کدهاش متن‌باز منتشر شده. 🧠"
-  ],
-  "why": null,
-  "tags": [
-   "گوگل",
-   "ایجنت",
-   "علم"
-  ]
- },
- "updated": "2026-12-11T20:54:27+00:00",
  "ai": {
   "title": "گوگل با ایجنت‌های هوش مصنوعی حدس پایداری متقارن q توابع دودویی را حل کرد",
   "short": "گوگل حدس ریاضی را حل کرد",
@@ -142,5 +106,41 @@
    "src": "22ea1c649c82",
    "added": 0
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/GoogleResearch/status/2131446601986240587",
+   "domain": "x.com",
+   "author": {
+    "name": "Google Research",
+    "handle": "GoogleResearch",
+    "avatar": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_200x200.jpg"
+   },
+   "text": "We are thrilled to announce a complete, formally verified resolution of the symmetric q-stability conjecture for Boolean functions across the entire sharp range q ∈ [1/2, 9] and every correlation ρ ∈ [-1, 1]! \n\nThis was done with a variant of agent (mainly Stellar Colosseum and Antigravity /teamwork) and expert collaborations with Gemini 4 Neon models, resolving the central open conjectures on symmetric q-stability in the balanced Boolean setting. \n\nLearn more in 🧵/6:",
+   "date": 1797011444,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZRqjrKa0AAzMJc.jpg?name=orig",
+     "ratio": 0.4836
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن",
+  "source_title": "We are thrilled to announce a complete, formally verified resolution of the symmetric q-stability conjecture for Boolean functions across…",
+  "body": [
+   "گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن. طبق مقاله منتشرشده، تو این بازه توابع «دیکتاتور» (که خروجی‌شون فقط به یه ورودی وابسته‌ست) حالت حدی رو می‌سازن و به این ترتیب حدس‌های قدیمی موسل-اودانل و لی یو هم بسته شده. کل این اثبات هم بدون هیچ میان‌بری توی ابزار Lean 4 به‌صورت ماشینی بررسی و کدهاش متن‌باز منتشر شده. 🧠"
+  ],
+  "why": null,
+  "tags": [
+   "گوگل",
+   "ایجنت",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-11T21:41:23+00:00"
 }

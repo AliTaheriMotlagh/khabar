@@ -18,42 +18,6 @@
   "text": "رفیق، یه تیم از پژوهشگرهای آنتروپیک تو مقاله جدیدشون می‌گن سرعت رشد هوش مصنوعی از اکتبر ۲۰۲۵ بیش از دو برابر شده و به گفته نویسنده این رشته توئیت، مدل داخلی «مدل ۷» این شرکت ۹۹ درصد آزمون‌های داخلیشون رو رد کرده. نویسنده‌های مقاله تخمین می‌زنن اگه برنامه‌ای برای کنترل این سرعت نباشه، تو ۶۹ درصد شبیه‌سازی‌هاشون تا آخر ۲۰۲۸ هوش مصنوعی با «خودبهبودگری»—یعنی کمکِ خودش به ساخت مدل‌های بعدی—به سطحی فراتر از بهترین متخصص‌های انسانی می‌رسه. البته هم پژوهشگرها و هم نویسنده توئیت تاکید می‌کنن این برآوردها قطعی نیست؛ چون امتیاز آزمون‌ها همه توانایی‌ها رو نشون نمی‌ده و موانع دنیای واقعی سر جاشون هستن. 🚀\n\n--داش غلام\n\nخیلی طولانی بود؛ نخوندم: پژوهشگران آنتروپیک از بیش از دو برابر شدن سرعت رشد هوش مصنوعی و برآورد غیرقطعیِ برتری آن بر متخصصان تا ۲۰۲۸ گفته‌اند و نویسنده توئیت به قبولی مدل ۷ در ۹۹ درصد آزمون‌های داخلی اشاره کرده است.",
   "date": "2026-12-11T15:33:10+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/deedydas/status/2131405474407043568",
-   "domain": "x.com",
-   "author": {
-    "name": "Deedy",
-    "handle": "deedydas",
-    "avatar": "https://pbs.twimg.com/profile_images/2016718977960120320/a3F0LOz6_200x200.jpg"
-   },
-   "text": "Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and is ~4mos ahead of the frontier.\n\nThe rate of progress in AI could mean going from automating 1 week of human work today to 100,000 years by end of 2028 [see pic 2].\n\nLet’s unpack all this minus any jargon.\n\nHow do we measure model intelligence? It can be difficult to boil down an AI model quality into one number. ECI (Epoch Capabilities Index) tries to measure the length of a task a model can do to try to get a number. Anthropic forked it to AECI (Anthropic ECI) to add their internal benchmarks. 10 points on AECI is 4x longer tasks.\n\nHow do models stack up to this measure? The strongest public model, Fable 5.2, has an AECI of ~180. The internal “Model 7” in a swarm has as an AECI of ~191. For comparison, a 11pt lower model than Fable is GPT 6 Sol. Model 7 beats all but 4 of 500 benchmarks included in AECI across all domains [see pic 4].\n\nSo how fast are we growing? If you plot the AECIs of models over the years, Oct 2025 shows an inflection point in model quality acceleration. We went from 15.3 AECI pts a year to ~33 pts per year [see pic 1]. At this rate, we get to AECI 300 by early 2030.\n\nWhat does AECI 300 mean? Simply put, it means 100,000 years of human work. AECI300 - Fable = Fable - GPT2. It is “so far beyond human experts that it is hard to comprehend”. It is better than the best humans at most cognitive tasks, the well understood definition of ASI (artificial super intelligence).\n\nTo be clear, even without recursive self improvement (RSI), trend lines point to that in 2030. Now, with RSI, the idea that the trend further accelerates because models can build themselves, Anthropic estimates we may get there by end of 2028 in most of their simulations [see pic 3].\n\nDoes it mean it’s all over? No, there are a bunch of uncertainties with this methodology. 1) Strong scores beyond a certain range may not reflect broad capability. 2) Past performance is not predictive of the future. 3) One number hides uneven progress in domains, such as unveriable ones. 4) External bottlenecks aren’t super well accounted for\n\nIt seems painfully obvious to me that this isn’t some “AI or RSI doomerism”. The trend lines have scary implications. At the very least it’s important for more people to earnestly be aware of where we are in the most important technological development of our time.",
-   "date": 1797001639,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZRF-7WbUAAxwKt.jpg?name=orig",
-     "ratio": 0.9295
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "یه تیم از پژوهشگرهای آنتروپیک تو مقاله جدیدشون می‌گن سرعت رشد هوش مصنوعی از اکتبر ۲۰۲۵ بیش از دو برابر شده و به گفته نویسنده این رشته توئیت، مدل داخلی «مدل ۷» این شرکت ۹۹ درصد آزمون‌های داخلیشون رو رد کرده",
-  "source_title": "Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and…",
-  "body": [
-   "یه تیم از پژوهشگرهای آنتروپیک تو مقاله جدیدشون می‌گن سرعت رشد هوش مصنوعی از اکتبر ۲۰۲۵ بیش از دو برابر شده و به گفته نویسنده این رشته توئیت، مدل داخلی «مدل ۷» این شرکت ۹۹ درصد آزمون‌های داخلیشون رو رد کرده. نویسنده‌های مقاله تخمین می‌زنن اگه برنامه‌ای برای کنترل این سرعت نباشه، تو ۶۹ درصد شبیه‌سازی‌هاشون تا آخر ۲۰۲۸ هوش مصنوعی با «خودبهبودگری»—یعنی کمکِ خودش به ساخت مدل‌های بعدی—به سطحی فراتر از بهترین متخصص‌های انسانی می‌رسه. البته هم پژوهشگرها و هم نویسنده توئیت تاکید می‌کنن این برآوردها قطعی نیست؛ چون امتیاز آزمون‌ها همه توانایی‌ها رو نشون نمی‌ده و موانع دنیای واقعی سر جاشون هستن. 🚀",
-   "--داش غلام"
-  ],
-  "why": "خیلی طولانی بود؛ نخوندم: پژوهشگران آنتروپیک از بیش از دو برابر شدن سرعت رشد هوش مصنوعی و برآورد غیرقطعیِ برتری آن بر متخصصان تا ۲۰۲۸ گفته‌اند و نویسنده توئیت به قبولی مدل ۷ در ۹۹ درصد آزمون‌های داخلی اشاره کرده است.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-11T16:04:36+00:00",
  "ai": {
   "title": "پژوهشگران آنتروپیک: سرعت رشد هوش مصنوعی دو برابر شده و مدل ۷ تا ۲۰۲۸ فراتر از انسان می‌رسد",
   "short": "مدل ۷ آنتروپیک",
@@ -127,5 +91,41 @@
    "v": 2,
    "src": "1c9d75ef5370"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/deedydas/status/2131405474407043568",
+   "domain": "x.com",
+   "author": {
+    "name": "Deedy",
+    "handle": "deedydas",
+    "avatar": "https://pbs.twimg.com/profile_images/2016718977960120320/a3F0LOz6_200x200.jpg"
+   },
+   "text": "Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and is ~4mos ahead of the frontier.\n\nThe rate of progress in AI could mean going from automating 1 week of human work today to 100,000 years by end of 2028 [see pic 2].\n\nLet’s unpack all this minus any jargon.\n\nHow do we measure model intelligence? It can be difficult to boil down an AI model quality into one number. ECI (Epoch Capabilities Index) tries to measure the length of a task a model can do to try to get a number. Anthropic forked it to AECI (Anthropic ECI) to add their internal benchmarks. 10 points on AECI is 4x longer tasks.\n\nHow do models stack up to this measure? The strongest public model, Fable 5.2, has an AECI of ~180. The internal “Model 7” in a swarm has as an AECI of ~191. For comparison, a 11pt lower model than Fable is GPT 6 Sol. Model 7 beats all but 4 of 500 benchmarks included in AECI across all domains [see pic 4].\n\nSo how fast are we growing? If you plot the AECIs of models over the years, Oct 2025 shows an inflection point in model quality acceleration. We went from 15.3 AECI pts a year to ~33 pts per year [see pic 1]. At this rate, we get to AECI 300 by early 2030.\n\nWhat does AECI 300 mean? Simply put, it means 100,000 years of human work. AECI300 - Fable = Fable - GPT2. It is “so far beyond human experts that it is hard to comprehend”. It is better than the best humans at most cognitive tasks, the well understood definition of ASI (artificial super intelligence).\n\nTo be clear, even without recursive self improvement (RSI), trend lines point to that in 2030. Now, with RSI, the idea that the trend further accelerates because models can build themselves, Anthropic estimates we may get there by end of 2028 in most of their simulations [see pic 3].\n\nDoes it mean it’s all over? No, there are a bunch of uncertainties with this methodology. 1) Strong scores beyond a certain range may not reflect broad capability. 2) Past performance is not predictive of the future. 3) One number hides uneven progress in domains, such as unveriable ones. 4) External bottlenecks aren’t super well accounted for\n\nIt seems painfully obvious to me that this isn’t some “AI or RSI doomerism”. The trend lines have scary implications. At the very least it’s important for more people to earnestly be aware of where we are in the most important technological development of our time.",
+   "date": 1797001639,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZRF-7WbUAAxwKt.jpg?name=orig",
+     "ratio": 0.9295
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه تیم از پژوهشگرهای آنتروپیک تو مقاله جدیدشون می‌گن سرعت رشد هوش مصنوعی از اکتبر ۲۰۲۵ بیش از دو برابر شده و به گفته نویسنده این رشته توئیت، مدل داخلی «مدل ۷» این شرکت ۹۹ درصد آزمون‌های داخلیشون رو رد کرده",
+  "source_title": "Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and…",
+  "body": [
+   "یه تیم از پژوهشگرهای آنتروپیک تو مقاله جدیدشون می‌گن سرعت رشد هوش مصنوعی از اکتبر ۲۰۲۵ بیش از دو برابر شده و به گفته نویسنده این رشته توئیت، مدل داخلی «مدل ۷» این شرکت ۹۹ درصد آزمون‌های داخلیشون رو رد کرده. نویسنده‌های مقاله تخمین می‌زنن اگه برنامه‌ای برای کنترل این سرعت نباشه، تو ۶۹ درصد شبیه‌سازی‌هاشون تا آخر ۲۰۲۸ هوش مصنوعی با «خودبهبودگری»—یعنی کمکِ خودش به ساخت مدل‌های بعدی—به سطحی فراتر از بهترین متخصص‌های انسانی می‌رسه. البته هم پژوهشگرها و هم نویسنده توئیت تاکید می‌کنن این برآوردها قطعی نیست؛ چون امتیاز آزمون‌ها همه توانایی‌ها رو نشون نمی‌ده و موانع دنیای واقعی سر جاشون هستن. 🚀",
+   "--داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: پژوهشگران آنتروپیک از بیش از دو برابر شدن سرعت رشد هوش مصنوعی و برآورد غیرقطعیِ برتری آن بر متخصصان تا ۲۰۲۸ گفته‌اند و نویسنده توئیت به قبولی مدل ۷ در ۹۹ درصد آزمون‌های داخلی اشاره کرده است.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-11T21:41:23+00:00"
 }

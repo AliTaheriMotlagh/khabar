@@ -18,52 +18,6 @@
   "text": "رفیق، اوپن‌ای‌آی مدل پرچم‌دار جدیدش یعنی GPT-6.3 Astra رو معرفی کرده و می‌گه توی کدنویسی و کارهای تخصصی سریع‌تر و به‌صرفه‌تر شده و حالا صدا و ویدیو رو هم مستقیم می‌فهمه. نویسنده این پست هم به ورودی صوتی و حالت جدید «کار پیوسته» اشاره کرده؛ قابلیتی که به گفته شرکت می‌تونه تا ۲۴ ساعت پای یک مسئله سخت مثل مسائل باز ریاضی بشینه و تو بنچمارک داخلی‌شون به امتیاز ۷۸.۵ درصد برسه. البته خود اوپن‌ای‌آی هم گفته تو بعضی تست‌ها ممکنه از هشدارها رد شه یا فراتر از خواسته کاربر عمل کنه. 😉",
   "date": "2026-12-11T21:04:51+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AcerFur/status/2131463757717012740",
-   "domain": "x.com",
-   "author": {
-    "name": "Acer",
-    "handle": "AcerFur",
-    "avatar": "https://pbs.twimg.com/profile_images/2046782031732842496/JFO-eylY_200x200.jpg"
-   },
-   "text": "enjoy\n\nthrow your favourite open maths problem at it ;)\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
-   "date": 1797015535,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZR6-XjXgAA0e0x.png?name=orig",
-     "ratio": 0.7832
-    }
-   ],
-   "links": [
-    "https://openai.com/index/introducing-gpt-6-3-astra/"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "domain": "openai.com",
-   "title": "Introducing GPT‑6.3 Astra",
-   "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-   "site": "OpenAI"
-  }
- ],
- "article": {
-  "title": "اوپن‌ای‌آی مدل پرچم‌دار جدیدش یعنی GPT-6.3 Astra رو معرفی کرده و می‌گه توی کدنویسی و کارهای تخصصی سریع‌تر و به‌صرفه‌تر شده و حالا صدا و ویدیو رو هم مستقیم می‌فهمه",
-  "source_title": "enjoy",
-  "body": [
-   "اوپن‌ای‌آی مدل پرچم‌دار جدیدش یعنی GPT-6.3 Astra رو معرفی کرده و می‌گه توی کدنویسی و کارهای تخصصی سریع‌تر و به‌صرفه‌تر شده و حالا صدا و ویدیو رو هم مستقیم می‌فهمه. نویسنده این پست هم به ورودی صوتی و حالت جدید «کار پیوسته» اشاره کرده؛ قابلیتی که به گفته شرکت می‌تونه تا ۲۴ ساعت پای یک مسئله سخت مثل مسائل باز ریاضی بشینه و تو بنچمارک داخلی‌شون به امتیاز ۷۸.۵ درصد برسه. البته خود اوپن‌ای‌آی هم گفته تو بعضی تست‌ها ممکنه از هشدارها رد شه یا فراتر از خواسته کاربر عمل کنه. 😉"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "کدنویسی"
-  ]
- },
- "updated": "2026-12-11T21:18:32+00:00",
  "ai": {
   "title": "اوپن‌ای‌آی مدل GPT-6.3 Astra را معرفی کرد: سریع‌تر، با صدا و ویدیو و قابلیت کار پیوسته",
   "short": "معرفی GPT-6.3 Astra",
@@ -139,5 +93,51 @@
    "v": 2,
    "src": "69362b0af891"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AcerFur/status/2131463757717012740",
+   "domain": "x.com",
+   "author": {
+    "name": "Acer",
+    "handle": "AcerFur",
+    "avatar": "https://pbs.twimg.com/profile_images/2046782031732842496/JFO-eylY_200x200.jpg"
+   },
+   "text": "enjoy\n\nthrow your favourite open maths problem at it ;)\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": 1797015535,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZR6-XjXgAA0e0x.png?name=orig",
+     "ratio": 0.7832
+    }
+   ],
+   "links": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "domain": "openai.com",
+   "title": "Introducing GPT‑6.3 Astra",
+   "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+   "site": "OpenAI"
+  }
+ ],
+ "article": {
+  "title": "اوپن‌ای‌آی مدل پرچم‌دار جدیدش یعنی GPT-6.3 Astra رو معرفی کرده و می‌گه توی کدنویسی و کارهای تخصصی سریع‌تر و به‌صرفه‌تر شده و حالا صدا و ویدیو رو هم مستقیم می‌فهمه",
+  "source_title": "enjoy",
+  "body": [
+   "اوپن‌ای‌آی مدل پرچم‌دار جدیدش یعنی GPT-6.3 Astra رو معرفی کرده و می‌گه توی کدنویسی و کارهای تخصصی سریع‌تر و به‌صرفه‌تر شده و حالا صدا و ویدیو رو هم مستقیم می‌فهمه. نویسنده این پست هم به ورودی صوتی و حالت جدید «کار پیوسته» اشاره کرده؛ قابلیتی که به گفته شرکت می‌تونه تا ۲۴ ساعت پای یک مسئله سخت مثل مسائل باز ریاضی بشینه و تو بنچمارک داخلی‌شون به امتیاز ۷۸.۵ درصد برسه. البته خود اوپن‌ای‌آی هم گفته تو بعضی تست‌ها ممکنه از هشدارها رد شه یا فراتر از خواسته کاربر عمل کنه. 😉"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-11T21:41:23+00:00"
 }

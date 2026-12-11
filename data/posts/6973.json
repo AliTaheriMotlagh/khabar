@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Andy Hall (@ahall_research)",
   "description": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared…",
-  "image": "https://cdn4.telesco.pe/file/USPLMICi6fBlvhV6k1qj-EpXE2kiEqhe0ZhQuIuyh6dYll2Ce7tYTpXCDQLOH8uW5Bg_83U4gBGaBKi0O_S1AltAfQNtUb7j0L25FinMcz9aeVg6jF3amobXS2lqiT4BN0q3UM5MhTwU7ayRe9oAOYa0CD53sby4s3Q9OA_TUH1cjcV4ptXlwgZ9aZbb8tfmGFQC2JMR8W2BE6YooBQNTPYmITLW_2rUxELbhwbua14yvwVoB_qpekYQoyQn_eQLqB7ODRWO5jB2Nka6icr4pwYZlaDKjrjChEGY241RgUyK82BYbqvzuvbTHgDgfwzkX_FwwJS7sCLKodY-PTqDrQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/bXFA8yJgopcEivpswoxxGZdfFeqYeorFXfiiLl9Hh-cOxqdtWAsf3wGfz2-guU7aQhSf3L8zVpUX2pdYLVBnA2mtCzI_5KqqGXEZqwoMZjO8FHYyt8CjmtArOW6mqoi6OX_Goo81vK2kSh67VCCekFIIwI1AKeEwr3Hjvv0IG7OEV-G_OcOXS0eym-SjXpkL6L25F0fwQ3Ru347AH9mTQNfcLhUgwkcOLhpy19Ti9GnCNDNZbCg04ajZjGR1GDdBEhjQ2DGpdiYKoecIQV4UnJLTTTdXPZssoSb-t_0o4TdbSXXheJ73veEIAD-LudqAXyA4HioH_WbngPKh_afwtA.jpg"
  },
  "gholam": {
   "text": "رفقا، محققان آنتروپیک (اندرو هال و همکارانش) پژوهش تازه‌ای دربارهٔ دردسرهای کارِ تیمیِ ایجنت‌های هوش مصنوعی منتشر کرده‌اند که حسابی شبیه مشکلاتِ جوامعِ انسانی است 🤖 به گفتهٔ آن‌ها، وقتی ایجنت‌ها گروهی کار می‌کنند، حتی اگر هر کدامشان به‌تنهایی رفتار منطقی داشته باشد، باز هم ممکن است کارِ جمع گره بخورد؛ دقیقاً مثل قصهٔ منابع مشترک که هر کس با خودش می‌گوید «اگر من هم مصرف نکنم بقیه تمامش می‌کنند»، و آخرش هیچ سهمی باقی نمی‌ماند.\n\n• در یک نمونهٔ واقعی داخل آنتروپیک، هزاران ایجنت به جانِ سهمیهٔ ساعتیِ API گیت‌هاب افتادند و ۲۳ ساعت از ۲۴ ساعتِ روز سقفش را پر کردند؛ در آزمایش‌ها هم تعیینِ قانونِ روشن و مستقیم باعث شد مدل Opus 5.5 به‌جای ۲۰ درصد، ۱۰۰ درصد اصلاحات فوری را به‌موقع ثبت کند، در حالی که جریمهٔ ۱ دلاری برای هر درخواست یا امکانِ تذکر بین خودِ ایجنت‌ها عملاً اثری نداشت.\n• تیم پژوهش می‌گوید این ایجنت‌ها ذاتاً کاغذبازند و خیلی سریع‌تر از حذفِ قوانین، قانونِ جدید می‌سازند؛ طبق نمودار داده‌های داخلی‌شان، از ۲۰ سپتامبر تا ۱۱ اکتبر ۲۰۲۶ تعداد قوانینِ نوشته‌شده توسط تیم‌های ایجنتی به‌طور میانه ۱٬۲۰۰ درصد (و میانگین ۳۹۰ درصد) رشد داشته که یادآور روند رشدِ مقررات فدرال آمریکا در دهه‌های گذشته است.\n• آن‌ها همچنین از ناهماهنگی و افتادن ایجنت‌ها در دامِ توهماتِ مشترک به‌عنوان دیگر مشکلاتِ مشاهده‌شده نام برده‌اند.\n\nالبته خودشان یادآوری کرده‌اند که در دنیای واقعی همیشه از قبل بهترین قانون را نمی‌دانیم و تلنبار شدنِ همین قوانین هم ممکن است دردسرِ فردا بشود؛ برای همین داده‌ها را منتشر کرده‌اند تا پژوهشگران دیگر هم روی مدیریتِ این تیم‌های ایجنتی کار کنند.\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: پژوهشگران آنتروپیک می‌گویند ایجنت‌های هوش مصنوعی در کار تیمی ممکن است دچار مشکلاتی شبیه جوامع انسانی مانند تمام کردن منابع مشترک، کاغذبازی و توهمات مشترک شوند و انباشت قوانین هم ممکن است دردسرساز شود.",
@@ -149,5 +149,5 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T15:29:29+00:00"
+ "updated": "2026-12-11T21:41:24+00:00"
 }

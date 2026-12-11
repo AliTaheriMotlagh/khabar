@@ -18,41 +18,6 @@
   "text": "طبق بررسی‌های Artificial Analysis، مدل جدید OpenAI یعنی GPT-6.3 Astra تو رده‌بندی هوش این مؤسسه با یه امتیاز اختلاف بعد از Claude Fable 5.2 دوم شده، اما هزینه‌ش حدود یک‌چهارم اونه و تو آزمون علمی هم اوله. یه حالت «فکر کردن طولانی» هم داره که تو کدنویسی کمکش می‌کنه، ولی همه‌جا بهتر نیست و خرجش سه‌برابر می‌شه. فقط حواست باشه طبق این تست، وقتی جواب رو نمی‌دونه کمتر می‌گه «نمی‌دونم» و با اعتمادبه‌نفس بیشتری حدس غلط می‌زنه! 😉",
   "date": "2026-12-11T20:32:39+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-   "domain": "x.com",
-   "author": {
-    "name": "Artificial Analysis",
-    "handle": "ArtificialAnlys",
-    "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg"
-   },
-   "text": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead",
-   "date": 1797016497,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZR9AGVaAAADHkm.jpg?name=orig",
-     "ratio": 0.6974
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "طبق بررسی‌های Artificial Analysis، مدل جدید OpenAI یعنی GPT-6.3 Astra تو رده‌بندی هوش این مؤسسه با یه امتیاز اختلاف بعد از Claude Fable 5.2 دوم شده، اما هزینه‌ش حدود یک‌چهارم اونه و تو آزمون علمی هم اوله",
-  "source_title": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output…",
-  "body": [
-   "طبق بررسی‌های Artificial Analysis، مدل جدید OpenAI یعنی GPT-6.3 Astra تو رده‌بندی هوش این مؤسسه با یه امتیاز اختلاف بعد از Claude Fable 5.2 دوم شده، اما هزینه‌ش حدود یک‌چهارم اونه و تو آزمون علمی هم اوله. یه حالت «فکر کردن طولانی» هم داره که تو کدنویسی کمکش می‌کنه، ولی همه‌جا بهتر نیست و خرجش سه‌برابر می‌شه. فقط حواست باشه طبق این تست، وقتی جواب رو نمی‌دونه کمتر می‌گه «نمی‌دونم» و با اعتمادبه‌نفس بیشتری حدس غلط می‌زنه! 😉"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-11T20:34:26+00:00",
  "ai": {
   "title": "مدل GPT-6.3 Astra با هزینه کمتر، رتبه دوم هوش را گرفت",
   "short": "GPT-6.3 Astra رتبه دوم شد",
@@ -146,5 +111,40 @@
    "v": 2,
    "src": "9b2d128f3e21"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+   "domain": "x.com",
+   "author": {
+    "name": "Artificial Analysis",
+    "handle": "ArtificialAnlys",
+    "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg"
+   },
+   "text": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead",
+   "date": 1797016497,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZR9AGVaAAADHkm.jpg?name=orig",
+     "ratio": 0.6974
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "طبق بررسی‌های Artificial Analysis، مدل جدید OpenAI یعنی GPT-6.3 Astra تو رده‌بندی هوش این مؤسسه با یه امتیاز اختلاف بعد از Claude Fable 5.2 دوم شده، اما هزینه‌ش حدود یک‌چهارم اونه و تو آزمون علمی هم اوله",
+  "source_title": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output…",
+  "body": [
+   "طبق بررسی‌های Artificial Analysis، مدل جدید OpenAI یعنی GPT-6.3 Astra تو رده‌بندی هوش این مؤسسه با یه امتیاز اختلاف بعد از Claude Fable 5.2 دوم شده، اما هزینه‌ش حدود یک‌چهارم اونه و تو آزمون علمی هم اوله. یه حالت «فکر کردن طولانی» هم داره که تو کدنویسی کمکش می‌کنه، ولی همه‌جا بهتر نیست و خرجش سه‌برابر می‌شه. فقط حواست باشه طبق این تست، وقتی جواب رو نمی‌دونه کمتر می‌گه «نمی‌دونم» و با اعتمادبه‌نفس بیشتری حدس غلط می‌زنه! 😉"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-11T21:41:23+00:00"
 }
