@@ -1,0 +1,34 @@
+{
+ "coverage": [
+  {
+   "title": "ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XR2tOTGo2dS0tY3NQMm1YTl8wYVl0bDdpMlJyRVVTYmZ5ZmFoQ2s2U3RyM2dnTWduZ2R4QzEtVjdZM3hneTV0Z0hTNlJhWVJVU1lVTE9pTGt6NDZjajdRdm81dGRJOTlCenRldQ?oc=5",
+   "date": "2026-12-10T18:36:37+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Zyphra/ZAYA1.5-8B-Diffusion",
+   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+   "downloads": 13,
+   "likes": 43,
+   "task": "text-generation"
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+   "downloads": 719823,
+   "likes": 493,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-11T02:52:54+00:00",
+ "q": "ZAYA1.5-8B-Diffusion scores 61.1 on SWE-bench Verified",
+ "errors": []
+}
