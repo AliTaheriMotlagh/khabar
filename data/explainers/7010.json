@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "e2cf111b156b",
+ "src": "e8bc8501a5e8",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 2,
  "scenes": [
@@ -9,15 +9,9 @@
    "layout": "focus",
    "els": [
     {
-     "kind": "chip",
-     "text": "NeurIPS 2026",
-     "at": "NeurIPS"
-    },
-    {
      "kind": "stamp",
      "text": "راهنمای پژوهش",
-     "tone": "ok",
-     "at": "راهنما"
+     "tone": "ok"
     }
    ]
   },
@@ -29,9 +23,9 @@
      "kind": "box",
      "text": "حوزه باریک",
      "sub": "عمیق شوید",
-     "icon": "lock",
+     "icon": "money",
      "tone": "accent",
-     "at": "باریک"
+     "at": "عمیق"
     },
     {
      "kind": "box",
