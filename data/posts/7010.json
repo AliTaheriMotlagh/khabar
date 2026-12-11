@@ -49,5 +49,13 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-11T15:29:29+00:00"
+ "updated": "2026-12-11T15:29:29+00:00",
+ "ai": {
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cf153eef7014"
+  }
+ }
 }
