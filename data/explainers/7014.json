@@ -31,41 +31,26 @@
   },
   {
    "p": 1,
-   "layout": "path",
+   "layout": "figure",
    "els": [
     {
+     "kind": "image",
+     "text": "1",
+     "at": "متا"
+    },
+    {
      "kind": "box",
-     "text": "شبیه‌سازی زندگی",
-     "sub": "چند هفته تا ماه",
+     "text": "۳۷ سناریو",
+     "sub": "زندگی واقعی",
      "icon": "clock",
-     "at": "شبیه‌سازی"
-    },
-    {
-     "kind": "box",
-     "text": "Muse Wonder Full",
-     "sub": "قوی‌ترین مدل",
-     "icon": "model",
      "tone": "accent",
-     "at": "Muse"
+     "at": "۳۷"
     },
     {
-     "kind": "box",
-     "text": "۲۷.۶٪ موفقیت",
-     "sub": "هزینه ۲۳ دلار",
-     "icon": "chart",
+     "kind": "number",
+     "text": "۲۷.۶٪",
+     "sub": "موفقیت",
      "tone": "bad",
-     "at": "۲۷.۶"
-    }
-   ],
-   "acts": [
-    {
-     "do": "focus",
-     "target": 2,
-     "at": "مدلشون"
-    },
-    {
-     "do": "highlight",
-     "target": 3,
      "at": "۲۷.۶"
     }
    ]
