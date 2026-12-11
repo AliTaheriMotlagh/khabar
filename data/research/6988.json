@@ -1,11 +1,18 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Qwen-SVG: One SVG File for Image, Video, Text and Audio",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xSmFnb2xYeGdCQkZqOHFRd25xQ1NKM2FlaTB4N1dOZTNsUWdzV1NncEFmZnppTlNDWTltSWl2dGFzcnI5SEVrbVliODZub1FzZWVCWnMtOHd6MFpmdlFaS29hVmQ1TFVkWVdVOTFCaGpHeVVZNXhTWXc5bw?oc=5",
+   "date": "2026-12-10T12:55:30+00:00"
+  }
+ ],
  "discuss": [
   {
    "title": "Qwen-SVG",
    "url": "https://news.ycombinator.com/item?id=50837516",
-   "points": 301,
-   "comments": 50
+   "points": 661,
+   "comments": 91
   }
  ],
  "papers": [],
@@ -14,7 +21,7 @@
    "name": "QwenLM/Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
    "desc": "",
-   "stars": 832,
+   "stars": 1557,
    "lang": null,
    "license": null
   }
@@ -22,7 +29,7 @@
  "models": [],
  "wiki": [],
  "v": 1,
- "at": "2026-12-10T16:24:24+00:00",
+ "at": "2026-12-11T02:31:07+00:00",
  "q": "Introducing Qwen-SVG our first take on unifying vision language and audio generation all in",
  "errors": [],
  "brief": {
