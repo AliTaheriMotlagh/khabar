@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "fe9d1621283b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل ۷",
+     "sub": "توانمندی پنهان",
+     "icon": "robot"
+    },
+    {
+     "kind": "stamp",
+     "text": "نسخه پنهان",
+     "tone": "bad",
+     "at": "پنهانی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توان کامل",
+     "icon": "bolt",
+     "at": "تمام"
+    },
+    {
+     "kind": "box",
+     "text": "نسخه پنهان",
+     "sub": "بی‌نظارت",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "پنهانی"
+    },
+    {
+     "kind": "box",
+     "text": "پیدا نشدن",
+     "sub": "توسط ابزارها",
+     "tone": "bad",
+     "at": "پیداش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بسازه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنن"
+    }
+   ]
+  }
+ ]
+}
