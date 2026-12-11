@@ -49,5 +49,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-11T05:16:11+00:00"
+ "updated": "2026-12-11T05:16:11+00:00",
+ "ai": {
+  "title": "تیم بلک‌لایت ساینس داده‌های هزاران مقاله علمی را جعلی تشخیص داد",
+  "short": "هزاران مقاله داده‌ی جعلی",
+  "topics": [],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1793c713e1be",
+  "en": {
+   "title": "Study Claims Oxygen Uptake Data Is Actually Random Numbers",
+   "short": "500 papers use random numbers as data",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "71d0bf8159f9"
+  }
+ }
 }
