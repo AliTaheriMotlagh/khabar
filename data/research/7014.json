@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "Meta Superintelligence Labs introduces PSIVal to test personal AI agents over simulated months",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vZkQ2alA3Z3U4Sjh4LUxGQkpIV25fd2ZlSVdiTnhKT0xiR3o1b2F6MXI3U1NRb3doRGVIc1drdklJYzJMWkJEZktDSm16U2xLbDdHdlRxVW9ZRF9NeUhGMjRZck9acm9MMXBGWWtzNkJzcUNvVDRxSXBVX1o?oc=5",
+   "date": "2026-12-11T18:40:20+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "متا",
+   "lang": "fa",
+   "title": "متا پلتفرمز",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AA%D8%A7_%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85%D8%B2",
+   "text": "مِتا پلتفرمز (به انگلیسی: Meta Platforms) با نام تجاری متا، شرکت فناوری خوشه‌ای چندملیتی آمریکایی مستقر در منلو پارک، در ایالت کالیفرنیا است. متا در سال ۲۰۰۴ توسط مارک زاکربرگ، ادواردو ساورین، داستین موسکوویتز و کریس هیوز بنیان‌گذاری شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T18:52:35+00:00",
+ "q": "PSIVal benchmark tests personal AI agents memory and adaptivity",
+ "errors": [],
+ "brief": {
+  "background": "متا پلتفرمز شرکت فناوری آمریکایی است که در سال ۲۰۰۴ توسط مارک زاکربرگ و همکارانش بنیان‌گذاری شد و اکنون آزمایشگاه ابرهوش آن در حال توسعه دستیارهای شخصی هوش مصنوعی است.",
+  "questions": [
+   {
+    "q": "سناریوهای تست شده در PSIVal دقیقاً چه موقعیت‌هایی را شبیه‌سازی می‌کنند؟",
+    "search": "Meta PSIVal benchmark scenarios examples"
+   },
+   {
+    "q": "چالش مدیریت حافظه در دستیارهای شخصی چگونه بر عملکرد آن‌ها تأثیر می‌گذارد؟",
+    "search": "AI personal agents memory management challenges"
+   },
+   {
+    "q": "هزینه ۲۳ دلاری برای هر اجرای تست PSIVal شامل چه مواردی است؟",
+    "search": "PSIVal benchmark cost per execution breakdown"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "304c9c061851"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "8782c89a0271",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "PSIVal",
+     "tone": "accent",
+     "at": "PSIVal"
+    },
+    {
+     "kind": "box",
+     "text": "متا",
+     "sub": "آزمایشگاه ابرهوش",
+     "icon": "company",
+     "at": "متا"
+    },
+    {
+     "kind": "stamp",
+     "text": "بنچمارک جدید",
+     "tone": "ok",
+     "at": "بنچمارک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شبیه‌سازی زندگی",
+     "sub": "چند هفته تا ماه",
+     "icon": "clock",
+     "at": "شبیه‌سازی"
+    },
+    {
+     "kind": "box",
+     "text": "Muse Wonder Full",
+     "sub": "قوی‌ترین مدل",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Muse"
+    },
+    {
+     "kind": "box",
+     "text": "۲۷.۶٪ موفقیت",
+     "sub": "هزینه ۲۳ دلار",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۲۷.۶"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مدلشون"
+    },
+    {
+     "do": "highlight",
+     "target": 3,
+     "at": "۲۷.۶"
+    }
+   ]
+  }
+ ]
+}
