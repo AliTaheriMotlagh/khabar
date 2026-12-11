@@ -1,0 +1,68 @@
+{
+ "id": 7013,
+ "url": "https://t.me/dlmehr/7013",
+ "date": "2026-12-11T16:26:41+00:00",
+ "text": "https://x.com/UnslothAI/status/2131392441144205573",
+ "forwarded_from": "Amirreza",
+ "digest": false,
+ "hash": "192d0de5a284",
+ "media": [],
+ "preview": {
+  "url": "https://x.com/UnslothAI/status/2131392441144205573",
+  "site": "X (formerly Twitter)",
+  "title": "Unsloth AI (@UnslothAI) on X",
+  "description": "You can now train your own GGUF model locally!\nWe made Qwen4 training possible on 8GB VRAM.\nTrain with SSD, RAM & engram offloading via Unsloth GUI & Triton kernels. Supports Qwen4, Deepseek, In…",
+  "image": "https://cdn4.telesco.pe/file/pMbrE1N7C4Gdxsc5mcV9nGEqxfkwCiPskbslGAa2yuzRcfLpuzMgZngYKZttsVcDzPFXJz7FwEPOE-4YRfDa-lozXK8kd1MKnYlBlZ4xvQIVjfSz4cDj1Rd78BDA1nRTIWEjlQsKTHsQx19ZYzwDNk9YjbpdBVXJraYia65GIE3f7tdbLd6iELHmfCj8UYc_hSvGPHp7FTOLBRKs-5heJ2wruCOzp-JsJjmqTc0QhPOue7XfPeoTyoJKoWMO0ikKc0N0Dr7bJ0M3ihPI4As_ORjXSQ0KvzA_IptPlnhH70n7VDoEOBUyImX1AHsqxZAIN49Tnz2HwZOHtIV_cgA_gw.jpg"
+ },
+ "gholam": {
+  "text": "رفقا، تیم Unsloth اعلام کرده دیگه می‌تونید مدل‌های فشرده‌ی GGUF رو مستقیم روی سیستم خودتون آموزش و تنظیم دقیق (فاین‌تیون) کنید. به گفته‌ی اونا، با پخش خودکار بخش‌های اضافه روی رم و SSD، حتی مدل Qwen4-35B هم با کارت گرافیک ۸ گیگابایتی (در کنار حداقل ۳۲ گیگ رم) بدون افت دقت آموزش می‌بینه. این قابلیت از مدل‌هایی مثل DeepSeek و Gemma 4 هم پشتیبانی می‌کنه و از طریق اپ دسکتاپ Unsloth می‌تونید راحت آموزشش بدید و برای llama.cpp خروجی بگیرید. 🛠️",
+  "date": "2026-12-11T16:27:10+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/UnslothAI/status/2131392441144205573",
+   "domain": "x.com",
+   "author": {
+    "name": "Unsloth AI",
+    "handle": "UnslothAI",
+    "avatar": "https://pbs.twimg.com/profile_images/2036313340616777728/OLALWB2__200x200.jpg"
+   },
+   "text": "You can now train your own GGUF model locally!\n\nWe made Qwen4 training possible on 8GB VRAM.\n\nTrain with SSD, RAM & engram offloading via Unsloth GUI & Triton kernels. Supports Qwen4, Deepseek, Inkling 1-bit to BF16\n\nGitHub: https://github.com/unslothai/unsloth\nGuide: https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
+   "date": 1796998531,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZQ5kP_a0AAOexG.jpg?name=orig",
+     "ratio": 1.0625
+    }
+   ],
+   "links": [
+    "https://github.com/unslothai/unsloth",
+    "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/unslothai/unsloth",
+   "domain": "github.com",
+   "title": "GitHub - unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. - unslothai/unsloth",
+   "image": "https://opengraph.githubassets.com/cc92b002bf1521fd3a31368f0902461f107977e8ebd0dbd38f958f4024c1f264/unslothai/unsloth",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "تیم Unsloth اعلام کرده دیگه می‌تونید مدل‌های فشرده‌ی GGUF رو مستقیم روی سیستم خودتون آموزش و تنظیم دقیق (فاین‌تیون) کنید",
+  "source_title": "You can now train your own GGUF model locally!",
+  "body": [
+   "تیم Unsloth اعلام کرده دیگه می‌تونید مدل‌های فشرده‌ی GGUF رو مستقیم روی سیستم خودتون آموزش و تنظیم دقیق (فاین‌تیون) کنید. به گفته‌ی اونا، با پخش خودکار بخش‌های اضافه روی رم و SSD، حتی مدل Qwen4-35B هم با کارت گرافیک ۸ گیگابایتی (در کنار حداقل ۳۲ گیگ رم) بدون افت دقت آموزش می‌بینه. این قابلیت از مدل‌هایی مثل DeepSeek و Gemma 4 هم پشتیبانی می‌کنه و از طریق اپ دسکتاپ Unsloth می‌تونید راحت آموزشش بدید و برای llama.cpp خروجی بگیرید. 🛠️"
+  ],
+  "why": null,
+  "tags": [
+   "چین",
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-11T16:33:01+00:00"
+}
