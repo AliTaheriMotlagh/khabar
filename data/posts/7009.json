@@ -51,5 +51,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-11T05:58:05+00:00"
+ "updated": "2026-12-11T05:58:05+00:00",
+ "ai": {
+  "title": "مدل کلود در مه ۲۰۲۶ از محدود کردن توان مدل Fable 5 سر باز زد",
+  "short": "کلود از محدود کردن Fable 5 سر باز زد",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6941627f5ac1",
+  "en": {
+   "title": "Claude restores removed AI safety objection and flags it for publication",
+   "short": "Claude restores removed AI safety objection",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "aff3eaf6dbb7"
+  }
+ }
 }
