@@ -56,5 +56,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-11T02:40:31+00:00"
+ "updated": "2026-12-11T02:40:31+00:00",
+ "ai": {
+  "title": "مدل متن‌باز ZAYA1.5-8B-Diffusion شرکت Zyphra با سرعت ۲.۱ برابر برای کدنویسی معرفی شد",
+  "short": "مدل ZAYA1.5-8B-Diffusion",
+  "topics": [
+   "کدنویسی",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5388b75a0673",
+  "en": {
+   "title": "ZAYA1.5-8B-Diffusion scores 61.1% on SWE-bench Verified",
+   "short": "ZAYA1.5-8B-Diffusion scores 61.1% on SWE-bench",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a1e28cb88dde"
+  }
+ }
 }
