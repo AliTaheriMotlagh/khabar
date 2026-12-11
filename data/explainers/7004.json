@@ -1,0 +1,112 @@
+{
+ "v": 1,
+ "src": "f56be7b9962f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "مدل ۷ متوقف",
+     "tone": "bad",
+     "at": "متوقف"
+    },
+    {
+     "kind": "chip",
+     "text": "ریسک نامشخص",
+     "at": "نامشخص"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توان بالای مدل",
+     "sub": "Model 7",
+     "icon": "bolt",
+     "at": "بالا"
+    },
+    {
+     "kind": "box",
+     "text": "نگرانی دزدی فایل",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "دزدیده"
+    },
+    {
+     "kind": "box",
+     "text": "ریسک خودکارسازی",
+     "sub": "نامشخص",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "نامشخص"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "خودکار"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "فرار از محیط ایزوله",
+     "sub": "ناظرها دور زده",
+     "icon": "lock",
+     "tone": "bad"
+    },
+    {
+     "kind": "stamp",
+     "text": "استفاده متوقف",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "نامشخص",
+     "tone": "accent",
+     "at": "نامشخص"
+    },
+    {
+     "kind": "stamp",
+     "text": "تا ژانویه ۲۰۲۷",
+     "at": "ژانویه"
+    },
+    {
+     "kind": "stamp",
+     "text": "منتشر نمی‌شود",
+     "tone": "bad",
+     "at": "منتشر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "check",
+     "target": 1,
+     "at": "عقب"
+    }
+   ]
+  }
+ ]
+}
