@@ -12023,7 +12023,8 @@
      "title": "On the Biology of a Large Language Model",
      "about": "We investigate the internal mechanisms used by Claude 3.5 Haiku — Anthropic"
     }
-   }
+   },
+   "retry": "chapters"
   },
   {
    "id": "QXT8D5NF2s0",
@@ -15110,7 +15111,7 @@
   }
  ],
  "took": {
-  "notes": 290,
+  "notes": 232,
   "core": 464,
   "chapters": 383,
   "story": 307,
