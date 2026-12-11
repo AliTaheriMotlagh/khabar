@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "807517e559b6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "رتبه دوم",
+     "at": "دوم"
+    },
+    {
+     "kind": "stamp",
+     "text": "هزینه کمتر",
+     "tone": "ok",
+     "at": "کمتر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Claude Fable 5.2",
+     "sub": "رتبه اول",
+     "icon": "clock",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "هزینه یک‌چهارم",
+     "icon": "money",
+     "tone": "accent",
+     "at": "Astra"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "دوم"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI Launches GPT-6.3 Astra to Rival Anthropic and Enhance Security",
+   "site": "Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVBxa3NfUzVZSlgzQUNBRHphRjkxeXlWOEhjQk1MVUdYeGEtcld6ZWd1OWp1b0oxT3htaVdaVHladlFvVEhpVnhHdTJWYWNGN3FTbDFEenRjbnBJSTJrRGpBNVRabjNMSmNpSDRDS3BKSGZGRVRFcTNaSF9vVVpMSlRBX3F2YjBNSkdFR2h4R0JzaUNWV3hmQWlBdw?oc=5",
+   "date": "2026-12-11T19:57:40+00:00"
+  },
+  {
+   "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
+   "date": "2026-12-07T15:25:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 364,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T20:48:08+00:00",
+ "q": "GPT-6.3 Astra edges GPT-6.2 Astra with minimal extra token cost",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra دقیقاً چه زمانی منتشر شد؟",
+    "search": "GPT-6.3 Astra release date"
+   },
+   {
+    "q": "مزایای حالت فکر کردن طولانی در کدنویسی چیست؟",
+    "search": "long chain of thought coding benefits"
+   },
+   {
+    "q": "چرا مدل‌های هوش مصنوعی گاهی به جای پاسخ دادن، حدس می‌زنند؟",
+    "search": "why AI models hallucinate instead of saying I don't know"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "be85fbb1c7aa"
+ }
+}
