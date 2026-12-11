@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "src": "d0063d30d395",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "sub": "قدرت",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "stamp",
+     "text": "جلو زده",
+     "tone": "ok",
+     "at": "جلو"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "هزینه کمتر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "Claude Fable 5.2",
+     "sub": "تست هوش عمومی",
+     "icon": "chart",
+     "at": "Fable"
+    }
+   ]
+  }
+ ]
+}

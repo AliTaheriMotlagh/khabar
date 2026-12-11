@@ -9,49 +9,37 @@
    "layout": "focus",
    "els": [
     {
+     "kind": "chip",
+     "text": "گوگل",
+     "at": "گوگل"
+    },
+    {
      "kind": "stamp",
-     "text": "حل شد",
+     "text": "متن‌باز",
      "tone": "ok"
     }
    ]
   },
   {
    "p": 1,
-   "layout": "path",
+   "layout": "figure",
    "els": [
     {
-     "kind": "box",
-     "text": "حدس پایداری متقارن q",
-     "sub": "توابع دودویی",
-     "at": "حدس"
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
     },
     {
      "kind": "box",
-     "text": "توابع دیکتاتور",
-     "sub": "خروجی به یک ورودی",
-     "icon": "chart",
-     "tone": "accent",
-     "at": "دیکتاتور"
+     "text": "لپ‌تاپ معمولی",
+     "sub": "بدون سرور",
+     "icon": "device",
+     "tone": "accent"
     },
     {
-     "kind": "box",
-     "text": "اثبات ماشینی",
-     "sub": "Lean 4",
-     "icon": "code",
-     "tone": "ok",
-     "at": "ماشینی"
-    }
-   ],
-   "acts": [
-    {
-     "do": "flow",
-     "target": 2,
-     "at": "می‌سازن"
-    },
-    {
-     "do": "flow",
-     "target": 3,
-     "at": "بررسی"
+     "kind": "chip",
+     "text": "وزن‌ها رایگان",
+     "tone": "ok"
     }
    ]
   }

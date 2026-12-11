@@ -17520,7 +17520,9 @@
     "category": "مهارت و مسیر شغلی",
     "from": "description",
     "v": 2,
-    "model": "qwen3.5-9b-q4_k_m"
+    "model": "qwen3.5-9b-q4_k_m",
+    "failed": true,
+    "at": "2026-12-11T21:17:07+00:00"
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:48 فرق محصول و تکنولوژی | Product vs. technology\n2:24 تیم‌های کوچیک و استثنایی گوگل | Google's small exceptional teams\n3:05 NotebookLM چیه و اضافه کردن source | What NotebookLM is and adding sources\n4:21 مثال: یه PDF درباره‌ی شاهنامه | Example: a PDF about the Shahnameh\n4:49 Notebook guide: خلاصه، FAQ و study guide | Notebook guide: summary, FAQ and study guide\n5:16 پادکست دونفره‌ی Audio Overview | The two-host Audio Overview podcast\n6:16 شخصی‌سازی پادکست: رستم و سهراب برای یه نوجوان | Customizing the podcast: Rostam and Sohrab for a teenager\n7:30 FAQ، timeline، briefing doc و study guide | FAQ, timeline, briefing doc and study guide\n9:42 گوش دادن به پادکست شاهنامه | Listening to the Shahnameh podcast\n11:22 کاربردها: رزومه، LinkedIn و مقاله‌ها | Use cases: résumés, LinkedIn and papers\n12:57 Illuminate: پادکست از مقاله‌های arXiv | Illuminate: podcasts from arXiv papers\n13:35 مثال: Attention Is All You Need | Example: Attention Is All You Need\n14:02 تنظیم مخاطب، طول و لحن | Setting audience, length and tone\n14:44 گوش دادن به پادکست Illuminate | Listening to the Illuminate podcast\n15:51 Synthesia: آواتار سخنگو از متن | Synthesia: talking avatars from text\n16:46 پادکست NotebookLM با آواتارهای Synthesia | NotebookLM podcasts with Synthesia avatars\n17:58 جمع‌بندی | Wrap-up\n\n#هوش_مصنوعی #NotebookLM #پادکست #GoogleAI #Synthesia",
    "chapters": [
@@ -17693,7 +17695,9 @@
     "category": "تکنیک‌های مدل",
     "from": "description",
     "v": 2,
-    "model": "qwen3.5-9b-q4_k_m"
+    "model": "qwen3.5-9b-q4_k_m",
+    "failed": true,
+    "at": "2026-12-11T21:27:49+00:00"
    }
   },
   {
@@ -17784,8 +17788,8 @@
   }
  ],
  "took": {
-  "notes": 113,
-  "core": 285,
+  "notes": 100,
+  "core": 254,
   "chapters": 274,
   "story": 311,
   "extras": 324,
