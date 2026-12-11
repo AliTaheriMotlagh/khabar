@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "d0449721b954",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Unsloth",
+     "tone": "accent",
+     "at": "Unsloth"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل GGUF",
+     "sub": "فشرده",
+     "icon": "doc",
+     "at": "GGUF"
+    },
+    {
+     "kind": "box",
+     "text": "پخش روی رم و SSD",
+     "sub": "خودکار",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "پخش"
+    },
+    {
+     "kind": "box",
+     "text": "آموزش مدل",
+     "sub": "بدون افت دقت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "آموزش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پخش"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "آموزش"
+    }
+   ]
+  }
+ ]
+}
