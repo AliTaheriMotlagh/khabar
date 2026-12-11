@@ -1,0 +1,68 @@
+{
+ "coverage": [
+  {
+   "title": "Google Gemini solves 20-year-old symmetric q-stability conjecture with Lean 4 proof",
+   "site": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmpMeG51VW5WUU9IVFg4UUY4b01uSFgtMFNwVFBFbUJJVGxNR2NXVXUtYjAxcktWYllaOFpvQTRIcjZGTjlLQzRDcGludjhWcHByS1dnbDVILXhHZll0YjFEZURGRHZiZlVVdEVqbXFGNmQ5U1Y2UDdWcHdxZEU2YzdvRVIwZkZXdndQWkVIeDRnTnI1bDRF?oc=5",
+   "date": "2026-12-11T19:34:00+00:00"
+  },
+  {
+   "title": "Google team proves q-stability conjecture with 1.78 billion-line Lean proof",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWml6bWRwYm9LRDg5LWY4elZsZkVmVGI3RGkzRjBpSVVCeDhxeFRHMU1WeU1XejFXdXMxT3NWeGtPaEsxU2QxZWxFRFduLVpJRjBZMDEyVU1SbmdoaHNzd1VETXlMUkozUTRwZ3hKLXVLelp3bTBtT2lBanpWczdSb01rM25CQ0lNd2tpbUZtdkNSSFF1MTNWcG5yY2I3Zw?oc=5",
+   "date": "2026-12-11T20:02:32+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 2112,
+   "likes": 36,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل ریسرچ",
+   "lang": "en",
+   "title": "Google Research",
+   "url": "https://en.wikipedia.org/wiki/Google_Research",
+   "text": "Google Research (also known as Research at Google) is the research division of Google, a subsidiary of Alphabet."
+  },
+  {
+   "name": "لین ۴",
+   "lang": "fa",
+   "title": "لین (دستیار اثبات)",
+   "url": "https://fa.wikipedia.org/wiki/%D9%84%DB%8C%D9%86_%28%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1_%D8%A7%D8%AB%D8%A8%D8%A7%D8%AA%29",
+   "text": "لین (Lean) یک دستیار اثبات و یک زبان برنامه‌نویسی تابعی است. این زبان مبتنی بر حساب سازه‌ها با نوع‌های القایی است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T21:09:07+00:00",
+ "q": "We are thrilled to announce a complete formally verified resolution of the symmetric q-stability",
+ "errors": [],
+ "brief": {
+  "background": "گوگل ریسرچ، بخش تحقیقاتی شرکت گوگل، پیش از این در حل مسائل پیچیده ریاضی و نظریه اطلاعات فعالیت داشته است. همچنین ابزار Lean 4 که در این پژوهش استفاده شده، یک دستیار اثبات و زبان برنامه‌نویسی تابعی مبتنی بر حساب سازه‌ها است که برای بررسی‌های ماشینی فرمول‌ها کاربرد دارد.",
+  "questions": [
+   {
+    "q": "کاربردهای عملی این اثبات در رمزنگاری یا امنیت سایبری چیست؟",
+    "search": "symmetric q-stability conjecture practical applications cryptography"
+   },
+   {
+    "q": "مدل Gemini 4 Neon چه ویژگی‌هایی دارد که آن را برای حل مسائل ریاضی سنگین مناسب می‌کند؟",
+    "search": "Gemini 4 Neon mathematical reasoning capabilities"
+   },
+   {
+    "q": "چگونه اثبات‌های ماشینی با ابزارهای Lean 4 می‌توانند اعتماد محققان را نسبت به نتایج افزایش دهند؟",
+    "search": "machine verified proofs Lean 4 reliability benefits"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "78f0484d534f"
+ }
+}

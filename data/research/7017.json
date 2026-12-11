@@ -1,0 +1,67 @@
+{
+ "coverage": [
+  {
+   "title": "GPT-6.3 Astra's One-Point Gap Hides an Eleven-Point Drop",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5WlE1ZDVWMzN5bnN2LXU1YzNpUDFYWGZ0bWhhZHgzTm9UWWlMWmNDWGUzN1lEQi1yRGNfd09VM091azZKUVNQMUltNXlXR2hwejBkRXpvOHJMRTlpbmM0ei1obkdTcml0djdsbE9lUnVTQ3piTV9TYno5NUZBa2c?oc=5",
+   "date": "2026-12-11T20:50:24+00:00"
+  },
+  {
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
+   "date": "2026-12-11T19:04:15+00:00"
+  },
+  {
+   "title": "GPT 6.3 Astra Places Second Behind Fable 5.2 On Artificial Analysis Intelligence Index",
+   "site": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVFxTXg5a2ZUMXRBeFB4WTUzQTdkZlVrYTIyV0ZieHN0TDdMWmZnRFNOTFg5MmplRkhWbHBQRnFjUjRHUGxuanVLdTFvQkRXRXRwRkVrWk5DaW5yRkJRaEVzMHlHckN4ZjV0Ymp1eWI1aktHeDJYeEhlb3FtSlE0VGRCZUdUOE93VDd2Yk1DUzh4THl1MF9LQXNpVy0wbUpqR1h4TndVWnpHZV9oa05ycG5ocw?oc=5",
+   "date": "2026-12-11T19:23:28+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 364,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T21:10:25+00:00",
+ "q": "GPT-6.3 benchmarks released with strong results but trails Fable 5.2 on Artificial Analysis",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra دقیقاً چه ویژگی‌هایی برای کارهای طولانی‌مدت دارد؟",
+    "search": "GPT-6.3 Astra long context capabilities"
+   },
+   {
+    "q": "آیا مدل Fable 5.2 از شرکت Anthropic هنوز در بازار فعال است؟",
+    "search": "Claude Fable 5.2 availability status"
+   },
+   {
+    "q": "تست‌های هوش عمومی جدید اوپن‌ای‌آی چه نتایجی نشان داده‌اند؟",
+    "search": "GPT-6.3 general intelligence benchmarks"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "07bc5f752347"
+ }
+}

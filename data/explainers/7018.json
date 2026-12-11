@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "f38284d10cea",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "حل شد",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حدس پایداری متقارن q",
+     "sub": "توابع دودویی",
+     "at": "حدس"
+    },
+    {
+     "kind": "box",
+     "text": "توابع دیکتاتور",
+     "sub": "خروجی به یک ورودی",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "دیکتاتور"
+    },
+    {
+     "kind": "box",
+     "text": "اثبات ماشینی",
+     "sub": "Lean 4",
+     "icon": "code",
+     "tone": "ok",
+     "at": "ماشینی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌سازن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بررسی"
+    }
+   ]
+  }
+ ]
+}
