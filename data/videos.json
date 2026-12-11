@@ -15960,7 +15960,9 @@
     "category": "تکنیک‌های مدل",
     "from": "description",
     "v": 2,
-    "model": "qwen3.5-9b-q4_k_m"
+    "model": "qwen3.5-9b-q4_k_m",
+    "failed": true,
+    "at": "2026-12-11T15:20:21+00:00"
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه | Intro\n0:47 محقق‌ها از کجا می‌دونن چه بلاکی رو کجا بذارن؟ | How do researchers know which blocks to combine?\n2:14 ترکیب Mamba و Transformer و آزمون و خطا | Mamba–Transformer hybrids and trial and error\n3:28 مشکلاتی که فقط در مقیاس بزرگ پیدا می‌شن | Problems that only show up at scale\n4:10 اگه attention رو برداریم و فقط MLP بمونه؟ | What if we drop attention and keep only the MLP?\n4:59 ویدیوهای بعدی | Upcoming videos\n5:58 ابزارهای ساخت ویدیو و چرا مقایسه سخته | Video generation tools and why comparing them is hard\n7:21 Sora: از دمو تا leak | Sora: from demo to leak\n8:25 رقبای چینی Sora و اشباع benchmark های متنی | Sora's mostly Chinese rivals, and saturated text benchmarks\n9:27 Hailuo AI از MiniMax | Hailuo AI by MiniMax\n11:28 Runway و Gen-3 Alpha | Runway and Gen-3 Alpha\n12:12 انیمیشن کاراکتر با حالت صورت شما | Animating a character with your own face\n12:36 تست Runway با پرامپت گربه | Testing Runway with the cat prompt\n13:34 Luma Labs | Luma Labs\n14:20 آینده: فیلم‌سازی شات به شات با پرامپت | The future: shot-by-shot filmmaking with prompts\n15:09 تست Luma | Testing Luma\n15:41 Kling AI | Kling AI\n17:20 HunyuanVideo از Tencent، اوپن‌سورس | Tencent's open-source HunyuanVideo\n18:12 چقدر GPU لازمه؟ | How much GPU memory you need\n18:59 نصب و اجرای HunyuanVideo | Installing and running HunyuanVideo\n20:01 نتیجه‌ی HunyuanVideo | HunyuanVideo results\n21:04 جمع‌بندی و برنامه‌ی هفته‌های بعد | Wrap-up and what's next\n\n#هوش_مصنوعی #ساخت_ویدیو #AIVideo #VideoGeneration #Sora #HunyuanVideo",
    "chapters": [
@@ -16985,8 +16987,8 @@
   }
  ],
  "took": {
-  "notes": 183,
-  "core": 315,
+  "notes": 209,
+  "core": 576,
   "chapters": 403,
   "story": 471,
   "extras": 432,
