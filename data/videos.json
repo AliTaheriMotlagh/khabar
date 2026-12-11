@@ -14978,11 +14978,46 @@
     "tr": true,
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
-    "todo": [
-     "chapters",
-     "story",
-     "extras"
-    ]
+    "story": [
+     "ویدیو با بررسی چالش‌های مدل‌های هوش مصنوعی مانند هذیان‌گویی و ترس از آینده شروع می‌شود و به اهمیت یادگیری برای کاهش این نگرانی‌ها می‌پردازد. مدرس با اشاره به تاریخچه انرژی اتمی، بحث اخلاقی درباره هوش مصنوعی را مطرح کرده و تأکید می‌کند که تمرکز باید روی جنبه‌های مثبت مانند درمان بیماری‌ها و غنی کردن فقرا باشد.",
+     "سپس تمرکز ویدیو به تاریخچه شرکت انویدیا و نقش کارت‌های گرافیک در بازار بازی‌ها تغییر می‌یابد. توضیح داده می‌شود که چگونه نیاز به گرافیک سریع‌تر برای بازی‌ها، منجر به پیشرفت‌هایی شد که بعدها برای کارهای علمی مانند پیش‌بینی هوا و سیمولیشن مولکولی استفاده گردید.",
+     "نقطه عطفی در این روایت، معرفی زبان CUDA در سال ۲۰۰۷ و پردازنده‌های Tesla است که امکان استفاده از قدرت عظیم GPU برای محاسبات عمومی را فراهم کرد. این تحول باعث شد تا معماری GPU به ابزاری اصلی برای آموزش مدل‌هایی مانند AlexNet و انجام ضرب ماتریس‌های سنگین تبدیل شود.",
+     "برای درک تفاوت معماری CPU و GPU، مدرس از مثال طنزآمیز «باجناق» برای اجرای ترتیبی (Sequential) استفاده می‌کند که در آن فرد باید تمام مراحل کار را یکی پس از دیگری انجام دهد. در مقابل، برای توضیح اجرای موازی (Parallel)، از مثال «رنگ کردن دیوار با مینیون‌ها» استفاده شده که در آن هزاران نفر با قلم‌موهای کوچک، کار را در زمان بسیار کوتاهی به پایان می‌رسانند.",
+     "جزئیات فنی شامل ساختار داخلی تراشه‌های مدرن مانند H100 با هسته‌های چندمنظوره و استریمینگ، و مفاهیم کلیدی CUDA مانند Grid، Block، Thread و Warp به صورت دقیق تشریح شده است. همچنین نحوه مدیریت تأخیرهای حافظه با تکنیک‌هایی مانند کش (Cache)، Prefetcher و Context Switching برای جلوگیری از بیکار ماندن هسته‌ها توضیح داده شده است."
+    ],
+    "quotes": [
+     "اگر محتوایی مثل ویدیوها استرس شما را بالا می‌برد و به سلامتتان آسیب می‌زند، باید آن را قطع کنید.",
+     "نگرانی‌ها نباید فلج‌کننده باشند، زیرا اگر فلج‌کننده شوند ما بدون وقوع اتفاق به خودمان ضربه می‌زنیم.",
+     "تمرکز اصلی روی خوبی‌های هوش مصنوعی مانند غنی کردن فقرا، انرژی ارزان و افزایش طول عمر است.",
+     "آینده‌نگران ممکن است این آموزش‌ها را غیراخلاقی قضاوت کنند، مشابه نحوه قضاوت بشریت درباره انرژی اتمی و بمب اتمی."
+    ],
+    "names": [
+     "OpenAI",
+     "o1",
+     "NVIDIA",
+     "AMD",
+     "Intel",
+     "CUDA",
+     "Tesla",
+     "AlexNet",
+     "H100",
+     "Hopper"
+    ],
+    "takeaways": [
+     "با استفاده از مثال‌های ملموس مثل «باجناق» برای اجرای ترتیبی و «مینیون‌ها» برای اجرای موازی، تفاوت بنیادین معماری CPU و GPU را درک کنید.",
+     "مفاهیم کلیدی CUDA شامل Grid، Block، Thread و Warp را برای سازماندهی محاسبات موازی یاد بگیرید.",
+     "تکنیک‌های مدیریت تأخیر حافظه مانند کش (Cache)، Prefetcher و Context Switching را برای جلوگیری از بیکار ماندن هسته‌ها بررسی کنید.",
+     "ساختار داخلی تراشه‌های مدرن مانند H100 شامل هسته‌های چندمنظوره و استریمینگ را بشناسید."
+    ],
+    "teaser": {
+     "hook": "چرا هوش مصنوعی به میلیون‌ها هسته‌ی ریز GPU نیاز دارد و یک پردازنده معمولی چرا در برابر آن ناتوان است؟",
+     "points": [
+      "تفاوت اجرای ترتیبی و موازی با مثال‌های طنزآمیز.",
+      "ساختار داخلی تراشه‌های مدرن مثل H100.",
+      "نحوه‌ی انتقال داده بین CPU و GPU."
+     ],
+     "why": "این ویدیو با زبانی ساده و مثال‌های ملموس، راز قدرت پردازشی کارت‌های گرافیک را برای شما آشکار می‌کند."
+    }
    },
    "description": "فصل‌ها | Chapters\n0:00 مقدمه و پس‌زمینه‌ی جدید | Intro and a new background\n0:17 سؤال‌های شما: فکر کردن طولانی‌تر مدل‌ها | Your questions: letting models think longer\n1:29 شرکت‌ها چطور پابه‌پای هم جلو می‌رن؟ | How AI companies keep pace with each other\n3:35 سؤالی برای سنجیدن هوش فرابشری | A question to test for superhuman intelligence\n4:43 ترس از آینده‌ی AI | Fear of the AI future\n6:03 یادگیری، ترس رو کم می‌کنه؛ سلامتی اول | Learning reduces fear; health comes first\n8:12 اگه AI به دست آدم‌های بد بیفته چی؟ | What if AI falls into the wrong hands?\n10:23 مثال انرژی و بمب اتمی | The atomic energy and atomic bomb analogy\n11:02 امروز: GPU | Today: the GPU\n11:49 تاریخچه‌ی NVIDIA و کارت گرافیک | NVIDIA's history and the graphics card\n13:54 GPU برای شبیه‌سازی و پیش‌بینی هوا | GPUs for simulation and weather forecasting\n15:30 تولد CUDA و Tesla | The birth of CUDA and Tesla\n17:37 AlexNet و ضرب ماتریس | AlexNet and matrix multiplication\n19:43 نسل‌های GPU: از Tesla تا Blackwell | GPU generations: from Tesla to Blackwell\n21:18 اجرای ترتیبی و موازی | Sequential vs. parallel execution\n21:41 باجناق و کباب: اجرای ترتیبی | The brother-in-law's kebab: sequential execution\n24:39 رنگ کردن دیوار و مینیون‌ها | Painting a wall with minions\n26:47 دموی MythBusters در GTC | The MythBusters demo at GTC\n28:23 چرا CPU مثل باجناقه؟ | Why the CPU is like the brother-in-law\n29:03 کامپایلر و instruction ها | Compilers and instructions\n30:35 رجیستر، کلاک و سایکل | Registers, the clock and cycles\n32:55 تأخیر حافظه و bubble ها | Memory latency and pipeline bubbles\n35:11 کش: L1، L2 و L3 | Caches: L1, L2 and L3\n36:29 Prefetcher | Prefetching\n37:51 اجرای خارج از ترتیب | Out-of-order execution\n39:44 CPU چندهسته‌ای و multithreading | Multi-core CPUs and multithreading\n41:24 GPU: کلی پردازنده‌ی ساده | The GPU: lots of simple processors\n42:19 context switch و پنهان کردن تأخیر | Context switching to hide latency\n45:31 برنامه‌های Massively Parallel | Massively parallel applications\n46:22 مقایسه‌ی تراشه‌ی CPU و GPU | CPU vs. GPU on the chip\n48:00 H100 Hopper: SM ها و هسته‌ها | The H100 Hopper: SMs and cores\n49:32 global memory، shared memory و رجیستر | Global memory, shared memory and registers\n49:54 Host و Device: CPU، GPU و PCIe | Host and device: CPU, GPU and PCIe\n52:17 اولین کد CUDA: جمع دو بردار | First CUDA code: vector addition\n54:06 Grid، Block و Thread | Grids, blocks and threads\n55:21 Warp های ۳۲تایی | Warps of 32 threads\n56:59 حافظه‌ها از دید thread ها | Memory from the threads' point of view\n58:22 یک برنامه‌ی کامل CUDA | A complete CUDA program\n1:02:30 Python روی GPU | Python on the GPU\n1:03:30 چرا باجناق و مینیون؟ جمع‌بندی | Why the brother-in-law and minions? Wrap-up\n\n#هوش_مصنوعی #GPU #CUDA #NVIDIA #معماری_کامپیوتر #پردازش_موازی",
    "chapters": [
@@ -16533,9 +16568,9 @@
  "took": {
   "notes": 85,
   "core": 237,
-  "chapters": 286,
-  "story": 216,
-  "extras": 217,
+  "chapters": 528,
+  "story": 237,
+  "extras": 263,
   "words": 232,
   "quiz": 223,
   "cards": 208,
