@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI launches GPT-6.3 Astra with persistent mode",
+   "site": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXI0RkNvYUZ5dmxJQXRsbW5vdWw4emdWRWZJdmxJbHV0bkxwck5sZWxkWjlMWVBHWVM5aGpzMzdrTFhlZ3k4cFY0blo3emVxdlZqSWxjay1idUtVMHNqMS1OeXR1R2NqUE9qSnh3bDEyUmlqSEIzckZGQVlVUmhkUnozRHVRMVp5UG1YRURfM2pfN0JVQTdINzFoSGZwdzEzUVByOXF1cVQ?oc=5",
+   "date": "2026-12-11T19:20:50+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://news.ycombinator.com/item?id=50857431",
+   "points": 700,
+   "comments": 387
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T21:34:25+00:00",
+ "q": "Acer introduces GPT-6.3 Astra flagship model",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra دقیقاً چه تفاوت‌هایی با نسخه‌های قبلی دارد؟",
+    "search": "GPT-6.3 Astra features vs previous versions"
+   },
+   {
+    "q": "چگونه قابلیت کار پیوسته تا ۲۴ ساعت در این مدل پیاده‌سازی شده است؟",
+    "search": "GPT-6.3 Astra continuous reasoning mechanism"
+   },
+   {
+    "q": "آیا مدل جدید اوپن‌ای‌آی همچنان از محدودیت‌های ایمنی پیروی می‌کند؟",
+    "search": "GPT-6.3 Astra safety guidelines compliance"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "46d650b4ab80"
+ }
+}

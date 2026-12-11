@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-11T21:33:16+00:00",
+ "q": "i gave GPT 6.3 Astra a video of Messi's goal against Egypt and asked",
+ "errors": [],
+ "brief": {
+  "background": "OpenAI یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "دقت تحلیل‌های ویدیویی GPT-6.3 Astra در مقایسه با مدل‌های فعلی چقدر است؟",
+    "search": "GPT-6.3 Astra video analysis accuracy benchmark"
+   },
+   {
+    "q": "آیا قابلیت تولید موسیقی و صداگذاری مدل Astra محدودیت‌هایی دارد؟",
+    "search": "GPT-6.3 Astra audio generation limitations"
+   },
+   {
+    "q": "تفاوت قیمت‌گذاری اشتراک‌های جدید OpenAI با نسخه‌های قبلی چیست؟",
+    "search": "OpenAI GPT-6.3 Astra subscription pricing tiers"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ef883e3d4beb"
+ }
+}

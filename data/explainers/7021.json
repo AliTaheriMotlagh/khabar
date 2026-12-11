@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "226676f8936e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "chip",
+     "text": "OpenAI",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "تحلیل ویدئو",
+     "tone": "ok",
+     "at": "تحلیل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ویدئوی گل مسی",
+     "sub": "ورودی کاربر",
+     "icon": "bolt",
+     "at": "ویدئو"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "آنالیز هوشمند",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "دفاع، تدوین، صدا",
+     "sub": "خروجی کامل",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "آماده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "داده"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "آماده"
+    }
+   ]
+  }
+ ]
+}
