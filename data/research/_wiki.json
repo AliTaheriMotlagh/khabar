@@ -183,6 +183,10 @@
   "at": "2026-12-04T09:27:27+00:00",
   "none": true
  },
+ "Blacklight Science": {
+  "at": "2026-12-11T05:29:03+00:00",
+  "none": true
+ },
  "Brad Smith": {
   "at": "2026-12-08T21:53:59+00:00",
   "none": true
@@ -1057,6 +1061,10 @@
   "at": "2026-12-08T19:36:19+00:00",
   "none": true
  },
+ "Nature Communications": {
+  "at": "2026-12-11T05:29:03+00:00",
+  "none": true
+ },
  "NeDO": {
   "at": "2026-12-06T17:38:35+00:00",
   "none": true
@@ -1126,6 +1134,14 @@
  "NousResearch": {
   "at": "2026-12-04T09:33:05+00:00",
   "none": true
+ },
+ "NumPy": {
+  "at": "2026-12-11T05:29:03+00:00",
+  "en": "NumPy",
+  "en_text": "NumPy ( NUM-py) is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays. The predecessor of NumPy, Numeric, was originally created by Jim Hugunin with contributions from several other developers.",
+  "fa": "نام‌پای",
+  "fa_text": "نام‌پای (به انگلیسی: NumPy) یک بستهٔ نرم‌افزاری قابل افزودن به پایتون است که کاربرد اصلی‌اش در مقاصد علمی و برای کار با اعداد است. پایتون به صورت پیش‌فرض تنها از آرایه‌ها و متغیرها برای عملیات ریاضی ساده پشتیبانی می‌کند.",
+  "none": false
  },
  "Nvidia": {
   "at": "2026-12-04T09:27:56+00:00",

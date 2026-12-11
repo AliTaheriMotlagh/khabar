@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "src": "4a7edcc126a1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۵۰۰ مورد",
+     "sub": "تشخیص جعلی",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "۵۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "کدهای رایج",
+     "sub": "تولید عدد تصادفی",
+     "icon": "code",
+     "at": "کدها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "دیده"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تولید"
+    }
+   ]
+  }
+ ]
+}
