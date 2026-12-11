@@ -15,8 +15,9 @@
      "at": "Astra"
     },
     {
-     "kind": "chip",
+     "kind": "box",
      "text": "OpenAI",
+     "icon": "company",
      "at": "OpenAI"
     },
     {
@@ -41,7 +42,7 @@
     {
      "kind": "box",
      "text": "GPT-6.3 Astra",
-     "sub": "آنالیز هوشمند",
+     "sub": "آنالیزور هوشمند",
      "icon": "code",
      "tone": "accent",
      "at": "Astra"
@@ -64,7 +65,7 @@
     {
      "do": "flow",
      "target": 3,
-     "at": "آماده"
+     "at": "کنه"
     }
    ]
   }

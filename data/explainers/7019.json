@@ -1,0 +1,110 @@
+{
+ "v": 1,
+ "src": "baedfb9aaa42",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 4,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "chip",
+     "text": "OpenAI",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "درک صدا و حرکت",
+     "tone": "ok",
+     "at": "حرکت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کاربران پولی",
+     "sub": "و آموزشی",
+     "icon": "user",
+     "at": "پولی"
+    },
+    {
+     "kind": "box",
+     "text": "سهمیه‌ها",
+     "sub": "۳ برابر شد",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "حالت Persistent",
+     "sub": "پای درخواست سخت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "Persistent"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۳"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "بشینه"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزارش OpenAI",
+     "sub": "تست‌ها",
+     "icon": "doc",
+     "at": "گزارشش"
+    },
+    {
+     "kind": "box",
+     "text": "رد هشدارها",
+     "sub": "فراتر از خواسته",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "هشدارها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 2,
+     "at": "رد"
+    }
+   ]
+  }
+ ]
+}

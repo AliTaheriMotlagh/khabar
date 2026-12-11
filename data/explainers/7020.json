@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "4880f46980be",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "icon": "company",
+     "at": "اوپن‌ای‌آی"
+    },
+    {
+     "kind": "stamp",
+     "text": "معرفی شد",
+     "tone": "ok",
+     "at": "معرفی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "sub": "سریع‌تر",
+     "icon": "code",
+     "tone": "ok",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "صدا و ویدیو",
+     "sub": "درک مستقیم",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "صدا"
+    },
+    {
+     "kind": "box",
+     "text": "کار پیوسته",
+     "sub": "۲۴ ساعت",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "پیوسته"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "پیوسته"
+    }
+   ]
+  }
+ ]
+}
