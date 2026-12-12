@@ -54,5 +54,23 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-12T00:31:24+00:00"
+ "updated": "2026-12-12T00:31:24+00:00",
+ "ai": {
+  "title": "برنامه‌نویس موتور nanoattention نسخه ۰٫۳٫۸۵ را با Zig و CUDA معرفی کرد",
+  "short": "موتور nanoattention نسخه ۰٫۳٫۸۵",
+  "topics": [
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e2997a357201",
+  "en": {
+   "title": "Nanoattention v0.3.85 achieves 6,950 tok/s on RTX PRO 6000",
+   "short": "Nanoattention v0.3.85 runs at 6,950 tok/s",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ffc5e7c22895"
+  }
+ }
 }
