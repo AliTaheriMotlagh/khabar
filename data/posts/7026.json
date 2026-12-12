@@ -65,5 +65,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-12T02:48:25+00:00"
+ "updated": "2026-12-12T02:48:25+00:00",
+ "ai": {
+  "title": "مدل GPT-6.3 Astra در رادیولوژی از متخصصان پیشی گرفت",
+  "short": "GPT-6.3 Astra در رادیولوژی",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "سلامت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4bdba768adef",
+  "en": {
+   "title": "AI Model Beats 230 Radiologists on Hardest Image Set",
+   "short": "AI model outperforms 230 radiologists on test",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "20a32fa37218"
+  }
+ }
 }
