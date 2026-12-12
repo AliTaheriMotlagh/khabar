@@ -1,5 +1,24 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Qwen4 35B is big enough to need a $3,000 laptop, but light enough to run on my 8GB one",
+   "site": "XDA Developers on MSN",
+   "url": "https://www.msn.com/en-us/technology/consumer-electronics/qwen4-35b-is-big-enough-to-need-a-3-000-laptop-but-light-enough-to-run-on-my-8gb-one/ar-AA2jnTRy",
+   "date": "2026-12-11T04:30:21+00:00"
+  },
+  {
+   "title": "AMD enables local Qwen4 AI model support on Ryzen AI PCs and Radeon GPUs",
+   "site": "EOTO Tech",
+   "url": "https://eoto.tech/amd-enables-local-qwen4-ai-model-support-on-ryzen-ai-pcs-and-radeon-gpus",
+   "date": "2026-12-05T08:52:00+00:00"
+  },
+  {
+   "title": "AMD Enables Local Qwen4 35B A3B AI Model on Ryzen AI Max and Radeon GPUs",
+   "site": "Blockchain News",
+   "url": "https://blockchain.news/news/amd-qwen4-35b-a3b-local-ai",
+   "date": "2026-12-04T11:03:00+00:00"
+  }
+ ],
  "discuss": [
   {
    "title": "Show HN: 80% faster, 50% less memory, 0% loss of accuracy Llama finetuning",
@@ -26,7 +45,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83439,
+   "stars": 83583,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -35,8 +54,8 @@
   {
    "id": "jesdga/Qwen4-35B-A3B-Basalt",
    "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
-   "downloads": 3333707,
-   "likes": 678,
+   "downloads": 3620596,
+   "likes": 690,
    "task": null
   }
  ],
@@ -50,7 +69,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T02:20:05+00:00",
+ "at": "2026-12-12T15:52:57+00:00",
  "q": "Unsloth AI Enables Local Qwen4 Training on 8GB VRAM",
  "errors": [],
  "brief": {

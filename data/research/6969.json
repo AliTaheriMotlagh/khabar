@@ -1,22 +1,22 @@
 {
  "coverage": [
   {
-   "title": "Ideogram 4.6 Dev: Open Weights and a 3.6s 2K Image",
+   "title": "Ideogram 4.6 Dev: Open Weights and a 3.6-Second 2K Image",
    "site": "OrcaRouter",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TeHFDMFFaTGI2ODhkcGhTZzZwVndCc1M5RDBDOGNCU2VQNU1NN1NRVl9jVm55R2pReFdVckR6YkVBWEpmMEJ5dnJkNXhXZFhmSHZzdHZhS1psQml0b1AtZUVHa09QMWU1SlBoSTg2WG80Ym9RRTJmMFZLOUU?oc=5",
    "date": "2026-12-09T20:58:04+00:00"
+  },
+  {
+   "title": "Ideogram announces 4.6 Dev, its open-weight image editing model",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sbF9xb2dCTjJpU3JWV0l1X25oeThQOVB0d2EySS1VY3JmUWdEVThLM1FpbnZXbEtPUDdCX0lGWng3T3NG?oc=5",
+   "date": "2026-12-09T17:36:42+00:00"
   },
   {
    "title": "Ideogram 4.6 Dev Open Weights: License, Size, How to Run",
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOExnZ1k5bVRfdDY3SnNtaUFpWi1salVjVi1WekxJdnMyRDJXWEMxenpmM2IwRXJTalVFNWc5eVhDXzY0cjVUYkhUaDFiZEhWdU5vemd2c0JkREtOUDBJVVd4R3d2VV91Tzh3eDhJTy00dV9FcGhBallPZndBb1h6d3o5RXBOTGw2dFY2X0tfZWp3cUVXcTdBa3QtaG11SDdwdzJUS1Y2MVgxTmlOa2hYY1BWZkE3NERRVG52VWhlelY?oc=5",
    "date": "2026-12-09T00:00:00+00:00"
-  },
-  {
-   "title": "Ideogram announces 4.6 Dev, its open-weight image editing model",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sbF9xb2dCTjJpU3JWV0l1X25oeThQOVB0d2EySS1VY3JmUWdEVThLM1FpbnZXbEtPUDdCX0lGWng3T3NG?oc=5",
-   "date": "2026-12-09T22:10:47+00:00"
   },
   {
    "title": "Ideogram releases local image-editing weights with a $1 million commercial-use cap",
@@ -32,14 +32,14 @@
   {
    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "downloads": 116145,
-   "likes": 602,
+   "downloads": 226219,
+   "likes": 678,
    "task": "image-to-image"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-12T00:15:48+00:00",
+ "at": "2026-12-12T15:53:36+00:00",
  "q": "Introducing our new open image model: Ideogram 4.6 Dev.",
  "errors": []
 }

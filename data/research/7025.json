@@ -14,15 +14,15 @@
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
-   "downloads": 299,
+   "downloads": 301,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1044396,
-   "likes": 581,
+   "downloads": 1066403,
+   "likes": 583,
    "task": "image-text-to-text"
   }
  ],
@@ -36,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T02:19:02+00:00",
+ "at": "2026-12-12T15:51:54+00:00",
  "q": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1 highest measured",
  "errors": [],
  "brief": {

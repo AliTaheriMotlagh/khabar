@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5",
+   "date": "2026-12-11T20:45:53+00:00"
+  },
+  {
    "title": "GPT-6.3 Astra: Price, Plans, Benchmarks and Catches",
    "site": "Fello AI",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40OUxSTnJZRHhxVzRJMXFBQ0x0T01id1B2N3ZKV3dHNkpETTlMZ3Ewak5aU0FmSk5iLVBabWNCT3Utdw?oc=5",
@@ -25,16 +31,10 @@
    "date": "2026-12-12T02:17:00+00:00"
   },
   {
-   "title": "OpenAI releases GPT-6.3 Astra with 3 times the usage for some ChatGPT plans",
-   "site": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1ZrU3l3Zkg1LXFCblY1UzlCb3dIWVlKakhqSXN0RVNkVVdLcmM3SXdZYjJ3TnNjSWpIdC15UVlxV1J0Z1lpUXhGcU41RDBTTll3TmxIdU5zYmU4TzRkY0x5NXVHbVNkaDEwOUcyX002eXpkYTB1b2VMdTNOWnlYZzJuRUFQYWgzZURzSEpmaWNXcHA2RGV4cEdUUDVqcmtkMEE3QUVkY1A4Uk9SclA0blBHVDFQYl9CWmIzM29WemQxWENDc2pkV2xUcG1URDRyZVNz?oc=5",
-   "date": "2026-12-11T20:10:21+00:00"
-  },
-  {
-   "title": "OpenAI Unveils GPT-6.3 Astra to Keep Pace With Anthropic",
-   "site": "Newsmax",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZjF5S01PSGJ1TUkwbEZjRU5OMHlhMDZQQ3NwVnAzOW9BdWU0UlNWUUZRTzR3b1hLdk05X0MzeDBKZzViaEpLSVo5N2pXcXFOM2FTX0pXV3FjRU5MWGw3aUNBeXIzdHhsVnRTaWF6TWdBZHlSaFJMM0pJTFJuZzQwdENMRldGdWpmRzZZYkg2S2cxMU83LWh4OXM2OHQ?oc=5",
-   "date": "2026-12-11T19:58:54+00:00"
+   "title": "GPT-6.3 Astra launches with native audio and video understanding, 3x more usage, and lower AI costs",
+   "site": "WinCentral",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ncWdrN1ZsWGhqVGZIbmt2VWVaOUxPa25WdWtrbGtEQUJsQ0llZGNoWWVrT1pKa3EtX1BZb0NMbDJXZVZmcmwwYklhNWtKOEdiNVktM1pRZGVlQ1NqeVJ4UldTOTNPMldNMUN4djJyMDJDU2d4RFhr?oc=5",
+   "date": "2026-12-12T04:34:26+00:00"
   }
  ],
  "discuss": [],
@@ -44,7 +44,7 @@
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 364,
+   "downloads": 371,
    "likes": 0,
    "task": "text-generation"
   }
@@ -59,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T05:12:56+00:00",
+ "at": "2026-12-12T15:52:53+00:00",
  "q": "GPT-6.3 Astra edges GPT-6.2 Astra with minimal extra token cost",
  "errors": [],
  "brief": {

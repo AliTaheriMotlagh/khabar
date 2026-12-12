@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "Zyphra releases ZAYA1.5-8B-Diffusion with 61.1% on SWE-bench",
-   "site": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemplZ3h2UjJRSnhLeHZzUVJUcTNDdldvTEE4REpqcVUweGM1X1daNWRPSlBUOHFfN29jTlhPclg1M19YTmh5RE50bFVQQzJrM1A0S0hNZWw2cURhYzhpZUE3OEFNSHhBb3V2LXRneXlMb2JQTG9vTmRkZGlfZDJoNHBSVnFObWJoVXZGak96N1VjWVk?oc=5",
-   "date": "2026-12-11T05:17:28+00:00"
-  },
-  {
    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
    "site": "MarkTechPost",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2FxZExXUUlxTkVaY1RoMnF6Tl9KNHVpbkpOdzFKVEg4YlZZT3RaWm5nT1EtYlFrcWUyb1picEM3TmRTWGRFb05kRTlUV0wtX05VQ1RFX2xPNDRQNXBYaHRfSGtlbkw4MG42WHRFWVIydXZmUXNtOU45UlV5RWptNlZB0gGCAUFVX3lxTE8zYXFkTFdRSXFORVpjVGgycXpOX0o0dWluSk53MUpUSDhiVllPdFpabmdPUS1iUWtxZTJvWmJwQzdOZFNYZEVvTmRFOVRXTC1fTlVDVEVfbE80NFA1cFhodF9Ia2VuTDgwbjZYdEVZUjJ1dmZRc205TjlSVXlFam02VkE?oc=5",
    "date": "2026-12-11T12:02:45+00:00"
+  },
+  {
+   "title": "Zyphra releases ZAYA1.5-8B-Diffusion with 61.1% on SWE-bench",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemplZ3h2UjJRSnhLeHZzUVJUcTNDdldvTEE4REpqcVUweGM1X1daNWRPSlBUOHFfN29jTlhPclg1M19YTmh5RE50bFVQQzJrM1A0S0hNZWw2cURhYzhpZUE3OEFNSHhBb3V2LXRneXlMb2JQTG9vTmRkZGlfZDJoNHBSVnFObWJoVXZGak96N1VjWVk?oc=5",
+   "date": "2026-12-11T05:17:28+00:00"
   },
   {
    "title": "ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder",
@@ -30,23 +30,16 @@
  "repos": [],
  "models": [
   {
-   "id": "Zyphra/ZAYA1.5-8B-Diffusion",
-   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
-   "downloads": 246,
-   "likes": 95,
-   "task": "text-generation"
-  },
-  {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
-   "downloads": 706231,
+   "downloads": 700383,
    "likes": 494,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-12T00:14:55+00:00",
+ "at": "2026-12-12T15:53:04+00:00",
  "q": "ZAYA1.5-8B-Diffusion scores 61.1 on SWE-bench Verified",
  "errors": []
 }

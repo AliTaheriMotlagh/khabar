@@ -19,16 +19,16 @@
    "date": "2026-12-12T01:34:38+00:00"
   },
   {
-   "title": "GPT-6.3 Astra: Price, Plans, Benchmarks and Catches",
-   "site": "Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40OUxSTnJZRHhxVzRJMXFBQ0x0T01id1B2N3ZKV3dHNkpETTlMZ3Ewak5aU0FmSk5iLVBabWNCT3Utdw?oc=5",
-   "date": "2026-12-11T22:26:15+00:00"
-  },
-  {
    "title": "Astra 6.3 vs Fable 5.2 — benchmarks, pricing and creative work",
    "site": "Kingy AI",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZlFPOUt2NFRnaXZXUXpDNDlYNzRjR3gzTi1KVHJrMWt4b0xfbjVjd2MxT19aTWVXTlphdGsyUzdMTWNFYUhzLWIzZmNoTlpVZkFfbjl3TnA?oc=5",
    "date": "2026-12-11T22:21:28+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra: Price, Plans, Benchmarks and Catches",
+   "site": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40OUxSTnJZRHhxVzRJMXFBQ0x0T01id1B2N3ZKV3dHNkpETTlMZ3Ewak5aU0FmSk5iLVBabWNCT3Utdw?oc=5",
+   "date": "2026-12-11T22:26:15+00:00"
   },
   {
    "title": "GPT 6.3 Astra Places Second Behind Fable 5.2 On Artificial Analysis Intelligence Index",
@@ -44,7 +44,7 @@
   {
    "id": "PreTrainBench/claude-fable-5.2-seed1",
    "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
-   "downloads": 364,
+   "downloads": 371,
    "likes": 0,
    "task": "text-generation"
   }
@@ -59,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T05:12:55+00:00",
+ "at": "2026-12-12T15:52:52+00:00",
  "q": "GPT-6.3 benchmarks released with strong results but trails Fable 5.2 on Artificial Analysis",
  "errors": [],
  "brief": {

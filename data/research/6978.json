@@ -31,10 +31,10 @@
    "date": "2026-12-09T21:52:00+00:00"
   },
   {
-   "title": "Claude async tools are here. How slow tool calls now work in the API and Managed Agents, plus new permission policies and an agent pause switch",
+   "title": "Claude Managed Agents comes to Amazon Bedrock: setup, Regions and pricing",
    "site": "OpenTools",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBhbFVqX2hYaVE0VXFEWEpYRGJDM0NpMTBwajJZd2plQ0JRbU8wOHFRYk16OXkzZi1CSUxlXzRkQk9qek1OMVdTVTZKckRDbHZ0QzMyY182dWFvREQ3UFVBNmU4VUJWUmIxaVU1U3lTalJDOXhxTzRhUlVCX2tEZkJwekYxaTB2X01xQXFvRE1sS1hXR3c?oc=5",
-   "date": "2026-12-09T23:22:30+00:00"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbG11SlZSMUQtREF2M2cxYjFGWWZ1UC15M3ZHVGs3WnU0MjdkdldlcWpxUEl6cW5obUxkMHRTUUo5ckxvRzVrcTczNy1sSUFYbWdKNWxGSDEyRkJ2VVdhR3V6V2xsVVV4X1M4NV8tVklKY09rSi16cWEteFEtTWNWbmJlQl8xYXpPa2FmU1JCbUFQQTVvNDN0N3pOM2lMck0?oc=5",
+   "date": "2026-12-12T12:23:16+00:00"
   }
  ],
  "discuss": [],
@@ -44,8 +44,8 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1044396,
-   "likes": 581,
+   "downloads": 1066403,
+   "likes": 583,
    "task": "image-text-to-text"
   }
  ],
@@ -59,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T00:15:35+00:00",
+ "at": "2026-12-12T15:53:27+00:00",
  "q": "We're launching async tools on the Messages API and Claude Managed Agents.",
  "errors": [],
  "brief": {
