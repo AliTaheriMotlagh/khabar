@@ -1,6 +1,18 @@
 {
  "coverage": [
   {
+   "title": "Universal Brain Model Unifies Brain Scans",
+   "site": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGRNZkROaTZXczFaeG5rTHFVVllZd3pfNW80LVFxYW9NclZtYUFrSTJ4dF80XzYtdjJqWThnYWNJeVZqeVQ3bFZqRFNaR1JfOFRnNXdZWnlkOEIzNVpWQ2xsME96SDBzak9kM0ZrX2thYnMwVVNKYVBrd3VTR3JWTg?oc=5",
+   "date": "2026-12-11T22:14:25+00:00"
+  },
+  {
+   "title": "Meta unveils a decoder that reconstructs video and sound from the brain",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3BwMTJMWkVacnFhQzdUX3RKY0l1ZXRCQndGYldOTjBWNVVMSXVPT3prb213cGhSVFdYNE1Wb2NvSUNPck51b0FLcVhKNzBSTjZ2RDlpVXdsVTBhWHlJY2VhS25iY0hqSVhLNktjbG1jRldEYmJmNWJBd0FUNllmQ3gwSlJ4R2V3cGZGcV9mdU9jY04xOF82RHlKelgwTnVzcUVSSS1ZdUY0V1k?oc=5",
+   "date": "2026-12-11T16:29:50+00:00"
+  },
+  {
    "title": "Meta Releases Universal Brain Model, a Single Encoder for Five Neuroimaging Devices",
    "site": "Glitchwire",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVExraTdVdzZIMFc0WGJ1RHd0Zm1nSEoyVWtWVlBXQlBSQlVKdzQ1Yi0zbGVYSDJBQ1FrOWwzSzVBVmR4UjhURXgtWjdFMEJqOERoakFIa2Z2a3gxdU8wUW1mWHhQSVNTVFVfaTNMTkctUU9GLUhDd0JmbGhDUjdRMlM4Vm9XUW9XX3kxNHJB?oc=5",
@@ -11,7 +23,7 @@
   {
    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "url": "https://news.ycombinator.com/item?id=50832741",
-   "points": 334,
+   "points": 336,
    "comments": 223
   }
  ],
@@ -21,7 +33,7 @@
    "name": "facebookresearch/universal-brain",
    "url": "https://github.com/facebookresearch/universal-brain",
    "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-   "stars": 1319,
+   "stars": 1376,
    "lang": "Jupyter Notebook",
    "license": "MIT"
   },
@@ -29,7 +41,7 @@
    "name": "facebookresearch/neuroai",
    "url": "https://github.com/facebookresearch/neuroai",
    "desc": "Python suite for neuroscience research across all modalities.",
-   "stars": 420,
+   "stars": 423,
    "lang": "Python",
    "license": "MIT"
   }
@@ -39,7 +51,7 @@
    "id": "facebook/universal-brain-base",
    "url": "https://huggingface.co/facebook/universal-brain-base",
    "downloads": 19657,
-   "likes": 268,
+   "likes": 296,
    "task": null
   }
  ],
@@ -53,7 +65,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-11T15:47:30+00:00",
+ "at": "2026-12-12T00:15:52+00:00",
  "q": "Meta releases Universal Brain Model trained on over 100k hours of brain activity recordings",
  "errors": [],
  "brief": {

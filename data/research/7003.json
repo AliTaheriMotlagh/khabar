@@ -7,6 +7,12 @@
    "date": "2026-12-11T05:17:28+00:00"
   },
   {
+   "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2FxZExXUUlxTkVaY1RoMnF6Tl9KNHVpbkpOdzFKVEg4YlZZT3RaWm5nT1EtYlFrcWUyb1picEM3TmRTWGRFb05kRTlUV0wtX05VQ1RFX2xPNDRQNXBYaHRfSGtlbkw4MG42WHRFWVIydXZmUXNtOU45UlV5RWptNlZB0gGCAUFVX3lxTE8zYXFkTFdRSXFORVpjVGgycXpOX0o0dWluSk53MUpUSDhiVllPdFpabmdPUS1iUWtxZTJvWmJwQzdOZFNYZEVvTmRFOVRXTC1fTlVDVEVfbE80NFA1cFhodF9Ia2VuTDgwbjZYdEVZUjJ1dmZRc205TjlSVXlFam02VkE?oc=5",
+   "date": "2026-12-11T12:02:45+00:00"
+  },
+  {
    "title": "ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder",
    "site": "OrcaRouter",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XR2tOTGo2dS0tY3NQMm1YTl8wYVl0bDdpMlJyRVVTYmZ5ZmFoQ2s2U3RyM2dnTWduZ2R4QzEtVjdZM3hneTV0Z0hTNlJhWVJVU1lVTE9pTGt6NDZjajdRdm81dGRJOTlCenRldQ?oc=5",
@@ -27,7 +33,7 @@
    "id": "Zyphra/ZAYA1.5-8B-Diffusion",
    "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
    "downloads": 246,
-   "likes": 78,
+   "likes": 95,
    "task": "text-generation"
   },
   {
@@ -40,7 +46,7 @@
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-11T15:46:35+00:00",
+ "at": "2026-12-12T00:14:55+00:00",
  "q": "ZAYA1.5-8B-Diffusion scores 61.1 on SWE-bench Verified",
  "errors": []
 }

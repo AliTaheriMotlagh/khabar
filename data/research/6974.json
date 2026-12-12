@@ -7,12 +7,6 @@
    "date": "2026-12-11T03:32:19+00:00"
   },
   {
-   "title": "Sakana AI releases agents that turn physical observations into readable simulation code",
-   "site": "Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTmRSVnQ4S1JFMHJZQVppcnhBTEZTTXhXc01kbVQ4d3BiUjVfbEhFOFgzSHlqSzkxYXhtakl6Zk9uUHFIelVuUjB0TzFkbzYxOWdrNEVDYW1pMlgwMzM3bnYwQzZ0S2t0SC1iQTVyZDBHczZCRlRjRGE5NC1mTXpOYzNWYl8ydlpyWHRsWUV1UWJRekJuSlk4TWk4eGZGMmZmUE82Zm05emthWVROX1hNaFZIbEJaRFBkcXJuVWZR?oc=5",
-   "date": "2026-12-09T06:44:00+00:00"
-  },
-  {
    "title": "Sakana AI Releases AutoSim, Open-Source System Where Coding Agents Write Physics Simulators",
    "site": "Wisevoter",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHE3NHBCZjV3b1RoNWdKcUpwalpfVTJyNUJRT0RZa3NoZ0VYeXBheGduSUFmLWpoV1hWd25xWWZYSnZORWlGSDlqbktfeTFNZi1XYVVDWUlVS2F4TWREZm94T2hLNnR3Mk5HbjluZmpfaVJlaFlaN25lT3B4T3l4cQ?oc=5",
@@ -38,7 +32,7 @@
    "name": "SakanaAI/AutoSim",
    "url": "https://github.com/SakanaAI/AutoSim",
    "desc": "Agents that write simulators from data",
-   "stars": 130,
+   "stars": 134,
    "lang": "TypeScript",
    "license": "Apache-2.0"
   }
@@ -54,7 +48,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-11T15:47:21+00:00",
+ "at": "2026-12-12T00:15:40+00:00",
  "q": "AutoSim agents write simulators from data and return executable code",
  "errors": [],
  "brief": {
