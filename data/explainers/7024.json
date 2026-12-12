@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "2a4d6f2ab525",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "nanoattention",
+     "tone": "accent",
+     "at": "nanoattention"
+    },
+    {
+     "kind": "chip",
+     "text": "Zig و CUDA",
+     "tone": "ok",
+     "at": "Zig"
+    },
+    {
+     "kind": "stamp",
+     "text": "بدون پایتون"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۷۰",
+     "sub": "توکن/ثانیه (تک‌کاربره)",
+     "tone": "accent",
+     "at": "۳۷۰"
+    },
+    {
+     "kind": "number",
+     "text": "۶۹۵۰",
+     "sub": "توکن/ثانیه (چندکاربره)",
+     "tone": "ok",
+     "at": "۶۹۵۰"
+    },
+    {
+     "kind": "box",
+     "text": "Qwen4-35B-A3B",
+     "sub": "مدل تست شده",
+     "icon": "model",
+     "at": "Qwen4-35B-A3B"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۶۹۵۰"
+    }
+   ]
+  }
+ ]
+}

@@ -1,12 +1,77 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
+   "site": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+   "date": "2026-12-11T15:39:00+00:00"
+  },
+  {
+   "title": "Anthropic says Model 7 crosses its AI research threshold on evidence",
+   "site": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk",
+   "date": "2026-12-11T05:30:00+00:00"
+  },
+  {
+   "title": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain",
+   "site": "Unite.AI",
+   "url": "https://www.unite.ai/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain/",
+   "date": "2026-12-10T16:50:00+00:00"
+  },
+  {
+   "title": "Anthropic’s AI Doomsday Clock Just Ticked a Little Closer to Midnight",
+   "site": "Gizmodo",
+   "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
+   "date": "2026-12-11T10:30:00+00:00"
+  },
+  {
+   "title": "Anthropic Can't Promise Its Newest AI Won't Go Rogue. Should You Be Worried?",
+   "site": "BeInCrypto",
+   "url": "https://beincrypto.com/anthropic-model-7-deploy-itself-should-you-worry/",
+   "date": "2026-12-11T04:32:00+00:00"
+  },
+  {
+   "title": "Weight-theft fears push Anthropic's top models onto restricted clusters",
+   "site": "Cryptopolitan on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/weight-theft-fears-push-anthropic-s-top-models-onto-restricted-clusters/ar-AA2jlnum",
+   "date": "2026-12-11T01:51:59+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-11T16:25:40+00:00",
+ "at": "2026-12-12T00:40:21+00:00",
  "q": "Anthropic s internal Model 7 can handle tasks 4x longer than the best public",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا پیش‌بینی برتری هوش مصنوعی تا ۲۰۲۸ بر اساس داده‌های واقعی است؟",
+    "search": "Anthropic Model 7 self-improvement reliability"
+   },
+   {
+    "q": "موانع دنیای واقعی چه تفاوتی با آزمون‌های داخلی دارند؟",
+    "search": "AI benchmarks vs real world limitations"
+   },
+   {
+    "q": "آنتروپیک چه برنامه‌ای برای کنترل سرعت رشد هوش مصنوعی دارد؟",
+    "search": "Anthropic AI safety control measures 2028"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "fc3774d3b68f"
+ }
 }
