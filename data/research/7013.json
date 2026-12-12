@@ -1,18 +1,5 @@
 {
- "coverage": [
-  {
-   "title": "AMD enables local Qwen4 AI model support on Ryzen AI PCs and Radeon GPUs",
-   "site": "EOTO Tech",
-   "url": "https://eoto.tech/amd-enables-local-qwen4-ai-model-support-on-ryzen-ai-pcs-and-radeon-gpus",
-   "date": "2026-12-05T08:52:00+00:00"
-  },
-  {
-   "title": "AMD Enables Local Qwen4 35B A3B AI Model on Ryzen AI Max and Radeon GPUs",
-   "site": "Blockchain News",
-   "url": "https://blockchain.news/news/amd-qwen4-35b-a3b-local-ai",
-   "date": "2026-12-04T11:03:00+00:00"
-  }
- ],
+ "coverage": [],
  "discuss": [
   {
    "title": "Show HN: 80% faster, 50% less memory, 0% loss of accuracy Llama finetuning",
@@ -39,7 +26,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83312,
+   "stars": 83439,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -49,43 +36,41 @@
    "id": "jesdga/Qwen4-35B-A3B-Basalt",
    "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
    "downloads": 3333707,
-   "likes": 622,
+   "likes": 678,
    "task": null
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V3.2",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-   "downloads": 14776023,
-   "likes": 1530,
-   "task": "text-generation"
-  },
-  {
-   "id": "google/gemma-4-31B-it",
-   "url": "https://huggingface.co/google/gemma-4-31B-it",
-   "downloads": 5199607,
-   "likes": 4460,
-   "task": "image-text-to-text"
   }
  ],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "لاما سی‌پی‌پی",
+   "lang": "fa",
+   "title": "Llama.cpp",
+   "url": "https://fa.wikipedia.org/wiki/Llama.cpp",
+   "text": "llama.cpp یک نرم‌افزار متن‌باز و یک کتابخانه نرم‌افزاری است که استنتاج را بر روی انواع مختلف مدل‌های زبانی بزرگ مانند لاما انجام می‌دهد. این پروژه به‌صورت مشترک و هم‌زمان با پروژه GGML، که یک کتابخانه تنسور همه‌منظوره است، توسعه داده می‌شود."
+  }
+ ],
  "v": 1,
- "at": "2026-12-11T16:46:50+00:00",
+ "at": "2026-12-12T02:20:05+00:00",
  "q": "Unsloth AI Enables Local Qwen4 Training on 8GB VRAM",
  "errors": [],
  "brief": {
-  "background": "تیم Unsloth ابزاری برای آموزش مدل‌های زبانی محلی ارائه می‌دهد که از فرمت‌های فشرده‌ای مانند GGUF پشتیبانی می‌کند.",
+  "background": "تیم Unsloth ابزاری برای آموزش مدل‌های زبانی محلی ارائه می‌دهد که از فرمت فشرده GGUF پشتیبانی می‌کند و با کتابخانه llama.cpp برای اجرای مدل‌ها روی سخت‌افزارهای متنوع کار می‌کند.",
   "questions": [
    {
-    "q": "تکنیک پخش خودکار مدل روی رم و SSD دقیقاً چگونه کار می‌کند؟",
-    "search": "Unsloth GGUF memory offloading technique"
+    "q": "آیا این روش آموزش برای مدل‌های غیر از Qwen4 و DeepSeek نیز کار می‌کند؟",
+    "search": "Unsloth GGUF training supported models list"
    },
    {
-    "q": "آیا این روش برای مدل‌های بزرگ‌تر از Qwen4-35B هم کارآمد است؟",
-    "search": "Unsloth training limits model size"
+    "q": "آیا خروجی آموزش شده با این روش قابل استفاده در محیط‌های غیر از llama.cpp است؟",
+    "search": "Unsloth GGUF output compatibility other frameworks"
+   },
+   {
+    "q": "آیا این قابلیت فقط برای مدل‌های Qwen4 و Gemma 4 محدود شده است؟",
+    "search": "Unsloth local training limitations Qwen4 Gemma 4"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "1106f344ef51"
+  "src": "0f4a90af844b"
  }
 }

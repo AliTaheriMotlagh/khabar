@@ -1667,6 +1667,14 @@
   "at": "2026-12-09T01:41:18+00:00",
   "none": true
  },
+ "llama.cpp": {
+  "at": "2026-12-12T02:20:04+00:00",
+  "en": "Llama.cpp",
+  "en_text": "llama.cpp is an open-source software library that performs inference on various large language models such as Meta's Llama model. It is co-developed alongside the GGML project, a general-purpose tensor library.",
+  "fa": "Llama.cpp",
+  "fa_text": "llama.cpp یک نرم‌افزار متن‌باز و یک کتابخانه نرم‌افزاری است که استنتاج را بر روی انواع مختلف مدل‌های زبانی بزرگ مانند لاما انجام می‌دهد. این پروژه به‌صورت مشترک و هم‌زمان با پروژه GGML، که یک کتابخانه تنسور همه‌منظوره است، توسعه داده می‌شود.",
+  "none": false
+ },
  "minimap2": {
   "at": "2026-12-09T16:34:55+00:00",
   "none": true

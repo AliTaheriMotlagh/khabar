@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "3b260d6bc99e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۹۶",
+     "sub": "امتیاز رکورد",
+     "tone": "ok",
+     "at": "۹۶"
+    },
+    {
+     "kind": "stamp",
+     "text": "شکست رکورد",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GPT-6.2 Astra",
+     "sub": "نسخه قبلی",
+     "icon": "model"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "sub": "نسخه جدید",
+     "icon": "model",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "۱۷ امتیاز",
+     "sub": "تفاوت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بیشتره"
+    }
+   ]
+  }
+ ]
+}
