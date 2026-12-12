@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "b6913429e079",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.3 Astra",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "رادیولوژی",
+     "at": "رادیولوژی"
+    },
+    {
+     "kind": "stamp",
+     "text": "پیشی گرفت",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰ عکس سخت",
+     "sub": "رادیولوژی",
+     "icon": "doc",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "۲۳۰ متخصص",
+     "sub": "جلو زد",
+     "icon": "user",
+     "tone": "bad",
+     "at": "۲۳۰"
+    },
+    {
+     "kind": "box",
+     "text": "Aperture",
+     "sub": "برنامه اسکن",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Aperture"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "Aperture"
+    }
+   ]
+  }
+ ]
+}
