@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "70dca77b7888",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent"
+    },
+    {
+     "kind": "number",
+     "text": "۱۲",
+     "sub": "معمای ریاضی",
+     "tone": "ok",
+     "at": "۱۲"
+    },
+    {
+     "kind": "stamp",
+     "text": "حل شده",
+     "tone": "ok",
+     "at": "حل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پست گیت‌هاب",
+     "sub": "۱۲ پیش‌نویس",
+     "icon": "code",
+     "at": "گیت‌هابش"
+    },
+    {
+     "kind": "box",
+     "text": "فرضیه ریمان",
+     "sub": "تعمیم‌یافته",
+     "tone": "accent",
+     "at": "فرضیه"
+    },
+    {
+     "kind": "box",
+     "text": "اثبات با کامپیوتر",
+     "sub": "Lean",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کامپیوتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "گذاشته"
+    }
+   ]
+  }
+ ]
+}
