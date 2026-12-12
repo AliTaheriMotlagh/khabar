@@ -55,5 +55,23 @@
    "رباتیک"
   ]
  },
- "updated": "2026-12-12T02:07:38+00:00"
+ "updated": "2026-12-12T02:07:38+00:00",
+ "ai": {
+  "title": "مدل GPT-6.3 Astra رکورد امتیاز ۹۶ را در آزمون رباتیک شکست",
+  "short": "GPT-6.3 Astra رکورد زد",
+  "topics": [
+   "رباتیک"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1b51db754c52",
+  "en": {
+   "title": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1, highest measured",
+   "short": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cf703f86eb37"
+  }
+ }
 }
