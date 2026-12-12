@@ -51,5 +51,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-12T17:06:00+00:00"
+ "updated": "2026-12-12T17:06:00+00:00",
+ "ai": {
+  "title": "مکینزی: هوش مصنوعی مهارت‌های انسانی را منسوخ نمی‌کند بلکه نحوه استفاده از آن‌ها را تغییر می‌دهد",
+  "short": "هوش مصنوعی و مهارت‌ها",
+  "topics": [],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "705d44c5f69d",
+  "en": {
+   "title": "AI won't make most human skills obsolete but will change how they're used",
+   "short": "AI changes how human skills are used",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0abd1540cce0"
+  }
+ }
 }
