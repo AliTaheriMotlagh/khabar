@@ -51,5 +51,23 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-12T00:06:28+00:00"
+ "updated": "2026-12-12T00:06:28+00:00",
+ "ai": {
+  "title": "آمریکا و شرکت‌های هوش مصنوعی درباره ملی‌سازی نرم و محدودیت‌های امنیتی گفتگو می‌کنند",
+  "short": "ملی‌سازی نرم هوش مصنوعی",
+  "topics": [
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4bc6692f1ea1",
+  "en": {
+   "title": "US officials discuss soft nationalization of AI labs with federal oversight",
+   "short": "US discusses soft nationalization of AI labs",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e8431f7baf61"
+  }
+ }
 }
