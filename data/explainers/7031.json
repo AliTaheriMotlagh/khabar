@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "f65efd992d5e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "مهرزاد صمدی",
+     "tone": "accent",
+     "at": "مهرزاد"
+    },
+    {
+     "kind": "chip",
+     "text": "۳۸ نکته",
+     "tone": "ok",
+     "at": "۳۸"
+    },
+    {
+     "kind": "stamp",
+     "text": "کنترل استرس",
+     "at": "استرس"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تجربه مهاجرت",
+     "sub": "Toastmasters",
+     "icon": "globe",
+     "at": "مهاجرت"
+    },
+    {
+     "kind": "box",
+     "text": "۳۸ نکته",
+     "sub": "آموزش سخنرانی",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "۳۸"
+    },
+    {
+     "kind": "box",
+     "text": "اسلایدها",
+     "sub": "توضیحات ویدیو",
+     "icon": "chart",
+     "at": "اسلایدها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "آورده"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "گذاشته"
+    }
+   ]
+  }
+ ]
+}
