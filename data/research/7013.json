@@ -3,7 +3,7 @@
   {
    "title": "Qwen4 35B is big enough to need a $3,000 laptop, but light enough to run on my 8GB one",
    "site": "XDA Developers on MSN",
-   "url": "https://www.msn.com/en-us/technology/consumer-electronics/qwen4-35b-is-big-enough-to-need-a-3-000-laptop-but-light-enough-to-run-on-my-8gb-one/ar-AA2jnTRy",
+   "url": "https://www.msn.com/en-us/technology/hardware-and-devices/qwen4-35b-is-big-enough-to-need-a-3-000-laptop-but-light-enough-to-run-on-my-8gb-one/ar-AA2jnTRy",
    "date": "2026-12-11T04:30:21+00:00"
   },
   {
@@ -45,7 +45,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83583,
+   "stars": 83707,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -55,7 +55,7 @@
    "id": "jesdga/Qwen4-35B-A3B-Basalt",
    "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
    "downloads": 3620596,
-   "likes": 690,
+   "likes": 707,
    "task": null
   }
  ],
@@ -69,7 +69,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-12T15:52:57+00:00",
+ "at": "2026-12-13T05:18:33+00:00",
  "q": "Unsloth AI Enables Local Qwen4 Training on 8GB VRAM",
  "errors": [],
  "brief": {
