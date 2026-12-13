@@ -250,12 +250,177 @@
     "v": 2,
     "model": "qwen3.5-9b-q4_k_m",
     "todo": [
-     "chapters",
      "story",
      "extras"
+    ],
+    "chapters": [
+     {
+      "t": 0,
+      "title": "مقدمه",
+      "about": "شروع ویدیو و معرفی موضوع سخنرانی حرفه‌ای."
+     },
+     {
+      "t": 84,
+      "title": "تجربه، استعداد و شانس",
+      "about": "بررسی نقش تجربه و شانس در کنار استعداد برای موفقیت."
+     },
+     {
+      "t": 275,
+      "title": "داستان من: مهاجرت و Toastmasters",
+      "about": "معرفی سوابق شخصی مهرزاد صمدی و تجربه او در Toastmasters."
+     },
+     {
+      "t": 552,
+      "title": "Toastmasters چیست؟",
+      "about": "توضیح درباره سازمان Toastmasters و اهمیت آن در مهارت‌های ارتباطی."
+     },
+     {
+      "t": 803,
+      "title": "۳۸ نکته کلیدی",
+      "about": "آغاز ارائه ۳۸ نکته کاربردی برای سخنرانی حرفه‌ای."
+     },
+     {
+      "t": 886,
+      "title": "مخاطبت رو بشناس | Know your audience"
+     },
+     {
+      "t": 981,
+      "title": "یک پیام اصلی | One core message"
+     },
+     {
+      "t": 1045,
+      "title": "سخنرانی بیل‌بورد کارته، نه مقاله | A talk is a billboard, not a paper"
+     },
+     {
+      "t": 1167,
+      "title": "با یک مثال شروع کن | Start with an example"
+     },
+     {
+      "t": 1265,
+      "title": "ایده‌ی اصلی رو تکرار کن | Repeat your core idea"
+     },
+     {
+      "t": 1373,
+      "title": "بلند تمرین کن و از خودت فیلم بگیر | Rehearse out loud and record yourself"
+     },
+     {
+      "t": 1491,
+      "title": "برای یه منتقد بی‌رحم تمرین کن | Practice on a tough critic"
+     },
+     {
+      "t": 1575,
+      "title": "زود برو و همه چیز رو تست کن | Arrive early, test everything"
+     },
+     {
+      "t": 1609,
+      "title": "استرست از بیرون معلوم نیست | You look calmer than you feel"
+     },
+     {
+      "t": 1653,
+      "title": "بگو «هیجان دارم» | Call it excitement"
+     },
+     {
+      "t": 1728,
+      "title": "قبلش با مخاطب‌ها آشنا شو | Meet the audience first"
+     },
+     {
+      "t": 1760,
+      "title": "زبان بدن و گرفتن فضا | Body language and taking up space"
+     },
+     {
+      "t": 1966,
+      "title": "آب گرم و نفس عمیق | Warm water and breathing"
+     },
+     {
+      "t": 2076,
+      "title": "ترس از صحنه: اول و آخر رو حفظ کن | Stage fright: memorize the first and last lines"
+     },
+     {
+      "t": 2176,
+      "title": "اگه یادت رفت | If you blank"
+     },
+     {
+      "t": 2228,
+      "title": "دقیقه‌ی اول | The first minute"
+     },
+     {
+      "t": 2286,
+      "title": "هوک، نه جوک | Open with a hook, not a joke"
+     },
+     {
+      "t": 2407,
+      "title": "صدات رو گرم کن | Warm up your voice"
+     },
+     {
+      "t": 2460,
+      "title": "زمان و سرعت حرف زدن | Timing and pace"
+     },
+     {
+      "t": 2534,
+      "title": "قدرت سکوت | The power of silence"
+     },
+     {
+      "t": 2702,
+      "title": "اِ و اوم ممنوع | Drop the filler words"
+     },
+     {
+      "t": 2770,
+      "title": "صدا ابزار توئه | Your voice is your tool"
+     },
+     {
+      "t": 2825,
+      "title": "هیجانت رو نشون بده | Let your enthusiasm show"
+     },
+     {
+      "t": 2904,
+      "title": "دست‌ها | What to do with your hands"
+     },
+     {
+      "t": 3090,
+      "title": "لیزر پوینتر نه؛ پشت به مخاطب نه | No laser pointer, never turn your back"
+     },
+     {
+      "t": 3144,
+      "title": "ارتباط چشمی و حرکت روی صحنه | Eye contact and moving on stage"
+     },
+     {
+      "t": 3330,
+      "title": "صحنه نقشه‌ی سخنرانیته | Use the stage as a map"
+     },
+     {
+      "t": 3350,
+      "title": "کنار اسلایدها بایست | Stand next to your slides"
+     },
+     {
+      "t": 3434,
+      "title": "سر وقت تموم کن | Finish on time"
+     },
+     {
+      "t": 3467,
+      "title": "اسلاید آخر: نه «Thank you» | Last slide: takeaways, not “Thank you”"
+     },
+     {
+      "t": 3528,
+      "title": "برای سؤال‌ها آماده شو | Prepare for questions"
+     },
+     {
+      "t": 3605,
+      "title": "گوش بده، تکرار کن، جواب بده | Listen, repeat, respond"
+     },
+     {
+      "t": 3676,
+      "title": "«نمی‌دونم» جواب خوبیه | “I don't know” is a fine answer"
+     },
+     {
+      "t": 3724,
+      "title": "حرف آخر با توئه | You get the last word"
+     },
+     {
+      "t": 3756,
+      "title": "همه اومدن که تو ببری | Everyone wants you to win"
+     }
     ]
-   },
-   "retry": "chapters"
+   }
   },
   {
    "id": "R5P8DIAV4lE",
@@ -18191,7 +18356,7 @@
  "took": {
   "notes": 100,
   "core": 213,
-  "chapters": 189,
+  "chapters": 161,
   "story": 207,
   "extras": 216,
   "words": 309,
