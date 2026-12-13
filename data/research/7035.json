@@ -1,0 +1,55 @@
+{
+ "coverage": [
+  {
+   "title": "Meta study finds top AI agents hit expert targets in just 3.4% of LLM training trials",
+   "site": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/meta-study-ai-agents-llm-training-tasks/",
+   "date": "2026-12-12T22:48:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 374,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "متا",
+   "lang": "fa",
+   "title": "متا پلتفرمز",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AA%D8%A7_%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85%D8%B2",
+   "text": "مِتا پلتفرمز (به انگلیسی: Meta Platforms) با نام تجاری متا، شرکت فناوری خوشه‌ای چندملیتی آمریکایی مستقر در منلو پارک، در ایالت کالیفرنیا است. متا در سال ۲۰۰۴ توسط مارک زاکربرگ، ادواردو ساورین، داستین موسکوویتز و کریس هیوز بنیان‌گذاری شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-13T17:53:16+00:00",
+ "q": "New Meta paper finds that today's best AI agents almost never match expert-level results",
+ "errors": [],
+ "brief": {
+  "background": "متا پلتفرمز شرکت فناوری آمریکایی است که در سال ۲۰۰۴ توسط مارک زاکربرگ و همکارانش بنیان‌گذاری شد و اکنون بر روی توسعه هوش مصنوعی تمرکز دارد.",
+  "questions": [
+   {
+    "q": "آیا مدل Claude Fable 5.2 یک مدل عمومی تجاری است یا مخصوص این پژوهش؟",
+    "search": "Claude Fable 5.2 model details"
+   },
+   {
+    "q": "چالش‌های اصلی مانع از خودکفایی ایجنت‌ها در پژوهش‌های LLM چیست؟",
+    "search": "AI agents limitations in LLM research automation"
+   },
+   {
+    "q": "آیا روش Mini-Frontier-Lab برای ارزیابی ایجنت‌ها استاندارد جدیدی محسوب می‌شود؟",
+    "search": "Mini-Frontier-Lab benchmark significance"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "533318dc89aa"
+ }
+}

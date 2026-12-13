@@ -45,20 +45,12 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 83707,
+   "stars": 83815,
    "lang": "Python",
    "license": "Apache-2.0"
   }
  ],
- "models": [
-  {
-   "id": "jesdga/Qwen4-35B-A3B-Basalt",
-   "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
-   "downloads": 3620596,
-   "likes": 707,
-   "task": null
-  }
- ],
+ "models": [],
  "wiki": [
   {
    "name": "لاما سی‌پی‌پی",
@@ -69,7 +61,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-13T05:18:33+00:00",
+ "at": "2026-12-13T17:55:18+00:00",
  "q": "Unsloth AI Enables Local Qwen4 Training on 8GB VRAM",
  "errors": [],
  "brief": {

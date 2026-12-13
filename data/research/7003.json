@@ -19,6 +19,12 @@
    "date": "2026-12-10T18:36:37+00:00"
   },
   {
+   "title": "Zyphra Releases ZAYA1.5 8B Diffusion, Up to 2.1x Faster Decoding",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hxZWRhRGRNLXNvSkhUUldBdkJMWGdCRWVPakdXd1dSaUJ5aDhZUUtCU3F0TWZrWXB3STc2VlNIamJ1Z1BSYzU5bFM5THNwcWZsM1FUdEJ5bC1YYTFrMW80bHNGTldaLWZpLS0tYmlud3RiY29jNTFBbEVOZGh2dWVNZzcyLWFFWnJIbXc4WQ?oc=5",
+   "date": "2026-12-13T14:13:47+00:00"
+  },
+  {
    "title": "Zyphra Releases Open-Weight ZAYA1.5-8B-Diffusion Model for Coding and Agentic Work",
    "site": "Wisevoter",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb21EVGQ5RWQxUTYtOWxzbS1wWGE0STJPN0l6ekg4U2p1QjJLTGZtc2xRZkUzVHU1c0xoU1pYY3JrSlRyVGZhMU9xcktNM2ZiLV9IQ2xXZ3VmOWZKeldNMlJpbXRKdmdfbTh1SUFiRnFGSkJkZEg4VElpSk9FTEJURFItSjRUZFpjOUt3?oc=5",
@@ -32,14 +38,14 @@
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
-   "downloads": 700383,
-   "likes": 494,
+   "downloads": 696204,
+   "likes": 495,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-13T05:18:39+00:00",
+ "at": "2026-12-13T17:55:25+00:00",
  "q": "ZAYA1.5-8B-Diffusion scores 61.1 on SWE-bench Verified",
  "errors": []
 }

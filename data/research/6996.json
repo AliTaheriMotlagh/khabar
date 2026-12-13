@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "OpenAI Says GPT-6.2 Astra Rebuilt Protein Maps in Hours, Targeting Drug Research Bottleneck",
-   "site": "InternetNews",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm40UFk5LUt5Z192TWI3M2lEZzBFWFBoNG84WGpVWDViMmcySXhhWlVSZG4zSExzckZFRE9tSkRVUUItS0M5NUNQSzFXUVZqOEp5WEhBMDBMbmNpQmR5YThwVUNzNHhQY0kxaGhRaDAwVWVRTW5heE1sc01oQlJtU1NhTHZ1YVhURmtDQWdWbER3RV9Iel9RcHFMczVvVkZhV1R3OXl0dWVsZUN1RVo4NnRJdmYzeUczTWtTSVhzX3A4eWs?oc=5",
-   "date": "2026-12-11T09:49:33+00:00"
-  },
-  {
    "title": "OpenAI's GPT-6.2 Astra Cracks Cryo-EM Analysis, Matching Expert Structural Biologists",
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UjhBQ1VEWnphY215UE1jMTA1NnQxRzFNZEVmVG5uNXlNeTVabjdkbGZ2OHh2RS10WXVjQ0xkN1lTSGRiMHdsS2M5aUEzdzJjcWQ3bkIwSnNVWUxIU1l0a3ZucTVpZXd2Tm1lOGFiSkRMeVZWNHc?oc=5",
    "date": "2026-12-10T21:35:00+00:00"
+  },
+  {
+   "title": "OpenAI Says GPT-6.2 Astra Rebuilt Protein Maps in Hours, Targeting Drug Research Bottleneck",
+   "site": "InternetNews",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm40UFk5LUt5Z192TWI3M2lEZzBFWFBoNG84WGpVWDViMmcySXhhWlVSZG4zSExzckZFRE9tSkRVUUItS0M5NUNQSzFXUVZqOEp5WEhBMDBMbmNpQmR5YThwVUNzNHhQY0kxaGhRaDAwVWVRTW5heE1sc01oQlJtU1NhTHZ1YVhURmtDQWdWbER3RV9Iel9RcHFMczVvVkZhV1R3OXl0dWVsZUN1RVo4NnRJdmYzeUczTWtTSVhzX3A4eWs?oc=5",
+   "date": "2026-12-11T09:49:33+00:00"
   },
   {
    "title": "OpenAI’s GPT-6.2 Astra demonstrates expert-level capabilities in reconstructing molecular structures",
@@ -44,7 +44,7 @@
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
-   "downloads": 301,
+   "downloads": 311,
    "likes": 0,
    "task": "text-generation"
   }
@@ -59,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-13T05:18:45+00:00",
+ "at": "2026-12-13T17:55:32+00:00",
  "q": "GPT-6.2 Astra writes software to analyze cryo-electron microscopy images in hours",
  "errors": [],
  "brief": {

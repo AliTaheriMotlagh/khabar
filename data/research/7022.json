@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "OpenAI launches new flagship model GPT-6.3 Astra",
-   "site": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
-   "date": "2026-12-11T19:00:00+00:00"
-  },
-  {
    "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
    "site": "VentureBeat",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
    "date": "2026-12-11T19:04:00+00:00"
+  },
+  {
+   "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+   "site": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "date": "2026-12-11T19:00:00+00:00"
   },
   {
    "title": "OpenAI Unveils 'GPT-6.3 Astra': It Directly Understands Video and Audio",
@@ -26,7 +26,7 @@
   {
    "id": "diablomike20/ChatGPT-Astra-6",
    "url": "https://huggingface.co/diablomike20/ChatGPT-Astra-6",
-   "downloads": 7341,
+   "downloads": 8821,
    "likes": 17,
    "task": "image-text-to-text"
   }
@@ -41,7 +41,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-13T05:18:25+00:00",
+ "at": "2026-12-13T17:55:09+00:00",
  "q": "GPT-6.3 Astra Trained for Electrical and Mechanical Engineering",
  "errors": [],
  "brief": {
