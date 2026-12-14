@@ -1,0 +1,86 @@
+{
+ "id": 7040,
+ "url": "https://t.me/dlmehr/7040",
+ "date": "2026-12-14T04:00:35+00:00",
+ "text": "https://fxtwitter.com/a16z/status/2132135972896936425?a=usv0LhoTo4ZggLLRRII&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "bf8653d5853b",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/a16z/status/2132135972896936425?a=usv0LhoTo4ZggLLRRII&s=52",
+  "site": "FxTwitter",
+  "title": "a16z (@a16z)",
+  "description": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\nMeanwhile, most of the GPUs that serve those tokens got more expensive…",
+  "image": "https://cdn4.telesco.pe/file/fPAUEWMW8WVdmhXDidlAC8B4bMVtZVDGGS52fku_N3Di99PWBR4BxZekareFWjIrTCFsYNI_TLgItImAfDo40tn8SxIlwS_j32C8O9B1qMHl8Lu8k2hXF7ZdmVEC7d0DLfXpKjIc_DP2DJVxF0gemhcwJo5xh1PaJ4_lkOLNhjK4iJi4vi-r-elBvEIHwsw7eyIxhZZnZm2tUscJXoTvWDqeTap77a6p_-HDoqnrudIv74ijfcXYxvX-i3Wnpphy8zD1ratNBhpGdJ2UVX1hfbMxPKlLuNLhszGvwnKpII79rhkQPrkTN6B4QoTcJ8HJ5zqrncDTzm0EhqAWWWc5Fw.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، گزارش جدید a16z با استناد به داده‌های OpenRouter و Ornn Data می‌گه از بهار امسال قیمت هر توکن هوش مصنوعی حدود ۷۰ درصد ریخته، ولی مصرف اون‌قدر بالا رفته که کل هزینه ۳ برابر و کرایه بیشتر پردازنده‌های گرافیکی هم گرون‌تر شده؛ درست مثل حراجی که مشتری‌ها رو می‌کشونه سمت مغازه! 💡 دلیل اصلیش «ایجنت‌ها» (دستیارهای خودکار) هستن که به لطف مدل‌های باز و «کش» (حافظه موقت)، قیمت توکن براشون ۸۸ درصد پایین اومده و الان حدود ۱۰ برابر آدم‌ها مصرف دارن؛ البته مقاله یادآوری می‌کنه این آمارها هنوز برای نتیجه‌گیری قطعی کامل نیست.",
+  "date": "2026-12-14T04:01:06+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/a16z/status/2132135972896936425",
+   "domain": "x.com",
+   "author": {
+    "name": "a16z",
+    "handle": "a16z",
+    "avatar": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_200x200.png"
+   },
+   "text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n- B200 ~2.1x\n- H100 +68%\n- RTX PRO 6000 +47%\n- A100 -16%\n\nThat's Jevons paradox in action, cheaper tokens are driving even more demand\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+   "date": 1797175803,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZbeXiba0AA-C0z.jpg?name=orig",
+     "ratio": 1.193
+    }
+   ],
+   "links": [
+    "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+   ],
+   "quote": {
+    "author": {
+     "name": "a16z",
+     "handle": "a16z",
+     "avatar": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_200x200.png"
+    },
+    "text": "Agents went from paying more per token than humans to paying less than a third as much\n\nBlended price per million paid tokens, Jan to Nov:\n- Agents: $1.00 → $0.12\n- Humans: $0.82 → $0.41\n\nWhat drove the drop, agents vs humans:\n- Caching: -32% vs -9%\n- Open-weight models: -34% vs -14%\n- Newer models: -18% vs -24%\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+    "date": 1797093781,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZWlerdbMAA3b8V.jpg?name=orig",
+      "ratio": 0.6923
+     }
+    ],
+    "links": [
+     "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+    ]
+   }
+  },
+  {
+   "kind": "link",
+   "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+   "domain": "a16z.news",
+   "title": "Charts of the Week: Agents Take Cache",
+   "description": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+   "image": "https://substackcdn.com/image/fetch/$s_!DNFN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4824:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadaed4e4-e6f6-498b-8c40-2ecca79af6b0_5688x2990.png",
+   "site": "a16z.news"
+  }
+ ],
+ "article": {
+  "title": "گزارش جدید a16z با استناد به داده‌های OpenRouter و Ornn Data می‌گه از بهار امسال قیمت هر توکن هوش مصنوعی حدود ۷۰ درصد ریخته، ولی مصرف اون‌قدر بالا رفته که کل هزینه ۳ برابر و کرایه بیشتر پردازنده‌های گرافیکی هم گرون‌تر شده؛ درست مثل حراجی که مشتری‌ها رو می‌کشونه سمت مغازه",
+  "source_title": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled",
+  "body": [
+   "گزارش جدید a16z با استناد به داده‌های OpenRouter و Ornn Data می‌گه از بهار امسال قیمت هر توکن هوش مصنوعی حدود ۷۰ درصد ریخته، ولی مصرف اون‌قدر بالا رفته که کل هزینه ۳ برابر و کرایه بیشتر پردازنده‌های گرافیکی هم گرون‌تر شده؛ درست مثل حراجی که مشتری‌ها رو می‌کشونه سمت مغازه! 💡 دلیل اصلیش «ایجنت‌ها» (دستیارهای خودکار) هستن که به لطف مدل‌های باز و «کش» (حافظه موقت)، قیمت توکن براشون ۸۸ درصد پایین اومده و الان حدود ۱۰ برابر آدم‌ها مصرف دارن؛ البته مقاله یادآوری می‌کنه این آمارها هنوز برای نتیجه‌گیری قطعی کامل نیست."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه",
+   "استارتاپ"
+  ]
+ },
+ "updated": "2026-12-14T04:01:28+00:00"
+}
