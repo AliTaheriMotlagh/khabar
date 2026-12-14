@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "src": "9d9a846754ae",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "LifeArchitect",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "دکتر آلن تامپسون",
+     "icon": "user",
+     "at": "تامپسون"
+    },
+    {
+     "kind": "stamp",
+     "text": "دسامبر ۲۰۲۶",
+     "tone": "ok",
+     "at": "دسامبر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "AGI",
+     "sub": "هم‌سطح انسان",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "AGI"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4",
+     "sub": "مدل گوگل",
+     "icon": "code",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.x",
+     "sub": "مدل‌های جدید",
+     "icon": "code",
+     "at": "GPT"
+    },
+    {
+     "kind": "box",
+     "text": "هندریکس",
+     "sub": "تست سخت",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "هندریکس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "مثل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "مثل"
+    }
+   ]
+  }
+ ]
+}
