@@ -66,5 +66,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-14T18:27:44+00:00"
+ "updated": "2026-12-14T18:27:44+00:00",
+ "ai": {
+  "title": "Fish Audio مدل Realtime-1 Mini را با قابلیت پاسخگویی زنده و قیمت ارزان معرفی کرد",
+  "short": "مدل صوتی Fish Audio",
+  "topics": [
+   "صدا و موسیقی",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0f1134048a2d",
+  "en": {
+   "title": "Fish Audio Launches Realtime-1 Mini Open-Weight Speech Model",
+   "short": "Fish Audio launches Realtime-1 Mini speech model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cf93f1bfe04f"
+  }
+ }
 }
