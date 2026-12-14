@@ -53,5 +53,25 @@
    "کسب‌وکار"
   ]
  },
- "updated": "2026-12-14T00:06:38+00:00"
+ "updated": "2026-12-14T00:06:38+00:00",
+ "ai": {
+  "title": "کارمندان آنتروپیک و اوپن‌ای‌آی پناهگاه‌های لوکس آخرالزمانی در خلیج سان‌فرانسیسکو خریدند",
+  "short": "کارمندان هوش مصنوعی پناهگاه خریدند",
+  "topics": [
+   "آنتروپیک",
+   "اوپن‌ای‌آی",
+   "کسب‌وکار"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c783cdba37bd",
+  "en": {
+   "title": "Anthropic and OpenAI staff buy secluded doomsday compounds in Bay Area",
+   "short": "AI staff buy doomsday compounds in Bay Area",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "61a10085e3ef"
+  }
+ }
 }
