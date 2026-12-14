@@ -1,10 +1,22 @@
 {
  "coverage": [
   {
+   "title": "GPT-6.2 Astra vs Fable 5.2: 62 vs 65, $4 vs $26.54",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2YyUDJld29wX2dRQ204ZVQzdW5QNTBZWmE0UW4zRXdlNS1NZnhVTHg1SENlUVVvYk5MdWd3U2NsSWpubmRrZ1ZzTzRXX0N2X2xCWVpySjJKdDJraHNMVWxuZVpRQUVqVUt6ckxESVliV3RYc1psdFNLajFLVzVEbEdmT3ZnYkR3VkJkZTRFQzJfMTJWVHc?oc=5",
+   "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
    "title": "GPT-6.3 Astra: Price, Plans, Benchmarks and Catches",
    "site": "Fello AI",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40OUxSTnJZRHhxVzRJMXFBQ0x0T01id1B2N3ZKV3dHNkpETTlMZ3Ewak5aU0FmSk5iLVBabWNCT3Utdw?oc=5",
    "date": "2026-12-11T22:26:15+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra's 3x Usage: Permanent, Not Effort-Free",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FeEQ0THFjeWtLTGNvRW9RSWd5X0s5OWlDTmkxVnlYTkZLTG1NSVh0UjB6cmtuMFFRM3JITHhJbW9sejR5WWplRlBvbFZ4VTdPR1cwMHk3dUVMMHRjRjNudEJpX1NIdmVRZkZsV1lnWWM?oc=5",
+   "date": "2026-12-14T00:47:26+00:00"
   },
   {
    "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4",
@@ -23,18 +35,6 @@
    "site": "Superpower Daily",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNjg5SFpkNkh6SFNGV245YzJXYUpqdXkxYWRhU0tLZkZadF9VdzRWWWtjb0lFWUNtV0U4Smh1cjEwS0YzVFVNMDFNdzRqaWhteWtNdURvdE82bm5BSjdUMmJCYnZuSVlWR3U3UTlBWC1nZXVRMC1DcWNlQW1FRUI3bDJEaEtpTG8xWHRXZG5HZG8tX1hwYTUwZlRYZ0hIWGo3Tk50eU5BRElRS1JYUUNkeEE3OUhzWVo2?oc=5",
    "date": "2026-12-12T02:17:00+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra, what changes and API pricing",
-   "site": "Meteora Web",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0dLN1o1d2ltU3h4QkJSYnpZaXlaYi1ZYXcxVUp4Z05FVnVCYm5pcWlBVnZJQlZOZ2NXTWVoSTYxTk5xSXB0alNQSmJzVkF6cndtQkh2RWdQS2dVMTFvaTZJc0kwLTRfYW9IQ2NFa1ZwUTExUmY1ZnpBNTRfREJBMjVkd1JSR0pPYzU2MkQ0aFMwU1lRMFlzWU8tR0RPUFk?oc=5",
-   "date": "2026-12-11T19:24:26+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra launches with native audio and video understanding, 3x more usage, and lower AI costs",
-   "site": "WinCentral",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ncWdrN1ZsWGhqVGZIbmt2VWVaOUxPa25WdWtrbGtEQUJsQ0llZGNoWWVrT1pKa3EtX1BZb0NMbDJXZVZmcmwwYklhNWtKOEdiNVktM1pRZGVlQ1NqeVJ4UldTOTNPMldNMUN4djJyMDJDU2d4RFhr?oc=5",
-   "date": "2026-12-12T07:31:38+00:00"
   }
  ],
  "discuss": [],
@@ -59,7 +59,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-13T17:55:14+00:00",
+ "at": "2026-12-14T02:50:02+00:00",
  "q": "GPT-6.3 Astra edges GPT-6.2 Astra with minimal extra token cost",
  "errors": [],
  "brief": {
