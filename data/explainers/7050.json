@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "2bb5669c33eb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Skydive",
+     "tone": "accent",
+     "at": "Skydive"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "سیستم جدید",
+     "icon": "company",
+     "at": "OpenAI"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "کاربر ذوق‌زده",
+     "sub": "فوق‌العاده",
+     "icon": "user",
+     "tone": "ok",
+     "at": "ذوق‌زده"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات کمتر",
+     "tone": "bad",
+     "at": "نذاشتن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "پست"
+    }
+   ]
+  }
+ ]
+}
