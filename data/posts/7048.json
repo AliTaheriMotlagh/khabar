@@ -54,5 +54,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-14T19:30:39+00:00"
+ "updated": "2026-12-14T19:30:39+00:00",
+ "ai": {
+  "title": "کلود قابلیت ساخت ویجت صفحه اصلی را برای کاربران پولی آورد",
+  "short": "ویجت صفحه در کلود",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f28c129e4479",
+  "en": {
+   "title": "Claude lets users create custom Home Screen widgets in beta",
+   "short": "Claude builds custom Home Screen widgets in beta",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e3f74491bea5"
+  }
+ }
 }
