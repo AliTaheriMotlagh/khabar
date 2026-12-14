@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "src": "369d56f486b8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "JEPA",
+     "tone": "accent",
+     "at": "JEPA"
+    },
+    {
+     "kind": "box",
+     "text": "سون جونهان",
+     "sub": "دانشجوی دکتری",
+     "icon": "user",
+     "at": "سون"
+    },
+    {
+     "kind": "stamp",
+     "text": "ادعا",
+     "tone": "ok",
+     "at": "ادعا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توییتر",
+     "icon": "bolt",
+     "at": "توییتر"
+    },
+    {
+     "kind": "box",
+     "text": "یان لکون",
+     "sub": "خالق JEPA",
+     "icon": "user",
+     "at": "لکون"
+    },
+    {
+     "kind": "box",
+     "text": "گروه‌های تخصصی",
+     "icon": "code",
+     "at": "گروه‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "منتظر دمو",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "دمو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "واکنش"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "گفته"
+    },
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "موند"
+    }
+   ]
+  }
+ ]
+}

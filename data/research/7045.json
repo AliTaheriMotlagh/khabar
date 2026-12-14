@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "kkt94/Llama-V-JEPA-LM-Qwen3-8B",
+   "url": "https://huggingface.co/kkt94/Llama-V-JEPA-LM-Qwen3-8B",
+   "downloads": 6006,
+   "likes": 12,
+   "task": "video-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "یان لکون",
+   "lang": "fa",
+   "title": "یان لی‌کان",
+   "url": "https://fa.wikipedia.org/wiki/%DB%8C%D8%A7%D9%86_%D9%84%DB%8C%E2%80%8C%DA%A9%D8%A7%D9%86",
+   "text": "یان لی کان (انگلیسی: Yann LeCun؛ زادهٔ ۸ ژوئیهٔ ۱۹۶۰) دانشمند در زمینه علوم رایانه اهل فرانسه است. وی همچنین برندهٔ جوایزی همچون جایزه تورینگ در سال ۲۰۱۸ شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-14T17:04:25+00:00",
+ "q": "这条推文今天在我的各大researcher群里都传遍了",
+ "errors": [],
+ "brief": {
+  "background": "یان لی‌کان، دانشمند اهل فرانسه و برنده جایزه تورینگ در سال ۲۰۱۸، از پیشگامان حوزه یادگیری عمیق است که اخیراً معماری JEPA را به عنوان یک رویکرد نوین برای هوش مصنوعی چندوجهی معرفی کرده است.",
+  "questions": [
+   {
+    "q": "معماری JEPA دقیقاً چگونه پردازش چندوجهی را انجام می‌دهد؟",
+    "search": "JEPA architecture multimodal processing mechanism"
+   },
+   {
+    "q": "چرا انتشار کد متن‌باز معماری JEPA اهمیت زیادی دارد؟",
+    "search": "significance of open sourcing JEPA model"
+   },
+   {
+    "q": "آیا ادعای سون جونهان درباره مقیاس‌پذیری JEPA تایید شده است؟",
+    "search": "Sun Junhan JEPA scalability claim verification"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0f25396f4ce2"
+ }
+}
