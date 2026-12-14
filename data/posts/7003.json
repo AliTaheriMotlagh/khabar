@@ -12,7 +12,7 @@
   "site": "X (formerly Twitter)",
   "title": "Zyphra (@ZyphraAI) on X",
   "description": "Introducing ZAYA1.5-8B-Diffusion, an 8.8B self-speculative diffusion LLM. It scores 61.1% on SWE-bench Verified, ahead of Nemotron 3.5 Lightning (30B) and Qwen3.5-4B.\nOn one B200 it decodes ~1,20…",
-  "image": "https://cdn4.telesco.pe/file/jNAuKucoyAHPhJJ3RNXIuM4OuD8YMCZ8KyjpUzImtamtg4fE-IkCc4ZMGYEDbDmeW1NB1Lh0VxT6Wut4tvHTKZd620ke6QvCh_pLtq15Ek9p5WCllbGkiexhi0nCgAhWDWIQyPP0xI2Xool9ysXVXuhQKfjMKMzMkdq3tikcWh9ttTDk0nC-hXq3fwRYb4U0BFsAtyWGFvdc3ZCJzQDG90JncFw_bhmaG1Eue1aoKFYLhz0BGkjPWsaXGv_hOrlC1mBT3KC8Omz7PsVjdcx6ZDzEHOxPdBs5Wi68zgRo0abU1_41api9BWjrEdmEyc2yp99qVMlRXdFppUtk0b5zjg.jpg"
+  "image": "https://cdn4.telesco.pe/file/l9b1xlRIH7JT_lpiuF5yb7jjDf7pEilEH8OO76rm3kBpjWdzyINIwY09jESekefJ7gdwp8qexWGwOMPaswI7Mioi27qhpMOVHKKHLXGHV30AjKv5gKw5hOhy1DSMa_SfUZKB5Vq88tZRPrHCxpzfO0JSUY3fvDkhhUcJVBmfhf1sJhey1fvZq_mKoZCrxZjrhDv8O1Q3X6YOD4E0j4qCD9zk5szRV7SfgDKe7DEzXW6qAZfwaXEmz4YTrRri5xgaA-Vab-QMtARLKTI447XmgSbukSbcc7Hpbtp1Z5jGVon6NR9RXRA_Ud-u4he0g8xqn2RsPIGf_eNQsXyYI2PPFQ.jpg"
  },
  "gholam": {
   "text": "رفیق، شرکت Zyphra مدل متن‌باز ZAYA1.5-8B-Diffusion رو با ۸.۸ میلیارد پارامتر (۱.۳ میلیارد فعال) برای کدنویسی و کارهای دستیار خودکار معرفی کرده. به گفته خودشون، این مدل توی یه مرحله هم پیش‌نویس چند کلمه رو می‌زنه و هم همون لحظه چکشون می‌کنه؛ برای همین تا ۲.۱ برابر سریع‌تر (حدود ۱۲۰۰ توکن در ثانیه برای یک درخواست روی B200) و بدون افت کیفیت خروجی می‌ده. Zyphra می‌گه توی آزمون کدنویسی SWE-bench Verified امتیاز ۶۱.۱٪ گرفته، توی میانگین ۱۶ آزمون با مدل سه‌برابر بزرگ‌تر Nemotron 3.5 Lightning برابری می‌کنه و از روز اول روی vLLM اجرا می‌شه. ⚡",
@@ -151,5 +151,5 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-14T09:34:29+00:00"
+ "updated": "2026-12-14T15:48:19+00:00"
 }
