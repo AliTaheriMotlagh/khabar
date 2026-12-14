@@ -16535,6 +16535,24 @@
    "name_en": "GPT-6.x",
    "name_fa": "جی‌پی‌تی ۶-ایکس",
    "kind": "model"
+  },
+  {
+   "slug": "tpu-v9",
+   "name_en": "TPU v9",
+   "name_fa": "تراشه TPU نسل نهم",
+   "kind": "product"
+  },
+  {
+   "slug": "tpu-v8",
+   "name_en": "TPU v8",
+   "name_fa": "تراشه TPU نسل هشتم",
+   "kind": "product"
+  },
+  {
+   "slug": "ornn-data",
+   "name_en": "Ornn Data",
+   "name_fa": "اورن دیتا",
+   "kind": "company"
   }
  ]
 }

@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "ce690ee007e2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "هزینه هوش مصنوعی",
+     "tone": "accent",
+     "at": "هزینه"
+    },
+    {
+     "kind": "stamp",
+     "text": "ارزان توکن",
+     "at": "ارزان"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "قیمت توکن",
+     "sub": "۷۰٪ کاهش",
+     "icon": "money",
+     "tone": "ok",
+     "at": "قیمت"
+    },
+    {
+     "kind": "box",
+     "text": "مصرف",
+     "sub": "۱۰ برابر",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "مصرف"
+    },
+    {
+     "kind": "box",
+     "text": "هزینه کل",
+     "sub": "۳ برابر",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "هزینه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ریخته"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بالا"
+    }
+   ]
+  }
+ ]
+}

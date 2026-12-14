@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "Cheaper AI tokens drove a 10x usage jump and tripled spending, a16z says",
+   "site": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/cheaper-ai-tokens-10x-usage-a16z/",
+   "date": "2026-12-13T07:32:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌رایتر",
+   "lang": "fa",
+   "title": "اوپن‌روتر",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%B1%D9%88%D8%AA%D8%B1",
+   "text": "اوپن‌روتِر (به انگلیسی: OpenRouter) یک ارائه‌دهندهٔ خدمات مسیریابی هوش مصنوعی آمریکایی است که بستری را برای دسترسی و هدایت درخواست‌ها به مدل‌های زبانی بزرگ و دیگر مدل‌های هوش مصنوعی زایا اداره می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-14T04:18:07+00:00",
+ "q": "Token spend tripled as usage surged 10x despite price drops",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌روتر یک شرکت آمریکایی است که بستری برای دسترسی به مدل‌های زبانی بزرگ و هوش مصنوعی فراهم می‌کند.",
+  "questions": [
+   {
+    "q": "ایجنت‌های هوش مصنوعی دقیقاً چگونه باعث افزایش مصرف توکن می‌شوند؟",
+    "search": "AI agents token consumption increase"
+   },
+   {
+    "q": "آیا کاهش قیمت توکن‌ها برای همه کاربران هوش مصنوعی سودآور بوده است؟",
+    "search": "impact of cheaper AI tokens on users"
+   },
+   {
+    "q": "رابطه بین ارزان شدن توکن‌ها و گران شدن کرایه پردازنده‌های گرافیکی چیست؟",
+    "search": "AI token price drop GPU cost increase"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "2e583a58b302"
+ }
+}

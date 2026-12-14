@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "Google TPU v9 Internal First? Kuo Claim Checked",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0RjampYMUhfRXhYXzNEWW1yeFdSdVdYdmtGcTdOeGF1SVdLMTR0SXVPeWhIOUhYeHBXdHV5WTM2YjQtdFZ3cjJVWmdqLVJrOGhDTUxtU18zdU1SeFg3V3pMdk9ZQ1NBSDRrVUx3eEZ4dkZuNm1YTk9wOXFaVmh0cWpKcW5NLW9PUWJoVUh2YUdOYmpkYk1idm9pQ3FuUGRIODJyRDdkSzZGUEI4bU43a1FpY2VoQQ?oc=5",
+   "date": "2026-12-14T00:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-14T04:19:15+00:00",
+ "q": "Google plans to keep TPU v9 in-house supply v8 to OpenAI and Anthropic",
+ "errors": [],
+ "brief": {
+  "background": "گوگل یکی از غول‌های فناوری اطلاعات است که در حوزه‌های متنوعی از جمله رایانش ابری و سخت‌افزار فعالیت می‌کند. در عرصه هوش مصنوعی، رقبا همچون اوپن‌ای‌آی و آنتروپیک که در سال ۲۰۲۱ تأسیس شد، با مدل‌هایی مانند کلود در حال پیشرفت هستند.",
+  "questions": [
+   {
+    "q": "چرا گوگل تصمیم گرفته فروش TPU v9 را تا سال ۲۰۲۸ متوقف کند؟",
+    "search": "Google TPU v9 in-house strategy reason"
+   },
+   {
+    "q": "آیا این تصمیم تأثیر منفی بر اکوسیستم توسعه‌دهندگان هوش مصنوعی دارد؟",
+    "search": "Google TPU v9 shortage impact on developers"
+   },
+   {
+    "q": "وضعیت رقابتی مدیاتک در برابر برودکام و ای‌ام‌دی چگونه است؟",
+    "search": "MediaTek Broadcom AMD AI chip competition 2026"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "786db69f7bda"
+ }
+}
