@@ -82,5 +82,23 @@
    "استارتاپ"
   ]
  },
- "updated": "2026-12-14T04:01:28+00:00"
+ "updated": "2026-12-14T04:01:28+00:00",
+ "ai": {
+  "title": "هزینه هوش مصنوعی سه برابر شد: اوج مصرف با وجود ارزان شدن توکن‌ها",
+  "short": "هزینه AI سه برابر شد",
+  "topics": [
+   "ایجنت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1b4cbbdf2cd0",
+  "en": {
+   "title": "Token spend tripled as usage surged 10x despite price drops",
+   "short": "Token spend tripled as usage surged 10x",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "65d8cf50e011"
+  }
+ }
 }

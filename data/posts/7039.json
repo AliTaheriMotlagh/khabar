@@ -48,5 +48,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-14T04:01:29+00:00"
+ "updated": "2026-12-14T04:01:29+00:00",
+ "ai": {
+  "title": "گوگل TPU نسل نهم را تا ۲۰۲۸ فقط برای خودش نگه می‌دارد",
+  "short": "TPU v9 فقط برای گوگل",
+  "topics": [
+   "گوگل",
+   "تراشه"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "360eb999b4f2",
+  "en": {
+   "title": "Google plans to keep TPU v9 in-house, supply v8 to OpenAI and Anthropic",
+   "short": "Google to keep TPU v9 internal, ship v8 to rivals",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0504e88c82f8"
+  }
+ }
 }
