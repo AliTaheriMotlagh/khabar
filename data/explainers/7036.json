@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "src": "e2d7949d8733",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "خرید پناهگاه",
+     "tone": "ok",
+     "at": "خریدند"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ورود به بورس",
+     "sub": "سرمایه‌گذاری",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "بورس"
+    },
+    {
+     "kind": "box",
+     "text": "خرید ملک",
+     "sub": "منطقه خلیج سان‌فرانسیسکو",
+     "icon": "money",
+     "tone": "accent",
+     "at": "خرید"
+    },
+    {
+     "kind": "box",
+     "text": "پناهگاه لوکس",
+     "sub": "باشگاه و سونا",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "پناهگاه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "دنبال"
+    }
+   ]
+  }
+ ]
+}
