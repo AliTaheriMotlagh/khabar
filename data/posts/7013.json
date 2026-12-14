@@ -12,7 +12,7 @@
   "site": "X (formerly Twitter)",
   "title": "Unsloth AI (@UnslothAI) on X",
   "description": "You can now train your own GGUF model locally!\nWe made Qwen4 training possible on 8GB VRAM.\nTrain with SSD, RAM & engram offloading via Unsloth GUI & Triton kernels. Supports Qwen4, Deepseek, In…",
-  "image": "https://cdn4.telesco.pe/file/PALu_lpoRiDV8BNtJJbSZZvddRl45KaG80r0IEvbJYrVBrvLm-0JRJbaRBWEleP64RiOhZVA0J9SuFufV9gpBolwcuDJ-YbyIntXpwO3ZFylfQozS40zRn0QoP7VtK1C12Z2ETvs6oVFZgFglcnIMp49gD6vbtGWzq-RY46X9tpsC0_UK1sMlE4IFElZfk9y49D0SB9drXucDOLw0Ld9tmL-WiLDaW9nkUEHZtsU6ySFgm8AsDOPYdV1vIorHH8JM78LnPMpAA4A16VrT-5X60hE03UynVMPshvJByuqMr8GxGvmSQEBWzDU9zN2JgH0LWOCTK5YB34GZBiA7onTeA.jpg"
+  "image": "https://cdn4.telesco.pe/file/pY7PVkicTkW5qU7VXvNDY5CiW-Tf3PaJfTyQ3DjG059Y8i1s0RsNn2aQke0ze-UJ6d5r95RfXrfB-CLIaga_UiMZhdA3h_uu26GBDNag_vbE8t6Fm6mecc_T1RlAvwYvj_y1dolALzsRqRwTb6NC7M2AUTi_NEQ6xh2-7AeKDVoWOu-mxCo6ccsWxHWPGAezMNDCbZCwaoAyLNGg6_IBYFRzUNai-YoTlPeMWa_01Chu_MnqxmpqRELr5j_60YaaCzNiKGgrDTEkA49jBEKtUrpXKQLFg8SClrAlE6z6thGeDs4ZbXebH2SNC9hqpnTf9XRUgCBWAytf0-IC8RQUlw.jpg"
  },
  "gholam": {
   "text": "رفقا، تیم Unsloth اعلام کرده دیگه می‌تونید مدل‌های فشرده‌ی GGUF رو مستقیم روی سیستم خودتون آموزش و تنظیم دقیق (فاین‌تیون) کنید. به گفته‌ی اونا، با پخش خودکار بخش‌های اضافه روی رم و SSD، حتی مدل Qwen4-35B هم با کارت گرافیک ۸ گیگابایتی (در کنار حداقل ۳۲ گیگ رم) بدون افت دقت آموزش می‌بینه. این قابلیت از مدل‌هایی مثل DeepSeek و Gemma 4 هم پشتیبانی می‌کنه و از طریق اپ دسکتاپ Unsloth می‌تونید راحت آموزشش بدید و برای llama.cpp خروجی بگیرید. 🛠️",
@@ -155,5 +155,5 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-13T17:34:32+00:00"
+ "updated": "2026-12-14T00:06:38+00:00"
 }

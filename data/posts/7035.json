@@ -18,42 +18,6 @@
   "text": "پژوهشگران متا و چند دانشگاه تو مقاله جدیدی محک «Mini-Frontier-Lab» رو با ۲۹ آزمون روی ۸ پردازنده گرافیکی معرفی کردن تا ببینن ایجنت‌های هوش مصنوعی چقدر می‌تونن پژوهش و ساخت مدل زبانی از صفر رو خودکار انجام بدن. طبق مقاله، بین ۸ مدل پیشرفته، بهترینشون هم فقط تو ۳.۴ درصد مواقع به سطح متخصص انسانی رسیده. نویسنده پست می‌گه اون مدل Claude Fable 5.2 بوده و ایجنت‌ها بعد از دیدن نتیجه فقط ۴ درصد وقتا مسیرشون رو عوض کردن؛ خلاصه هنوز تا دست‌به‌آچار شدن و خودکفایی کاملشون فاصله هست. 🤖",
   "date": "2026-12-13T17:31:07+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/rohanpaul_ai/status/2132000065552339018",
-   "domain": "x.com",
-   "author": {
-    "name": "Rohan Paul",
-    "handle": "rohanpaul_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
-   },
-   "text": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small models.\n\nMini-Frontier-Lab has 29 open-ended tasks across pretraining, fine-tuning, RL, and serving, each on 8 GPUs for 3 to 14 hours. Each task has a target set by human experts, and a 5-task chain asks an agent to build a chat model from random weights.\n\nAcross 8 frontier agents, the best, Claude Fable 5.2, reached the expert target in only 3.4% of trials. Agents rarely changed course: after reading a result, they pivoted to a new approach just 4% of the time.",
-   "date": 1797143400,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZZADHKboAErxNV.jpg?name=orig",
-     "ratio": 0.7337
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "پژوهشگران متا و چند دانشگاه تو مقاله جدیدی محک «Mini-Frontier-Lab» رو با ۲۹ آزمون روی ۸ پردازنده گرافیکی معرفی کردن تا ببینن ایجنت‌های هوش مصنوعی چقدر می‌تونن پژوهش و ساخت مدل زبانی از صفر رو خودکار انجام بدن",
-  "source_title": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.",
-  "body": [
-   "پژوهشگران متا و چند دانشگاه تو مقاله جدیدی محک «Mini-Frontier-Lab» رو با ۲۹ آزمون روی ۸ پردازنده گرافیکی معرفی کردن تا ببینن ایجنت‌های هوش مصنوعی چقدر می‌تونن پژوهش و ساخت مدل زبانی از صفر رو خودکار انجام بدن. طبق مقاله، بین ۸ مدل پیشرفته، بهترینشون هم فقط تو ۳.۴ درصد مواقع به سطح متخصص انسانی رسیده. نویسنده پست می‌گه اون مدل Claude Fable 5.2 بوده و ایجنت‌ها بعد از دیدن نتیجه فقط ۴ درصد وقتا مسیرشون رو عوض کردن؛ خلاصه هنوز تا دست‌به‌آچار شدن و خودکفایی کاملشون فاصله هست. 🤖"
-  ],
-  "why": null,
-  "tags": [
-   "ایجنت",
-   "متا",
-   "تراشه"
-  ]
- },
- "updated": "2026-12-13T17:34:32+00:00",
  "ai": {
   "title": "ایجنت‌های هوش مصنوعی متا در ۳.۴ درصد مواقع به سطح متخصص پژوهش می‌رسند",
   "short": "ایجنت‌های متا ضعیف‌اند",
@@ -142,5 +106,41 @@
    "src": "3c9fe1f7ccfb",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2132000065552339018",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small models.\n\nMini-Frontier-Lab has 29 open-ended tasks across pretraining, fine-tuning, RL, and serving, each on 8 GPUs for 3 to 14 hours. Each task has a target set by human experts, and a 5-task chain asks an agent to build a chat model from random weights.\n\nAcross 8 frontier agents, the best, Claude Fable 5.2, reached the expert target in only 3.4% of trials. Agents rarely changed course: after reading a result, they pivoted to a new approach just 4% of the time.",
+   "date": 1797143400,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZZADHKboAErxNV.jpg?name=orig",
+     "ratio": 0.7337
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "پژوهشگران متا و چند دانشگاه تو مقاله جدیدی محک «Mini-Frontier-Lab» رو با ۲۹ آزمون روی ۸ پردازنده گرافیکی معرفی کردن تا ببینن ایجنت‌های هوش مصنوعی چقدر می‌تونن پژوهش و ساخت مدل زبانی از صفر رو خودکار انجام بدن",
+  "source_title": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.",
+  "body": [
+   "پژوهشگران متا و چند دانشگاه تو مقاله جدیدی محک «Mini-Frontier-Lab» رو با ۲۹ آزمون روی ۸ پردازنده گرافیکی معرفی کردن تا ببینن ایجنت‌های هوش مصنوعی چقدر می‌تونن پژوهش و ساخت مدل زبانی از صفر رو خودکار انجام بدن. طبق مقاله، بین ۸ مدل پیشرفته، بهترینشون هم فقط تو ۳.۴ درصد مواقع به سطح متخصص انسانی رسیده. نویسنده پست می‌گه اون مدل Claude Fable 5.2 بوده و ایجنت‌ها بعد از دیدن نتیجه فقط ۴ درصد وقتا مسیرشون رو عوض کردن؛ خلاصه هنوز تا دست‌به‌آچار شدن و خودکفایی کاملشون فاصله هست. 🤖"
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت",
+   "متا",
+   "تراشه"
+  ]
+ },
+ "updated": "2026-12-14T00:06:38+00:00"
 }
