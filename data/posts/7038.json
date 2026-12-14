@@ -58,5 +58,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-14T03:16:27+00:00"
+ "updated": "2026-12-14T03:16:27+00:00",
+ "ai": {
+  "title": "دکتر آلن تامپسون: دسامبر ۲۰۲۶ شاهد رسیدن به هوش مصنوعی هم‌سطح انسان هستیم",
+  "short": "تامپسون: رسیدن به AGI",
+  "topics": [
+   "گوگل",
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9d1eed8f6ec1",
+  "en": {
+   "title": "Dr Alan Thompson Claims AGI Achieved in December 2026",
+   "short": "Thompson says AGI reached in December 2026",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ff260ce59171"
+  }
+ }
 }
