@@ -5,6 +5,12 @@
    "site": "Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBod3d0OFlUNDZLYVRjWXR6RVdoaGQ4N09wMFE5bG9zV1pQc3ZCU1NUUXpzX3JIQW9aSE94a0lsUmo2ekUyWnlablFkOHNuRThQSDBqbnRJSERDMGpnZHl4LXlkcVBHU19KT3lwZFRrRFpGUERnVmc?oc=5",
    "date": "2026-12-12T00:38:10+00:00"
+  },
+  {
+   "title": "CITIC Securities: OpenAI's New Model Lands in Robotics Scenarios, Physical AI Supply Chain Enters Allocation Window",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wal9FeTJPVERWQ2xlVkpnWUdIZWV3azNHQlhJUHZ6X0VHOXBPV1oxRi12akNRU1d0T3QtU0tvTVNZcXMyMXRjc3NTTzV5UWxPd0VuOGR5MGo4SmoxSWpLbF9fZmdZVVY3ZFhhWUgyVkdndmlIdXc?oc=5",
+   "date": "2026-12-14T03:35:00+00:00"
   }
  ],
  "discuss": [],
@@ -14,15 +20,15 @@
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
-   "downloads": 311,
+   "downloads": 325,
    "likes": 0,
    "task": "text-generation"
   },
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1083895,
-   "likes": 583,
+   "downloads": 1102288,
+   "likes": 582,
    "task": "image-text-to-text"
   }
  ],
@@ -36,7 +42,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-14T02:49:54+00:00",
+ "at": "2026-12-14T15:23:50+00:00",
  "q": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1 highest measured",
  "errors": [],
  "brief": {

@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "03d3d88a5eba",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "DeepSeek-V4.1-Flash-1214",
+     "tone": "accent",
+     "at": "DeepSeek"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "کنترل کامپیوتر",
+     "tone": "ok",
+     "at": "کنترل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وب و اپ",
+     "sub": "دسترسی آسان",
+     "icon": "globe",
+     "at": "وب"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای هم‌زمان",
+     "sub": "ابزارها",
+     "icon": "code",
+     "tone": "accent",
+     "at": "هم‌زمان"
+    },
+    {
+     "kind": "box",
+     "text": "کنترل کامپیوتر",
+     "sub": "کلیک و تایپ",
+     "icon": "device",
+     "tone": "ok",
+     "at": "کامپیوتر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "هم‌زمان"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "کنترل"
+    }
+   ]
+  }
+ ]
+}

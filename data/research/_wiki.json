@@ -415,6 +415,10 @@
   "at": "2026-12-09T01:41:20+00:00",
   "none": true
  },
+ "DeepSeek-V4.1-Flash-1214": {
+  "at": "2026-12-14T15:22:24+00:00",
+  "none": true
+ },
  "Denis Shilov": {
   "at": "2026-12-09T00:44:23+00:00",
   "none": true
@@ -1669,6 +1673,14 @@
   "at": "2026-12-09T00:44:23+00:00",
   "none": true
  },
+ "Windows 11": {
+  "at": "2026-12-14T15:22:24+00:00",
+  "en": "Windows 11",
+  "en_text": "Windows 11 is the current major release of Microsoft's Windows NT operating system. The successor to Windows 10, it was released on October 5, 2021.",
+  "fa": "ویندوز ۱۱",
+  "fa_text": "ویندوز ۱۱ (به انگلیسی: Windows 11) یازدهمین نسخه از سیستم‌عامل ویندوز مایکروسافت است که توسط این شرکت توسعه یافته‌ است. این نسخه در ۲۴ ژوئن ۲۰۲۱ به صورترسمی رونمایی شد.",
+  "none": false
+ },
  "World Labs": {
   "at": "2026-12-09T05:13:53+00:00",
   "none": true
@@ -1733,6 +1745,14 @@
   "en_text": "llama.cpp is an open-source software library that performs inference on various large language models such as Meta's Llama model. It is co-developed alongside the GGML project, a general-purpose tensor library.",
   "fa": "Llama.cpp",
   "fa_text": "llama.cpp یک نرم‌افزار متن‌باز و یک کتابخانه نرم‌افزاری است که استنتاج را بر روی انواع مختلف مدل‌های زبانی بزرگ مانند لاما انجام می‌دهد. این پروژه به‌صورت مشترک و هم‌زمان با پروژه GGML، که یک کتابخانه تنسور همه‌منظوره است، توسعه داده می‌شود.",
+  "none": false
+ },
+ "macOS": {
+  "at": "2026-12-14T15:22:24+00:00",
+  "en": "MacOS",
+  "en_text": "macOS (previously OS X and originally Mac OS X) is a proprietary Unix-like operating system, derived from OPENSTEP for Mach and FreeBSD, which has been marketed and developed by Apple since 2001. It is the current operating system for Apple's line of Mac computers.",
+  "fa": "مک‌اواس",
+  "fa_text": "مک‌اواس (به انگلیسی: macOS، ) (با نام‌های قبلی Mac OS X و سپس OS X) یک سری از سیستم‌عامل‌های یونیکس‌بنیان گرافیکی است که توسط شرکت اپل توسعه، عرضه و فروخته می‌شود. این سیستم‌عامل به صورت انحصاری بر روی کامپیوترهای مکینتاش و تمام مک‌هایی که از سال ۲۰۰۲ عرضه شده‌اند اجرا می‌شود.",
   "none": false
  },
  "minimap2": {
