@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "333bb5abf6f6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "فقط برای گوگل",
+     "at": "گوگل"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰۲۸",
+     "sub": "تا این سال",
+     "at": "۲۰۲۸"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزارش",
+     "sub": "کامرسال‌تایمز",
+     "icon": "doc",
+     "at": "گزارش"
+    },
+    {
+     "kind": "box",
+     "text": "TPU v9",
+     "sub": "نسل نهم",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "TPU"
+    },
+    {
+     "kind": "box",
+     "text": "دیتاسنتر گوگل",
+     "sub": "فقط داخلی",
+     "icon": "data",
+     "tone": "ok",
+     "at": "دیتاسنتر"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI و آنتروپیک",
+     "sub": "نسل هشتم",
+     "icon": "user",
+     "at": "OpenAI"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌گیرن"
+    },
+    {
+     "do": "strike",
+     "target": 4,
+     "at": "نفروشه"
+    }
+   ]
+  }
+ ]
+}
