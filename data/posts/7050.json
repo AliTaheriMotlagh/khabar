@@ -18,60 +18,6 @@
   "text": "توی یه پست از قول سم آلتمن نقل شده که Skydive، سیستم جدید OpenAI برای کار با کامپیوتر، نسبت به نسخه قبلی «بیش از ۱۰ برابر سریع‌تر و خیلی هوشمندتر» شده. کاربری که این پست رو بازنشر کرده هم حسابی ذوق‌زده شده و گفته واقعاً فوق‌العاده‌ست، هرچند توی همین پست جزئیات بیشتری ازش نذاشتن. 🚀",
   "date": "2026-12-14T21:31:30+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/poldidawg/status/2132558392866828544",
-   "domain": "x.com",
-   "author": {
-    "name": "poldi is not @ neurIPS",
-    "handle": "poldidawg",
-    "avatar": "https://pbs.twimg.com/profile_images/2126045254583558144/fNp0b_Hz_200x200.jpg"
-   },
-   "text": "skydive is genuinely insane",
-   "date": 1797276516,
-   "media": [
-    {
-     "type": "video",
-     "src": "https://video.twimg.com/amplify_video/2132558354442747904/vid/avc1/1280x720/PA5-mc1oq8sCDF_V.mp4?tag=29",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132558354442747904/img/F5dqsFh4t9kXtmHl.jpg",
-     "ratio": 0.5625,
-     "duration": 500.833,
-     "gif": false
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "leo 🐾",
-     "handle": "synthwavedd",
-     "avatar": "https://pbs.twimg.com/profile_images/2070520587659657216/novnWEZQ_200x200.jpg"
-    },
-    "text": "Skydive, OpenAI’s new Computer Use system, is “over 10x faster and much smarter” compared to the previous system, according to Sam\n\nWow",
-    "date": 1797274909,
-    "media": [
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HZhYbF-WIAAX_l-.jpg?name=orig",
-      "ratio": 0.5742
-     }
-    ],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "توی یه پست از قول سم آلتمن نقل شده که Skydive، سیستم جدید OpenAI برای کار با کامپیوتر، نسبت به نسخه قبلی «بیش از ۱۰ برابر سریع‌تر و خیلی هوشمندتر» شده",
-  "source_title": "skydive is genuinely insane",
-  "body": [
-   "توی یه پست از قول سم آلتمن نقل شده که Skydive، سیستم جدید OpenAI برای کار با کامپیوتر، نسبت به نسخه قبلی «بیش از ۱۰ برابر سریع‌تر و خیلی هوشمندتر» شده. کاربری که این پست رو بازنشر کرده هم حسابی ذوق‌زده شده و گفته واقعاً فوق‌العاده‌ست، هرچند توی همین پست جزئیات بیشتری ازش نذاشتن. 🚀"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-14T21:35:31+00:00",
  "ai": {
   "title": "سم آلتمن: Skydive سیستم جدید OpenAI ده برابر سریع‌تر و هوشمندتر شده",
   "short": "Skydive در OpenAI",
@@ -136,5 +82,59 @@
    "v": 2,
    "src": "b949d033609f"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/poldidawg/status/2132558392866828544",
+   "domain": "x.com",
+   "author": {
+    "name": "poldi is not @ neurIPS",
+    "handle": "poldidawg",
+    "avatar": "https://pbs.twimg.com/profile_images/2126045254583558144/fNp0b_Hz_200x200.jpg"
+   },
+   "text": "skydive is genuinely insane",
+   "date": 1797276516,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2132558354442747904/vid/avc1/1280x720/PA5-mc1oq8sCDF_V.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132558354442747904/img/F5dqsFh4t9kXtmHl.jpg",
+     "ratio": 0.5625,
+     "duration": 500.833,
+     "gif": false
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "leo 🐾",
+     "handle": "synthwavedd",
+     "avatar": "https://pbs.twimg.com/profile_images/2070520587659657216/novnWEZQ_200x200.jpg"
+    },
+    "text": "Skydive, OpenAI’s new Computer Use system, is “over 10x faster and much smarter” compared to the previous system, according to Sam\n\nWow",
+    "date": 1797274909,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZhYbF-WIAAX_l-.jpg?name=orig",
+      "ratio": 0.5742
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "توی یه پست از قول سم آلتمن نقل شده که Skydive، سیستم جدید OpenAI برای کار با کامپیوتر، نسبت به نسخه قبلی «بیش از ۱۰ برابر سریع‌تر و خیلی هوشمندتر» شده",
+  "source_title": "skydive is genuinely insane",
+  "body": [
+   "توی یه پست از قول سم آلتمن نقل شده که Skydive، سیستم جدید OpenAI برای کار با کامپیوتر، نسبت به نسخه قبلی «بیش از ۱۰ برابر سریع‌تر و خیلی هوشمندتر» شده. کاربری که این پست رو بازنشر کرده هم حسابی ذوق‌زده شده و گفته واقعاً فوق‌العاده‌ست، هرچند توی همین پست جزئیات بیشتری ازش نذاشتن. 🚀"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-14T21:56:50+00:00"
 }
