@@ -54,5 +54,22 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-14T20:27:27+00:00"
+ "updated": "2026-12-14T20:27:27+00:00",
+ "ai": {
+  "title": "OpenAI قابلیت Skydive را به مک ChatGPT اضافه کرد: دستیار صوتی و تصویری برای انجام کارها",
+  "short": "Skydive در ChatGPT مک",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2ce864e8aac1",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "401f5f9a2177"
+  }
+ }
 }
