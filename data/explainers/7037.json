@@ -1,0 +1,81 @@
+{
+ "v": 1,
+ "src": "3dda023dc194",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "گوگل شد",
+     "sub": "اداری و شلوغ",
+     "icon": "chart",
+     "at": "گوگل"
+    },
+    {
+     "kind": "stamp",
+     "text": "هزینه پایین",
+     "tone": "ok",
+     "at": "هزینه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "روچن وانگ",
+     "sub": "پژوهشگر سابق",
+     "icon": "user",
+     "at": "روچن"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "خط تولید",
+     "icon": "code",
+     "tone": "bad",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "Sora 2",
+     "sub": "هزینه کم",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Sora"
+    },
+    {
+     "kind": "box",
+     "text": "Sora 3",
+     "sub": "تیم رباتیک",
+     "icon": "robot",
+     "at": "Sora"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "Sora"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "Sora"
+    }
+   ]
+  }
+ ]
+}
