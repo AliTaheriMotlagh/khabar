@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "b94f451c4713",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent"
+    },
+    {
+     "kind": "heading",
+     "text": "Dive in.",
+     "at": "Dive"
+    },
+    {
+     "kind": "stamp",
+     "text": "فاز جدید",
+     "tone": "ok",
+     "at": "فاز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "فقط یک جمله",
+     "sub": "بدون جزئیات",
+     "at": "فقط"
+    },
+    {
+     "kind": "chip",
+     "text": "معلوم نیست",
+     "tone": "bad",
+     "at": "معلوم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "معلوم"
+    }
+   ]
+  }
+ ]
+}
