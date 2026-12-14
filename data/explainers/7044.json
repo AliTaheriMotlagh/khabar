@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "src": "67acf48ce81c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "DeepSeek-V4.1-Flash-1214",
+     "tone": "accent",
+     "at": "DeepSeek"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "chip",
+     "text": "دیپ‌سیک",
+     "at": "دیپ‌سیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "DeepSeek-V4.1-Flash-1214",
+     "sub": "نسخه جدید",
+     "icon": "model",
+     "at": "DeepSeek"
+    },
+    {
+     "kind": "box",
+     "text": "وب، اپ، API",
+     "sub": "هاگینگ‌فیس",
+     "icon": "code",
+     "tone": "accent",
+     "at": "وب"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای ابزارها",
+     "sub": "سریع‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "اجرای"
+    },
+    {
+     "kind": "box",
+     "text": "دسکتاپ و سه‌بعدی",
+     "sub": "ویندوز ۱۱ و مک",
+     "icon": "device",
+     "at": "دسکتاپ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "اجرای"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "انجام"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "بسازه"
+    }
+   ]
+  }
+ ]
+}
