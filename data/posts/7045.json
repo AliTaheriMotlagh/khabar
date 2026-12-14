@@ -1,0 +1,62 @@
+{
+ "id": 7045,
+ "url": "https://t.me/dlmehr/7045",
+ "date": "2026-12-14T16:50:51+00:00",
+ "text": "https://fxtwitter.com/maxforai/status/2132375681342578918?a=eOpldCJa0MAWQdoJnYs&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "595e59a1c7b1",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/maxforai/status/2132375681342578918?a=eOpldCJa0MAWQdoJnYs&s=52",
+  "site": "FxTwitter",
+  "title": "Max For AI (@MaxForAI)",
+  "description": "🚨\n这条推文今天在我的各大researcher群里都传遍了。\n昨晚，浙大博一学生孙俊涵突然发推，宣布自己已经彻底解决了JEPA，一个新的多模态时代即将到来，而且会开源。\n连Yann LeCun本人都跑到评论区发了个\n👀\n。\n今天孙俊涵本人也在群里透露了一些信息：\n- 已经实现了Scaling。\n- 不同模态之间可以彼此促进学习。\n- 现有LLM和部分多模态模型的架构存在问题，这也是模型为什么需要做得这么大的原因。\n- 他认为自己实现的JEPA，甚至比LeCun当初设想的更加深刻。\n他给自己的新论文起了…",
+  "image": "https://cdn4.telesco.pe/file/ORSr1bJasgg1mFDNvXVrzx_Gj76Ms4Unpr6L3U5hMQvpOlt-mD0J8Fct_A-v3DLEJDDm16gXSWpl5L2UkNd_0PJVzGp2tQq-Jl_dzed_4Fv34g_dXCHYV_bey7CuSZVl7GEYq7r8HfDPnklW1W0UhUoLucz4hHd27JAOE3LsQjaFMxZlu5TjnK-cb4iuWb2PSZ4mJWnysJ_71sAhx99e62VeHTkXBpe4LVMWcSqvs3fxP8OSzqWHV4IjMemX46ci13L-l8VB9SNE90AY3lrwBi8etY746ZJV3p2nm_-vDQZHvwf94RRtaJDlebeZz8WUKMXJsXaAPklMWrYKDFgLOw.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "یه دانشجوی دکتری تو چین به اسم سون جونهان، تو توییتر ادعا کرده معماری JEPA (ایده‌ی معروف یان لکون) رو کاملاً حل کرده و با متن‌باز کردنش، دوره‌ی تازه‌ای تو هوش مصنوعی چندوجهی (پردازش هم‌زمان چند نوع داده) شروع می‌شه. یه کاربر توییتر گزارش داده که خود لکون هم به این پست واکنش نشون داده و این دانشجو تو گروه‌های تخصصی گفته روشش تو مقیاس بزرگ هم جواب می‌ده؛ البته هنوز نه مقاله‌ای منتشر شده و نه کد و داده‌ای، پس باید منتظر دمو موند و دید پشت این ادعای سنگین چی هست. 👀",
+  "date": "2026-12-14T16:51:13+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/MaxForAI/status/2132375681342578918",
+   "domain": "x.com",
+   "author": {
+    "name": "Max For AI",
+    "handle": "MaxForAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1885611457376903171/zWWnahYp_200x200.jpg"
+   },
+   "text": "🚨这条推文今天在我的各大researcher群里都传遍了。\n\n昨晚，浙大博一学生孙俊涵突然发推，宣布自己已经彻底解决了JEPA，一个新的多模态时代即将到来，而且会开源。\n\n连Yann LeCun本人都跑到评论区发了个👀。\n\n今天孙俊涵本人也在群里透露了一些信息：\n- 已经实现了Scaling。\n- 不同模态之间可以彼此促进学习。\n- 现有LLM和部分多模态模型的架构存在问题，这也是模型为什么需要做得这么大的原因。\n- 他认为自己实现的JEPA，甚至比LeCun当初设想的更加深刻。\n\n他给自己的新论文起了一个相当大胆的名字：《真正的智能》。\n\n群友提醒他，这么大的Claim，搞不好要赌上自己的学术生涯。\n他说：「我不敢拿我的学术生涯开玩笑。」\n\n现在几个做多模态和具身智能的researcher群里已经开始半场开香槟了。\n有人问多模态是不是终于要复活了，有人说要滚回去做多模态，还有人问现在加入LeCun的AMI Lab来不来得及。\n\n按照他本人的说法，近期会先放出Demo视频，随后开源。\n当然，现在还没有论文、代码和实验数据，谁也不知道他究竟做到了什么程度。\n\n但如果JEPA真的能够有效Scaling，并且实现不同模态之间的协同学习，那整个多模态乃至世界模型的技术路线，都有可能被重新审视。\n\n希望这次表征王真能给大家来个大的，我从未诋毁过多模态✋😭🤚。",
+   "date": 1797232954,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Junhan Sun",
+     "handle": "DavidSunok47",
+     "avatar": "https://pbs.twimg.com/profile_images/2108500784958828544/wV7xI9_q_200x200.jpg"
+    },
+    "text": "I’ve completely solved JEPA.\nA new era—the multimodal era—is coming.\nI will open-source it.",
+    "date": 1797172786,
+    "media": [],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "یه دانشجوی دکتری تو چین به اسم سون جونهان، تو توییتر ادعا کرده معماری JEPA (ایده‌ی معروف یان لکون) رو کاملاً حل کرده و با متن‌باز کردنش، دوره‌ی تازه‌ای تو هوش مصنوعی چندوجهی (پردازش هم‌زمان چند نوع داده) شروع می‌شه",
+  "source_title": "🚨这条推文今天在我的各大researcher群里都传遍了。",
+  "body": [
+   "یه دانشجوی دکتری تو چین به اسم سون جونهان، تو توییتر ادعا کرده معماری JEPA (ایده‌ی معروف یان لکون) رو کاملاً حل کرده و با متن‌باز کردنش، دوره‌ی تازه‌ای تو هوش مصنوعی چندوجهی (پردازش هم‌زمان چند نوع داده) شروع می‌شه. یه کاربر توییتر گزارش داده که خود لکون هم به این پست واکنش نشون داده و این دانشجو تو گروه‌های تخصصی گفته روشش تو مقیاس بزرگ هم جواب می‌ده؛ البته هنوز نه مقاله‌ای منتشر شده و نه کد و داده‌ای، پس باید منتظر دمو موند و دید پشت این ادعای سنگین چی هست. 👀"
+  ],
+  "why": null,
+  "tags": [
+   "چین",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-14T16:54:36+00:00"
+}
