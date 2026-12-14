@@ -71,5 +71,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-14T21:35:31+00:00"
+ "updated": "2026-12-14T21:35:31+00:00",
+ "ai": {
+  "title": "سم آلتمن: Skydive سیستم جدید OpenAI ده برابر سریع‌تر و هوشمندتر شده",
+  "short": "Skydive در OpenAI",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2a293e6378ab",
+  "en": {
+   "title": "OpenAI unveils Skydive computer use system",
+   "short": "OpenAI unveils Skydive computer use system",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "347a22e60aa4"
+  }
+ }
 }
