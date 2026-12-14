@@ -1,0 +1,71 @@
+{
+ "coverage": [
+  {
+   "title": "Claude can now build custom iPhone widgets",
+   "site": "Cult of Mac",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JendDUVFjWGhLQUJfalhHYXNscW4ybmhWYXd2Q1FMTEYyX2ZzV080ZkFfVUluMjN1elRlenNaUG8wc19NRHhnSkxYWkR3bU1UZ3VnT0dPQWZnekJibHFZeWVKLUxyOFRQMUxDSGI1M0hxcTA?oc=5",
+   "date": "2026-12-14T19:20:31+00:00"
+  },
+  {
+   "title": "Claude now creates home screen widgets for you. I just tried it and love the convenience.",
+   "site": "Digital Trends",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVNRbkV0NkNJVTkxRVFHUVV2ZDQ3U2lpSkYzcTBVMFhGRVQzaDhLWmF1eUd0Ujg2eXZkamt2ekJYQS1sMld2NzZRSHB4TmlpU1lqOHZwMFV4Rm9sTl9lZnVkVGtXRmhKdkt4MVRDZHNXTDR3bXFCa2lrbWVhUFJtSDFlWmt5OUtJcF9ualhDVVphU21QUTZGWGVTNHNDc2lua2JfamJleS1vRHVCYVF5cndZZ19kNzlRa05PYXZabUtfbXVVbUNr?oc=5",
+   "date": "2026-12-14T18:49:29+00:00"
+  },
+  {
+   "title": "Claude can now build custom Home Screen widgets for iPhone and Android",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONU1mYkUzcnFqM0pOUDdLV0pDQUo3dG9NT2hBamMtbEJ1a2VxblF0UFdrVmNLT2ZraXdfNlBiOW1yTkRRMXM5TkFNcHdHQllaYkE5VXRScVpHUmJzX1BpdVdIVWYzY2s0cmdXcm9tb1U2dTJoTXY2YzNBMjJmZmF2bGk5QUNnUGdGaEJpcFRpOVczQ1g1T1E?oc=5",
+   "date": "2026-12-14T18:35:21+00:00"
+  },
+  {
+   "title": "Claude now turns prompts into custom phone widgets for iOS and Android",
+   "site": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWNNTEhiQ3RFcEc4SzVWeVFqTXViWjE0UThiTHN0cnVOeU5wSnZHdjhtM29ON2d0d0UzR2VEMHpRMm83c1VoT2psS0RVVWtUTDlXMWhSTmVvWHhGbGlBTkpna3g3ckladlZ1eHg2MGY0TU5FNWFXaXpoeXFmbHNoTGV4VzBHNWxBTWZVMzlWbTJvOThaejdoTUJJMjBiZFhf?oc=5",
+   "date": "2026-12-14T18:32:23+00:00"
+  },
+  {
+   "title": "Claude Home Screen Widgets Now in Beta on iPhone and Android",
+   "site": "iThinkDifferent",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94ZXlNT25TbUZoVktuaTQ4b0Z3cHRoc2lGeWtwaHVidmdJV2Y0emp5a1R5cHBoQ2FjbnQzUFVfZC0yeEw3R0dENjB3VVl6cXdwdU9RbXJoNVFYYVRscmo2N09IOUMxbUh1UUJz?oc=5",
+   "date": "2026-12-14T18:51:56+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-14T19:39:42+00:00",
+ "q": "Claude lets users create custom Home Screen widgets in beta",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا این قابلیت در نسخه‌های رایگان کلود در آینده فعال می‌شود؟",
+    "search": "Claude home screen widgets free tier availability"
+   },
+   {
+    "q": "محدودیت‌های فعلی ویجت‌ها در زمینه ابزارهای مالی و سلامتی چیست؟",
+    "search": "Claude widget limitations finance health tools"
+   },
+   {
+    "q": "چگونه ساخت ویجت از سهمیه مصرف اکانت کلود کاسته می‌شود؟",
+    "search": "Claude token usage widget creation cost"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "490048e4984c"
+ }
+}

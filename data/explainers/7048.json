@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "bb450e0aed05",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "ویجت صفحه اصلی",
+     "at": "ویجت"
+    },
+    {
+     "kind": "stamp",
+     "text": "پولی",
+     "tone": "ok",
+     "at": "پولی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "توضیح ساده",
+     "icon": "doc",
+     "at": "توضیح"
+    },
+    {
+     "kind": "box",
+     "text": "ساخت ویجت",
+     "icon": "device",
+     "tone": "accent",
+     "at": "ویجت"
+    },
+    {
+     "kind": "box",
+     "text": "یادداشت/شمارش",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "کار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌سازه"
+    }
+   ]
+  }
+ ]
+}
