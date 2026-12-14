@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "5515fc33b12d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Skydive",
+     "tone": "accent",
+     "at": "Skydive"
+    },
+    {
+     "kind": "box",
+     "text": "ChatGPT",
+     "sub": "مک",
+     "icon": "device",
+     "at": "ChatGPT"
+    },
+    {
+     "kind": "stamp",
+     "text": "دستیار صوتی",
+     "tone": "ok",
+     "at": "صوتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دستور صوتی",
+     "sub": "یا تایپ",
+     "icon": "bolt",
+     "at": "دستور"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6",
+     "sub": "مدل هوشمند",
+     "icon": "code",
+     "tone": "accent",
+     "at": "GPT-6"
+    },
+    {
+     "kind": "box",
+     "text": "انجام کارها",
+     "sub": "دست‌به‌موس",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کارها"
+    }
+   ]
+  }
+ ]
+}
