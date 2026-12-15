@@ -18,42 +18,6 @@
   "text": "رفیق، طبق گزارش SemiAnalysis، شرکت OpenAI اولین تراشه هوش مصنوعی اختصاصی خودش یعنی «هالوپینو» رو توی بنچمارک AgentX (تست پردازش‌های چندمرحله‌ای و طولانی) و روی مدل «Muse Spark» متا ثبت کرده که نتیجه حسابی تند و تیز بوده؛ تا ۱۷ برابر بازدهی بیشتر به ازای هر وات نسبت به Vera Rubin NVL72 انویدیا (که به‌خاطر محدودیت برق دیتاسنترها خیلی مهمه).🌶️ البته توی نمودار هم اومده که این آمار فعلاً «پیش‌نمایش رسمی» هستن و ممکنه با ادامه راستی‌آزمایی تغییر کنن.",
   "date": "2026-12-15T20:11:30+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
-   "domain": "x.com",
-   "author": {
-    "name": "SemiAnalysis",
-    "handle": "SemiAnalysis_",
-    "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_200x200.jpg"
-   },
-   "text": "BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 \n\nTo prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark Open 816B and still got amazing results. We explain below👇️(1/6)🧵",
-   "date": 1797363283,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZmpi-3WMAAtHw_.jpg?name=orig",
-     "ratio": 0.6846
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "طبق گزارش SemiAnalysis، شرکت OpenAI اولین تراشه هوش مصنوعی اختصاصی خودش یعنی «هالوپینو» رو توی بنچمارک AgentX (تست پردازش‌های چندمرحله‌ای و طولانی) و روی مدل «Muse Spark» متا ثبت کرده که نتیجه حسابی…",
-  "source_title": "BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x…",
-  "body": [
-   "طبق گزارش SemiAnalysis، شرکت OpenAI اولین تراشه هوش مصنوعی اختصاصی خودش یعنی «هالوپینو» رو توی بنچمارک AgentX (تست پردازش‌های چندمرحله‌ای و طولانی) و روی مدل «Muse Spark» متا ثبت کرده که نتیجه حسابی تند و تیز بوده؛ تا ۱۷ برابر بازدهی بیشتر به ازای هر وات نسبت به Vera Rubin NVL72 انویدیا (که به‌خاطر محدودیت برق دیتاسنترها خیلی مهمه).🌶️ البته توی نمودار هم اومده که این آمار فعلاً «پیش‌نمایش رسمی» هستن و ممکنه با ادامه راستی‌آزمایی تغییر کنن."
-  ],
-  "why": null,
-  "tags": [
-   "تراشه",
-   "اوپن‌ای‌آی",
-   "متا"
-  ]
- },
- "updated": "2026-12-15T20:15:30+00:00",
  "ai": {
   "title": "OpenAI تراشه اختصاصی Jalapeño را معرفی کرد: ۱۷ برابر بازدهی انویدیا",
   "short": "تراشه Jalapeño OpenAI",
@@ -148,5 +112,41 @@
    "v": 2,
    "src": "4891a52f896c"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+   "domain": "x.com",
+   "author": {
+    "name": "SemiAnalysis",
+    "handle": "SemiAnalysis_",
+    "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_200x200.jpg"
+   },
+   "text": "BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 \n\nTo prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark Open 816B and still got amazing results. We explain below👇️(1/6)🧵",
+   "date": 1797363283,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZmpi-3WMAAtHw_.jpg?name=orig",
+     "ratio": 0.6846
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "طبق گزارش SemiAnalysis، شرکت OpenAI اولین تراشه هوش مصنوعی اختصاصی خودش یعنی «هالوپینو» رو توی بنچمارک AgentX (تست پردازش‌های چندمرحله‌ای و طولانی) و روی مدل «Muse Spark» متا ثبت کرده که نتیجه حسابی…",
+  "source_title": "BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x…",
+  "body": [
+   "طبق گزارش SemiAnalysis، شرکت OpenAI اولین تراشه هوش مصنوعی اختصاصی خودش یعنی «هالوپینو» رو توی بنچمارک AgentX (تست پردازش‌های چندمرحله‌ای و طولانی) و روی مدل «Muse Spark» متا ثبت کرده که نتیجه حسابی تند و تیز بوده؛ تا ۱۷ برابر بازدهی بیشتر به ازای هر وات نسبت به Vera Rubin NVL72 انویدیا (که به‌خاطر محدودیت برق دیتاسنترها خیلی مهمه).🌶️ البته توی نمودار هم اومده که این آمار فعلاً «پیش‌نمایش رسمی» هستن و ممکنه با ادامه راستی‌آزمایی تغییر کنن."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه",
+   "اوپن‌ای‌آی",
+   "متا"
+  ]
+ },
+ "updated": "2026-12-15T22:54:02+00:00"
 }

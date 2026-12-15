@@ -18,52 +18,6 @@
   "text": "رفقا، OpenAI تو گزارش جدیدش می‌گه تو ۲۰۲۶ فاصله‌ی شرکت‌های پیشرو و معمولی تو استفاده از هوش مصنوعی به ۸.۱ برابر رسیده و حدود سه‌چهارم خروجی‌ها دیگه از «ایجنت‌ها» (ابزارهای خودکار انجام کار) میاد، نه چت ساده. مثلاً تیم‌های پیشتاز ۷ برابر بیشتر از بقیه ایجنت‌ها رو برای کار با مرورگر و کامپیوتر به کار می‌گیرن (۱۵ درصد مقابل ۲ درصد)، هرچند نسبت به ۷۶ درصدِ کارمندهای خود OpenAI هنوز اول راهه. کاربرهای سازمانیِ واجد شرایط هم حالا می‌تونن آمار خودشون رو با پیشتازها مقایسه کنن.",
   "date": "2026-12-15T18:44:16+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/OpenAI/status/2132901997800239446",
-   "domain": "x.com",
-   "author": {
-    "name": "OpenAI",
-    "handle": "OpenAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
-   },
-   "text": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://openai.com/index/enterprise-ai-in-2027/",
-   "date": 1797358438,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZmRtQfa8AAr_KE.jpg?name=orig",
-     "ratio": 0.5625
-    }
-   ],
-   "links": [
-    "https://openai.com/index/enterprise-ai-in-2027/"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://openai.com/index/enterprise-ai-in-2027/",
-   "domain": "openai.com",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-   "site": "OpenAI"
-  }
- ],
- "article": {
-  "title": "OpenAI تو گزارش جدیدش می‌گه تو ۲۰۲۶ فاصله‌ی شرکت‌های پیشرو و معمولی تو استفاده از هوش مصنوعی به ۸.۱ برابر رسیده و حدود سه‌چهارم خروجی‌ها دیگه از «ایجنت‌ها» (ابزارهای خودکار انجام کار) میاد، نه چت ساده",
-  "source_title": "What sets frontier firms apart from others?",
-  "body": [
-   "OpenAI تو گزارش جدیدش می‌گه تو ۲۰۲۶ فاصله‌ی شرکت‌های پیشرو و معمولی تو استفاده از هوش مصنوعی به ۸.۱ برابر رسیده و حدود سه‌چهارم خروجی‌ها دیگه از «ایجنت‌ها» (ابزارهای خودکار انجام کار) میاد، نه چت ساده. مثلاً تیم‌های پیشتاز ۷ برابر بیشتر از بقیه ایجنت‌ها رو برای کار با مرورگر و کامپیوتر به کار می‌گیرن (۱۵ درصد مقابل ۲ درصد)، هرچند نسبت به ۷۶ درصدِ کارمندهای خود OpenAI هنوز اول راهه. کاربرهای سازمانیِ واجد شرایط هم حالا می‌تونن آمار خودشون رو با پیشتازها مقایسه کنن."
-  ],
-  "why": null,
-  "tags": [
-   "ایجنت",
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-15T18:54:12+00:00",
  "ai": {
   "title": "OpenAI: فاصله شرکت‌های پیشرو از بقیه در استفاده از ایجنت‌ها به ۸.۱ برابر رسید",
   "short": "OpenAI: فاصله ۸.۱ برابری",
@@ -127,5 +81,51 @@
    "v": 2,
    "src": "7151cd4327cf"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/OpenAI/status/2132901997800239446",
+   "domain": "x.com",
+   "author": {
+    "name": "OpenAI",
+    "handle": "OpenAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
+   },
+   "text": "What sets frontier firms apart from others?\n\nTheir teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\n\nOur latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027: https://openai.com/index/enterprise-ai-in-2027/",
+   "date": 1797358438,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZmRtQfa8AAr_KE.jpg?name=orig",
+     "ratio": 0.5625
+    }
+   ],
+   "links": [
+    "https://openai.com/index/enterprise-ai-in-2027/"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "domain": "openai.com",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+   "site": "OpenAI"
+  }
+ ],
+ "article": {
+  "title": "OpenAI تو گزارش جدیدش می‌گه تو ۲۰۲۶ فاصله‌ی شرکت‌های پیشرو و معمولی تو استفاده از هوش مصنوعی به ۸.۱ برابر رسیده و حدود سه‌چهارم خروجی‌ها دیگه از «ایجنت‌ها» (ابزارهای خودکار انجام کار) میاد، نه چت ساده",
+  "source_title": "What sets frontier firms apart from others?",
+  "body": [
+   "OpenAI تو گزارش جدیدش می‌گه تو ۲۰۲۶ فاصله‌ی شرکت‌های پیشرو و معمولی تو استفاده از هوش مصنوعی به ۸.۱ برابر رسیده و حدود سه‌چهارم خروجی‌ها دیگه از «ایجنت‌ها» (ابزارهای خودکار انجام کار) میاد، نه چت ساده. مثلاً تیم‌های پیشتاز ۷ برابر بیشتر از بقیه ایجنت‌ها رو برای کار با مرورگر و کامپیوتر به کار می‌گیرن (۱۵ درصد مقابل ۲ درصد)، هرچند نسبت به ۷۶ درصدِ کارمندهای خود OpenAI هنوز اول راهه. کاربرهای سازمانیِ واجد شرایط هم حالا می‌تونن آمار خودشون رو با پیشتازها مقایسه کنن."
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت",
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-15T22:54:02+00:00"
 }

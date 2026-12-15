@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Google Research (@GoogleResearch)",
   "description": "We are thrilled to announce a complete, formally verified resolution of the symmetric q-stability conjecture for Boolean functions across the entire sharp range q ∈ [1/2, 9] and every correlation ρ ∈ [-1, 1]!\nThis was done with a variant of agent (mainly…",
-  "image": "https://cdn4.telesco.pe/file/QnMeXbK0B3j8qbyRTxYru5mY2wQTEXbgezpa1673mPhcOTapfFCVKgYkJVJTaJdG6EVDkdehG-0VB4YzctVMpS5fXc2Ax7hEtKl1zosBQAfIbsJR6uU3P0dWIbraWOYepaG1o5Z29TVY0A3AWWqT-CjD7m784J1ROHuvTnswZ7QiNKks3rNGOzeKLj15wxWvzN0N7BNZ5efiw3_I7EH4LmmoCGADIJVwZ__E89fk03jtsdgW1xl0sMe_e3rF_wz8VGQjDCBBn4ftlT8_Rq8V5gd-AHPC6yRXDnVT_1EOiF7Qsweu-vvVc3yLKp0bt6WRf85LcY9mO2KUdY_BM9_Vhw.jpg"
+  "image": "https://cdn4.telesco.pe/file/Z9BafZDl0dLCOWdVD8pbswfJTuzA8qEHaXb9jsFZjEp9vUCem8BHzv1xxM-xXNg2H6vW5mdZ1_f3JxQH6DCeYi1MYme8Uss-37ImQbvnDc0DebUxSLZeDVa-vUCPMIGJUNCn8w0xNGMfplfKm97s-3tKHQBdy29_AVGmsrQ__P6GO7-yvovuSGpgpnlVKyiAEzbWgRK4XIzIlF7am_J6iQgfj8CTq4PiqBXwPnM_IupvT8Fc9MVt8yzLydwAfsqu_2-pd96wiDZbudAQNHh81-dDA32NxgN7uG_8xJmRjWCQI8na2b8Qkn-njDayhRYY6wZ8GN6WSD6fm9x2aI4nWA.jpg"
  },
  "gholam": {
   "text": "رفیق، گوگل ریسرچ اعلام کرده محققاش با کمک ایجنت‌های هوش مصنوعی و مدل‌های Gemini 4 Neon یه مسئله بالای بیست‌ساله تو ریاضی و نظریه اطلاعات (حدس پایداری متقارن q برای توابع دودویی روی بازه ۱/۲ تا ۹) رو کامل حل کردن. طبق مقاله منتشرشده، تو این بازه توابع «دیکتاتور» (که خروجی‌شون فقط به یه ورودی وابسته‌ست) حالت حدی رو می‌سازن و به این ترتیب حدس‌های قدیمی موسل-اودانل و لی یو هم بسته شده. کل این اثبات هم بدون هیچ میان‌بری توی ابزار Lean 4 به‌صورت ماشینی بررسی و کدهاش متن‌باز منتشر شده. 🧠",
@@ -142,5 +142,5 @@
    "علم"
   ]
  },
- "updated": "2026-12-15T16:43:37+00:00"
+ "updated": "2026-12-15T22:54:02+00:00"
 }

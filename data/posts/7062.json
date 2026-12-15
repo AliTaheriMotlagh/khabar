@@ -19,46 +19,6 @@
   "text": "رفقا، گوگل دیپ‌مایند مدل موسیقی جدیدش یعنی Lyria 4 رو معرفی کرده که قراره مثل یه همکار استودیویی عمل کنه 🎵. به گفته گوگل، این مدل ساختار آهنگ رو از قبل می‌چینه و می‌ذاره با صدای ضبط‌شده خودتون کار رو شروع کنید، فقط یه تیکه یا ساز خاص رو بدون خراب شدن بقیه آهنگ تغییر بدید، سبک رو عوض کنید یا ترانه رو با حفظ ملودی به زبان‌های دیگه ترجمه کنید. عرضه‌ش هم توی ابزارهایی مثل Google AI Studio، یوتیوب شورتس و جمنای (برای کاربران Ultra) شروع شده، هرچند خود تیم سازنده می‌گه توی ریزه‌کاری‌های میکس شلوغ و تلفظ بعضی زبان‌ها هنوز جا برای بهتر شدن داره.",
   "date": "2026-12-15T18:22:08+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/OfficialLoganK/status/2132899753675628698",
-   "domain": "x.com",
-   "author": {
-    "name": "Logan Kilpatrick",
-    "handle": "OfficialLoganK",
-    "avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg"
-   },
-   "text": "Today we are rolling out Lyria 4, our new music model which we designed to be a collaborator, coming natively with:\n\n- music understanding\n- audio references (5-20 seconds)\n- section editing\n- stem editing\n- genere swap\n- music translation\n\nAvailable via the API: https://ai.studio/lyria",
-   "date": 1797357903,
-   "media": [],
-   "links": [
-    "https://ai.studio/lyria"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/new_music?model%3Dlyria-4&followup=https://aistudio.google.com/new_music?model%3Dlyria-4&ltmpl=aistudio&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-936114306:1797359518815669",
-   "domain": "accounts.google.com",
-   "title": "Sign in - Google Accounts",
-   "description": null,
-   "image": null,
-   "site": "accounts.google.com"
-  }
- ],
- "article": {
-  "title": "گوگل دیپ‌مایند مدل موسیقی جدیدش یعنی Lyria 4 رو معرفی کرده که قراره مثل یه همکار استودیویی عمل کنه 🎵",
-  "source_title": "Today we are rolling out Lyria 4, our new music model which we designed to be a collaborator, coming natively with:",
-  "body": [
-   "گوگل دیپ‌مایند مدل موسیقی جدیدش یعنی Lyria 4 رو معرفی کرده که قراره مثل یه همکار استودیویی عمل کنه 🎵. به گفته گوگل، این مدل ساختار آهنگ رو از قبل می‌چینه و می‌ذاره با صدای ضبط‌شده خودتون کار رو شروع کنید، فقط یه تیکه یا ساز خاص رو بدون خراب شدن بقیه آهنگ تغییر بدید، سبک رو عوض کنید یا ترانه رو با حفظ ملودی به زبان‌های دیگه ترجمه کنید. عرضه‌ش هم توی ابزارهایی مثل Google AI Studio، یوتیوب شورتس و جمنای (برای کاربران Ultra) شروع شده، هرچند خود تیم سازنده می‌گه توی ریزه‌کاری‌های میکس شلوغ و تلفظ بعضی زبان‌ها هنوز جا برای بهتر شدن داره."
-  ],
-  "why": null,
-  "tags": [
-   "صدا و موسیقی",
-   "گوگل"
-  ]
- },
- "updated": "2026-12-15T18:31:59+00:00",
  "ai": {
   "title": "گوگل دیپ‌مایند مدل موسیقی Lyria 4 را به عنوان همکار استودیویی معرفی کرد",
   "short": "مدل موسیقی Lyria 4 گوگل",
@@ -154,5 +114,45 @@
    "src": "c6e9beafb121",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/OfficialLoganK/status/2132899753675628698",
+   "domain": "x.com",
+   "author": {
+    "name": "Logan Kilpatrick",
+    "handle": "OfficialLoganK",
+    "avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg"
+   },
+   "text": "Today we are rolling out Lyria 4, our new music model which we designed to be a collaborator, coming natively with:\n\n- music understanding\n- audio references (5-20 seconds)\n- section editing\n- stem editing\n- genere swap\n- music translation\n\nAvailable via the API: https://ai.studio/lyria",
+   "date": 1797357903,
+   "media": [],
+   "links": [
+    "https://ai.studio/lyria"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/new_music?model%3Dlyria-4&followup=https://aistudio.google.com/new_music?model%3Dlyria-4&ltmpl=aistudio&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-936114306:1797359518815669",
+   "domain": "accounts.google.com",
+   "title": "Sign in - Google Accounts",
+   "description": null,
+   "image": null,
+   "site": "accounts.google.com"
+  }
+ ],
+ "article": {
+  "title": "گوگل دیپ‌مایند مدل موسیقی جدیدش یعنی Lyria 4 رو معرفی کرده که قراره مثل یه همکار استودیویی عمل کنه 🎵",
+  "source_title": "Today we are rolling out Lyria 4, our new music model which we designed to be a collaborator, coming natively with:",
+  "body": [
+   "گوگل دیپ‌مایند مدل موسیقی جدیدش یعنی Lyria 4 رو معرفی کرده که قراره مثل یه همکار استودیویی عمل کنه 🎵. به گفته گوگل، این مدل ساختار آهنگ رو از قبل می‌چینه و می‌ذاره با صدای ضبط‌شده خودتون کار رو شروع کنید، فقط یه تیکه یا ساز خاص رو بدون خراب شدن بقیه آهنگ تغییر بدید، سبک رو عوض کنید یا ترانه رو با حفظ ملودی به زبان‌های دیگه ترجمه کنید. عرضه‌ش هم توی ابزارهایی مثل Google AI Studio، یوتیوب شورتس و جمنای (برای کاربران Ultra) شروع شده، هرچند خود تیم سازنده می‌گه توی ریزه‌کاری‌های میکس شلوغ و تلفظ بعضی زبان‌ها هنوز جا برای بهتر شدن داره."
+  ],
+  "why": null,
+  "tags": [
+   "صدا و موسیقی",
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-15T22:54:02+00:00"
 }
