@@ -53,5 +53,24 @@
    "متا"
   ]
  },
- "updated": "2026-12-15T20:15:30+00:00"
+ "updated": "2026-12-15T20:15:30+00:00",
+ "ai": {
+  "title": "OpenAI تراشه اختصاصی Jalapeño را معرفی کرد: ۱۷ برابر بازدهی انویدیا",
+  "short": "تراشه Jalapeño OpenAI",
+  "topics": [
+   "تراشه",
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "30f392a48741",
+  "en": {
+   "title": "OpenAI submits first in-house AI chip to agentic inference benchmark",
+   "short": "OpenAI submits first in-house AI chip to benchmark",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7d596a01f925"
+  }
+ }
 }
