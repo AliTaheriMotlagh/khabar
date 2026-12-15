@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "69ab4587ccbc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Skydive",
+     "tone": "accent",
+     "at": "Skydive"
+    },
+    {
+     "kind": "chip",
+     "text": "سرعت باورنکردنی",
+     "tone": "ok",
+     "at": "باورنکردنی"
+    },
+    {
+     "kind": "chip",
+     "text": "درک فارسی",
+     "tone": "ok",
+     "at": "فارسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "درخواست ایده",
+     "sub": "از مخاطبان",
+     "icon": "user",
+     "at": "مخاطباش"
+    },
+    {
+     "kind": "box",
+     "text": "ویدیوی دموی",
+     "sub": "دو دقیقه‌ای",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "دموی"
+    },
+    {
+     "kind": "box",
+     "text": "نتیجه نهایی",
+     "tone": "ok",
+     "at": "بسازه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "یه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بسازه"
+    }
+   ]
+  }
+ ]
+}
