@@ -49,5 +49,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-15T19:17:39+00:00"
+ "updated": "2026-12-15T19:17:39+00:00",
+ "ai": {
+  "title": "قیمت رم‌های سرور DDR5 حدود ۴۰ درصد از سقفش افت کرده",
+  "short": "قیمت DDR5 ۴۰ درصد افت کرد",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a654289919d9",
+  "en": {
+   "title": "Server DDR5 spot prices fall 40% from peak",
+   "short": "Server DDR5 spot prices down 40%",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0d512b1127df"
+  }
+ }
 }
