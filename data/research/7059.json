@@ -1,0 +1,68 @@
+{
+ "coverage": [
+  {
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog",
+   "site": "NVIDIA Developer",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5",
+   "date": "2026-12-15T16:03:14+00:00"
+  },
+  {
+   "title": "NVIDIA releases an open AI model for agents’ routine decisions",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEtOejF3dzZ2azYxc0hiUndfMldvamJwWGNvLWFRTUVaZUdMb1FpVGZOdVctM2RnUEt0OVhzSjBqd1VXRjZvUDNJYkFTQmlWN3ZtaWg2b1ByMHJmWGI0UGVPYXZweWUxREZpNnBNTGQ4Q0tLdW9nbEJuYnh5WjRXbkFVa3RZY2pVZ1NNdExBd1NwYUhBc0xIdng1UQ?oc=5",
+   "date": "2026-12-15T16:29:06+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "downloads": 939,
+   "likes": 18,
+   "task": "feature-extraction"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  },
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T16:53:42+00:00",
+ "q": "Introducing NVIDIA Nemotron 3.5 Decision an open 8B model for the decisions inside your",
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری آمریکایی است که دفتر مرکزی آن در سانتا کلارا قرار دارد، و هاگینگ فیس یک شرکت آمریکایی در منهتن است که ابزارهای محاسباتی برای یادگیری ماشین توسعه می‌دهد.",
+  "questions": [
+   {
+    "q": "مدل Nemotron 3.5 Decision دقیقاً چگونه در چرخه تصمیم‌گیری ایجنت‌ها عمل می‌کند؟",
+    "search": "Nemotron 3.5 Decision agent workflow mechanism"
+   },
+   {
+    "q": "نتایج بنچمارک EXO Labs برای این مدل در مقایسه با مدل‌های مشابه چه بوده است؟",
+    "search": "Nemotron 3.5 Decision EXO Labs benchmark results"
+   },
+   {
+    "q": "چگونه می‌توان این مدل متن‌باز را برای کاربردهای تخصصی شخصی‌سازی کرد؟",
+    "search": "Nemotron 3.5 Decision fine-tuning guide"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "d71b6c34ee29"
+ }
+}

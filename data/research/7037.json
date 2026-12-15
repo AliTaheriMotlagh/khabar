@@ -20,7 +20,7 @@
   {
    "id": "hpcai-tech/Open-Sora-v2",
    "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2",
-   "downloads": 7601,
+   "downloads": 7613,
    "likes": 193,
    "task": "text-to-video"
   }
@@ -42,9 +42,11 @@
   }
  ],
  "v": 1,
- "at": "2026-12-15T00:43:53+00:00",
+ "at": "2026-12-15T16:55:11+00:00",
  "q": "Former OpenAI researcher Ruochen Wang returns to China",
- "errors": [],
+ "errors": [
+  "coverage"
+ ],
  "brief": {
   "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که در سال ۲۰۲۲ مدل چت‌جی‌پی‌تی را منتشر کرد و هدف آن توسعه هوش مصنوعی دوستانه برای بشریت است.",
   "questions": [

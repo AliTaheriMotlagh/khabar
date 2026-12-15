@@ -7,7 +7,7 @@
   {
    "id": "kkt94/Llama-V-JEPA-LM-Qwen3-8B",
    "url": "https://huggingface.co/kkt94/Llama-V-JEPA-LM-Qwen3-8B",
-   "downloads": 6006,
+   "downloads": 6210,
    "likes": 12,
    "task": "video-text-to-text"
   }
@@ -22,9 +22,11 @@
   }
  ],
  "v": 1,
- "at": "2026-12-15T05:19:06+00:00",
+ "at": "2026-12-15T16:55:04+00:00",
  "q": "这条推文今天在我的各大researcher群里都传遍了",
- "errors": [],
+ "errors": [
+  "coverage"
+ ],
  "brief": {
   "background": "یان لی‌کان، دانشمند اهل فرانسه و برنده جایزه تورینگ در سال ۲۰۱۸، از پیشگامان حوزه یادگیری عمیق است که اخیراً معماری JEPA را به عنوان یک رویکرد نوین برای هوش مصنوعی چندوجهی معرفی کرده است.",
   "questions": [

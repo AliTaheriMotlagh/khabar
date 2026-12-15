@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "fc84c20e2a1d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Nemotron 3.5 Decision",
+     "tone": "accent",
+     "at": "Nemotron"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "تصمیم‌گیری",
+     "at": "تصمیم‌گیری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزینه‌ها",
+     "sub": "آره یا نه",
+     "icon": "doc",
+     "at": "گزینه‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "احتمال هر کدوم",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "احتمال"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار هوشمند",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "دستیار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌ده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "هوشمنده"
+    }
+   ]
+  }
+ ]
+}
