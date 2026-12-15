@@ -1,0 +1,81 @@
+{
+ "v": 1,
+ "src": "3dbc28b51c28",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴۳ هزار",
+     "sub": "ایجنت فعال",
+     "tone": "ok",
+     "at": "۴۳"
+    },
+    {
+     "kind": "stamp",
+     "text": "تسریع پژوهش",
+     "tone": "ok",
+     "at": "تسریع"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۵۰۰ برابر",
+     "sub": "ساعت کاری",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "۵۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "۴۳ هزار ایجنت",
+     "sub": "هم‌زمان",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "۴۳"
+    },
+    {
+     "kind": "box",
+     "text": "۵۳۰۰ کارمند",
+     "sub": "کنار ایجنت‌ها",
+     "icon": "user",
+     "at": "۵۳۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "۹۹ درصد پیام‌ها",
+     "sub": "به ایجنت‌ها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۹۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ایجنت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کارمند"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "پیام‌ها"
+    }
+   ]
+  }
+ ]
+}
