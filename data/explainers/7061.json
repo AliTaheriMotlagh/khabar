@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "d9e64e039835",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "AINORO",
+     "tone": "accent",
+     "at": "AINORO"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایشگاه واقعی",
+     "sub": "تست ایده‌ها",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "آزمایشگاه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "API یا MCP",
+     "sub": "سفارش آزمایش",
+     "icon": "code",
+     "at": "API"
+    },
+    {
+     "kind": "box",
+     "text": "ربات‌ها",
+     "sub": "انجام کار",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "ربات‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "چک خطا",
+     "sub": "قبل اجرا",
+     "icon": "bolt",
+     "at": "خطا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "انجامش"
+    },
+    {
+     "do": "check",
+     "target": 3,
+     "at": "چک"
+    }
+   ]
+  }
+ ]
+}
