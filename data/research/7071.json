@@ -1,0 +1,49 @@
+{
+ "coverage": [
+  {
+   "title": "Google launches Gemini Decision 2 with a 13-point Decision Index gain",
+   "site": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-launches-gemini-decision-2/",
+   "date": "2026-12-15T14:17:00+00:00"
+  },
+  {
+   "title": "Google Releases Gemini Decision 2 for Probability-Based AI Decisions",
+   "site": "Unite.AI",
+   "url": "https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
+   "date": "2026-12-15T14:28:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T22:47:45+00:00",
+ "q": "Google introduces Gemini Decision 2 with native multimodal support",
+ "errors": [],
+ "brief": {
+  "background": "گوگل یک شرکت فناوری اطلاعات آمریکایی و چندملیتی است که خدمات آن شامل جستجوی اینترنتی، رایانش ابری و توسعه سیستم‌عامل می‌شود و یکی از شرکت‌های تابع گروه آلفابت محسوب می‌گردد.",
+  "questions": [
+   {
+    "q": "آیا مدل Gemini Decision 2 برای کاربرانی که دسترسی به Google AI Studio ندارند نیز در دسترس است؟",
+    "search": "Gemini Decision 2 availability outside Google AI Studio"
+   },
+   {
+    "q": "کاربردهای عملی مدل Gemini Decision 2 در پردازش ویدئو و صدا چه مواردی هستند؟",
+    "search": "Gemini Decision 2 practical use cases video audio"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "9e908fbbd227"
+ }
+}
