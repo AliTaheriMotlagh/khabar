@@ -51,5 +51,23 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-15T22:37:39+00:00"
+ "updated": "2026-12-15T22:37:39+00:00",
+ "ai": {
+  "title": "گوگل مدل Gemini Decision 2 را معرفی کرد: پاسخ بله‌خیر به ویدئو و صدا در ۱۲۰ میلی‌ثانیه",
+  "short": "Gemini Decision 2 گوگل",
+  "topics": [
+   "گوگل"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "38d772f56fde",
+  "en": {
+   "title": "Google introduces Gemini Decision 2 with native multimodal support",
+   "short": "Gemini Decision 2 launched with multimodal support",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0d690619c613"
+  }
+ }
 }
