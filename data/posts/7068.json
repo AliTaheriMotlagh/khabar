@@ -51,5 +51,21 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-15T19:39:57+00:00"
+ "updated": "2026-12-15T19:39:57+00:00",
+ "ai": {
+  "title": "کره جنوبی سهمیه رایگان هوش مصنوعی و دستیار هوشمند را به شهروندان داد",
+  "short": "یارانه هوش مصنوعی در کره",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "3f05f9c2eadc",
+  "en": {
+   "title": "South Korea Gives 51 Million Citizens Free AI Tokens and Agents",
+   "short": "South Korea offers free AI tokens to all citizens",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c1b48d054920"
+  }
+ }
 }
