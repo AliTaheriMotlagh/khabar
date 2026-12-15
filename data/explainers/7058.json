@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "48976b6f775d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "beffjezos",
+     "tone": "accent",
+     "at": "beffjezos"
+    },
+    {
+     "kind": "chip",
+     "text": "مهندس نرم‌افزار",
+     "at": "مهندس"
+    },
+    {
+     "kind": "stamp",
+     "text": "سال ۲۰۲۶",
+     "tone": "ok",
+     "at": "۲۰۲۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ویدئو"
+    },
+    {
+     "kind": "box",
+     "text": "زاویه دید",
+     "sub": "درجه‌یک",
+     "icon": "user",
+     "tone": "accent",
+     "at": "زاویه"
+    },
+    {
+     "kind": "stamp",
+     "text": "نامشخص",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "نشون"
+    }
+   ]
+  }
+ ]
+}
