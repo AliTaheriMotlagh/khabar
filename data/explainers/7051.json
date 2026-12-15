@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "b326e0b77ebb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "کنترل فناوری",
+     "at": "کنترل"
+    },
+    {
+     "kind": "stamp",
+     "text": "درک انسان",
+     "tone": "ok",
+     "at": "انسان"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حدومرز توان",
+     "sub": "برای هوش مصنوعی",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "حدومرزی"
+    },
+    {
+     "kind": "box",
+     "text": "مسئولیت ایمنی",
+     "sub": "دست آدم‌ها",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "مسئولیت"
+    },
+    {
+     "kind": "box",
+     "text": "تصمیم‌گیری",
+     "sub": "پژوهش",
+     "icon": "user",
+     "at": "تصمیم‌گیری"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نگه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "دست"
+    }
+   ]
+  }
+ ]
+}
