@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "d60f1765263e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "خنثی‌سازی",
+     "tone": "ok",
+     "at": "خنثی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پلتفرم‌های متا",
+     "sub": "جذب کارجو",
+     "icon": "globe",
+     "at": "متا"
+    },
+    {
+     "kind": "box",
+     "text": "وعده شغل غیرنظامی",
+     "sub": "حقوق بالا",
+     "icon": "money",
+     "tone": "bad",
+     "at": "شغل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "خط مقدم",
+     "sub": "جنگ اوکراین",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "خط"
+    },
+    {
+     "kind": "box",
+     "text": "مدیریت با هوش مصنوعی",
+     "sub": "ردیابی قربانی",
+     "icon": "code",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "جذب"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بفرسته"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "استفاده"
+    }
+   ]
+  }
+ ]
+}
