@@ -11,12 +11,25 @@
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wal9FeTJPVERWQ2xlVkpnWUdIZWV3azNHQlhJUHZ6X0VHOXBPV1oxRi12akNRU1d0T3QtU0tvTVNZcXMyMXRjc3NTTzV5UWxPd0VuOGR5MGo4SmoxSWpLbF9fZmdZVVY3ZFhhWUgyVkdndmlIdXc?oc=5",
    "date": "2026-12-14T03:35:00+00:00"
+  },
+  {
+   "title": "OpenAI Teases Livestream After GPT-6.3 Astra Release",
+   "site": "Peradaban.id",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKLUxiOGtzeVBuSHFOSEFhWE5rcnA5djA1OEJQSzlndktwRk1LOHB6V19odlEzclhsVVpiQ3d4WWdEU3lPWFplSHJ2TmFrNVdxOGdraWFMc1Y5Y1Q2SFE?oc=5",
+   "date": "2026-12-14T20:09:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [
+  {
+   "id": "crosbylegal/gpt-6.3-astra",
+   "url": "https://huggingface.co/crosbylegal/gpt-6.3-astra",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  },
   {
    "id": "PreTrainBench/gpt-6.2-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.2-astra-seed1",
@@ -28,7 +41,7 @@
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "downloads": 1102288,
-   "likes": 582,
+   "likes": 583,
    "task": "image-text-to-text"
   }
  ],
@@ -42,7 +55,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-14T15:23:50+00:00",
+ "at": "2026-12-15T00:43:59+00:00",
  "q": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1 highest measured",
  "errors": [],
  "brief": {

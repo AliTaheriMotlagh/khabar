@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+   "site": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
+   "date": "2026-12-14T21:07:22+00:00"
+  },
+  {
    "title": "DeepSeek V4.1 Flash Update Brings Computer Use, Faster Agents",
    "site": "SQ Magazine",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjaTBQRHB4Sk5reWoxS1RtRjJPMUMwZHZTTzZjQ01RZDdZaENvYnYxUFgydHppaUQzTGI4ODhEMTJWZk9LR3RvY0Y4R2xDQlcwV29BbDBpOFVsZVRGdXQ3cDVLendER2tVM1l5eHRncWk?oc=5",
@@ -13,8 +19,14 @@
    "date": "2026-12-14T15:11:55+00:00"
   },
   {
+   "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5",
+   "date": "2026-12-14T17:32:37+00:00"
+  },
+  {
    "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-   "site": "Bloomberg",
+   "site": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
    "date": "2026-12-14T13:49:09+00:00"
   },
@@ -33,7 +45,7 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "downloads": 0,
-   "likes": 1192,
+   "likes": 1969,
    "task": "image-text-to-text"
   }
  ],
@@ -61,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-14T15:22:24+00:00",
+ "at": "2026-12-15T00:43:49+00:00",
  "q": "DeepSeek-V4.1-Flash-1214 is here More autonomy. Less effort.",
  "errors": [],
  "brief": {
