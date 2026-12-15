@@ -1,0 +1,68 @@
+{
+ "id": 7063,
+ "url": "https://t.me/dlmehr/7063",
+ "date": "2026-12-15T18:23:23+00:00",
+ "text": "https://fxtwitter.com/clementdelangue/status/2132859833208434885?a=GVbd_eyE389wonbynR4&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "a6516028695f",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/clementdelangue/status/2132859833208434885?a=GVbd_eyE389wonbynR4&s=52",
+  "site": "FxTwitter",
+  "title": "clem 🤗 (@ClementDelangue)",
+  "description": "Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!\nAnthropic spends its days pushing the frontier on the scariest corners of AI: cyber, recursive self improvement, bio wet labs. So when he says \"AI is dangerous\", what…",
+  "image": "https://cdn4.telesco.pe/file/CEpnuNL1QZwxuuqp15r16WlpAWxRVCiuN7de2W_-H7x9CIbVqYHTCl5teO4_oLcyhLoFpGcQreMW2Rd0yP1t80HkR8pWZDbtBLn7rHrpjVh0vB76vEWKx9ja7CfCpDBeTDDTp9r5LbjpkEC3ZgEk9QQGzzc2z3og4g0X0As01xKV3Xj5X15oYpHbF3RhlZs7dVqy3IBPNG7gnL71cME2zGsJWJCjx66JmUqqNI9nVvQttMzT3UCzS1rman55dBrzagx9oAdUqCUca0h4XHcszlt1dXFO7Pdcte0JyapwLIFYac67A4KUIVBZdwplr12d8B_oZP0ZHbZOoJ_QIA43ZA.jpg"
+ },
+ "gholam": {
+  "text": "کلمنت دلانگ به حرف داریو درباره خطرناک بودن هوش مصنوعی واکنش نشون داده و می‌گه چون آنتروپیک سراغ بخش‌های پرریسک می‌ره، همه‌چیز رو خطرناک می‌بینه؛ مثل اسلحه‌سازی که بگه فلز خطرناکه و ساختن پل باهاش رو یادش بره. به گفته اون بیشتر پروژه‌های هوش مصنوعی کم‌خطر و کاربردی‌ان؛ مثل مدل هواشناسی WeatherNext 2 از گوگل دیپ‌مایند که طبق بلاگ هاگینگ‌فیس با کد باز به کتابخونه Transformers اضافه شده. این مدل برعکس روش‌های قدیمی ابرکامپیوتر نمی‌خواد، نسخه سبکش حتی روی یه کارت گرافیک یا CPU هم اجرا می‌شه، به‌جای یه حدس تکی چند سناریوی احتمالی می‌ده و با یه تنظیم سبک تونستن پیش‌بینی ارتفاع موج دریا رو هم بهش اضافه کنن. 🌦️\n--داش غلام\n\nخیلی طولانی بود؛ نخوندم: کلمنت دلانگ در واکنش به گفته داریو درباره خطر هوش مصنوعی گفت تمرکز آنتروپیک بر بخش‌های پرریسک باعث این نگاه شده و با اشاره به مدل هواشناسی WeatherNext 2 افزود بیشتر این پروژه‌ها کم‌خطر و کاربردی‌اند.",
+  "date": "2026-12-15T18:24:12+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ClementDelangue/status/2132859833208434885",
+   "domain": "x.com",
+   "author": {
+    "name": "clem 🤗",
+    "handle": "ClementDelangue",
+    "avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_200x200.png"
+   },
+   "text": "Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!\n\nAnthropic spends its days pushing the frontier on the scariest corners of AI: cyber, recursive self improvement, bio wet labs. So when he says \"AI is dangerous\", what he means is \"Anthropic's AI is dangerous\". It's like a weapons manufacturer saying \"metal is dangerous\", forgetting that metal is used not only to build weapons but also to build bridges.\n\nMost of AI looks nothing like what Anthropic is doing! The 20M builders on @huggingface ship useful, mundane, low risk things in the open every day. \n\nToday's example: WeatherNext 2 is now in Transformers. The first weather forecasting model in the library.\n- Open weights, Apache 2.0 code\n- Global ensemble forecasts out to 15 days\n- Mini version runs on a single GPU, even a CPU\n- LoRA fine-tune on ~4% of params and it predicts ocean waves\n- On Hurricane Milton it gives you the odds of dangerous winds, not one guess\n\nNobody is building a bioweapon with a hurricane forecast. Some AI is dangerous. Most AI is weather\n\nFull blogpost here: https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+   "date": 1797348385,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZlvDb6WkAAawk2.jpg?name=orig",
+     "ratio": 0.6475
+    }
+   ],
+   "links": [
+    "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+   "domain": "huggingface.co",
+   "title": "Forecasting weather with 🤗 Transformers",
+   "description": "A Blog post by Hugging Face on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a2f0f8a8aec62a63aae7447/Bho7MvgNqgYq2rY4jvquo.png",
+   "site": "huggingface.co"
+  }
+ ],
+ "article": {
+  "title": "کلمنت دلانگ به حرف داریو درباره خطرناک بودن هوش مصنوعی واکنش نشون داده و می‌گه چون آنتروپیک سراغ بخش‌های پرریسک می‌ره، همه‌چیز رو خطرناک می‌بینه",
+  "source_title": "Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!",
+  "body": [
+   "کلمنت دلانگ به حرف داریو درباره خطرناک بودن هوش مصنوعی واکنش نشون داده و می‌گه چون آنتروپیک سراغ بخش‌های پرریسک می‌ره، همه‌چیز رو خطرناک می‌بینه؛ مثل اسلحه‌سازی که بگه فلز خطرناکه و ساختن پل باهاش رو یادش بره. به گفته اون بیشتر پروژه‌های هوش مصنوعی کم‌خطر و کاربردی‌ان؛ مثل مدل هواشناسی WeatherNext 2 از گوگل دیپ‌مایند که طبق بلاگ هاگینگ‌فیس با کد باز به کتابخونه Transformers اضافه شده. این مدل برعکس روش‌های قدیمی ابرکامپیوتر نمی‌خواد، نسخه سبکش حتی روی یه کارت گرافیک یا CPU هم اجرا می‌شه، به‌جای یه حدس تکی چند سناریوی احتمالی می‌ده و با یه تنظیم سبک تونستن پیش‌بینی ارتفاع موج دریا رو هم بهش اضافه کنن. 🌦️",
+   "--داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: کلمنت دلانگ در واکنش به گفته داریو درباره خطر هوش مصنوعی گفت تمرکز آنتروپیک بر بخش‌های پرریسک باعث این نگاه شده و با اشاره به مدل هواشناسی WeatherNext 2 افزود بیشتر این پروژه‌ها کم‌خطر و کاربردی‌اند.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-15T18:31:57+00:00"
+}
