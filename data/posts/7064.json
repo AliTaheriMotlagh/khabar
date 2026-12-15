@@ -58,5 +58,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-15T18:54:13+00:00"
+ "updated": "2026-12-15T18:54:13+00:00",
+ "ai": {
+  "title": "ایجنت‌های کلود در آنتروپیک: ۴۳ هزار دستیار فعال برای تسریع پژوهش‌ها",
+  "short": "۴۳ هزار ایجنت در آنتروپیک",
+  "topics": [
+   "آنتروپیک",
+   "ایجنت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c1c2a60acf15",
+  "en": {
+   "title": "Anthropic researchers work with up to 10 AI agents at once",
+   "short": "Anthropic researchers use up to 10 AI agents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4a1c856223a4"
+  }
+ }
 }
