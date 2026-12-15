@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "611a3a037a8e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "مکالمه صوتی",
+     "tone": "ok",
+     "at": "صوتی"
+    },
+    {
+     "kind": "chip",
+     "text": "کاربران حرفه‌ای",
+     "at": "حرفه‌ای"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دکمه موج صدا",
+     "icon": "bolt",
+     "at": "موج"
+    },
+    {
+     "kind": "box",
+     "text": "دستور صوتی",
+     "sub": "چی بسازه یا عوض کنه",
+     "icon": "code",
+     "tone": "accent",
+     "at": "می‌گی"
+    },
+    {
+     "kind": "box",
+     "text": "پاسخ صوتی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جواب"
+    },
+    {
+     "kind": "box",
+     "text": "محیط کاری",
+     "icon": "code",
+     "at": "کاریت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌زنی"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "می‌فرسته"
+    }
+   ]
+  }
+ ]
+}
