@@ -1,0 +1,69 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems",
+   "site": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDJEMW9tWFZNLVlQU0dRMGRENUVyT0QxQTExOURUUFZRYTIyQ1ozbWprclRLRlpRQ2FJaEFZTzBtODJtTXp2NkFfT1I4Y2hhWGhJVFlDODZHek9WWDlJV1FZZjlIekV2VHFlRHFCNVRGbk5lZ3drSFBYTWxDWWFlMEs4Si1wZUJvTFZWZ0M5VnZpM0R6cHZXSXd3SGVoUy1tejVWRGxyd2kwMzkyUGpuTHRwY1NrYlRvVXkwS05mMkkyMENHMkJ4YXZSRG9vd0FhVk95Uw?oc=5",
+   "date": "2026-12-11T06:59:07+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "weathernext-community/weathernext2",
+   "url": "https://huggingface.co/weathernext-community/weathernext2",
+   "downloads": 355,
+   "likes": 9,
+   "task": "other"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "داریو آمودی",
+   "lang": "fa",
+   "title": "داریو آمودی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%DB%8C%D9%88_%D8%A2%D9%85%D9%88%D8%AF%DB%8C",
+   "text": "داریو آمودی (انگلیسی: Dario Amodei؛ زادهٔ ۱۹۸۳) پژوهشگر و کارآفرین آمریکایی در حوزه هوش مصنوعی است. او یکی از بنیان‌گذاران و مدیرعامل شرکت آنتروپیک است که سری مدل‌های زبانی بزرگ پیشرو به نام کلاد را توسعه داده است."
+  },
+  {
+   "name": "مارک زاکربرگ",
+   "lang": "fa",
+   "title": "مارک زاکربرگ",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%DA%A9_%D8%B2%D8%A7%DA%A9%D8%B1%D8%A8%D8%B1%DA%AF",
+   "text": "مارک اِلیوت زاکِربِرگ (انگلیسی: Mark Elliot Zuckerberg؛ زادهٔ ۱۴ مهٔ ۱۹۸۴) تاجر و برنامه‌نویس آمریکایی است که به‌عنوان یکی از مؤسسان شبکه اجتماعی فیس‌بوک و شرکت مادر آن، متا پلتفرمز شناخته می‌شود."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T18:48:26+00:00",
+ "q": "Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't",
+ "errors": [],
+ "brief": {
+  "background": "داریو آمودی بنیان‌گذار و مدیرعامل شرکت آنتروپیک است که مدل‌های زبانی بزرگی به نام کلود توسعه داده است. مارک زاکربرگ نیز بنیان‌گذار متا پلتفرمز است. این دو نفر اخیراً درباره خطرات هوش مصنوعی بحث کرده‌اند.",
+  "questions": [
+   {
+    "q": "مدل WeatherNext 2 دقیقاً چه کاربردهایی در صنعت هواشناسی دارد؟",
+    "search": "WeatherNext 2 Google DeepMind use cases"
+   },
+   {
+    "q": "چرا مدل‌های زبانی بزرگ برای پیش‌بینی هواشناسی مناسب‌تر از ابرکامپیوترهای سنتی هستند؟",
+    "search": "LLM vs supercomputer weather forecasting"
+   },
+   {
+    "q": "آیا مدل‌های هواشناسی جدید نیاز به سخت‌افزار قدرتمندتری نسبت به گذشته دارند؟",
+    "search": "WeatherNext 2 hardware requirements CPU GPU"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ad198d511036"
+ }
+}
