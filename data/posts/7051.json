@@ -57,5 +57,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-15T00:28:31+00:00"
+ "updated": "2026-12-15T00:28:31+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی: برای کنترل فناوری باید درک انسان را حفظ کرد",
+  "short": "اوپن‌ای‌آی و کنترل AI",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "73dfab424263",
+  "en": {
+   "title": "OpenAI outlines plan to keep AI research under human direction",
+   "short": "OpenAI plans to keep AI under human direction",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "09e2b3252655"
+  }
+ }
 }
