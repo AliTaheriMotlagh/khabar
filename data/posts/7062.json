@@ -58,5 +58,24 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-15T18:31:59+00:00"
+ "updated": "2026-12-15T18:31:59+00:00",
+ "ai": {
+  "title": "گوگل دیپ‌مایند مدل موسیقی Lyria 4 را به عنوان همکار استودیویی معرفی کرد",
+  "short": "مدل موسیقی Lyria 4 گوگل",
+  "topics": [
+   "گوگل",
+   "صدا و موسیقی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e4aeee661dd8",
+  "en": {
+   "title": "Lyria 4 music model adds audio references and stem editing",
+   "short": "Lyria 4 adds audio references and stem editing",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8e7dc9f5077c"
+  }
+ }
 }
