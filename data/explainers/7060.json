@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "c8af968c1ef0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mirendil",
+     "tone": "accent",
+     "at": "میرندیل"
+    },
+    {
+     "kind": "box",
+     "text": "صندوق پیر",
+     "sub": "سرمایه‌گذار",
+     "icon": "money",
+     "at": "پیر"
+    },
+    {
+     "kind": "stamp",
+     "text": "۵ میلیارد دلار",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پژمان"
+    },
+    {
+     "kind": "box",
+     "text": "تارا",
+     "sub": "۱۸ ساله",
+     "icon": "user",
+     "tone": "accent",
+     "at": "تارا"
+    },
+    {
+     "kind": "box",
+     "text": "MIT",
+     "sub": "تحصیل",
+     "icon": "globe",
+     "at": "MIT"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تارا"
+    }
+   ]
+  }
+ ]
+}

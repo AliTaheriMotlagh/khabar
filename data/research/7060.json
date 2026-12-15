@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "پیر",
+   "lang": "en",
+   "title": "Custom Ink",
+   "url": "https://en.wikipedia.org/wiki/Custom_Ink",
+   "text": "Custom Ink is an American online retail company headquartered in Fairfax, Virginia, that makes custom clothing and other items such as t-shirts, sweatshirts, bags, and tech accessories."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T17:46:46+00:00",
+ "q": "Pejman Nozad Explains Pear's 5B Valuation Decision",
+ "errors": [],
+ "brief": {
+  "background": "استارتاپ میرندیل توسط تارا، بهنام، هارش و شایان تأسیس شده که تارا در ۱۸ سالگی از ایران به MIT مهاجرت کرده است. این شرکت پیش از این با ارزش‌گذاری ۱ میلیارد دلاری شناخته می‌شد و اکنون با حمایت صندوق پیر، ارزش خود را به ۵ میلیارد دلار رسانده است.",
+  "questions": [
+   {
+    "q": "مدل کدنویسی آموزش‌دیده توسط میرندیل چه ویژگی‌های فنی دارد؟",
+    "search": "Mirendil AI coding model technical specifications"
+   },
+   {
+    "q": "آیا مدل میرندیل در مقایسه با مدل‌های بزرگ عمومی (LLM) برتری دارد؟",
+    "search": "Mirendil model vs general LLM benchmarks"
+   },
+   {
+    "q": "آینده سرمایه‌گذاری صندوق پیر بر روی استارتاپ‌های هوش مصنوعی چیست؟",
+    "search": "Pear Capital future AI investment strategy"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "2c899251a288"
+ }
+}
