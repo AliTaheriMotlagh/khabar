@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "b4c505b42c44",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Jalapeño",
+     "tone": "accent",
+     "at": "Jalapeño"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۷ برابر",
+     "tone": "ok",
+     "at": "۱۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "SemiAnalysis",
+     "sub": "گزارش",
+     "icon": "doc",
+     "at": "SemiAnalysis"
+    },
+    {
+     "kind": "box",
+     "text": "AgentX",
+     "sub": "تست چندمرحله‌ای",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "AgentX"
+    },
+    {
+     "kind": "box",
+     "text": "Muse Spark",
+     "sub": "مدل متا",
+     "icon": "model",
+     "at": "Muse"
+    },
+    {
+     "kind": "box",
+     "text": "Vera Rubin",
+     "sub": "رقیب انویدیا",
+     "icon": "chip",
+     "tone": "bad",
+     "at": "Vera"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ثبت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "نسبت"
+    }
+   ]
+  }
+ ]
+}

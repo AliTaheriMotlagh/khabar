@@ -1,0 +1,80 @@
+{
+ "coverage": [
+  {
+   "title": "Meet Jalapeño: OpenAI’s First Custom AI Chip, Built With Broadcom",
+   "site": "Forbes",
+   "url": "https://www.forbes.com/sites/jonmarkman/2026/06/25/meet-jalapeo-openais-first-custom-ai-chip-built-with-broadcom/",
+   "date": "2026-06-25T10:58:00+00:00"
+  },
+  {
+   "title": "OpenAI says its Jalapeno AI chip delivers faster responses than rivals like Nvidia",
+   "site": "digitaltrends.com",
+   "url": "https://www.digitaltrends.com/computing/openai-says-its-jalapeno-ai-chip-delivers-faster-responses-than-rivals-like-nvidia/",
+   "date": "2026-08-25T08:24:00+00:00"
+  },
+  {
+   "title": "Our first step at defining a CPU benchmark for agentic AI — how we can measure throughput of agentic AI workloads without any GPU involved",
+   "site": "tomshardware.com",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/our-first-step-at-defining-a-cpu-benchmark-for-agentic-ai-how-we-can-measure-throughput-of-agentic-ai-workloads-without-any-gpu-involved",
+   "date": "2026-10-29T05:20:00+00:00"
+  },
+  {
+   "title": "AWS re:Invent 2026 Wrap-Up: 8 Major AI, Bedrock, OpenAI, Agentic And Partner Launches",
+   "site": "CRN",
+   "url": "https://www.crn.com/news/cloud/2026/aws-re-invent-2026-wrap-up-8-major-ai-bedrock-openai-agentic-and-partner-launches",
+   "date": "2026-12-04T07:05:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+   "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+   "downloads": 217247,
+   "likes": 271,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T20:29:44+00:00",
+ "q": "OpenAI submits first in-house AI chip to agentic inference benchmark",
+ "errors": [],
+ "brief": {
+  "background": "شرکت OpenAI یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "تراشه Jalapeño دقیقاً چگونه در بنچمارک AgentX تست شده است؟",
+    "search": "OpenAI Jalapeño chip AgentX benchmark details"
+   },
+   {
+    "q": "محدودیت برق دیتاسنترها چه تأثیری بر انتخاب تراشه‌ها دارد؟",
+    "search": "data center power constraints AI chip selection"
+   },
+   {
+    "q": "آیا مدل Muse Spark متا با تراشه‌های دیگر هم سازگار است؟",
+    "search": "Meta Muse Spark chip compatibility"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ba665aaee1f4"
+ }
+}
