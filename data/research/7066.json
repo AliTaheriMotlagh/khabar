@@ -1,0 +1,72 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 2746,
+   "likes": 37,
+   "task": "text-generation"
+  },
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-seed3",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-seed3",
+   "downloads": 31,
+   "likes": 0,
+   "task": "text-generation"
+  },
+  {
+   "id": "diablomike20/Claude-Opus-5.5",
+   "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
+   "downloads": 9522,
+   "likes": 12,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-15T19:32:11+00:00",
+ "q": "AI Models React Differently to Fake Internet Apocalypse Scenario",
+ "errors": [],
+ "brief": {
+  "background": "این خبر بر پایه‌ی یک سناریوی داستانی است که در آن پژوهشگری اینترنتی را شبیه‌سازی کرده که در سال ۲۰۲۷ بشریت از بین رفته است.",
+  "questions": [
+   {
+    "q": "آیا مدل Gemini 4 Neon در واقعیت وجود دارد؟",
+    "search": "Gemini 4 Neon real existence"
+   },
+   {
+    "q": "تفاوت عملکرد مدل‌های هوش مصنوعی در سناریوهای بقا چیست؟",
+    "search": "AI models survival scenario comparison"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a875b59b9a34"
+ }
+}

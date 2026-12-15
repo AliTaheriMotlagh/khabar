@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "e18dbbd0143b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "number",
+     "text": "۸.۱ برابر",
+     "sub": "فاصله پیشرو از معمولی",
+     "at": "۸.۱"
+    },
+    {
+     "kind": "stamp",
+     "text": "گزارش جدید"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰۲۶",
+     "sub": "سال پیش‌بینی",
+     "icon": "clock",
+     "at": "۲۰۲۶"
+    },
+    {
+     "kind": "box",
+     "text": "ایجنت‌ها",
+     "sub": "ابزارهای خودکار",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "ایجنت‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ایجنت‌ها"
+    }
+   ]
+  }
+ ]
+}
