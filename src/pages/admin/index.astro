@@ -41,8 +41,38 @@ import Icon from '../../components/Icon.astro';
       </section>
 
       <section class="st-section">
+        <h2 class="section-title">بازدیدکنندگان امروز</h2>
+        <div class="st-tiles">
+          <div class="st-tile"><small>خواننده</small><b data-adm-v="readers">…</b></div>
+          <div class="st-tile"><small>بار اول روی این دستگاه</small><b data-adm-v="new">…</b></div>
+          <div class="st-tile"><small>صفحه‌ی دیده‌شده</small><b data-adm-v="views">…</b></div>
+          <div class="st-tile"><small>ماندن هر خواننده (تقریبی)</small><b data-adm-v="time">…</b></div>
+          <div class="st-tile"><small>ربات کنارگذاشته</small><b data-adm-v="bots">…</b></div>
+        </div>
+        <p class="st-note" data-adm-v-note></p>
+      </section>
+
+      <section class="st-section">
         <h2 class="section-title">خواننده‌های هر روز (۳۰ روز)</h2>
         <div class="st-chart days" data-adm-days></div>
+        <details class="st-table">
+          <summary>جدول روزها: خواننده، تازه، صفحه، زمان، ربات</summary>
+          <table><thead><tr><th>روز</th><th>خواننده</th><th>تازه</th><th>صفحه</th><th>صفحه/خواننده</th><th>دقیقه/خواننده</th><th>ربات</th></tr></thead><tbody data-adm-days-table></tbody></table>
+        </details>
+      </section>
+
+      <section class="st-section">
+        <h2 class="section-title">بازدیدکنندگان چه کسانی‌اند (۷ روز)</h2>
+        <p class="muted">هر خواننده یک بار در روز شمرده می‌شود. کشور از روی نشانی اینترنتی است: خواننده‌ای که با فیلترشکن می‌آید، کشورِ فیلترشکن را دارد.</p>
+        <div class="adm-two">
+          <div><h3 class="adm-h3">دستگاه</h3><ol class="adm-sources" data-adm-b="device"></ol></div>
+          <div><h3 class="adm-h3">سیستم‌عامل</h3><ol class="adm-sources" data-adm-b="os"></ol></div>
+          <div><h3 class="adm-h3">مرورگر</h3><ol class="adm-sources" data-adm-b="browser"></ol></div>
+          <div><h3 class="adm-h3">کشور</h3><ol class="adm-sources" data-adm-b="country"></ol></div>
+          <div><h3 class="adm-h3">صفحه‌ی ورود</h3><ol class="adm-sources" data-adm-b="landing"></ol></div>
+          <div><h3 class="adm-h3">صفحه‌های دیده‌شده</h3><ol class="adm-sources" data-adm-b="pages"></ol></div>
+          <div><h3 class="adm-h3">ربات‌هایی که شمرده نشدند</h3><ol class="adm-sources" data-adm-b="bots"></ol></div>
+        </div>
       </section>
 
       <section class="st-section">

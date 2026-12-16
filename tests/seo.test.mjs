@@ -34,7 +34,7 @@ test('usage events: only known names, whole counts, capped; the browser and serv
   assert.deepEqual([...live.EVENTS].sort(), browser.sort());
 
   // Sent with a beat, they show on the owner's page.
-  const beat = (ev) => live.POST(new Request('https://site.test/api/live', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ guest: 'guest-events-0000000001', ev }) }));
+  const beat = (ev) => live.POST(new Request('https://site.test/api/live', { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 Mobile Safari/604.1' }, body: JSON.stringify({ guest: 'guest-events-0000000001', ev }) }));
   assert.equal((await beat({ listen: 3, share: 1 })).status, 200);
   assert.equal((await beat({ listen: 1 })).status, 200);
   const d = await (await admin.GET(new Request('https://site.test/api/admin', { headers: { authorization: 'Bearer admin-secret' } }))).json();

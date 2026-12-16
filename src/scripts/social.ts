@@ -1,7 +1,7 @@
 // Guest features backed by the /api functions: reactions, comments, live presence & visits, chat, leaderboard.
 // If the API is missing or unreachable, these parts stay hidden and the rest of the site works as usual.
 import { SITE } from '../site';
-import { $, $$, BASE, compact, esc, fmtNum, guest, hue, initial, myName, putBack, relTime, setMyName, store, takeEvents, toast } from './core';
+import { $, $$, BASE, compact, esc, fmtNum, guest, guestFirst, hue, initial, myName, putBack, relTime, setMyName, store, takeEvents, toast } from './core';
 import { award } from './game';
 
 let available = true;
@@ -61,11 +61,17 @@ function setViews(id: number, n: number) {
 async function beat(view = false) {
   const ev = takeEvents();
   try {
-    showLive(await api<Live>('live', { method: 'POST', body: { guest: guest(), post: articleId(), view, name: myName() || undefined, ...(view && { ref: visitSource() }), ...(ev && { ev }) } }));
+    const id = guest();
+    const visit = view && { ref: visitSource(), path: location.pathname, ...(guestFirst && { first: true }), ...(installed() && { app: true }) };
+    showLive(await api<Live>('live', { method: 'POST', body: { guest: id, post: articleId(), view, name: myName() || undefined, ...visit, ...(ev && { ev }) } }));
   } catch {
     putBack(ev);
   }
 }
+const installed = () => matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
+/** A crawler rendering the page (Googlebot runs its script), a headless browser (the films/podcast runs): not a reader,
+ *  so no visit, view or presence is sent (server/live.js `botOf` also refuses them by user agent). */
+const robot = () => navigator.webdriver === true || /bot\b|crawl|spider|headless|lighthouse|google-inspectiontool|preview/i.test(navigator.userAgent);
 /** Where this visit came from (counted once per reader per day, for the owner's page): a campaign's utm_source, the
  *  site that linked here, or nothing (typed, a bookmark, the installed app). Only the site's name is sent. */
 function visitSource() {
@@ -83,7 +89,7 @@ function startBeats() {
   clearInterval(beatTimer);
   beatTimer = window.setInterval(() => document.visibilityState === 'visible' && beat(), 75_000);
 }
-document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && available && beat());
+document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && available && !robot() && beat());
 
 // ---------- reactions, comment counts, view counts (one request per page) ----------
 type Engage = Record<string, { r: Record<string, number>; c: number; v: number }>;
@@ -766,5 +772,5 @@ export function initSocial() {
   loadEngage();
   loadLeaders();
   initSync();
-  beat(true).then(() => available && startBeats());
+  if (!robot()) beat(true).then(() => available && startBeats());
 }

@@ -16,10 +16,11 @@ const toprss = await import('../server/toprss.js');
 const { _memory } = await import('../server/_lib.js');
 
 let ip = 0;
+const PHONE = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 const req = (method, path, body, headers = {}) =>
   new Request(`https://site.test${path}`, {
     method,
-    headers: { 'content-type': 'application/json', 'x-forwarded-for': `10.0.0.${++ip % 250}`, ...headers },
+    headers: { 'content-type': 'application/json', 'user-agent': PHONE, 'x-forwarded-for': `10.0.0.${++ip % 250}`, ...headers },
     body: body ? JSON.stringify(body) : undefined,
   });
 const call = async (fn, ...args) => {
@@ -280,6 +281,57 @@ test('chat: post, list, limits', async () => {
     shared.push((await live.POST(req('POST', '/api/live', { guest: g, view: true }, { 'x-forwarded-for': '8.8.4.4' }))).status);
   }
   assert.ok(shared.every((s) => s < 400), 'one shared IP is not one reader');
+});
+
+test('visitors: crawlers are never readers; devices, countries, pages and time for the owner', async () => {
+  const auth = { authorization: 'Bearer admin-secret' };
+  const before = (await call(admin.GET, 'GET', '/api/admin', null, auth)).body.visitors.days.at(-1);
+  const GOOGLE = 'Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)';
+  const g = await call(live.POST, 'POST', '/api/live', { guest: 'guest-googlebot-renderer1', post: 801, view: true, path: '/p/801/' }, { 'user-agent': GOOGLE });
+  assert.equal(g.status, 200);
+  assert.equal(g.body.total, undefined, 'a crawler is not a visit');
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-headless-films-run1', post: 801, view: true }, { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36' });
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-no-agent-script01', view: true }, { 'user-agent': '' });
+  assert.equal((await call(engage.GET, 'GET', '/api/engage?ids=801')).body[801]?.v ?? 0, 0, 'nor a view of the story');
+
+  const IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1';
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-visitor-iphone01', post: 801, view: true, path: '/p/801/', first: true }, { 'user-agent': IPHONE, 'cf-ipcountry': 'IR' });
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-visitor-iphone01', view: true, path: '/en/today/' }, { 'user-agent': IPHONE, 'cf-ipcountry': 'IR' });
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-visitor-iphone01' }, { 'user-agent': IPHONE });
+  await call(live.POST, 'POST', '/api/live', { guest: 'guest-visitor-desk0001', view: true, path: '/', app: true }, { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0', 'cf-ipcountry': 'DE' });
+
+  const v = (await call(admin.GET, 'GET', '/api/admin', null, auth)).body.visitors;
+  assert.equal(v.days.length, 30);
+  const t = v.days.at(-1);
+  assert.equal(t.bots - before.bots, 3);
+  assert.equal(t.views - before.views, 3, 'every page a reader opens, reloads included');
+  assert.equal(t.new - before.new, 1);
+  assert.equal(t.beats - before.beats, 1);
+  assert.equal(t.pwa - before.pwa, 1);
+  const w = Object.fromEntries(Object.entries(v.week).map(([k, rows]) => [k, Object.fromEntries(rows.map((r) => [r.name, r.n]))]));
+  assert.ok(w.bots.googlebot >= 1 && w.bots.headlesschrome >= 1 && w.bots['no-agent'] >= 1);
+  assert.ok(w.os.ios >= 1 && w.browser.safari >= 1 && w.browser.edge >= 1 && w.device.desktop >= 1);
+  assert.ok(w.country.IR >= 1 && w.country.DE >= 1);
+  assert.ok(w.landing.story >= 1 && w.landing.home >= 1);
+  assert.ok(w.pages['en-today'] >= 1);
+});
+
+test('visitors: what a user agent and a path are', () => {
+  assert.equal(live.botOf('Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)'), 'bingbot');
+  assert.equal(live.botOf('curl/8.4.0'), 'curl');
+  assert.equal(live.botOf(''), 'no-agent');
+  assert.equal(live.botOf('Mozilla/5.0 (Linux; Android 13; SM-A515F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36 Telegram-Android/10.9.1'), null);
+  assert.equal(live.botOf('Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) YaBrowser/24.1 YaApp_iOS/24 Mobile Safari/604.1'), null);
+  assert.equal(live.deviceOf('Mozilla/5.0 (Linux; Android 13; SM-A515F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36 Telegram-Android/10.9.1'), 'mobile/android/telegram');
+  assert.equal(live.deviceOf('Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/120.0 Mobile/15E148 Safari/604.1'), 'tablet/ios/chrome');
+  assert.equal(live.deviceOf('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'), 'desktop/macos/safari');
+  assert.equal(live.pageKind('/'), 'home');
+  assert.equal(live.pageKind('/p/123/'), 'story');
+  assert.equal(live.pageKind('/en/p/123/'), 'en-story');
+  assert.equal(live.pageKind('/en'), 'en-home');
+  assert.equal(live.pageKind('/tag/ai/?x=1'), 'topic');
+  assert.equal(live.pageKind('/anything-a-reader-sends'), 'other');
+  assert.equal(live.pageKind(undefined), 'home');
 });
 
 test('CORS preflight', async () => {

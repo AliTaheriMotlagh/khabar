@@ -12,6 +12,10 @@ type Data = {
   recent: (Comment & { post: number })[];
   crawl?: { token: 'ok' | 'missing' | 'unauthorized' | 'error'; status?: number; expires?: string | null; lastSuccess?: string | null; failing?: number; lastFailure?: string | null };
   readers?: { day: string; readers: number }[];
+  visitors?: {
+    days: { day: string; readers: number; views: number; new: number; beats: number; bots: number; pwa: number }[];
+    week: Record<'device' | 'os' | 'browser' | 'country' | 'landing' | 'pages' | 'bots', { name: string; n: number }[]>;
+  };
   events?: { days: number; counts: Record<string, number>; today: Record<string, number> };
   tts?: { free: number; month: string; chars: number; clips: number; last: { month: string; chars: number } };
   push?: { modes: Record<string, number>; sent7: number };
@@ -78,8 +82,55 @@ const rowsHtml = (list: [string, number, string?][]) => {
   return list.map(([name, n, note]) => `<li><span>${esc(name)}${note ? ` <small class="muted">${esc(note)}</small>` : ''}</span><b>${fmtNum(n)}</b><i style="width:${(n / top) * 100}%"></i></li>`).join('');
 };
 
+// Names for the visitors' breakdowns (server/live.js deviceOf/pageKind/botOf); anything else is shown as it is.
+const NAMES: Record<string, string> = {
+  mobile: 'گوشی', tablet: 'تبلت', desktop: 'رایانه', ios: 'iOS (آیفون/آیپد)', android: 'اندروید', windows: 'ویندوز', macos: 'مک', linux: 'لینوکس', chromeos: 'ChromeOS',
+  chrome: 'کروم', safari: 'سافاری', firefox: 'فایرفاکس', edge: 'Edge', samsung: 'مرورگر سامسونگ', opera: 'اپرا', yandex: 'یاندکس', telegram: 'مرورگر داخل تلگرام',
+  instagram: 'مرورگر داخل اینستاگرام', webview: 'داخل یک اپ (WebView)', other: 'سایر', '??': 'نامعلوم',
+  home: 'صفحه‌ی اول', story: 'صفحه‌ی خبر', daily: 'خلاصه‌ی روزانه', today: 'استوری‌ها (امروز)', week: 'هفته', videos: 'ویدیوها', cinema: 'سینما', podcast: 'پادکست',
+  topic: 'موضوع‌ها', who: 'آدم‌ها و شرکت‌ها', search: 'جستجو و کاوش', archive: 'آرشیو', glossary: 'واژه‌نامه', models: 'مدل‌ها', calendar: 'تقویم', saved: 'ذخیره‌شده‌ها',
+  stats: 'آمار', about: 'درباره', me: 'صفحه‌ی من', feeds: 'خبرخوان‌ها', offline: 'آفلاین', admin: 'مدیریت',
+  'no-agent': 'بدون نام مرورگر (اسکریپت)', headlesschrome: 'کروم بی‌سر (اسکریپت)',
+};
+const nameOf = (k: string) => (k.startsWith('en-') ? `${NAMES[k.slice(3)] ?? k.slice(3)} (انگلیسی)` : NAMES[k] ?? k);
+const countryName = (cc: string) => {
+  if (cc === '??') return NAMES['??'];
+  try {
+    return new Intl.DisplayNames(['fa'], { type: 'region' }).of(cc) ?? cc;
+  } catch {
+    return cc;
+  }
+};
+const BEAT_MIN = 75 / 60; // a heartbeat every 75 s while a page is on screen (social.ts startBeats)
+const perReader = (n: number, readers: number) => (readers ? n / readers : 0);
+const oneDecimal = (n: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(n);
+
+function renderVisitors(v: NonNullable<Data['visitors']>) {
+  const t = v.days.at(-1);
+  if (t) {
+    const set = (k: string, s: string) => ($(`[data-adm-v="${k}"]`)!.textContent = s);
+    set('readers', compact(t.readers));
+    set('new', compact(t.new));
+    set('views', compact(t.views));
+    set('time', `${oneDecimal(perReader(t.beats * BEAT_MIN, t.readers))} دقیقه`);
+    set('bots', compact(t.bots));
+    const back = Math.max(0, t.readers - t.new);
+    $('[data-adm-v-note]')!.innerHTML = `${fmtNum(back)} خواننده‌ی برگشتی · هر خواننده ${oneDecimal(perReader(t.views, t.readers))} صفحه${t.pwa ? ` · ${fmtNum(t.pwa)} بار از اپ نصب‌شده` : ''}`;
+  }
+  $('[data-adm-days-table]')!.innerHTML = [...v.days]
+    .reverse()
+    .map((r) => `<tr><td>${esc(dayLabel(r.day))}</td><td>${fmtNum(r.readers)}</td><td>${fmtNum(r.new)}</td><td>${fmtNum(r.views)}</td><td>${oneDecimal(perReader(r.views, r.readers))}</td><td>${oneDecimal(perReader(r.beats * BEAT_MIN, r.readers))}</td><td>${fmtNum(r.bots)}</td></tr>`)
+    .join('');
+  for (const [group, rows] of Object.entries(v.week)) {
+    const el = $(`[data-adm-b="${group}"]`);
+    if (!el) continue;
+    el.innerHTML = rows.length ? rowsHtml(rows.map((r) => [group === 'country' ? countryName(r.name) : nameOf(r.name), r.n])) : '<li class="muted">هنوز چیزی ثبت نشده.</li>';
+  }
+}
+
 function renderMore(d: Data) {
   dayBars($('[data-adm-days]'), (d.readers ?? []).map((r) => ({ label: dayLabel(r.day), n: r.readers })), 'خواننده');
+  if (d.visitors) renderVisitors(d.visitors);
   void topList($('[data-adm-top="today"]'), (d.top?.today ?? []).map((r) => ({ id: r.id, n: r.views })), 'بازدید');
   void topList($('[data-adm-top="week"]'), (d.top?.week ?? []).map((r) => ({ id: r.id, n: r.views })), 'بازدید');
 

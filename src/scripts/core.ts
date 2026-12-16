@@ -113,13 +113,20 @@ export function toast(msg: string, kind: 'info' | 'reward' = 'info') {
 }
 
 // ---------- guest identity (no signup) ----------
+// Kept in memory too: where storage is refused (some in-app browsers, private modes) every call would otherwise make
+// a new id, and one page would count as many readers.
+let guestNow = '';
+/** True when this page made the reader's id and could keep it: their first visit on this device (for the owner's page). */
+export let guestFirst = false;
 export function guest(): string {
+  if (guestNow) return guestNow;
   let id = store.get<string>('guest', '');
   if (!id) {
     id = (crypto.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}${Math.random().toString(36).slice(2)}`).replace(/[^\w-]/g, '');
     store.set('guest', id);
+    guestFirst = store.get<string>('guest', '') === id;
   }
-  return id;
+  return (guestNow = id);
 }
 export const myName = () => store.get<string>('name', '');
 /** Which part of a story «گوش دادن» reads (the settings sheet's «چه بخشی خوانده شود»; src/lib/lines.ts Part). */
