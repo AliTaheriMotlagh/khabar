@@ -55,5 +55,17 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-16T17:42:30+00:00"
+ "updated": "2026-12-16T17:42:30+00:00",
+ "ai": {
+  "failed": true,
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4b1e21326742",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2722acfca9d9"
+  }
+ }
 }
