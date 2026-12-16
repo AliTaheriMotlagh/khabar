@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "65b97dd9bd0d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پادکست",
+     "sub": "قسمت دوم",
+     "icon": "doc"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کلود",
+     "sub": "مدل هوش مصنوعی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "کلود"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌های دی‌ان‌ای",
+     "sub": "زیست‌شناسی",
+     "icon": "bolt",
+     "at": "دی‌ان‌ای"
+    },
+    {
+     "kind": "box",
+     "text": "کشف پزشکی",
+     "sub": "سرعت بخش",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "کشف‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کمک"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "سرعت"
+    }
+   ]
+  }
+ ]
+}
