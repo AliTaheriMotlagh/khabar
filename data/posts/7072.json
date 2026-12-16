@@ -19,47 +19,6 @@
   "text": "آنتروپیک، اوپن‌ای‌آی و متا اعلام کردن شبکه‌ای رو متوقف کردن که اتباع خارجی رو با فریب برای جنگ روسیه در اوکراین جذب می‌کرده. طبق گزارش آنتروپیک و متا، این گروه از طریق پلتفرم‌های متا کارجوهای کشورهای کم‌درآمد رو با وعده شغل‌های غیرنظامی و حقوق بالا جذب می‌کرده تا به خط مقدم بفرسته، و از هوش مصنوعی کلود هم برای مدیریت عملیات و ساخت اپلیکیشن ردیابی قربانی‌ها استفاده می‌کرده. آنتروپیک می‌گه شواهد نشون می‌ده دست‌کم ۱۵ نفر به روسیه رفتن و ممکنه وارد ارتش شده باشن، و جزئیات رو هم به نهادهای حقوق بشری اطلاع دادن.",
   "date": "2026-12-15T23:38:29+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2132933588140392879",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.\n\nTogether, we’re sharing how the operation used each of our services: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "date": 1797365970,
-   "media": [],
-   "links": [
-    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "domain": "anthropic.com",
-   "title": "Disrupting a deceptive recruitment operation",
-   "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "آنتروپیک، اوپن‌ای‌آی و متا اعلام کردن شبکه‌ای رو متوقف کردن که اتباع خارجی رو با فریب برای جنگ روسیه در اوکراین جذب می‌کرده",
-  "source_title": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war…",
-  "body": [
-   "آنتروپیک، اوپن‌ای‌آی و متا اعلام کردن شبکه‌ای رو متوقف کردن که اتباع خارجی رو با فریب برای جنگ روسیه در اوکراین جذب می‌کرده. طبق گزارش آنتروپیک و متا، این گروه از طریق پلتفرم‌های متا کارجوهای کشورهای کم‌درآمد رو با وعده شغل‌های غیرنظامی و حقوق بالا جذب می‌کرده تا به خط مقدم بفرسته، و از هوش مصنوعی کلود هم برای مدیریت عملیات و ساخت اپلیکیشن ردیابی قربانی‌ها استفاده می‌کرده. آنتروپیک می‌گه شواهد نشون می‌ده دست‌کم ۱۵ نفر به روسیه رفتن و ممکنه وارد ارتش شده باشن، و جزئیات رو هم به نهادهای حقوق بشری اطلاع دادن."
-  ],
-  "why": null,
-  "tags": [
-   "متا",
-   "اوپن‌ای‌آی",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-15T23:42:32+00:00",
  "ai": {
   "title": "آنتروپیک، اوپن‌ای‌آی و متا شبکه فریب‌آمیز جذب سرباز روسیه را خنثی کردند",
   "short": "سه غول هوش مصنوعی",
@@ -139,5 +98,46 @@
    "v": 2,
    "src": "ad46f4a3553a"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.\n\nTogether, we’re sharing how the operation used each of our services: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": 1797365970,
+   "media": [],
+   "links": [
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "domain": "anthropic.com",
+   "title": "Disrupting a deceptive recruitment operation",
+   "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک، اوپن‌ای‌آی و متا اعلام کردن شبکه‌ای رو متوقف کردن که اتباع خارجی رو با فریب برای جنگ روسیه در اوکراین جذب می‌کرده",
+  "source_title": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war…",
+  "body": [
+   "آنتروپیک، اوپن‌ای‌آی و متا اعلام کردن شبکه‌ای رو متوقف کردن که اتباع خارجی رو با فریب برای جنگ روسیه در اوکراین جذب می‌کرده. طبق گزارش آنتروپیک و متا، این گروه از طریق پلتفرم‌های متا کارجوهای کشورهای کم‌درآمد رو با وعده شغل‌های غیرنظامی و حقوق بالا جذب می‌کرده تا به خط مقدم بفرسته، و از هوش مصنوعی کلود هم برای مدیریت عملیات و ساخت اپلیکیشن ردیابی قربانی‌ها استفاده می‌کرده. آنتروپیک می‌گه شواهد نشون می‌ده دست‌کم ۱۵ نفر به روسیه رفتن و ممکنه وارد ارتش شده باشن، و جزئیات رو هم به نهادهای حقوق بشری اطلاع دادن."
+  ],
+  "why": null,
+  "tags": [
+   "متا",
+   "اوپن‌ای‌آی",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-16T05:10:32+00:00"
 }
