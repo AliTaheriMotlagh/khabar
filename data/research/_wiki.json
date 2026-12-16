@@ -293,6 +293,10 @@
   "fa_text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد.",
   "none": false
  },
+ "Claude Agents": {
+  "at": "2026-12-16T04:22:40+00:00",
+  "none": true
+ },
  "Claude Code": {
   "at": "2026-12-07T16:58:54+00:00",
   "en": "Claude (AI)",
@@ -1833,6 +1837,10 @@
   "at": "2026-12-15T05:54:58+00:00",
   "none": true
  },
+ "comma.ai": {
+  "at": "2026-12-16T04:21:30+00:00",
+  "none": true
+ },
  "finkd": {
   "at": "2026-12-09T01:21:09+00:00",
   "none": true
@@ -1864,6 +1872,12 @@
  "nanoattention": {
   "at": "2026-12-12T00:40:18+00:00",
   "none": true
+ },
+ "openpilot": {
+  "at": "2026-12-16T04:21:30+00:00",
+  "en": "Openpilot",
+  "en_text": "Openpilot is an open-source, semi-automated driving software by comma.ai. When paired with aftermarket retrofit comma.ai hardware, it replaces advanced driver-assistance systems in vehicles.",
+  "none": false
  },
  "skirano": {
   "at": "2026-12-05T07:34:22+00:00",

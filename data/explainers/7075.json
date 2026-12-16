@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "8a2a8a769bce",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "openpilot",
+     "tone": "accent",
+     "at": "openpilot"
+    },
+    {
+     "kind": "chip",
+     "text": "comma.ai",
+     "at": "comma.ai"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۰ میلیون دقیقه",
+     "sub": "رانندگی",
+     "icon": "clock",
+     "at": "ده"
+    },
+    {
+     "kind": "box",
+     "text": "فرمون، گاز، ترمز",
+     "sub": "کنترل یکپارچه",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "فرمون"
+    },
+    {
+     "kind": "box",
+     "text": "تشخیص چراغ و تابلو",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "تشخیص"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کنترل"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "تشخیص"
+    }
+   ]
+  }
+ ]
+}

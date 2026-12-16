@@ -1,0 +1,60 @@
+{
+ "coverage": [
+  {
+   "title": "Comma.ai's openpilot 1.0 hands steering, gas and brakes to one learned model",
+   "site": "RuntimeWire",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0hxenlxaURhajNfeE1zSFZMNE1TTU1XdGZYMWl3Y205aVVJOFlFWG96RUQyLUpzaUxVbUNaZ0psdzVncS12UGI3X2NnY1FTRUROVnltU2VoeFYta2FQQzR6MUNTb2ZFZjBqRDBMZWM4MXAzcTlHXzlWWWRaQjF3TENadkJvSFZnSEx0aF9BX3ladjA1VHV3T3pONjI0YkFySWFhOEtBT3dsQXl2Vy0tWg?oc=5",
+   "date": "2026-12-15T20:59:44+00:00"
+  },
+  {
+   "title": "Comma.ai Makes End-to-End Speed Control Standard in Openpilot 1.0",
+   "site": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUZhVTY0WXQ5V25URFhBeXhMV1o5RW1QVmVZdUpxSFdzNkF0cEE3a19mcFRUWng5OFU1T2pyRnBUM1IxZHl2S05rZU1sOG9MT01CQVBKaXBiX3QtTzFTMlFWN21qdmVPNjBsclprUDhMYThFX0k1N21PNzFHS3VFVDg2YVp4aFZ3ZGttV2xWTy0?oc=5",
+   "date": "2026-12-15T20:03:07+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "OpenPilot 1.0",
+   "url": "https://news.ycombinator.com/item?id=50909348",
+   "points": 674,
+   "comments": 255
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اپن‌پایلوت",
+   "lang": "en",
+   "title": "Openpilot",
+   "url": "https://en.wikipedia.org/wiki/Openpilot",
+   "text": "Openpilot is an open-source, semi-automated driving software by comma.ai. When paired with aftermarket retrofit comma.ai hardware, it replaces advanced driver-assistance systems in vehicles."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-16T04:21:30+00:00",
+ "q": "Openpilot 1.0 released after ten years in beta",
+ "errors": [],
+ "brief": {
+  "background": "شرکت comma.ai نرم‌افزار کمک‌راننده متن‌باز openpilot را توسعه داده که با سخت‌افزار اختصاصی خود، سیستم‌های پیشرفته کمک‌راننده در خودروها را جایگزین می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این سیستم جدید قابلیت رانندگی کاملاً خودکار بدون نظارت راننده را دارد؟",
+    "search": "openpilot 1.0 full autonomous driving capability"
+   },
+   {
+    "q": "چه خودروهای دیگری جز ۳۳۵ مدل ذکر شده از این سیستم پشتیبانی می‌کنند؟",
+    "search": "openpilot 1.0 supported car models list"
+   },
+   {
+    "q": "مزایای استفاده از مدل هوش مصنوعی یکپارچه نسبت به روش‌های قبلی چیست؟",
+    "search": "openpilot 1.0 unified AI model benefits"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "df895337c9d2"
+ }
+}
