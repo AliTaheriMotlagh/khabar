@@ -18,41 +18,6 @@
   "text": "گوگل از مدل جدید امنیت سایبری خودش به اسم «جمنای تیتانیوم» رونمایی کرده که به گفته این شرکت برای کشف باگ، بستن حفره‌های امنیتی و تست نفوذ ساخته شده و توی بنچمارک‌های امنیتی هم صدر جدوله. طبق گزارش وبلاگ گوگل، این مدل توی یه تست ۴۸ ساعته با محققان امنیتی بیش از ۱۰۰ حفره کشف‌نشده (روز-صفر) پیدا کرده و ۱۴۰ آسیب‌پذیری تازه هم توی کروم درآورده. البته چون ابزار حساسی با کاربرد دوگانه‌ست، فعلاً از طریق طرح Fairwind Beacon فقط با بررسی سفت‌وسخت به شرکای تاییدشده مثل کراوداسترایک، اسنوفلیک و دولت‌های هم‌پیمان دسترسی داده می‌شه 🛡️",
   "date": "2026-12-16T16:10:03+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/sundarpichai/status/2133230996388827377",
-   "domain": "x.com",
-   "author": {
-    "name": "Sundar Pichai",
-    "handle": "sundarpichai",
-    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg"
-   },
-   "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
-   "date": 1797436877,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZq_K4kaAAALhMB.png?name=orig",
-     "ratio": 0.5224
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "گوگل از مدل جدید امنیت سایبری خودش به اسم «جمنای تیتانیوم» رونمایی کرده که به گفته این شرکت برای کشف باگ، بستن حفره‌های امنیتی و تست نفوذ ساخته شده و توی بنچمارک‌های امنیتی هم صدر جدوله",
-  "source_title": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.",
-  "body": [
-   "گوگل از مدل جدید امنیت سایبری خودش به اسم «جمنای تیتانیوم» رونمایی کرده که به گفته این شرکت برای کشف باگ، بستن حفره‌های امنیتی و تست نفوذ ساخته شده و توی بنچمارک‌های امنیتی هم صدر جدوله. طبق گزارش وبلاگ گوگل، این مدل توی یه تست ۴۸ ساعته با محققان امنیتی بیش از ۱۰۰ حفره کشف‌نشده (روز-صفر) پیدا کرده و ۱۴۰ آسیب‌پذیری تازه هم توی کروم درآورده. البته چون ابزار حساسی با کاربرد دوگانه‌ست، فعلاً از طریق طرح Fairwind Beacon فقط با بررسی سفت‌وسخت به شرکای تاییدشده مثل کراوداسترایک، اسنوفلیک و دولت‌های هم‌پیمان دسترسی داده می‌شه 🛡️"
-  ],
-  "why": null,
-  "tags": [
-   "امنیت",
-   "گوگل"
-  ]
- },
- "updated": "2026-12-16T16:13:33+00:00",
  "ai": {
   "title": "گوگل مدل جمنای تیتانیوم را برای امنیت سایبری و کشف حفره‌ها عرضه کرد",
   "short": "جمنای تیتانیوم گوگل",
@@ -152,5 +117,40 @@
    "src": "c693545034d7",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/sundarpichai/status/2133230996388827377",
+   "domain": "x.com",
+   "author": {
+    "name": "Sundar Pichai",
+    "handle": "sundarpichai",
+    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg"
+   },
+   "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
+   "date": 1797436877,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZq_K4kaAAALhMB.png?name=orig",
+     "ratio": 0.5224
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "گوگل از مدل جدید امنیت سایبری خودش به اسم «جمنای تیتانیوم» رونمایی کرده که به گفته این شرکت برای کشف باگ، بستن حفره‌های امنیتی و تست نفوذ ساخته شده و توی بنچمارک‌های امنیتی هم صدر جدوله",
+  "source_title": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.",
+  "body": [
+   "گوگل از مدل جدید امنیت سایبری خودش به اسم «جمنای تیتانیوم» رونمایی کرده که به گفته این شرکت برای کشف باگ، بستن حفره‌های امنیتی و تست نفوذ ساخته شده و توی بنچمارک‌های امنیتی هم صدر جدوله. طبق گزارش وبلاگ گوگل، این مدل توی یه تست ۴۸ ساعته با محققان امنیتی بیش از ۱۰۰ حفره کشف‌نشده (روز-صفر) پیدا کرده و ۱۴۰ آسیب‌پذیری تازه هم توی کروم درآورده. البته چون ابزار حساسی با کاربرد دوگانه‌ست، فعلاً از طریق طرح Fairwind Beacon فقط با بررسی سفت‌وسخت به شرکای تاییدشده مثل کراوداسترایک، اسنوفلیک و دولت‌های هم‌پیمان دسترسی داده می‌شه 🛡️"
+  ],
+  "why": null,
+  "tags": [
+   "امنیت",
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-16T20:14:29+00:00"
 }
