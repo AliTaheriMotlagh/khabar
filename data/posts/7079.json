@@ -52,5 +52,24 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-16T16:13:33+00:00"
+ "updated": "2026-12-16T16:13:33+00:00",
+ "ai": {
+  "title": "گوگل مدل جمنای تیتانیوم را برای امنیت سایبری و کشف حفره‌ها عرضه کرد",
+  "short": "جمنای تیتانیوم گوگل",
+  "topics": [
+   "گوگل",
+   "امنیت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d42d146edfb6",
+  "en": {
+   "title": "Google unveils Gemini Titanium cybersecurity model for partners",
+   "short": "Google launches Gemini Titanium AI security model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "dc4249fea83f"
+  }
+ }
 }
