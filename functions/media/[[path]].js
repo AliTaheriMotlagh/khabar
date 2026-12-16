@@ -13,6 +13,11 @@
 //                                              "cover": true } } } — one R2 object, kept up to date by each publish and
 //                                              delete, so the site's build can list the films (JSON-LD, the story page's
 //                                              player) with a single read instead of a HEAD per story
+//   POST /media/prune[?gb=8][&dry=1]           owner only: keeps the bucket inside R2's free 10 GB — one listing, then the
+//                                              oldest films (with their covers) go until the total is under `gb`; podcasts
+//                                              stay. Rebuilds the index from the listing. The films workflow calls it.
+// R2's free tier is the one part of Cloudflare here that bills past its limits (storage 10 GB-month, 1M writes and 10M
+// reads a month), so reads go through the index (one object, kept in the edge cache) rather than a HEAD per film.
 // A reader's upload is checked as far as a server can without watching it: an MP4 (its `ftyp` box), ≤ 40 MB, for a
 // story the site has, a few an hour per reader, and only where no film is published yet — the runner's (or the
 // owner's) replaces any. Each object keeps who made it (`by`), so the owner can find and remove a reader's.
@@ -26,15 +31,89 @@ const COVER_MAX = 600 * 1024;
 const MAX = 40 * 1024 * 1024;
 const SHAPES = ['h', 'v', 's'];
 const INDEX = 'films/index.json';
+const BUDGET_GB = 8;
+const INDEX_TYPE = { contentType: 'application/json; charset=utf-8' };
+/** The edge cache's copy of the index (this data centre's): readers' lists are served from it, not from R2. */
+const indexKey = (origin) => new Request(`${origin}/media/${INDEX}`);
+async function indexText(env, origin) {
+  const hit = await caches.default.match(indexKey(origin)).catch(() => undefined);
+  if (hit) return hit.text();
+  const o = await env.MEDIA.get(INDEX);
+  const text = o ? await new Response(o.body).text() : '{}';
+  await caches.default
+    .put(indexKey(origin), new Response(text, { headers: { 'content-type': INDEX_TYPE.contentType, 'cache-control': 'public, max-age=120' } }))
+    .catch(() => {});
+  return text;
+}
+async function writeIndex(env, origin, all) {
+  await env.MEDIA.put(INDEX, JSON.stringify(all), { httpMetadata: INDEX_TYPE });
+  await caches.default.delete(indexKey(origin)).catch(() => {});
+}
 /** The index of published films, changed by `fn` (a read, a change, a write: publishing is rare, a lost race only
- *  drops a film from the next build's list until the next publish). */
-async function reindex(env, fn) {
+ *  drops a film from the lists until the next publish or prune, which rebuilds it from the bucket). */
+async function reindex(env, fn, origin) {
   try {
     const o = await env.MEDIA.get(INDEX);
     const all = o ? await o.json() : {};
     fn(all);
-    await env.MEDIA.put(INDEX, JSON.stringify(all), { httpMetadata: { contentType: 'application/json; charset=utf-8' } });
+    await writeIndex(env, origin, all);
   } catch {}
+}
+
+/** POST /media/prune: the oldest films go until the bucket is under the budget; the index is rebuilt from what's left. */
+async function prune(env, url) {
+  const gb = Math.min(Number(url.searchParams.get('gb')) || BUDGET_GB, 9.5);
+  const budget = gb * 1e9;
+  const objects = [];
+  let cursor;
+  do {
+    const page = await env.MEDIA.list({ cursor, include: ['customMetadata'] });
+    objects.push(...page.objects);
+    cursor = page.truncated ? page.cursor : undefined;
+  } while (cursor);
+  const total = objects.reduce((n, o) => n + o.size, 0);
+  const films = new Map(); // "<id>-<shape>" → { id, s, size, keys, at, sec, cover, mp4 }
+  for (const o of objects) {
+    const m = o.key.match(KEY);
+    if (!m) continue;
+    const f = films.get(`${m[1]}-${m[2]}`) ?? { id: m[1], s: m[2], size: 0, keys: [], cover: false, mp4: false };
+    f.size += o.size;
+    f.keys.push(o.key);
+    if (m[3] === 'jpg') f.cover = true;
+    else {
+      f.mp4 = true;
+      f.at = o.customMetadata?.at || new Date(o.uploaded).toISOString();
+      f.sec = Number(o.customMetadata?.sec) || null;
+    }
+    films.set(`${m[1]}-${m[2]}`, f);
+  }
+  // A cover without its film is only waste.
+  const gone = [...films.values()].filter((f) => !f.mp4);
+  let left = total - gone.reduce((n, f) => n + f.size, 0);
+  for (const f of [...films.values()].filter((f) => f.mp4).sort((a, b) => (a.at < b.at ? -1 : 1))) {
+    if (left <= budget) break;
+    gone.push(f);
+    left -= f.size;
+  }
+  const dry = url.searchParams.has('dry');
+  if (!dry) {
+    const keys = gone.flatMap((f) => f.keys);
+    for (let i = 0; i < keys.length; i += 1000) await env.MEDIA.delete(keys.slice(i, i + 1000));
+    for (const k of keys) await caches.default.delete(new Request(`${url.origin}/media/${k}`)).catch(() => {});
+    const all = {};
+    for (const f of films.values()) if (f.mp4 && !gone.includes(f)) (all[f.id] ??= {})[f.s] = { sec: f.sec, at: f.at, cover: f.cover };
+    await writeIndex(env, url.origin, all);
+  }
+  const GB = (n) => Math.round(n / 1e7) / 100;
+  return json({
+    dry,
+    budgetGB: gb,
+    beforeGB: GB(total),
+    afterGB: GB(left),
+    objects: objects.length,
+    films: [...films.values()].filter((f) => f.mp4).length,
+    deleted: gone.map((f) => `${f.id}-${f.s}${f.mp4 ? '' : ' (cover only)'}`),
+  });
 }
 const json = (body, status = 200, extra = {}) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', ...extra } });
@@ -46,29 +125,30 @@ export async function onRequest(ctx) {
   const path = url.pathname.replace(/^\/media\//, '');
   const owner = !!env.MEDIA_KEY && request.headers.get('x-media-key') === env.MEDIA_KEY;
 
+  if (path === 'prune' || path === 'prune/') {
+    if (request.method !== 'POST') return json({ error: 'method' }, 405);
+    if (!owner) return json({ error: 'forbidden' }, 403);
+    return prune(env, url);
+  }
+
   if (path === 'films/' || path === 'films') {
     if (request.method !== 'GET') return json({ error: 'method' }, 405);
     const ids = (url.searchParams.get('ids') ?? '').split(',').filter((x) => /^\d{1,8}$/.test(x)).slice(0, 60);
     const meta = url.searchParams.has('meta');
-    const heads = await Promise.all(
-      ids.flatMap((id) =>
-        SHAPES.map(async (s) => {
-          const o = await env.MEDIA.head(`films/${id}-${s}.mp4`);
-          if (!o) return null;
-          const cover = meta ? !!(await env.MEDIA.head(`films/${id}-${s}.jpg`)) : false;
-          return [id, s, { sec: Number(o.customMetadata?.sec) || null, cover }];
-        }),
-      ),
-    );
+    const all = ids.length ? JSON.parse(await indexText(env, url.origin)) : {};
     const have = {};
-    for (const h of heads) if (h) meta ? ((have[h[0]] ??= {})[h[1]] = h[2]) : (have[h[0]] ??= []).push(h[1]);
+    for (const id of ids)
+      for (const s of SHAPES) {
+        const f = all[id]?.[s];
+        if (f) meta ? ((have[id] ??= {})[s] = { sec: Number(f.sec) || null, cover: !!f.cover }) : (have[id] ??= []).push(s);
+      }
     return json(have, 200, { 'cache-control': 'public, max-age=30, s-maxage=60' });
   }
 
   if (path === INDEX) {
     if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'method' }, 405);
-    const o = await env.MEDIA.get(INDEX);
-    return new Response(request.method === 'HEAD' ? null : (o?.body ?? '{}'), { headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=60, s-maxage=120' } });
+    const text = await indexText(env, url.origin);
+    return new Response(request.method === 'HEAD' ? null : text, { headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=60, s-maxage=120' } });
   }
 
   const pod = path.match(POD);
@@ -114,7 +194,7 @@ export async function onRequest(ctx) {
       if (m[3] === 'mp4') delete all[m[1]]?.[m[2]];
       else if (all[m[1]]?.[m[2]]) all[m[1]][m[2]].cover = false;
       if (all[m[1]] && !Object.keys(all[m[1]]).length) delete all[m[1]];
-    });
+    }, url.origin);
     return json({ ok: true });
   }
 
@@ -141,7 +221,7 @@ export async function onRequest(ctx) {
     if (body.length !== size || body[0] !== 0xff || body[1] !== 0xd8) return json({ error: 'not a jpeg' }, 415);
     await env.MEDIA.put(path, body, { httpMetadata: { contentType: 'image/jpeg' }, customMetadata: { by: owner ? 'runner' : 'reader', at: new Date().toISOString() } });
     await caches.default.delete(new Request(`${url.origin}/media/${path}`)).catch(() => {});
-    await reindex(env, (all) => all[m[1]]?.[m[2]] && (all[m[1]][m[2]].cover = true));
+    await reindex(env, (all) => all[m[1]]?.[m[2]] && (all[m[1]][m[2]].cover = true), url.origin);
     return json({ ok: true, url: `/media/${path}` }, 201);
   }
 
@@ -168,7 +248,7 @@ export async function onRequest(ctx) {
     });
     await caches.default.delete(new Request(`${url.origin}/media/${path}`)).catch(() => {});
     // A replaced film's old cover no longer matches it: kept only if the uploader sends a new one.
-    await reindex(env, (all) => ((all[m[1]] ??= {})[m[2]] = { sec, at, cover: !!all[m[1]]?.[m[2]]?.cover && !owner }));
+    await reindex(env, (all) => ((all[m[1]] ??= {})[m[2]] = { sec, at, cover: !!all[m[1]]?.[m[2]]?.cover && !owner }), url.origin);
     return json({ ok: true, url: `/media/${path}` }, 201);
   }
   return json({ error: 'method' }, 405);

@@ -283,6 +283,12 @@ explain the story back: that's the real test.
 - Pages Free never bills: past a limit it refuses. Limits that matter: **20,000 files per deployment** (now 9,500 —
   `publish.sh` warns at 18,000), 100,000 Function requests/day (`public/_routes.json` limits Functions to `/api/*`,
   `/rss/top.xml`, `/ads.txt`; static pages never count). **Yours:** don't add a payment method / Workers Paid.
+- **R2 is the exception: it bills past its free tier** (enabling it needs a payment method): 10 GB-month storage, 1M
+  writes (Class A) and 10M reads (Class B) a month. Measured 2026-12-09: 218 films, ~17 MB each, ~20 a day (~340 MB/day),
+  nothing deleted — 10 GB by the end of December. Now `POST /media/prune` (owner key; films.yml after every run) deletes
+  the oldest films until the bucket is under 8 GB (≈ 3 weeks of films; podcasts stay) and rebuilds `films/index.json`
+  from the listing. `/media/films/?ids=` reads that index (edge-cached) instead of up to 360 HEADs a call.
+  [ ] Check R2 usage once a month (dashboard → R2 → khabar-media → Metrics). To keep films longer: a lower film bitrate.
 - File budget: each story = page + card.json + Pagefind fragment (fa) + English page ≈ 4 files → ~80 a day → ~130 days
   of room. [ ] Before ~18,000: bundle old card.json files or drop old Pagefind fragments.
 

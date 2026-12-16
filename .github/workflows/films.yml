@@ -57,6 +57,15 @@ jobs:
         run: |
           [ -n "$MEDIA_KEY" ] || echo "::warning::MEDIA_KEY is not set: films are made but not published"
           node scripts/films.mjs --limit "${{ inputs.limit || '12' }}" ${{ inputs.ids && format('--ids {0}', inputs.ids) || '' }}
+      # R2 bills past its free 10 GB (a film is ~17 MB, ~20 a day): the oldest films go once the bucket passes 8 GB.
+      - name: Keep R2 inside its free 10 GB
+        if: always()
+        env:
+          SITE: ${{ vars.API_URL || 'https://blog.remixt.app' }}
+          MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
+        run: |
+          [ -n "$MEDIA_KEY" ] || exit 0
+          curl -sS -f -m 60 -X POST -H "x-media-key: $MEDIA_KEY" "$SITE/media/prune" || echo "::warning::R2 prune failed: the bucket may grow past the free 10 GB"
       - name: Keep the films of this run
         if: always()
         uses: actions/upload-artifact@v7
