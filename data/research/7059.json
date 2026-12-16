@@ -13,6 +13,12 @@
    "date": "2026-12-15T21:43:00+00:00"
   },
   {
+   "title": "NVIDIA Nemotron 3.5 Decision: 8B Decisions Explained",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhSS1zS2gyRHhYdGFlYmVveG9MTDdvVno5c1pISjlfWFNvWk5HM0NDVEhhX0JwdmlzNG5lZTFYSVRkWVhfdGZIRmZkRjZsZXo5aGljR093YWdxc290SmU4d205TlFES1kybVZacW9hcm43ck4yZ1RJdGpDUGs?oc=5",
+   "date": "2026-12-16T18:37:15+00:00"
+  },
+  {
    "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
    "site": "MarkTechPost",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
@@ -23,12 +29,6 @@
    "site": "Digg",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aNkdhV182NTRkSG9LWnFPc2tLRG9qUlVWbmZqb1QyUVdsa0VocTVJV3NaQlhFQ3BZMlFMTDV5REVEdw?oc=5",
    "date": "2026-12-15T22:23:20+00:00"
-  },
-  {
-   "title": "Nemotron 3.5 Decision vs WeMM-Decision-35B-A3B: 17 GB vs 69 GB",
-   "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1oxM0Z3VlVaeWhKLUVDNC1qUU1GNzhCZzFic0dTLVJYdWJBOFRkaTcwYmVsSnBWcFhQcURfSjdmQV9mM3oweUFOYUt1VzZzR1NvUEZKZUFQWEtBeVRMUzdTNk9iaTdkOGR5RmFleF9PNGtyWk9uSFZwcVF6cFRhS3gyUQ?oc=5",
-   "date": "2026-12-16T03:48:51+00:00"
   },
   {
    "title": "NVIDIA's Nemotron 3.5 Decision Makes Agent Choices in About 18 ms",
@@ -45,7 +45,7 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
    "downloads": 1777,
-   "likes": 70,
+   "likes": 100,
    "task": "feature-extraction"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-16T14:27:22+00:00",
+ "at": "2026-12-16T23:13:18+00:00",
  "q": "Introducing NVIDIA Nemotron 3.5 Decision an open 8B model for the decisions inside your",
  "errors": [],
  "brief": {
