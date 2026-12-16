@@ -54,5 +54,23 @@
    "متا"
   ]
  },
- "updated": "2026-12-16T22:57:29+00:00"
+ "updated": "2026-12-16T22:57:29+00:00",
+ "ai": {
+  "title": "متا مدل‌های Muse Video 2 و Muse Image 2 را با قابلیت‌های ویرایش و تولید صدا معرفی کرد",
+  "short": "Muse Video 2 و Muse Image 2",
+  "topics": [
+   "متا"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9a1be5afb946",
+  "en": {
+   "title": "Muse Video 2 and Muse Image 2 models launched with audio",
+   "short": "Muse Video 2 and Image 2 launched with audio",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4d71ffc22bc5"
+  }
+ }
 }
