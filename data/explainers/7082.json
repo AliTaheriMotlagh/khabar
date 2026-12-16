@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "33968c79c817",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "π₁",
+     "tone": "accent",
+     "at": "π₁"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی فیزیکی",
+     "icon": "robot",
+     "at": "فیزیکی"
+    },
+    {
+     "kind": "stamp",
+     "text": "کارهای ظریف",
+     "tone": "ok",
+     "at": "ظریف"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آپارتمان"
+    },
+    {
+     "kind": "box",
+     "text": "لحیم‌کاری",
+     "sub": "دست‌ورزی دقیق",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "لحیم‌کاری"
+    },
+    {
+     "kind": "box",
+     "text": "آشپزی",
+     "sub": "مدیریت زمان",
+     "icon": "code",
+     "at": "آشپزی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "آشپزی"
+    }
+   ]
+  }
+ ]
+}
