@@ -65,5 +65,21 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-16T04:12:26+00:00"
+ "updated": "2026-12-16T04:12:26+00:00",
+ "ai": {
+  "title": "comma.ai سیستم متن‌باز openpilot را با هوش مصنوعی یکپارچه منتشر کرد",
+  "short": "نسخه ۱.۰ openpilot",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "136d67e6d6a0",
+  "en": {
+   "title": "Openpilot 1.0 released after ten years in beta",
+   "short": "Openpilot 1.0 released after ten years in beta",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8a7dfe6ba64e"
+  }
+ }
 }
