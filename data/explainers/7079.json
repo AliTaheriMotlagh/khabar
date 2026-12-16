@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "42dd6a44b365",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "امنیت سایبری",
+     "tone": "ok",
+     "at": "امنیت"
+    },
+    {
+     "kind": "stamp",
+     "text": "صدر جدول",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کشف باگ",
+     "icon": "code",
+     "at": "باگ"
+    },
+    {
+     "kind": "box",
+     "text": "بستن حفره",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "حفره‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "تست نفوذ",
+     "icon": "user",
+     "at": "نفوذ"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "بستن"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تست"
+    }
+   ]
+  }
+ ]
+}
