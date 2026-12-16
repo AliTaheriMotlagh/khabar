@@ -273,6 +273,10 @@
   "at": "2026-12-07T05:16:22+00:00",
   "none": true
  },
+ "Chrome": {
+  "at": "2026-12-16T16:22:36+00:00",
+  "none": true
+ },
  "Claude": {
   "at": "2026-12-04T09:27:30+00:00",
   "none": true
@@ -390,6 +394,14 @@
  "Crashtral": {
   "at": "2026-12-04T09:27:38+00:00",
   "none": true
+ },
+ "CrowdStrike": {
+  "at": "2026-12-16T16:22:36+00:00",
+  "en": "CrowdStrike",
+  "en_text": "CrowdStrike Holdings, Inc. is an American cybersecurity technology company based in Austin, Texas.",
+  "fa": "کراوداسترایک",
+  "fa_text": "هُلدینگ کراوداسترایک، آی‌ان‌سی (به انگلیسی: CrowdStrike Holdings, Inc) شرکت امنیت اطلاعات آمریکایی است، که در سال ۲۰۱۱ تأسیس شد. کراوداسترایک یک شرکت فناوری امنیت سایبری آمریکایی مستقر در آستین، تگزاس است.",
+  "none": false
  },
  "CultureCrave": {
   "at": "2026-12-04T09:30:04+00:00",
@@ -619,6 +631,10 @@
  },
  "Gemini Notebook": {
   "at": "2026-12-08T19:36:19+00:00",
+  "none": true
+ },
+ "Gemini Titanium": {
+  "at": "2026-12-16T16:22:36+00:00",
   "none": true
  },
  "Gemini Transcribe 1": {
