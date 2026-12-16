@@ -65,5 +65,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-16T18:35:27+00:00"
+ "updated": "2026-12-16T18:35:27+00:00",
+ "ai": {
+  "title": "اپلیکیشن متن‌باز هرمس برای آیفون و اندروید منتشر شد",
+  "short": "اپ هرمس منتشر شد",
+  "topics": [
+   "متن‌باز",
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "65eea117db11",
+  "en": {
+   "title": "Nous Research launches official Hermes Mobile app for iOS and Android",
+   "short": "Nous Research launches Hermes Mobile app",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f6422fab86f7"
+  }
+ }
 }
