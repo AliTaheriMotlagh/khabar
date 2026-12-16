@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "Nous Research launches Hermes Mobile app for iOS and Android",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91bWNYUGZKdVNDa3dGLVBsRm1oM0NoVmtuZW91WTZYM19HNHNLSnBDZGR3SzdCRXpfTU1sYlA5N2YzNWY5ejR2N1hKN1RFWFQ2VE5XMWJTeUIyLXZQTDRMZ3p3cGxvZmNqcXl0T0xUODVBRXNO?oc=5",
+   "date": "2026-12-16T17:11:13+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اپل",
+   "lang": "fa",
+   "title": "اپل",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%BE%D9%84",
+   "text": "اپل (به انگلیسی: Apple Inc.) یک شرکت فناوری چندملیتی آمریکایی است که در زمینهٔ طراحی، توسعهٔ فناوری و تولید انواع لوازم الکترونیکی مصرفی، نرم‌افزار، سخت‌افزار رایانه و ارائه خدمات برخط (آنلاین) فعالیت می‌کند."
+  },
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-16T18:43:58+00:00",
+ "q": "Nous Research launches official Hermes Mobile app for iOS and Android",
+ "errors": [],
+ "brief": {
+  "background": "شرکت Nous Research دستیار هوش مصنوعی متن‌باز «هرمس» را توسعه داده که اکنون به صورت اپلیکیشن برای دستگاه‌های اپل و اندروید عرضه شده است.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان سرور شخصی برای اجرای این اپلیکیشن راه‌اندازی کرد؟",
+    "search": "Hermes AI local server setup guide"
+   },
+   {
+    "q": "مقایسه عملکرد مدل هرمس با ChatGPT و Claude چیست؟",
+    "search": "Hermes AI vs ChatGPT and Claude benchmarks"
+   },
+   {
+    "q": "آیا این اپلیکیشن از زبان فارسی پشتیبانی می‌کند؟",
+    "search": "Hermes AI app Persian language support"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c4b48f486295"
+ }
+}

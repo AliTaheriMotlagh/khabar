@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "bf2bbde49df9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Nous Research",
+     "sub": "توسعه‌دهنده",
+     "icon": "company"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آیفون و اندروید",
+     "sub": "پلتفرم‌ها",
+     "icon": "device",
+     "tone": "accent",
+     "at": "آیفون"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی و تحقیق",
+     "sub": "کارهای روتین",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "چت هماهنگ دسکتاپ",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "چت‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "جلو"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "نگه"
+    }
+   ]
+  }
+ ]
+}
