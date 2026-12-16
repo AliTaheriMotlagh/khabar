@@ -1,0 +1,65 @@
+{
+ "coverage": [
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "site": "blog.google",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
+   "date": "2026-12-16T20:04:19+00:00"
+  },
+  {
+   "title": "Google Launches Gemini Live Duplex 1 for Real-Time AI Conversation",
+   "site": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlpnUE16RUpPeXlTaHlxODJkekdLdHdQdmh3cHhJQ2FYVjg3MkpIT2hGZjNHRnNQU1g2a3lHdFJOcmowN0hjWG81b0pGaG9DSnZwR3NPNHpSVGlnUlk4UnY1UHdrSG9EYm05enVkUmlxSzh1RFYya0N3a1J0R2xSRkhQNFFReVRiMW9fMS1uSi1XQQ?oc=5",
+   "date": "2026-12-16T20:18:06+00:00"
+  },
+  {
+   "title": "Google Accidentally Leaks Two New Gemini Live Models in GitHub PR, Then Rushes to Remove Them",
+   "site": "Nokiapoweruser",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OOTVnbWU1S0pVMEtNaDQybG1teUotNW9KY0NXa2RvdmtLWWYtZkFOdjFVUHRfYlhBaXNyRHBKb0owY1VYMFRReG95U3BuUjJWbGRiNkVoVE12ZnFpS1lna3Z2aF9CcnlENVExTzdrQkVEVGRCRkE?oc=5",
+   "date": "2026-12-16T11:05:44+00:00"
+  },
+  {
+   "title": "Google Unveils New Gemini AI Agent With Background Task Features",
+   "site": "News Mobile",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEh4MnVkNGgwZTdpaTlDUVZ4bVppbkRVUG9tV3Y2UTh1amkyQVlBbUpJR29wZWZJc3RkczREeVhXbHRCeUg1bUVzQldTeGdRWVc3MGRvRW9xTzE1d2M3dkd2eWVYUDBnNTc1MWxJcnloYTdnWjB2X0hnME96R1ZUd2dtOEYwdVhFWWRqRUhEOHg3MU1WNlFtdUMzLS12RElXSVhuRUZUVHcwa0M2ODVxQWhYT180bFVFOWc?oc=5",
+   "date": "2026-12-15T11:54:20+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-16T20:25:06+00:00",
+ "q": "Some more major upgrades with two new live models out today: Gemini Live Duplex",
+ "errors": [],
+ "brief": {
+  "background": "گوگل یک شرکت فناوری اطلاعات آمریکایی و چندملیتی است که در حوزه‌هایی مانند جستجوی اینترنتی، رایانش ابری و توسعه سیستم‌عامل فعالیت می‌کند و یکی از شرکت‌های تابع گروه آلفابت محسوب می‌شود.",
+  "questions": [
+   {
+    "q": "مدل Gemini Live Duplex 1 دقیقاً چه تفاوتی با نسخه‌های قبلی دارد؟",
+    "search": "Gemini Live Duplex 1 features vs previous versions"
+   },
+   {
+    "q": "آیا مدل Gemini Live 1 برای زبان‌های غیرانگلیسی بهینه‌سازی شده است؟",
+    "search": "Gemini Live 1 multilingual support capabilities"
+   },
+   {
+    "q": "این مدل‌های جدید چه مزایایی نسبت به رقبا در مکالمه صوتی دارند؟",
+    "search": "Gemini Live 1 voice conversation benchmark comparison"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "25ed1faf8111"
+ }
+}

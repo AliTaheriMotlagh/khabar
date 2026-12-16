@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "bbf461f8443e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini Live 1",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "name",
+     "text": "Gemini Live Duplex 1",
+     "at": "Duplex"
+    },
+    {
+     "kind": "stamp",
+     "text": "تعاملی",
+     "tone": "ok",
+     "at": "تعاملی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "گوگل"
+    },
+    {
+     "kind": "box",
+     "text": "دوربین و صفحه",
+     "sub": "دیدن و شنیدن",
+     "icon": "device",
+     "tone": "accent",
+     "at": "دوربین"
+    },
+    {
+     "kind": "box",
+     "text": "واکنش هم‌زمان",
+     "sub": "بدون نوبت",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "هم‌زمان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "هم‌زمان"
+    }
+   ]
+  }
+ ]
+}
