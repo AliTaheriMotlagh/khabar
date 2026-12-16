@@ -13,10 +13,10 @@
    "date": "2026-12-15T21:43:00+00:00"
   },
   {
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "site": "TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUlPV2FmTGVkR3hKT2MxSHJ3Y0R6QzVmNjk2RmI4M2lNNzd0RVhKb1RXQ1E2STFTMnFiWmhHR1haZlQ3eEY4Y0NTdlFYbUc0d3gzbjVzekRicjA0ZFdSOHMyYmQ4YnJWVWJzRFJ2U2pkSll3YzdaUEdMODBWYWhlVFZnYXlyZ0ZLVktUUjhhcjJQeW9Gcnk3ekFHdGdTSHhtc0g2VGZvTHY4V09VT1J3?oc=5",
-   "date": "2026-12-15T21:34:10+00:00"
+   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
+   "date": "2026-12-16T11:04:07+00:00"
   },
   {
    "title": "NVIDIA launches Nemotron 3.5 Decision to score choices, not write essays",
@@ -25,10 +25,10 @@
    "date": "2026-12-15T22:23:20+00:00"
   },
   {
-   "title": "NVIDIA releases an open AI model for agents’ routine decisions",
-   "site": "Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEtOejF3dzZ2azYxc0hiUndfMldvamJwWGNvLWFRTUVaZUdMb1FpVGZOdVctM2RnUEt0OVhzSjBqd1VXRjZvUDNJYkFTQmlWN3ZtaWg2b1ByMHJmWGI0UGVPYXZweWUxREZpNnBNTGQ4Q0tLdW9nbEJuYnh5WjRXbkFVa3RZY2pVZ1NNdExBd1NwYUhBc0xIdng1UQ?oc=5",
-   "date": "2026-12-15T16:29:06+00:00"
+   "title": "Nemotron 3.5 Decision vs WeMM-Decision-35B-A3B: 17 GB vs 69 GB",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1oxM0Z3VlVaeWhKLUVDNC1qUU1GNzhCZzFic0dTLVJYdWJBOFRkaTcwYmVsSnBWcFhQcURfSjdmQV9mM3oweUFOYUt1VzZzR1NvUEZKZUFQWEtBeVRMUzdTNk9iaTdkOGR5RmFleF9PNGtyWk9uSFZwcVF6cFRhS3gyUQ?oc=5",
+   "date": "2026-12-16T03:48:51+00:00"
   },
   {
    "title": "NVIDIA's Nemotron 3.5 Decision Makes Agent Choices in About 18 ms",
@@ -44,8 +44,8 @@
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
-   "downloads": 939,
-   "likes": 32,
+   "downloads": 1777,
+   "likes": 70,
    "task": "feature-extraction"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-16T01:12:53+00:00",
+ "at": "2026-12-16T14:27:22+00:00",
  "q": "Introducing NVIDIA Nemotron 3.5 Decision an open 8B model for the decisions inside your",
  "errors": [],
  "brief": {

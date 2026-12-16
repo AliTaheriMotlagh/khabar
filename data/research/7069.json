@@ -1,6 +1,18 @@
 {
  "coverage": [
   {
+   "title": "OpenAI’s Jalapeño AI Chip Hits 17× Nvidia’s Token Processing Rate per Watt in AI Test",
+   "site": "WinBuzzer",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUh2MVd0YWVYaFVqalRXOWxYVWxWVU1NMmdvWkt2a2dtekxEb0Y4QlRVMERGaWpXMC1UWUFTUG53NDBLbXV4NW5SUzdSQU05Uk45NndDdUw2eVE5UXRpcmxtMnE3Wld1b1pJdHp6bXhMdnBxTXhBOVNQWU1meW85cFU1VFVtUjh0VWNWX1hEb2dqZHc4QVN6dlpta0hCM0c2MkN4Rk9BZ3M1UDd4X3Nn?oc=5",
+   "date": "2026-12-16T11:09:45+00:00"
+  },
+  {
+   "title": "SemiAnalysis: OpenAI’s Jalapeño hits up to 17x Nvidia Vera Rubin NVL72’s performance per watt in AgentX",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5uRlVBUVY3SmU4YnRRNU9kT1NXb1hPVk9rOEw2SWpMeDh6djhhMk9hZHRfS3dzRTNIZGdRektPc2dPSXdD?oc=5",
+   "date": "2026-12-16T06:30:32+00:00"
+  },
+  {
    "title": "OpenAI’s Jalapeño Chip Beats Nvidia Rubin Up to 17x per Watt",
    "site": "FourWeekMBA",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVlicGswN1ppQ3lsV19TZHFPd1ozbkt2SGhFVDNjU0VJdVYycXpUbXJ2M0JfempzWDZTdUJkSF9uZ2dJOGNaeWNxZGx3WXdCWkxyNTJyLU4yVjZadGhiVjdGTkpHVEpoZEpIbHF3NlFzd0kxT1RiWExyZkZ3UHc3OXl6S1J3NVVoSC1Lajdwbk0?oc=5",
@@ -14,7 +26,7 @@
   {
    "id": "meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
    "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
-   "downloads": 217247,
+   "downloads": 206668,
    "likes": 272,
    "task": "image-text-to-text"
   }
@@ -36,7 +48,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-16T04:42:25+00:00",
+ "at": "2026-12-16T14:27:12+00:00",
  "q": "OpenAI submits first in-house AI chip to agentic inference benchmark",
  "errors": [],
  "brief": {

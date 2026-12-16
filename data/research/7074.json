@@ -3,10 +3,46 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 80,
+   "likes": 1,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-16T02:59:05+00:00",
+ "at": "2026-12-16T14:25:36+00:00",
  "q": "",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "این خبر مربوط به مدل GPT-6.3 Astra است که توسط تیم Intelligence در پلتفرم DesignArena معرفی شده است.",
+  "questions": [
+   {
+    "q": "آیا این مدل توسط شرکت اوپن‌ای‌آی توسعه داده شده است؟",
+    "search": "GPT-6.3 Astra OpenAI connection"
+   },
+   {
+    "q": "چگونه هوش مصنوعی می‌تواند رمز عبور را از روی ویدیوی صفحه‌ی پوشیده‌ی گوشی حدس بزند؟",
+    "search": "AI guess password from covered phone screen video"
+   },
+   {
+    "q": "آیا این مدل برای استفاده عمومی در دسترس است؟",
+    "search": "GPT-6.3 Astra availability public"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e4c5213051fe"
+ }
 }
