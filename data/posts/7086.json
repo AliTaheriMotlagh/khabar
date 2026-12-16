@@ -52,5 +52,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-16T22:12:26+00:00"
+ "updated": "2026-12-16T22:12:26+00:00",
+ "ai": {
+  "title": "Astra 6.3 بدون کیبورد و با انگشت‌های اشتباه هم متن را حدس می‌زند",
+  "short": "Astra 6.3 تایپ بدون کیبورد",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2873ecc247b0",
+  "en": {
+   "title": "Astra 6.3 predicts text input without keyboard",
+   "short": "Astra 6.3 predicts text input without keyboard",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2a88f181183b"
+  }
+ }
 }
