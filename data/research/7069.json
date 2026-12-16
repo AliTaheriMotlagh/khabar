@@ -1,28 +1,10 @@
 {
  "coverage": [
   {
-   "title": "Meet Jalapeño: OpenAI’s First Custom AI Chip, Built With Broadcom",
-   "site": "Forbes",
-   "url": "https://www.forbes.com/sites/jonmarkman/2026/06/25/meet-jalapeo-openais-first-custom-ai-chip-built-with-broadcom/",
-   "date": "2026-06-25T10:58:00+00:00"
-  },
-  {
-   "title": "OpenAI says its Jalapeno AI chip delivers faster responses than rivals like Nvidia",
-   "site": "digitaltrends.com",
-   "url": "https://www.digitaltrends.com/computing/openai-says-its-jalapeno-ai-chip-delivers-faster-responses-than-rivals-like-nvidia/",
-   "date": "2026-08-25T08:24:00+00:00"
-  },
-  {
-   "title": "Our first step at defining a CPU benchmark for agentic AI — how we can measure throughput of agentic AI workloads without any GPU involved",
-   "site": "tomshardware.com",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/our-first-step-at-defining-a-cpu-benchmark-for-agentic-ai-how-we-can-measure-throughput-of-agentic-ai-workloads-without-any-gpu-involved",
-   "date": "2026-10-29T05:20:00+00:00"
-  },
-  {
-   "title": "AWS re:Invent 2026 Wrap-Up: 8 Major AI, Bedrock, OpenAI, Agentic And Partner Launches",
-   "site": "CRN",
-   "url": "https://www.crn.com/news/cloud/2026/aws-re-invent-2026-wrap-up-8-major-ai-bedrock-openai-agentic-and-partner-launches",
-   "date": "2026-12-04T07:05:00+00:00"
+   "title": "OpenAI’s Jalapeño Chip Beats Nvidia Rubin Up to 17x per Watt",
+   "site": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVlicGswN1ppQ3lsV19TZHFPd1ozbkt2SGhFVDNjU0VJdVYycXpUbXJ2M0JfempzWDZTdUJkSF9uZ2dJOGNaeWNxZGx3WXdCWkxyNTJyLU4yVjZadGhiVjdGTkpHVEpoZEpIbHF3NlFzd0kxT1RiWExyZkZ3UHc3OXl6S1J3NVVoSC1Lajdwbk0?oc=5",
+   "date": "2026-12-15T23:23:24+00:00"
   }
  ],
  "discuss": [],
@@ -33,7 +15,7 @@
    "id": "meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
    "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
    "downloads": 217247,
-   "likes": 271,
+   "likes": 272,
    "task": "image-text-to-text"
   }
  ],
@@ -54,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-15T20:29:44+00:00",
+ "at": "2026-12-16T04:42:25+00:00",
  "q": "OpenAI submits first in-house AI chip to agentic inference benchmark",
  "errors": [],
  "brief": {
