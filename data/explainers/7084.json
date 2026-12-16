@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "656b53584049",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "a16z Frontier",
+     "tone": "accent",
+     "at": "a16z"
+    },
+    {
+     "kind": "chip",
+     "text": "ایده‌های بزرگ ۲۰۲۷",
+     "at": "۲۰۲۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "همکاری ایجنت‌ها",
+     "sub": "دستیارهای خودکار",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "کامپیوترهای نورونی",
+     "sub": "زنده",
+     "icon": "chip"
+    },
+    {
+     "kind": "box",
+     "text": "فراتر از نرم‌افزار",
+     "icon": "code",
+     "tone": "ok",
+     "at": "نرم‌افزار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "همکاری"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رفته"
+    }
+   ]
+  }
+ ]
+}
