@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "840c9f553dd6",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Gemini Notebook",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "chip",
+     "text": "Immersive Audio Overviews",
+     "at": "Immersive"
+    },
+    {
+     "kind": "stamp",
+     "text": "آزمایشی",
+     "tone": "ok",
+     "at": "آزمایشی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "افکت و موسیقی",
+     "sub": "در پادکست",
+     "icon": "bolt",
+     "at": "موسیقی"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ مجری",
+     "sub": "هم‌مجری، مهمان",
+     "icon": "user",
+     "tone": "accent",
+     "at": "۱۰"
+    },
+    {
+     "kind": "box",
+     "text": "قالب آماده",
+     "sub": "یا دلخواه",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "قالب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تعریف"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "چید"
+    }
+   ]
+  }
+ ]
+}

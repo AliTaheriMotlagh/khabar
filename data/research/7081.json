@@ -1,0 +1,49 @@
+{
+ "coverage": [
+  {
+   "title": "Google prepares Lyria 4 music model and Gemini Decision 2",
+   "site": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGpFQWVHa0RSX0lBR2x4cWhCelZnV3dxZk40UVA0VGhoQXFqbkhnajhSSDBvYTRBWk41dTRxekkzQUI2OTlGM1B2MXdndzA3WGxkTGpHVGFvZjlDMnkzVlhIODM1aUZVUHFDSzlpVEZiSUFIVk1yQ3ZlR0lsa0RzczJWQTdhc09uNWdoZmZ6WE13cVE?oc=5",
+   "date": "2026-12-16T00:04:29+00:00"
+  },
+  {
+   "title": "Google Is Preparing Lyria 4 AI Music Model, and Gemini Notebook Could Get a Major Audio Upgrade",
+   "site": "Nokiapoweruser",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MDZYSS1JcTY1cWFqbTNwelVyLUkwSGxBQ1FobVBPRWEwTXNSZk5remMxYVNranQ5QkN5a3Fqa1J6TU5pQ1d2d1lQZzZBMG5fcUlzS2xKbDRGM0lBd2UtMUJEWDNrVTQtdllqeV90alZ4clk?oc=5",
+   "date": "2026-12-15T19:27:24+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-16T17:57:37+00:00",
+ "q": "Introducing Immersive Audio Overviews",
+ "errors": [],
+ "brief": {
+  "background": "گوگل یک شرکت فناوری اطلاعات آمریکایی و چندملیتی است که در زمینه‌هایی مانند جستجوی اینترنتی، رایانش ابری و توسعه سیستم‌عامل فعالیت می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این قابلیت صوتی برای استفاده عمومی آزاد است یا محدود به کاربران خاص؟",
+    "search": "Gemini Notebook Immersive Audio Overviews access requirements"
+   },
+   {
+    "q": "چه مدل‌های زبانی یا ابزارهای صوتی برای ساخت این خلاصه‌ها استفاده می‌شود؟",
+    "search": "Gemini Immersive Audio Overviews underlying models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a4638642f660"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic’s new podcast starts with employee orientation—no résumé required",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA4dXhHZTJsQkRFNFc1RmhOVlN2eTZDUWV4ZEs3SUp6VkZZVjdRX3lJSTc0Wmg0TG53WEZDZHJ2QTRpZw?oc=5",
+   "date": "2026-12-12T10:49:33+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-16T17:58:35+00:00",
+ "q": "Could AI compress a century of scientific progress into a decade Meet the scientists",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا این ادعا درباره فشرده‌سازی پیشرفت علمی توسط هوش مصنوعی در آنتروپیک به اثبات رسیده است؟",
+    "search": "Anthropic AI compress scientific progress decade"
+   },
+   {
+    "q": "چه نوع داده‌های زیستی برای تسریع کشف‌های پزشکی در آنتروپیک استفاده می‌شود؟",
+    "search": "Anthropic DNA data medical discovery"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "edcf995a0615"
+ }
+}
