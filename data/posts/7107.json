@@ -65,5 +65,21 @@
    "استارتاپ"
   ]
  },
- "updated": "2026-12-17T23:12:30+00:00"
+ "updated": "2026-12-17T23:12:30+00:00",
+ "ai": {
+  "title": "YC با مدل Astra 6.3 بازی و دنیای سه‌بعدی می‌سازد و سایت Astra Games را راه انداخت",
+  "short": "سایت Astra Games با مدل Astra 6.3",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c8667666c993",
+  "en": {
+   "title": "YC launches Astra Games to showcase 3D creations made with Astra 6.3",
+   "short": "YC showcases 3D games made with Astra 6.3",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "54cbaa8e6183"
+  }
+ }
 }
