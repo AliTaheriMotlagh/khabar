@@ -49,5 +49,21 @@
  "v": 1,
  "at": "2026-12-17T16:12:44+00:00",
  "q": "Unsloth AI Enables Free Local Fine-Tuning of Qwen4 Models",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "پلتفرم Unsloth ابزاری برای آموزش مدل‌های زبانی و دیفیوژن به صورت محلی است که از فرمت‌های مختلف و مدل‌هایی مانند Qwen4 پشتیبانی می‌کند.",
+  "questions": [
+   {
+    "q": "تکنیک فنی Unsloth برای کاهش مصرف حافظه چیست؟",
+    "search": "Unsloth memory efficient training technique"
+   },
+   {
+    "q": "آیا این روش برای مدل‌های بزرگتر از ۳۵ میلیارد پارامتر هم کار می‌کند؟",
+    "search": "Unsloth support for larger parameter models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "9d5991b1d0ff"
+ }
 }
