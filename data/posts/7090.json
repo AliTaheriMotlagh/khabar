@@ -59,5 +59,24 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-17T03:40:30+00:00"
+ "updated": "2026-12-17T03:40:30+00:00",
+ "ai": {
+  "title": "مت وایت و همکاران از TRACE Act کنگره آمریکا به خاطر محدودیت دانلود مدل متن‌باز مخالفت کردند",
+  "short": "مخالفت با TRACE Act",
+  "topics": [
+   "متن‌باز",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a6676b11fc84",
+  "en": {
+   "title": "Matt White joins letter to protect open models and free speech",
+   "short": "Matt White signs letter to protect open models",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ace86d952628"
+  }
+ }
 }
