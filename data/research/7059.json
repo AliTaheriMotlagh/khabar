@@ -25,16 +25,16 @@
    "date": "2026-12-16T11:04:07+00:00"
   },
   {
+   "title": "NVIDIA reports about 18 ms median decision latency on a single RTX PRO 6000",
+   "site": "RuntimeWire",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDBUdndPSTJNbXN5UkxqR0RMOGt5Q3R3MFBiMktPR2R0RUJKUzUwbEluV1paQjEtcmdCTjNMNXREYzgwelI3TFV1NTBFcTRpdkJBakFxTXJYSldES2pVeXkzNlVSdy1VQjhpMzM2SEZBeUQtdHpJQ3dNWUoyOUJQekJEdXI4QlNzdlQ3RmkzeV9OMGkxUXdET19wNUNESkkzWVd3U0o3VU1Vdk0?oc=5",
+   "date": "2026-12-17T00:29:00+00:00"
+  },
+  {
    "title": "NVIDIA launches Nemotron 3.5 Decision to score choices, not write essays",
    "site": "Digg",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aNkdhV182NTRkSG9LWnFPc2tLRG9qUlVWbmZqb1QyUVdsa0VocTVJV3NaQlhFQ3BZMlFMTDV5REVEdw?oc=5",
    "date": "2026-12-15T22:23:20+00:00"
-  },
-  {
-   "title": "NVIDIA's Nemotron 3.5 Decision Makes Agent Choices in About 18 ms",
-   "site": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQek5TT2t6WnVCZzVGNkU1cnN4UE1rcnRkc3dwNFJ1VmpjMy1oMlIzeTBoQ2FFaWlNM2ltcEF4U2U3NUhUU25LS1FuOUFxUThQZlZJMGRGWkhaYjh1dlFEQUV3cW9ZTk1JaU45b0owTk8zcVB5U2ZpazBtNkRGcnFSVjVyODlxU01BV2JUcGE0OHlYMERtSFktTFJ3?oc=5",
-   "date": "2026-12-15T18:02:23+00:00"
   }
  ],
  "discuss": [],
@@ -45,7 +45,7 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
    "downloads": 1777,
-   "likes": 100,
+   "likes": 123,
    "task": "feature-extraction"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-16T23:13:18+00:00",
+ "at": "2026-12-17T08:57:33+00:00",
  "q": "Introducing NVIDIA Nemotron 3.5 Decision an open 8B model for the decisions inside your",
  "errors": [],
  "brief": {
