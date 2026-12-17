@@ -1,0 +1,66 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas",
+   "site": "Endpoints News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
+   "date": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "title": "Anthropic publishes AI biology claims, offers up to $100 million to test them",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDJ2amRRNzdKcEk0VW9qODdNU1JrN2tzT1h3aGU2YVpiUk5HU0lWenJ4UDVHQUt0ekw2NVNrelpTMC1abGwxeTBWTjV2UlI1MjVRM3I1QkVzckhiVVFXMWNWOUY1UTJ2SXNxTFFOVlAxQ1Y4T0swX3gzTTJSM3pZOUNaRlYyV2FveDQ5UmJSZ3RudUd1V2xHd2d5elBEUndGV2ZTX091cnJLekdmS1E?oc=5",
+   "date": "2026-12-17T17:21:39+00:00"
+  },
+  {
+   "title": "Anthropic Releases Hundreds Of Biology \"Conjectures\" Found By Thousands Of Claude Agents, Puts Up To $100 Million On The Table To Test Them",
+   "site": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV3hLR3FoSW4xek5xLXlXU1BuQjBBSzR4dHFQRDUzR1NJU1prMWp2ODB2aV8ycnZpbmhrQ05xcnJWblJwa2dHSVM1LThnMFBQQWVwNHlCYTc2ekZaa2dCcTBOLXhBZ2ZaR2NMbTdYMnRFMlE2TUwtdHJ0Y1A1MVdDUEx6ckUyTFJ0bWRSV1NMUUEzd2hoaWxwd2tBNnp1RlZDRm1ERDNpR19vR1pxdW45Q1hyOWw4ZUFsXzJzSzFVR0VGNXRpTjdwRVdCUW1Iby1OZ2dnTHM0YjVIS2pfMTRDcEhlenIydjg5S0ZnLUFKUFBXVjhi?oc=5",
+   "date": "2026-12-17T17:28:40+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "Claude Conjectures",
+   "url": "https://news.ycombinator.com/item?id=50938868",
+   "points": 94,
+   "comments": 31
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T18:04:24+00:00",
+ "q": "We ve worked with Claude to produce tens of thousands of candidate discoveries in",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "چگونه مدل‌های کلود توانستند این کشفیات را از داده‌های عمومی استخراج کنند؟",
+    "search": "Claude molecular biology discovery methodology"
+   },
+   {
+    "q": "آیا این کشفیات جدید می‌توانند درمان‌های پزشکی جدیدی ایجاد کنند؟",
+    "search": "AI generated biological discoveries medical applications"
+   },
+   {
+    "q": "دانشمندان چگونه می‌توانند از این فهرست کشفیات استفاده کنند؟",
+    "search": "Anthropic biological discoveries grant access process"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c870af59d019"
+ }
+}

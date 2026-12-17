@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "src": "7c9f13a26051",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کلود",
+     "sub": "تیم‌های هوش مصنوعی",
+     "icon": "robot",
+     "at": "کلود"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۰۰ میلیون دلار",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "داده‌های عمومی",
+     "sub": "ژنتیک",
+     "icon": "data",
+     "at": "داده‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "حدس علمی",
+     "sub": "کشف جدید",
+     "icon": "model",
+     "tone": "accent",
+     "at": "حدس"
+    },
+    {
+     "kind": "box",
+     "text": "سرنخ‌های ژن",
+     "sub": "ویروس و بویایی",
+     "icon": "bolt",
+     "at": "ژن"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایشگاه",
+     "sub": "تایید نهایی",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "آزمایشگاه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پیدا"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "شامل"
+    },
+    {
+     "do": "check",
+     "target": 4,
+     "at": "تایید"
+    }
+   ]
+  }
+ ]
+}
