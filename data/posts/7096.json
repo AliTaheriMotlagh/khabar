@@ -58,5 +58,14 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-17T16:08:35+00:00"
+ "updated": "2026-12-17T16:08:35+00:00",
+ "ai": {
+  "en": {
+   "title": "Unsloth AI Enables Free Local Fine-Tuning of Qwen4 Models",
+   "short": "Unsloth offers free local Qwen4 fine-tuning",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "fec440b0e91d"
+  }
+ }
 }
