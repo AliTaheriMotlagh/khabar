@@ -72,5 +72,21 @@
    "شبکه‌های اجتماعی"
   ]
  },
- "updated": "2026-12-17T22:26:15+00:00"
+ "updated": "2026-12-17T22:26:15+00:00",
+ "ai": {
+  "title": "نیتن لمبرت: درس‌گفتار یادگیری تقویتی در مدل‌های زبانی بزرگ منتشر شد",
+  "short": "درس RL نیتن لمبرت",
+  "topics": [],
+  "type": "آموزش",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "599442001d47",
+  "en": {
+   "title": "Nathan Lambert re-recorded RL systems lecture covering modern techniques",
+   "short": "Nathan Lambert re-recorded RL systems lecture",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "27dfe5632169"
+  }
+ }
 }
