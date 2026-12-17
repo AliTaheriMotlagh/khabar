@@ -55,5 +55,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-17T04:02:46+00:00"
+ "updated": "2026-12-17T04:02:46+00:00",
+ "ai": {
+  "title": "سرویس Radical Health با کمک کلود به بیماران سرطان مشاوره تخصصی می‌دهد",
+  "short": "Radical Health و کلود",
+  "topics": [
+   "آنتروپیک",
+   "سلامت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e6067e92ca17",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d66bbce1ca95"
+  }
+ }
 }
