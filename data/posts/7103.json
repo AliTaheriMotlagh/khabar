@@ -63,5 +63,20 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-17T20:29:28+00:00"
+ "updated": "2026-12-17T20:29:28+00:00",
+ "ai": {
+  "title": "Thinking Machines مدل Inkling Interaction را آورد: همکاری موازی با ابزار و نمودار",
+  "short": "Thinking Machines: Inkling",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7afe0ece16e9",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a30baa736142"
+  }
+ }
 }
