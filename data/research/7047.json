@@ -10,7 +10,7 @@
    "title": "Fish Audio Releases Weights for Its Real-Time Voice Agent",
    "site": "The Defiant",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWZ2ZlhFcUNUOHhuWWd5cUdsU1FscTJLSVlSZFNRVklyeFQ0NlBWcTNBZ0FyTGJPTzlRRUVVY2s0WUxHUXRwYTE2VWhhelFUUzlHU29LTzV5Tk5QTldOU0NLaWxkS0JaSzFPaHlxRU1jUkxCNkExV1RLQ2s4N2lSRzNOYnFfb0ZkTWkyRnR1SWZkN1NXbUE?oc=5",
-   "date": "2026-12-14T23:26:47+00:00"
+   "date": "2026-12-14T17:26:42+00:00"
   },
   {
    "title": "Fish Audio’s Realtime1-Mini has open weights—and takes a beat to say hello",
@@ -40,18 +40,10 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [
-  {
-   "id": "fishaudio/realtime1-mini-atd",
-   "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
-   "downloads": 1209,
-   "likes": 158,
-   "task": "feature-extraction"
-  }
- ],
+ "models": [],
  "wiki": [],
  "v": 1,
- "at": "2026-12-17T08:57:39+00:00",
+ "at": "2026-12-17T17:10:54+00:00",
  "q": "Fish Audio Launches Realtime-1 Mini Open-Weight Speech Model",
  "errors": []
 }

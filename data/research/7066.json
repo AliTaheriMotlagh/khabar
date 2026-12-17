@@ -7,21 +7,21 @@
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 2823,
+   "downloads": 2887,
    "likes": 37,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 80,
-   "likes": 1,
+   "downloads": 116,
+   "likes": 2,
    "task": "text-generation"
   },
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 9496,
+   "downloads": 9535,
    "likes": 12,
    "task": "text-generation"
   }
@@ -50,7 +50,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-17T08:57:26+00:00",
+ "at": "2026-12-17T17:10:37+00:00",
  "q": "AI Models React Differently to Fake Internet Apocalypse Scenario",
  "errors": [],
  "brief": {
