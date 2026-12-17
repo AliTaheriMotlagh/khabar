@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "src": "98dc2ffa1c28",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "گزارش سالانه",
+     "at": "گزارش"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۲ میلیارد",
+     "sub": "کاربر رایگان",
+     "tone": "ok",
+     "at": "۱.۲"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1"
+    },
+    {
+     "kind": "box",
+     "text": "ایمنی و انرژی",
+     "sub": "توقف انتشار",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "ایمنی"
+    },
+    {
+     "kind": "stamp",
+     "text": "مسئولانه",
+     "tone": "ok",
+     "at": "مسئولانه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ایمنی"
+    }
+   ]
+  }
+ ]
+}

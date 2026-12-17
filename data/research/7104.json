@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI publishes its first Public Benefit Impact Report",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qRW5jS2NxOEhHR1QtU2RSUlRuRWNWNXZNNDB4czd4dkM5dzdPbFpZd3h6NFk3cXcydC1OZjFXN0EzX2pyLVBVeUU2YWhicFA1WWxIWlVXcEI2MXhseW1aNXZtVzI2dVBEMzNnYng0amI0VFRXeEpMeQ?oc=5",
+   "date": "2026-12-17T21:41:06+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T21:57:55+00:00",
+ "q": "OpenAI publishes first Public Benefit Impact Report on AGI progress",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت است و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "معیارهای دقیق «منفعت عمومی» در این گزارش چیست؟",
+    "search": "OpenAI Public Benefit Impact Report criteria"
+   },
+   {
+    "q": "توقف موقت انتشار مدل‌ها چه تاثیری بر توسعه‌ی آینده دارد؟",
+    "search": "OpenAI model release pause impact"
+   },
+   {
+    "q": "چگونه مصرف انرژی مدل‌های زبانی اندازه‌گیری می‌شود؟",
+    "search": "LLM energy consumption measurement methods"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "da3082e10d3c"
+ }
+}
