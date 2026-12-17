@@ -1,0 +1,62 @@
+{
+ "coverage": [
+  {
+   "title": "Our Changing World: Bruce the kea, the Super El Niño and AI debates: 2026 in science",
+   "site": "RNZ",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXVzdS1keXJWYXlfS1hhUFN0V3Vtel9faEZJdlhYUGl1Z3RSeFJuYjBSM0RDTjg2LW1MTUhwN1Ntb0lUa0xJVnR4SDQ3S1VZaHJkX21Cb2djNl9wOWI4MTJOMXlUd1NudHAta1J3dTNiRzVseXlBWUZMWGhRZk4zV3BpNkFfejk4dWlKUTBZQXlGZFlhelB0SXVrR0MzSDBYZUZmWjB4SllFNFE3SWRUMTVvV3ozS05UWlVET3JiUmx5SkJKZ3JTUmprdFM2YWdYNngxTm1B?oc=5",
+   "date": "2026-12-14T16:20:03+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "jdmsadfS/Mistral-5-Nano-95B-A7B-Preview-MXFP4-Basalt",
+   "url": "https://huggingface.co/jdmsadfS/Mistral-5-Nano-95B-A7B-Preview-MXFP4-Basalt",
+   "downloads": 0,
+   "likes": 1,
+   "task": "text-generation"
+  },
+  {
+   "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
+   "url": "https://huggingface.co/jesdga/Qwen3.8-Flash-Next-Basalt",
+   "downloads": 8260326,
+   "likes": 203,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T20:00:41+00:00",
+ "q": "As the world debates",
+ "errors": [],
+ "brief": {
+  "background": "شرکت میسترال با همکاری انویدیا، دو مدل هوش مصنوعی وزن‌باز جدید به نام‌های «میسترال ۵ نانو» و «فلش» را معرفی کرده است.",
+  "questions": [
+   {
+    "q": "چگونه این مدل‌های سبک توانایی رقابت با غول‌های هوش مصنوعی را دارند؟",
+    "search": "Mistral 5 Nano Flash general intelligence performance"
+   },
+   {
+    "q": "آیا مدل‌های پیش‌نمایشی میسترال برای استفاده عمومی امن هستند؟",
+    "search": "Mistral preview models security testing status"
+   },
+   {
+    "q": "چگونه می‌توان به مدل‌های جدید میسترال دسترسی پیدا کرد؟",
+    "search": "Mistral 5 Nano Flash Hugging Face API access"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "87cc5e158c34"
+ }
+}

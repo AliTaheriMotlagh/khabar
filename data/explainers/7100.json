@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "56e64b8b7ba5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "وزن‌باز",
+     "tone": "ok",
+     "at": "وزن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "میسترال",
+     "sub": "شرکت",
+     "icon": "company",
+     "at": "میسترال"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "همکاری",
+     "icon": "chip",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "هاگینگ‌فیس",
+     "sub": "دانلود رایگان",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "هاگینگ‌فیس"
+    },
+    {
+     "kind": "box",
+     "text": "API",
+     "sub": "دسترسی",
+     "icon": "code",
+     "at": "API"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "هاگینگ‌فیس"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "API"
+    }
+   ]
+  }
+ ]
+}
