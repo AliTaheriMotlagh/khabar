@@ -1,0 +1,52 @@
+{
+ "coverage": [
+  {
+   "title": "Molmo 3 Architecture & vLLM Plugin: Text-Free Pointing, Side Channels, and 4B vs 8B Benchmarks",
+   "site": "GitHub",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zbzd1dkxzbTZlSGRyMmY0U0pzaDE4eGFLaldyUjFDQU12SGZuZXFaeXV1N2JZWjdVWEVrMUIzVlNJVmRCQ1lFd3lOaGdvNkV1cXBseFVKbXVmams5WTRwQW92YjN6MmEwb05sWmR3VXp0aFZ3?oc=5",
+   "date": "2026-12-16T16:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [
+  {
+   "name": "allenai/molmo3",
+   "url": "https://github.com/allenai/molmo3",
+   "desc": "",
+   "stars": 110,
+   "lang": "Python",
+   "license": "Apache-2.0"
+  }
+ ],
+ "models": [
+  {
+   "id": "allenai/Molmo3-4B",
+   "url": "https://huggingface.co/allenai/Molmo3-4B",
+   "downloads": 16132,
+   "likes": 105,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-17T23:53:05+00:00",
+ "q": "Molmo 3 fine-tuning code is now available on GitHub",
+ "errors": [],
+ "brief": {
+  "background": "تیم Ai2 مدل مولمو ۳ را در دسامبر منتشر کرد که توانایی‌هایی در درک تصویر، ویدیو، فضا و تخمین عمق دارد.",
+  "questions": [
+   {
+    "q": "مجموعه کامل داده‌های آموزشی مولمو ۳ چه زمانی دقیقاً منتشر می‌شود؟",
+    "search": "Molmo 3 full dataset release date"
+   },
+   {
+    "q": "کاربردهای اصلی مدل مولمو ۳ در رباتیک و واقعیت افزوده چیست؟",
+    "search": "Molmo 3 robotics augmented reality applications"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "9da41414f636"
+ }
+}

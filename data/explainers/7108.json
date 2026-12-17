@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "46b9de00dec9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Molmo 3",
+     "tone": "accent",
+     "at": "Molmo"
+    },
+    {
+     "kind": "box",
+     "text": "تیم Ai2",
+     "sub": "توسعه‌دهنده",
+     "icon": "user",
+     "at": "تیم"
+    },
+    {
+     "kind": "stamp",
+     "text": "کد متن‌باز",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۴ میلیارد",
+     "sub": "پارامتر",
+     "at": "۴"
+    },
+    {
+     "kind": "number",
+     "text": "۸ میلیارد",
+     "sub": "پارامتر",
+     "at": "۸"
+    },
+    {
+     "kind": "box",
+     "text": "بینایی و زبان",
+     "sub": "درک چندوجهی",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "بینایی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "بینایی"
+    }
+   ]
+  }
+ ]
+}

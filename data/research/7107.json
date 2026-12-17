@@ -13,11 +13,9 @@
   }
  ],
  "v": 1,
- "at": "2026-12-17T23:31:16+00:00",
+ "at": "2026-12-17T23:54:03+00:00",
  "q": "YC launches Astra Games to showcase 3D creations made with Astra 6.3",
- "errors": [
-  "coverage"
- ],
+ "errors": [],
  "brief": {
   "background": "وای کامبینیتر (YC) یک شتاب‌دهنده استارتاپ آمریکایی است که در سال ۲۰۰۵ تأسیس شده و تاکنون بیش از ۴۰۰۰ شرکت را راه‌اندازی کرده است.",
   "questions": [
@@ -37,5 +35,6 @@
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
   "src": "09007001151a"
- }
+ },
+ "coverage": []
 }
