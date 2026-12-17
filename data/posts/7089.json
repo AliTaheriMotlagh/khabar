@@ -55,5 +55,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-17T02:18:26+00:00"
+ "updated": "2026-12-17T02:18:26+00:00",
+ "ai": {
+  "title": "ایجنت‌های اکسیوم اثبات ریاضی کارکرد بخش کلاینت TLS 1.3 در OpenSSL را انجام دادند",
+  "short": "اکسیوم OpenSSL را راستی‌آزمایی کرد",
+  "topics": [
+   "امنیت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9477f6b7e85e",
+  "en": {
+   "title": "Axiom partners with OpenSSL Foundation to verify software for 3.2 billion devices",
+   "short": "Axiom verifies software for 3.2 billion devices",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9873bf217a97"
+  }
+ }
 }
