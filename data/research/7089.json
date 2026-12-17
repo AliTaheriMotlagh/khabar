@@ -1,0 +1,36 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌اس‌اس‌ال",
+   "lang": "fa",
+   "title": "اپن‌اس‌اس‌ال",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%BE%D9%86%E2%80%8C%D8%A7%D8%B3%E2%80%8C%D8%A7%D8%B3%E2%80%8C%D8%A7%D9%84",
+   "text": "اپن‌اس‌اس‌ال (به انگلیسی: OpenSSL) یک پیاده‌سازی متن‌باز پروتکل اس‌اس‌ال و تی‌ال‌اس است. این کتابخانه به زبان برنامه‌نویسی سی نوشته‌شده که توابع پایه‌ای رمزنگاری و توابع کاربردی مختلفی را پیاده‌سازی می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T02:30:43+00:00",
+ "q": "Axiom partners with OpenSSL Foundation to verify software for 3.2 billion devices",
+ "errors": [],
+ "brief": {
+  "background": "OpenSSL یک کتابخانه متن‌باز و بنیادی برای رمزنگاری است که به زبان C نوشته شده و توابع پایه‌ای پروتکل‌های امنیتی مانند TLS را پیاده‌سازی می‌کند.",
+  "questions": [
+   {
+    "q": "چرا اثبات ریاضی برای نرم‌افزارهای امنیتی حیاتی‌تر از تست‌های معمولی است؟",
+    "search": "mathematical proof vs testing software security"
+   },
+   {
+    "q": "این اثبات جدید چه محدودیت‌هایی در پوشش دادن کدهای OpenSSL دارد؟",
+    "search": "Axiom OpenSSL TLS 1.3 proof limitations"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e488731382b5"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "ec49cf7e509b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenSSL",
+     "sub": "امنیت وب",
+     "icon": "lock",
+     "at": "OpenSSL"
+    },
+    {
+     "kind": "stamp",
+     "text": "اثبات ریاضی",
+     "tone": "ok",
+     "at": "ریاضی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "TLS 1.3",
+     "sub": "کلاینت",
+     "icon": "code",
+     "at": "TLS"
+    },
+    {
+     "kind": "box",
+     "text": "وب‌اسمبلی",
+     "sub": "دقیقاً عین الگو",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "وب‌اسمبلی"
+    },
+    {
+     "kind": "box",
+     "text": "رفع ایراد",
+     "sub": "با تیم OpenSSL",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "رفعش"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رفعش"
+    }
+   ]
+  }
+ ]
+}
