@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "918c9903ec96",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Noema-1.5",
+     "tone": "accent",
+     "at": "Noema"
+    },
+    {
+     "kind": "box",
+     "text": "شرکت سابی",
+     "icon": "company",
+     "at": "سابی"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۶ گیگابایت",
+     "tone": "ok",
+     "at": "۱۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Noema-1.5",
+     "sub": "۸ از ۱۱ آزمون",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "Noema"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6 Luna",
+     "at": "Luna"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "جلو"
+    }
+   ]
+  }
+ ]
+}
