@@ -56,5 +56,24 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-17T04:23:05+00:00"
+ "updated": "2026-12-17T04:23:05+00:00",
+ "ai": {
+  "title": "Voltai ابزار Bitlevel را آورد: ایجنت‌های هوش مصنوعی برای بررسی ریاضی تراشه",
+  "short": "Bitlevel از Voltai",
+  "topics": [
+   "تراشه",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9c850c9a1e1d",
+  "en": {
+   "title": "Voltai launches Bitlevel formal verification tool for superintelligence",
+   "short": "Voltai launches Bitlevel for chip verification",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "03f8ade68750"
+  }
+ }
 }
