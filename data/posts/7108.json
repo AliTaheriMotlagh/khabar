@@ -62,5 +62,24 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-17T23:34:47+00:00"
+ "updated": "2026-12-17T23:34:47+00:00",
+ "ai": {
+  "title": "تیم Ai2 کدهای فاین‌تیون مدل‌های Molmo 3 را منتشر کرد",
+  "short": "کدهای فاین‌تیون Molmo 3",
+  "topics": [
+   "کدنویسی",
+   "رباتیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "13f5d0638d06",
+  "en": {
+   "title": "Molmo 3 fine-tuning code is now available on GitHub",
+   "short": "Molmo 3 fine-tuning code available",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7a3cda189587"
+  }
+ }
 }
