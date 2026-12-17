@@ -1,0 +1,59 @@
+{
+ "id": 7089,
+ "url": "https://t.me/dlmehr/7089",
+ "date": "2026-12-17T02:14:27+00:00",
+ "text": "https://fxtwitter.com/axiommathai/status/2133246736760242215?a=bFmfMM0AFtxNTBXWLVY&s=52",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "e533c20172f6",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/axiommathai/status/2133246736760242215?a=bFmfMM0AFtxNTBXWLVY&s=52",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Axiom (@axiommathai)",
+  "description": "One of computer science’s hardest problems for 40 years was proving real-world software actually works.\nAxiom is bringing formal software verification to the world - starting with the software securing 3.2 billion devices, in partnership with the OpenSSL…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، شرکت اکسیوم با همکاری بنیاد OpenSSL خبر داده با کمک ایجنت‌هاش، بخش کلاینت TLS 1.3 توی OpenSSL (همون ابزارِ پشتِ قفل امنیتی سایت‌ها) رو از نظر ریاضی راستی‌آزمایی کرده 🔒. یعنی به‌جای تست‌های موردی، ثابت کرده نسخه وب‌اسمبلیِ این کد دقیقاً عین الگوی مرجعش جواب می‌ده. به گفته اکسیوم، حین کار چند ایراد کهنه هم که از چشم تست‌ها قسر دررفته بود پیدا شده و با تیم OpenSSL دارن رفعش می‌کنن؛ البته تو سایت پروژه گفتن این اثبات فعلاً فقط روی خروجی وب‌اسمبلی و یه تنظیمات مشخصه و شامل نسخه اصلی C، سمت سرور یا حملات جانبی نمی‌شه.",
+  "date": "2026-12-17T02:15:15+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/axiommathai/status/2133246736760242215",
+   "domain": "x.com",
+   "author": {
+    "name": "Axiom",
+    "handle": "axiommathai",
+    "avatar": "https://pbs.twimg.com/profile_images/2020254827117432832/Yad4149b_200x200.jpg"
+   },
+   "text": "One of computer science’s hardest problems for 40 years was proving real-world software actually works.\n\nAxiom is bringing formal software verification to the world - starting with the software securing 3.2 billion devices, in partnership with the OpenSSL Foundation 🔒",
+   "date": 1797440630,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2133243727594618883/vid/avc1/1280x720/uP97tOgp7w22qIjV.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/media/HZr1n3Qa8AAQWE9.jpg",
+     "ratio": 0.5625,
+     "duration": 217.364,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "شرکت اکسیوم با همکاری بنیاد OpenSSL خبر داده با کمک ایجنت‌هاش، بخش کلاینت TLS 1.3 توی OpenSSL (همون ابزارِ پشتِ قفل امنیتی سایت‌ها) رو از نظر ریاضی راستی‌آزمایی کرده 🔒",
+  "source_title": "One of computer science’s hardest problems for 40 years was proving real-world software actually works.",
+  "body": [
+   "شرکت اکسیوم با همکاری بنیاد OpenSSL خبر داده با کمک ایجنت‌هاش، بخش کلاینت TLS 1.3 توی OpenSSL (همون ابزارِ پشتِ قفل امنیتی سایت‌ها) رو از نظر ریاضی راستی‌آزمایی کرده 🔒. یعنی به‌جای تست‌های موردی، ثابت کرده نسخه وب‌اسمبلیِ این کد دقیقاً عین الگوی مرجعش جواب می‌ده. به گفته اکسیوم، حین کار چند ایراد کهنه هم که از چشم تست‌ها قسر دررفته بود پیدا شده و با تیم OpenSSL دارن رفعش می‌کنن؛ البته تو سایت پروژه گفتن این اثبات فعلاً فقط روی خروجی وب‌اسمبلی و یه تنظیمات مشخصه و شامل نسخه اصلی C، سمت سرور یا حملات جانبی نمی‌شه."
+  ],
+  "why": null,
+  "tags": [
+   "امنیت",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-17T02:18:26+00:00"
+}
