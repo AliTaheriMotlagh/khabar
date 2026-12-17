@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "81dcdd5f1b2b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Astra 6.3",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "YC",
+     "sub": "ای‌سی",
+     "icon": "company",
+     "at": "YC"
+    },
+    {
+     "kind": "stamp",
+     "text": "سایت Astra Games",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۱۱",
+     "sub": "اثر",
+     "tone": "accent",
+     "at": "۱۱۱"
+    },
+    {
+     "kind": "box",
+     "text": "بازی و دنیای سه‌بعدی",
+     "icon": "globe",
+     "at": "بازی"
+    },
+    {
+     "kind": "box",
+     "text": "پرامپت و اکانت",
+     "sub": "ثبت اثر",
+     "icon": "code",
+     "at": "اکانت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۱۱"
+    }
+   ]
+  }
+ ]
+}

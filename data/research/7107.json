@@ -1,0 +1,41 @@
+{
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "وای‌کامبینیتر",
+   "lang": "fa",
+   "title": "وای کامبینیتر",
+   "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%DB%8C_%DA%A9%D8%A7%D9%85%D8%A8%DB%8C%D9%86%DB%8C%D8%AA%D8%B1",
+   "text": "وای کامبینِیْتِر ال‌ال‌سی (انگلیسی: Y Combinator LLC) یک شتاب‌دهنده استارتاپ و شرکت سرمایه‌گذاری خطرپذیر آمریکایی است که در مارس ۲۰۰۵ تأسیس شد. این شرکت تاکنون بیش از ۴۰۰۰ شرکت را راه‌اندازی کرده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T23:31:16+00:00",
+ "q": "YC launches Astra Games to showcase 3D creations made with Astra 6.3",
+ "errors": [
+  "coverage"
+ ],
+ "brief": {
+  "background": "وای کامبینیتر (YC) یک شتاب‌دهنده استارتاپ آمریکایی است که در سال ۲۰۰۵ تأسیس شده و تاکنون بیش از ۴۰۰۰ شرکت را راه‌اندازی کرده است.",
+  "questions": [
+   {
+    "q": "مدل هوش مصنوعی Astra 6.3 دقیقاً چه قابلیت‌هایی برای ساخت بازی دارد؟",
+    "search": "Astra 6.3 AI 3D game generation features"
+   },
+   {
+    "q": "آیا کاربران عادی می‌توانند در سایت Astra Games اثر خود را ثبت کنند؟",
+    "search": "Astra Games site user submission requirements"
+   },
+   {
+    "q": "YC برای راه‌اندازی سایت Astra Games چه هدفی دنبال می‌کند؟",
+    "search": "YC Astra Games platform purpose"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "09007001151a"
+ }
+}
