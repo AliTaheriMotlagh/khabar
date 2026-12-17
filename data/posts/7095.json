@@ -68,5 +68,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-17T15:35:40+00:00"
+ "updated": "2026-12-17T15:35:40+00:00",
+ "ai": {
+  "title": "مدل وزن‌باز Noema-1.5 شرکت سابی: ۱۶ گیگابایت و قوی‌تر از GPT-6 Luna",
+  "short": "مدل Noema-1.5 سابی",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "4d1ce9aa3561",
+  "en": {
+   "title": "Sabi releases Noema-1.5 27B open-weight model",
+   "short": "Sabi releases Noema-1.5 27B open-weight model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "504ccef58da9"
+  }
+ }
 }
