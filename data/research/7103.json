@@ -1,0 +1,47 @@
+{
+ "coverage": [],
+ "discuss": [
+  {
+   "title": "Inkling Interaction",
+   "url": "https://news.ycombinator.com/item?id=50941760",
+   "points": 7,
+   "comments": 0
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "تینکینگ مچینز",
+   "lang": "en",
+   "title": "Thinking Machines Corporation",
+   "url": "https://en.wikipedia.org/wiki/Thinking_Machines_Corporation",
+   "text": "Thinking Machines Corporation (TMC) was a supercomputer manufacturer and artificial intelligence (AI) company, founded in Waltham, Massachusetts, in 1983 by Sheryl Handler and W."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T20:51:19+00:00",
+ "q": "An ideal collaborator understands your intent however you choose to express it.",
+ "errors": [],
+ "brief": {
+  "background": "شرکت Thinking Machines Corporation در سال ۱۹۸۳ در والتام، ماساچوست تأسیس شد و پیش از این به عنوان سازنده ابررایانه‌ها و شرکتی فعال در حوزه هوش مصنوعی شناخته می‌شد.",
+  "questions": [
+   {
+    "q": "مکانیزم دقیق همکاری موازی این مدل چگونه عمل می‌کند؟",
+    "search": "Inkling Interaction parallel task execution mechanism"
+   },
+   {
+    "q": "این مدل چه تفاوتی با مدل‌های چندوظیفه‌ای فعلی دارد؟",
+    "search": "Inkling Interaction vs current multi-task models"
+   },
+   {
+    "q": "چگونه این مدل زمان‌بندی ورود و خروج خود را در مکالمه مدیریت می‌کند؟",
+    "search": "Inkling Interaction conversation timing and silence detection"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "57020cf6dfb1"
+ }
+}

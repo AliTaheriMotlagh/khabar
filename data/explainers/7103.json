@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "7160a6a44dfa",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Inkling Interaction",
+     "tone": "accent",
+     "at": "Inkling"
+    },
+    {
+     "kind": "chip",
+     "text": "همکاری موازی",
+     "tone": "ok",
+     "at": "همکاری"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Inkling"
+    },
+    {
+     "kind": "box",
+     "text": "همکارِ حواس‌جمع",
+     "sub": "می‌بینه و می‌شنوه",
+     "icon": "user",
+     "tone": "accent",
+     "at": "حواس‌جمع"
+    },
+    {
+     "kind": "box",
+     "text": "کار موازی",
+     "sub": "ابزار و نمودار",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "موازی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "موازی"
+    }
+   ]
+  }
+ ]
+}
