@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "src": "4baf814951f1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "ایجنت‌های کلود",
+     "at": "ایجنت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "کشف فرضیه",
+     "tone": "ok",
+     "at": "فرضیه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۷۰",
+     "sub": "فرضیه جدید",
+     "tone": "accent",
+     "at": "۲۷۰"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰۰ میلیون دلار",
+     "sub": "بودجه پژوهشی",
+     "at": "۱۰۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۰۰"
+    }
+   ]
+  }
+ ]
+}
