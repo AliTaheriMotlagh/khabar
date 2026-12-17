@@ -1,0 +1,72 @@
+{
+ "id": 7095,
+ "url": "https://t.me/dlmehr/7095",
+ "date": "2026-12-17T15:31:29+00:00",
+ "text": "https://x.com/kimmonismus/status/2133486927470874662?s=20",
+ "forwarded_from": "Mehdi",
+ "digest": false,
+ "hash": "1fa1489b78fc",
+ "media": [],
+ "preview": {
+  "url": "https://x.com/kimmonismus/status/2133486927470874662?s=20",
+  "site": "X (formerly Twitter)",
+  "title": "Chubby ♨️ (@kimmonismus) on X",
+  "description": "This is a pretty interesting release. Sabi just released Noema-1.5, a 27B open-weight model (keep open models coming) that reportedly beats GPT-6 Luna on 8 out of 11 benchmarks and even Inkling 2…",
+  "image": "https://cdn4.telesco.pe/file/PVV9M34-vPxWVIm12EiaiprL3GN5qh02DHfGLwB9D-ZKd-0zh7BPi2aFdO-lYbj9M0OZ94lZSwkPOcLevw3juBgP2Jc--RI4urXQLHgVjCK1ivNSiz35u10d3IwoNQNBo7IXQ2qhXDtxdYgXNdkMvmv5voKr2CFfgZ-l_G-ut8w9nc_8WlP-i-xrYCMiqmZfr4EkWKZKlyJkIIB-tv-AHbIJFvhS3HFdSQblA4kK4W-PwQxMtzGlQyGFU06tyIXtMk4Fo_SIlmvFM4bRX_wA4eAriBLIMJZqF2qCKqb940Q0-Q4t2evt4M2Y_HiH5PrR0S2oygwxGRK2YIMkUsekcQ.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، شرکت سابی یه مدل هوش مصنوعی وزن‌باز به اسم Noema-1.5 منتشر کرده که نسخه فشرده‌ش فقط ۱۶ گیگابایته و روی دستگاه‌های شخصی هم اجرا می‌شه. 🧠 طبق این پست، ظاهراً توی ۸ تا از ۱۱ آزمون از GPT-6 Luna جلو زده و تو یه کار ترمینال هم نزدیک ۱۰ ساعت یک‌نفس ادامه داده تا تمومش کنه. خود سابی می‌گه با دو بار چرخوندن ۳۲ لایه میانی مدل، عمق پردازش رو بالا بردن؛ انگار به‌جای بزرگ‌تر کردن حجم، یه دور دیگه روی هر بخش فکر می‌کنه.",
+  "date": "2026-12-17T15:32:02+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2133486927470874662",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "This is a pretty interesting release. Sabi just released Noema-1.5, a 27B open-weight model (keep open models coming) that reportedly beats GPT-6 Luna on 8 out of 11 benchmarks and even Inkling 2 mini, which I ran on my devices and I really like.\n\nOn one Terminal-Bench task, GPT-6 Luna gave up after 53 minutes. Noema kept working autonomously for almost 10 hours and successfully completed it.\n\nThe quantized model is just 16GB. Going to test this one out. 27b is the perfect sweet spot for model releases. Smart enough for use and small enough to run on the edge. \n\nAnyways, I guess time for Anthropic and OpenAI to update their small models ;)",
+   "date": 1797497896,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZuqb3KXcAAp8mu.jpg?name=orig",
+     "ratio": 0.9527
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Sabi",
+     "handle": "sabi",
+     "avatar": "https://pbs.twimg.com/profile_images/2132900702234288128/FQEPaNHD_200x200.jpg"
+    },
+    "text": "To increase reasoning efficiency we added layer looping. The middle 32 layers of Noema-1.5 loop twice using the LoopRes strategy. \n\nThis gives each token more serial depth.",
+    "date": 1797467348,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZs1DfPasAALIzP.jpg?name=orig",
+      "ratio": 0.9527
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "شرکت سابی یه مدل هوش مصنوعی وزن‌باز به اسم Noema-1.5 منتشر کرده که نسخه فشرده‌ش فقط ۱۶ گیگابایته و روی دستگاه‌های شخصی هم اجرا می‌شه",
+  "source_title": "This is a pretty interesting release. Sabi just released Noema-1.5, a 27B open-weight model (keep open models coming) that reportedly beats…",
+  "body": [
+   "شرکت سابی یه مدل هوش مصنوعی وزن‌باز به اسم Noema-1.5 منتشر کرده که نسخه فشرده‌ش فقط ۱۶ گیگابایته و روی دستگاه‌های شخصی هم اجرا می‌شه. 🧠 طبق این پست، ظاهراً توی ۸ تا از ۱۱ آزمون از GPT-6 Luna جلو زده و تو یه کار ترمینال هم نزدیک ۱۰ ساعت یک‌نفس ادامه داده تا تمومش کنه. خود سابی می‌گه با دو بار چرخوندن ۳۲ لایه میانی مدل، عمق پردازش رو بالا بردن؛ انگار به‌جای بزرگ‌تر کردن حجم، یه دور دیگه روی هر بخش فکر می‌کنه."
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-17T15:35:40+00:00"
+}
