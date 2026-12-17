@@ -199,6 +199,14 @@
   "at": "2026-12-05T01:02:19+00:00",
   "none": true
  },
+ "Bitlevel": {
+  "at": "2026-12-17T04:33:49+00:00",
+  "en": "Bit-level parallelism",
+  "en_text": "Bit-level parallelism is a form of parallel computing based on increasing processor word size. Increasing the word size reduces the number of instructions the processor must execute in order to perform an operation on variables whose sizes are greater than the length of the word.",
+  "fa": "موازی‌سازی بیتی",
+  "fa_text": "موازی‌سازی بیتی یکی از سطوح رایانش موازی می‌باشد که بر اساس افزایش طول کلمۀ پردازشی کار می‌کند. ظهور فناوری تراشه‌های رایانه یکپارچه‌سازی کلان‌مقیاس (وی‌ال‌اس‌آی) در دهۀ ۱۹۷۰ تا حدود ۱۹۸۶ و ترقی در معماری رایانه به خاطر گسترش موازی‌سازی بیتی بود.",
+  "none": false
+ },
  "Black Forest Labs": {
   "at": "2026-12-04T09:27:27+00:00",
   "none": true
@@ -1551,6 +1559,10 @@
   "at": "2026-12-04T09:29:08+00:00",
   "none": true
  },
+ "RedMulE": {
+  "at": "2026-12-17T04:33:50+00:00",
+  "none": true
+ },
  "Replit": {
   "at": "2026-12-04T09:29:42+00:00",
   "en": "Replit",
@@ -1818,6 +1830,10 @@
   "en": "Upstage (company)",
   "en_text": "Upstage Co., Ltd. (Korean: 주식회사 업스테이지) is a South Korean artificial intelligence company founded in 2020.",
   "none": false
+ },
+ "Voltai": {
+  "at": "2026-12-17T04:33:49+00:00",
+  "none": true
  },
  "Warren Buffett": {
   "at": "2026-12-04T09:30:55+00:00",

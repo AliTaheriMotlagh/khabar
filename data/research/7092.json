@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "Voltai Bitlevel: AI Chip Verification, Claims Checked",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNG42UUZWZWdIeVpsRFZzSDBvbWdSWFpyY3FJczVoRTExempjSFVDbTgyX1lmdHlZeTVneHFRMlJPdTdLR2xJUWt1eEtTN0FHX3Q2cEMxWW5QS1BZeWp0TDBOSzlZTld4RVM5Z1daU09qdlJqYzgxSUdBNzVzOXZJeVlaUEJMMEVMZ1FMb3l2cGYtb2JiT2hZMzc0cHdCWG9qMGh1alNNT0prazlWNjJ2MDVtQWtiOFU0S05OYzM2aFlGUjJpbzNGSDRYT1JEbTlMU3ZxMWttSjRMSkU?oc=5",
+   "date": "2026-12-16T00:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "بیت‌لیول",
+   "lang": "fa",
+   "title": "موازی‌سازی بیتی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%A7%D8%B2%DB%8C%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C_%D8%A8%DB%8C%D8%AA%DB%8C",
+   "text": "موازی‌سازی بیتی یکی از سطوح رایانش موازی می‌باشد که بر اساس افزایش طول کلمۀ پردازشی کار می‌کند. ظهور فناوری تراشه‌های رایانه یکپارچه‌سازی کلان‌مقیاس (وی‌ال‌اس‌آی) در دهۀ ۱۹۷۰ تا حدود ۱۹۸۶ و ترقی در معماری رایانه به خاطر گسترش موازی‌سازی بیتی بود."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-17T04:33:50+00:00",
+ "q": "Voltai launches Bitlevel formal verification tool for superintelligence",
+ "errors": [],
+ "brief": {
+  "background": "شرکت Voltai تیمی است که روش‌های اصلی صنعت تراشه برای تأیید رسمی (formal verification) را اختراع کرده است.",
+  "questions": [
+   {
+    "q": "روش تأیید رسمی (formal verification) چگونه با تست‌های معمولی تفاوت دارد؟",
+    "search": "difference between formal verification and traditional testing"
+   },
+   {
+    "q": "چگونه ایجنت‌های هوش مصنوعی می‌توانند محاسبات ریاضی پیچیده تراشه را بررسی کنند؟",
+    "search": "AI agents mathematical verification chip design"
+   },
+   {
+    "q": "استفاده از موازی‌سازی بیتی در طراحی تراشه‌های مدرن چه مزایایی دارد؟",
+    "search": "benefits of bit-level parallelism in chip design"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "241c90975664"
+ }
+}
