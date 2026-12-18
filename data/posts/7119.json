@@ -58,5 +58,25 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-18T19:15:34+00:00"
+ "updated": "2026-12-18T19:15:34+00:00",
+ "ai": {
+  "title": "آنتروپیک ابزار متن‌باز FlashProve را سریع‌تر و قدرتمندتر کرد",
+  "short": "FlashProve سریع‌تر شد",
+  "topics": [
+   "آنتروپیک",
+   "امنیت",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ac381cd490c2",
+  "en": {
+   "title": "Anthropic updates FlashProve with 30x efficiency and architecture hiding",
+   "short": "Anthropic updates FlashProve with 30x efficiency",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "032432bebb7e"
+  }
+ }
 }
