@@ -1,0 +1,52 @@
+{
+ "coverage": [
+  {
+   "title": "Gemini 4 Neon vs Opus 5.5: What Devin's Live A/B Found",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRFo0czVEakxxdjRHR3dQRDF6c1dLbUNZeml0Yld2dFR0eWI4NVFKdzhrclJpRlJTLW11Zmx6dGhudS15M1RlU3BON29DVUt0cllJNDU4S012bGRjbk5hR1pzeHJycTVseGxNc2gyOVY5cDg?oc=5",
+   "date": "2026-12-17T21:28:46+00:00"
+  },
+  {
+   "title": "Gemini 4 Neon: Price, Benchmarks and Who Gets It",
+   "site": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GSkpyblUyMEFCb2NXS0JyeDNSSkNydHBjU29yTnh0a2hYUk9ZejN6NWtGR3d4czlsbE1aRUpERDNzeHhGalhXWnh3?oc=5",
+   "date": "2026-12-12T08:00:00+00:00"
+  },
+  {
+   "title": "Lucas Kim on X: \"Neon vs Opus: we measured what benchmarks can’t tell you\"",
+   "site": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16QTlQZ3lHb0cyMXBjdFBpMVRhQUVZTl9jSGotcTNrQXhHdjdSMkVUUWNjRk1sNHBvMnk0?oc=5",
+   "date": "2026-12-17T19:20:29+00:00"
+  },
+  {
+   "title": "Cost per task, GPT-6.3 Astra vs Opus 5.5, Fable 5.2 and Gemini 4 Neon",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2ZqSkZBdDFqaUpvbkVlTTFDNXA5WTI2cklUZlhySkxZQ3hMazc4enJRNGROTnEyVVozOER6dFZEdW9XdVBBZmJjUVllQklSb1N1Z29CeFBRNlRGbHdPVnN5aUF3RTJPTXNnem9INkVFV0hMQnBzcm5XT2RlSkRsd3ltNUUzZw?oc=5",
+   "date": "2026-12-11T21:37:32+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Lord-H4D3ZS/qwen4-neon-abliterated",
+   "url": "https://huggingface.co/Lord-H4D3ZS/qwen4-neon-abliterated",
+   "downloads": 11087,
+   "likes": 26,
+   "task": "text-generation"
+  },
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1146476,
+   "likes": 583,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-18T00:33:53+00:00",
+ "q": "Neon vs Opus: we measured what benchmarks can t tell you",
+ "errors": []
+}
