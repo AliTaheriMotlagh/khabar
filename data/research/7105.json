@@ -1,19 +1,60 @@
 {
  "coverage": [
   {
-   "title": "Pathway Software Makes the Core Math Behind AI Over 20% Faster on Chips Already in Data Centers",
-   "site": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDFqTTV5SmJzcDcxbWNZbHpuVVhxZmlLQnptbllQS3dlMVlRTWFuM3ZVSkhvNC1LSWZvWkFGVFhRbHJHYkxvLW53UXA0TjNXMzc2SGdvQ0t2NURNVVVGTURXOXI1REFUd1RxenNFYllyVDZyOGRsSkY0eFRXRm0wTDNQWjVDV29PUjRqeEVwMjFXRFJZb09xSmJhcXo?oc=5",
-   "date": "2026-12-17T14:00:00+00:00"
+   "title": "Pathway Reports Up to 37% Faster Matrix Multiplication on NVIDIA and AMD GPUs",
+   "site": "HPCwire",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkZJTVFqUVhiWW5HSEFlUF9uWnVBa3lNVjBBMHV3R1Z6MklvOGZOSkkweWhvQlZfVGE2YlliUG95cmxXcnFib1dFckdmdlpLb2FVWjZtVEZTRVZCOGp0WmtzRG9rQTVqTGFsdjc1eGpycGVvdlVVYTJHNjdwWGtRdFljRFhqQzBzQTRvTmUxallhRXBTWl9yMTFEZ3ozbGdtZzl3SHJzTEF5NzZ0RlJRNUt2MGI?oc=5",
+   "date": "2026-12-17T19:17:38+00:00"
+  },
+  {
+   "title": "Pathway claims up to 37% faster AI computing on existing GPUs",
+   "site": "DQ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGw4MExaczlLUXNJc0xMWUp2Qy1YY2trX2dweXc5ZUFLZk85OHFSRUlRZm4tVWJLb1BfUEh2dDNtLUx2ZXZSeGJzS1lHVWU3MHNDajEtZ3RzdUJUbFp5MkVsRGp5MDNYRGNhVm50bkhGbDQwNVdMWFZjOGxDaXRlS2premZQaXgwR2luMElZeVJCRlF0eTl5dTVrLWbSAZwBQVVfeXFMT3BsODBMWnM5S1FzSXNMTFlKdkMtWGNra19ncHl3OWVBS2ZPOThxUkVJUWZuLVViS29QX1BIdnQzbS1MdmV2Unhic0tZR1VlNzBzQ2oxLWd0c3VCVGxaeTJFbERqeTAzWERjYVZudG5IRmw0MDVXTFhWYzhsQ2l0ZUtqa3pmUGl4MEdpbjBJWXlSQkZRdHk5eXU1ay1m?oc=5",
+   "date": "2026-12-18T04:03:22+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  },
+  {
+   "name": "ای‌ام‌دی",
+   "lang": "fa",
+   "title": "ای‌ام‌دی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%E2%80%8C%D8%A7%D9%85%E2%80%8C%D8%AF%DB%8C",
+   "text": "ای‌ام‌دی (AMD) (به انگلیسی: Advanced Micro Devices) یک شرکت فناوری چندملیتی آمریکایی است که در صنعت نیمه‌رسانا (شاخه‌ای از صنعت الکترونیک) و به‌طور ویژه در زمینهٔ طراحی و توسعهٔ فناوری انواع پردازنده و چیپست فعالیت می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-17T22:51:14+00:00",
+ "at": "2026-12-18T08:48:21+00:00",
  "q": "Math breakthrough makes flagship GPUs 20 to 37 faster",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "انویدیا و ای‌ام‌دی دو شرکت بزرگ آمریکایی هستند که در طراحی و توسعه تراشه‌های الکترونیک و نیمه‌رسانا فعالیت می‌کنند.",
+  "questions": [
+   {
+    "q": "این روش ریاضی جدید دقیقاً چگونه سرعت ضرب ماتریس را افزایش می‌دهد؟",
+    "search": "Pathway matrix multiplication algorithm explanation"
+   },
+   {
+    "q": "آیا این روش برای همه مدل‌های هوش مصنوعی قابل استفاده است؟",
+    "search": "Pathway optimization compatibility AI models"
+   },
+   {
+    "q": "شرکت Pathway پیش از این چه دستاوردهایی داشته است؟",
+    "search": "Pathway AI company previous achievements"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6d2841f19936"
+ }
 }
