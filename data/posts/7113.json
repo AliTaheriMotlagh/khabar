@@ -1,0 +1,56 @@
+{
+ "id": 7113,
+ "url": "https://t.me/dlmehr/7113",
+ "date": "2026-12-18T03:28:47+00:00",
+ "text": "https://fxtwitter.com/SGRodriques/status/2133727449360027757?s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "b8a8b918d6ca",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/SGRodriques/status/2133727449360027757?s=35",
+  "site": "FxTwitter",
+  "title": "Sam Rodriques (@SGRodriques)",
+  "description": "Let me start by saying that I think what Anthropic has done with the Claude Conjectures is very cool. The conjectures are neat. The way they have announced it is responsible. The team deserves major applause.\nI am also getting a lot of texts right now asking…",
+  "image": "https://cdn4.telesco.pe/file/BoMAogKc3ikFoqDBP7O5OwC8ehmiWDFEIJeQnPCiiReeQ2TlfmCL0N2o9dsCZswhvhQhvn3ZIT0y5tGuvJuulEXWzQ194Jgx4y7PS0PsFYvVyBc4bb_I48UEU1xOhBRWRt-EkZYzvdNK4nWMSzA8my6043pquMf9NYl51ftqeuI1Uks1G5ESEglYDL_1xZBN9zgSey0KoHypAk7Zye5Vt8OXHAb5PQmdXuV2lEDDcLAQB6DxSboOJgJHwi4s9X_vEHkZtuN2KPoy0jhFQBBZ_kuZ34oYDcRXURRWl6Rv4NMeq5c9EPiUk_DGA3OGEq9S7D1o6Eny17uhZvLZD0yS4A.jpg"
+ },
+ "gholam": {
+  "text": "رفیق، نویسنده این پست از حرکتِ مسئولانه آنتروپیک توی «فرضیه‌های کلود» (Claude Conjectures) تعریف می‌کنه، اما می‌گه برخلاف ریاضی، توی زیست‌شناسی نباید منتظر انقلاب یک‌شبه بود. به گفته او، هوش مصنوعی می‌تونه مثل ربات کاریکاتورِ این پست، کوهی از فرضیه‌ها رو چاپ کنه و بذاره رو دستِ دانشمندِ خسته، ولی تست عملیشون توی آزمایشگاه، به‌خصوص برای داروسازی، همچنان کُند و زمان‌بره. واسه همین هم توصیه می‌کنه شرکت‌ها نتایج شکست‌خورده رو هم رو کنن تا علم زیر بار ادعاهای تاییدنشده نره. 🧪",
+  "date": "2026-12-18T03:29:14+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SGRodriques/status/2133727449360027757",
+   "domain": "x.com",
+   "author": {
+    "name": "Sam Rodriques",
+    "handle": "SGRodriques",
+    "avatar": "https://pbs.twimg.com/profile_images/1925326273175547904/DbNSTBKN_200x200.jpg"
+   },
+   "text": "Let me start by saying that I think what Anthropic has done with the Claude Conjectures is very cool. The conjectures are neat. The way they have announced it is responsible. The team deserves major applause.\n\nI am also getting a lot of texts right now asking me if this is the mathpocalypse for biology. It is very much not that. (And I am sure that Matt, Nick, and the other very serious biologists at Anthropic do not think it is.) It is important to understand why.\n\nThe core thing the language models do is that they remove intelligence as a bottleneck. In math, intelligence is the only bottleneck. Once you remove that barrier, there are no limits on your speed, hence why we are suddenly seeing dozens of decades-old problems falling seemingly every week. The fact that intelligence is the only obstacle also makes it much easier to bootstrap to superintelligence, because you have effectively infinite training data for reinforcement learning on arbitrarily hard problems.\n\nIn biology, there are two bottlenecks: intelligence and verification. More intelligence allows you to come up with more and better hypotheses, but it does not automatically help you verify those hypotheses any faster. There are certain areas of biology where intelligence is more of a bottleneck than others, and in those areas, language models will enable very rapid progress. Genomics is exactly one such area. I am extremely excited about a day, soon, when language models come up with hypothetical functions for all of the genes of unknown function in the genome. (This is not exactly that, but it is close, and I expect they will be able to do it. Matt Durrant, especially, should be able to do it.) This will admittedly be less “Claude solved the Riemann hypothesis” and more “Claude proposed the Riemann hypothesis,” but it will be really important nonetheless. Computational biology and a lot of biophysics should also yield to the pure intelligence of frontier models.\n\nIn most fields of biology, however, the result of removing intelligence as a bottleneck will likely be banal. I think with some dread about the day when some frontier lab announces, to much fanfare and with plenty of media coverage, that they have identified 500 plausible new drug targets for cancer. No one needs 500 plausible new drug targets for cancer. The thing we need is better drugs.\n\nThis is the crux, and is the thing that I believe most researchers in the frontier labs and most people on X do not understand. (Anthropic’s life sciences team excluded! I am pretty sure they get it.) There will be no mathpocalypse for biology. You will not wake up one day and find that a frontier lab has dropped cures for all diseases on github. This is not me being not AI-pilled enough; this is reality. What will happen is exactly the following:\n\n1. We will see extremely rapid progress in the areas of biology that are particularly amenable to in silico work, such as genomics. All of Anthropic’s conjectures must be validated experimentally, and that will take time, but my guess is that most of them are probably right-ish.\n2. We will then see relatively rapid progress on non-computational problems that are quick to validate experimentally. This will include problems that were historically considered so hard that people didn’t even bother working on them, like FutureHouse’s Millennium Problems for Biology. Results will come very fast by historical standards but slowly compared to the new pace of math. Expect progress in the next two to three years.\n3. Finally, over the course of the next 10 or 20 years, we will make headway on the rest of biology, which consists primarily of problems that are slow to validate, including drug development. This will happen extremely fast by historical standards, but will still take a decade or two. But we will get there. (Indeed, you should expect remarkable progress in medicine in the next 5 years from a number of radically transformative new drugs that are coming online soon, but this is largely due to programs that predate AI.)\n\nThe primary thing that needs to happen to achieve these goals is not more intelligence; it is that we need to figure out how to accelerate the verification loop. Ever since Atari, it has been obvious that superintelligence is driven by verification; similarly, the easier we can make verification in biology, the faster we will get to deep breakthroughs. This is not trivial, and it is not as easy as saying “we will just build big science warehouses” (which is a cartoonish oversimplification of the problem) or “we will just build simulators for the biology” (which may well be possible one day, but not today, and not soon). AI will be essential — we will need to have AI integrated deeply into every step of the R&D lifecycle to provide maximum acceleration, and we will also use AI to invent better experimental methods — but it will not be a panacea; we will also need to overcome exceptionally complex operational and logistical challenges. But there is no alternative. Accelerating the verification loop is the only way to get to the discoveries humanity deserves.\n\nUntil then, I hope all of the frontier labs will exercise restraint in the way they discuss unverified findings from the models. There is a major risk that Anthropic’s very well-executed Conjectures launch turns into the starting gun for the great slop-ification of science. To avoid this, I also hope that they share negative results as well as positive ones, which is essential for evaluating the ability of models to make new discoveries. (I.e., if they validated four hypotheses successfully, how many did they try to validate unsuccessfully?) When you have the biggest megaphone in the world, the way you choose to use it matters.",
+   "date": 1797555241,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZx4DMYbYAAN5Bb.jpg?name=orig",
+     "ratio": 0.6705
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "نویسنده این پست از حرکتِ مسئولانه آنتروپیک توی «فرضیه‌های کلود» (Claude Conjectures) تعریف می‌کنه، اما می‌گه برخلاف ریاضی، توی زیست‌شناسی نباید منتظر انقلاب یک‌شبه بود",
+  "source_title": "Let me start by saying that I think what Anthropic has done with the Claude Conjectures is very cool. The conjectures are neat. The way…",
+  "body": [
+   "نویسنده این پست از حرکتِ مسئولانه آنتروپیک توی «فرضیه‌های کلود» (Claude Conjectures) تعریف می‌کنه، اما می‌گه برخلاف ریاضی، توی زیست‌شناسی نباید منتظر انقلاب یک‌شبه بود. به گفته او، هوش مصنوعی می‌تونه مثل ربات کاریکاتورِ این پست، کوهی از فرضیه‌ها رو چاپ کنه و بذاره رو دستِ دانشمندِ خسته، ولی تست عملیشون توی آزمایشگاه، به‌خصوص برای داروسازی، همچنان کُند و زمان‌بره. واسه همین هم توصیه می‌کنه شرکت‌ها نتایج شکست‌خورده رو هم رو کنن تا علم زیر بار ادعاهای تاییدنشده نره. 🧪"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-18T03:32:33+00:00"
+}
