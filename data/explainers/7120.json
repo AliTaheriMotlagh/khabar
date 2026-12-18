@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "src": "2bc225075013",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "مدل Codex",
+     "sub": "دستیار تحقیقات",
+     "icon": "code",
+     "at": "Codex"
+    },
+    {
+     "kind": "stamp",
+     "text": "گزارش تازه",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۶ برابر",
+     "sub": "تصمیم‌گیری",
+     "tone": "accent",
+     "at": "۱۶"
+    }
+   ]
+  }
+ ]
+}
