@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "69d659f1bdb1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "FlashProve",
+     "tone": "accent",
+     "at": "FlashProve"
+    },
+    {
+     "kind": "chip",
+     "text": "آنتروپیک",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "box",
+     "text": "رمزنگاری مدل",
+     "sub": "بدون لو رفتن",
+     "icon": "lock",
+     "tone": "accent",
+     "at": "رمزنگاری"
+    },
+    {
+     "kind": "box",
+     "text": "تایید پاسخ",
+     "sub": "با ساختار مخفی",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "مطمئن"
+    }
+   ]
+  }
+ ]
+}

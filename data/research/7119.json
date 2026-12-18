@@ -1,0 +1,53 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic says FlashProve update makes provable AI inference up to 30 times more efficient",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQkJoVGRuM2ZCXzNMbG9ld3FYcDdhUW96TU5PS0Q5OHdiNjRSWVNTSXl6ZGR0TXNKelM1Nkw2ZG9VbE9PU18yQVV3clhEMzFDeTQ3V3JkVVZVSUFBYXpKTGIwdUlzQ2FfN19GYUk0Q3hpWmppN0E4clJTTDZreHlDWk5HMA?oc=5",
+   "date": "2026-12-18T18:09:36+00:00"
+  },
+  {
+   "title": "Anthropic speeds up FlashProve AI inference proofs about 30-fold",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTMtTW1GMXhGcFNiaVg0LUFUSHpFUkw3UmZaVXZKTS1qVkFSZnRNX3RENm9tTElwUUNoOFBQTUtKWVl3NXRhSTJodFBFclI1LTdHa0FzUWNqaTREMFVHbHJTVjNrV01rTnV1OWw4STVKYmVidGVkSVE0Nk5KcFBFTXl4cVBVZzRDbW5jQXJB?oc=5",
+   "date": "2026-12-18T16:53:42+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-18T19:28:56+00:00",
+ "q": "Anthropic updates FlashProve with 30x efficiency and architecture hiding",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و سازنده‌ی مدل‌های زبانی بزرگی به نام کلود است.",
+  "questions": [
+   {
+    "q": "چگونه FlashProve می‌تواند ساختار مدل را مخفی نگه دارد؟",
+    "search": "FlashProve cryptographic model obfuscation"
+   },
+   {
+    "q": "آیا ابزارهای مشابهی برای تأیید اجرای مدل‌های دیگر وجود دارد؟",
+    "search": "open source tools for verifying LLM inference"
+   },
+   {
+    "q": "محدودیت‌های فعلی این ابزار در تشخیص قطعی مدل چیست؟",
+    "search": "limitations of FlashProve statistical evidence"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "78abb9d05776"
+ }
+}
