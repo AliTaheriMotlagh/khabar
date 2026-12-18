@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "f7932e5a4634",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "سرعت بالا",
+     "tone": "ok",
+     "at": "سرعت"
+    },
+    {
+     "kind": "chip",
+     "text": "کدنویسی",
+     "at": "کدنویسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تحلیل",
+     "sub": "داده‌ها",
+     "icon": "chart",
+     "at": "تحلیل"
+    },
+    {
+     "kind": "box",
+     "text": "کارهای چندمرحله‌ای",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "چندمرحله‌ای"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار (ایجنت)",
+     "sub": "پیش‌فرض",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "دستیار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "چندمرحله‌ای"
+    }
+   ]
+  }
+ ]
+}

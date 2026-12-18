@@ -14,7 +14,7 @@
    "name": "allenai/molmo3",
    "url": "https://github.com/allenai/molmo3",
    "desc": "",
-   "stars": 116,
+   "stars": 118,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -23,14 +23,14 @@
   {
    "id": "allenai/Molmo3-4B",
    "url": "https://huggingface.co/allenai/Molmo3-4B",
-   "downloads": 16132,
-   "likes": 105,
+   "downloads": 17158,
+   "likes": 106,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-18T08:48:18+00:00",
+ "at": "2026-12-18T17:16:47+00:00",
  "q": "Molmo 3 fine-tuning code is now available on GitHub",
  "errors": [],
  "brief": {

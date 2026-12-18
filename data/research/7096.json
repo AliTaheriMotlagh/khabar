@@ -39,30 +39,30 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "stars": 84545,
+   "stars": 84591,
    "lang": "Python",
    "license": "Apache-2.0"
   }
  ],
  "models": [
   {
-   "id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
-   "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
-   "downloads": 582516,
-   "likes": 41,
+   "id": "jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
+   "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
+   "downloads": 586003,
+   "likes": 64,
    "task": null
   },
   {
    "id": "google/gemma-4-31B-it",
    "url": "https://huggingface.co/google/gemma-4-31B-it",
-   "downloads": 5062967,
-   "likes": 4507,
+   "downloads": 5013511,
+   "likes": 4504,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-18T08:49:10+00:00",
+ "at": "2026-12-18T17:16:53+00:00",
  "q": "Unsloth AI Enables Free Local Fine-Tuning of Qwen4 Models",
  "errors": [],
  "brief": {
