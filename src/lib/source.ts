@@ -269,6 +269,10 @@ export function settleStatus<S extends string>(model: S | null, link: Parameters
 /** A link that opens the text translated into Persian (Google Translate; null for Persian or too little text). */
 export function translateUrl(text: string | null | undefined, lang = langOf(text)): string | null {
   if (!text || !lang || lang.code === 'fa') return null;
-  const t = text.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 1800);
+  // Cut by code points, not UTF-16 units: a cut through an emoji or a styled letter (𝗯𝗼𝗹𝗱) leaves half a surrogate
+  // pair, and encodeURIComponent throws "URI malformed" on it, which fails the whole site build. Lone halves already in
+  // the text are dropped too.
+  const clean = text.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim();
+  const t = Array.from(clean).slice(0, 1800).join('').replace(/[\uD800-\uDFFF]/gu, '');
   return t.length < 8 ? null : `https://translate.google.com/?sl=auto&tl=fa&op=translate&text=${encodeURIComponent(t)}`;
 }

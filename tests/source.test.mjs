@@ -57,6 +57,12 @@ test('citedLinks: addresses outside X, cleaned, cut-off ones skipped', () => {
   assert.deepEqual(citedLinks(''), []);
 });
 
+test('translateUrl: a long text with emoji or styled letters never breaks the link', () => {
+  const bold = 'The new model 𝘁𝗵𝗲 𝗳𝗼𝗹𝗹𝗼𝘄𝗶𝗻𝗴 🚀 '.repeat(120);
+  for (let n = 0; n < 4; n++) assert.ok(translateUrl('x'.repeat(n) + bold)?.startsWith('https://translate.google.com/'));
+  assert.ok(translateUrl('Lone half \ud835 of a pair in an English sentence here')?.includes('Lone%20half'));
+});
+
 test('translateUrl: only for text that is not Persian', () => {
   assert.match(translateUrl('The company announced a new model for developers today') ?? '', /^https:\/\/translate\.google\.com\/\?sl=auto&tl=fa&op=translate&text=The%20company/);
   assert.equal(translateUrl('شرکت از مدل تازه‌ی هوش مصنوعی رونمایی کرد'), null);
