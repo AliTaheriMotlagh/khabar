@@ -1,0 +1,52 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [
+  {
+   "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+   "url": "https://arxiv.org/abs/2612.26966v1",
+   "authors": [
+    "Ting Song",
+    "Zhihao Zhan",
+    "Li Dong"
+   ],
+   "more_authors": 9,
+   "abstract": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling."
+  }
+ ],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "مایکروسافت",
+   "lang": "fa",
+   "title": "مایکروسافت",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA",
+   "text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-18T00:51:56+00:00",
+ "q": "Microsoft Research released Agensh 1.5 a multi-agent harness for long coding tasks.",
+ "errors": [],
+ "brief": {
+  "background": "مایکروسافت شرکت فناوری آمریکایی با دفتر مرکزی در ردموند، ایالت واشینگتن است. پژوهشگران این شرکت اخیراً مدل Agensh 1.5 را به عنوان یک بستر مقیاس‌پذیر و خودسازمان‌یافته برای هوش مصنوعی معرفی کردند که در آن ایجنت‌ها بدون نیاز به هماهنگ‌کننده مرکزی، کارها را بین خود تقسیم می‌کنند.",
+  "questions": [
+   {
+    "q": "مدل Agensh 1.5 دقیقاً چگونه هزینه و عملکرد را بهبود می‌بخشد؟",
+    "search": "Agensh 1.5 cost-performance Pareto frontier"
+   },
+   {
+    "q": "آیا این سیستم برای پروژه‌های غیر از کدنویسی قابل استفاده است؟",
+    "search": "Agensh 1.5 multi-agent applications beyond coding"
+   },
+   {
+    "q": "تفاوت اصلی Agensh 1.5 با نسخه 1.0 چیست؟",
+    "search": "Agensh 1.5 vs 1.0 differences"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "753b46f842aa"
+ }
+}

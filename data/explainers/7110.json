@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "57736faae9a8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Agensh 1.5",
+     "tone": "accent",
+     "at": "Agensh"
+    },
+    {
+     "kind": "box",
+     "text": "مایکروسافت",
+     "icon": "company",
+     "at": "مایکروسافت"
+    },
+    {
+     "kind": "stamp",
+     "text": "تیم‌محور",
+     "tone": "ok",
+     "at": "تیمی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تقسیم کار",
+     "sub": "خودجوش",
+     "icon": "user",
+     "at": "تقسیم"
+    },
+    {
+     "kind": "box",
+     "text": "تازه‌نفس",
+     "sub": "جایگزینی",
+     "icon": "user",
+     "tone": "ok",
+     "at": "جاش"
+    },
+    {
+     "kind": "box",
+     "text": "پروژه طولانی",
+     "icon": "code",
+     "at": "پروژه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "تقسیم"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "جاش"
+    }
+   ]
+  }
+ ]
+}
