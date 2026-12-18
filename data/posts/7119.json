@@ -19,46 +19,6 @@
   "text": "آنتروپیک نسخه تازه ابزار متن‌باز FlashProve رو منتشر کرده؛ یه سیستم رمزنگاری که کمک می‌کنه مطمئن بشیم سرویس‌دهنده‌ها واقعاً دارن با همون مدل هوش مصنوعی که وعده دادن جواب می‌دن، بی‌اینکه جزئیات محرمانه مدلشون لو بره. به گفته این شرکت، نسخه جدید تا ۳۰ برابر سریع‌تر شده، متن‌های طولانی‌تر رو هم پوشش می‌ده و می‌تونه ضمن مخفی نگه داشتن ساختار مدل، ثابت کنه فیلترهای ایمنی هم روی درخواست و جواب اجرا شدن. البته خودشون تأکید کردن این ابزار فعلاً یه نمونه تحقیقاتی و بدون بررسی امنیتی مستقله و برای تشخیص مدل هم بیشتر شواهد آماری می‌ده تا یه تضمین قطعی. 🛡️",
   "date": "2026-12-18T19:12:28+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2133985631860846733",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/research/progress-on-flashprove",
-   "date": 1797616796,
-   "media": [],
-   "links": [
-    "https://anthropic.com/research/progress-on-flashprove"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/research/progress-on-flashprove",
-   "domain": "anthropic.com",
-   "title": "Progress on FlashProve: New features and improved efficiency",
-   "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
-   "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "آنتروپیک نسخه تازه ابزار متن‌باز FlashProve رو منتشر کرده",
-  "source_title": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it…",
-  "body": [
-   "آنتروپیک نسخه تازه ابزار متن‌باز FlashProve رو منتشر کرده؛ یه سیستم رمزنگاری که کمک می‌کنه مطمئن بشیم سرویس‌دهنده‌ها واقعاً دارن با همون مدل هوش مصنوعی که وعده دادن جواب می‌دن، بی‌اینکه جزئیات محرمانه مدلشون لو بره. به گفته این شرکت، نسخه جدید تا ۳۰ برابر سریع‌تر شده، متن‌های طولانی‌تر رو هم پوشش می‌ده و می‌تونه ضمن مخفی نگه داشتن ساختار مدل، ثابت کنه فیلترهای ایمنی هم روی درخواست و جواب اجرا شدن. البته خودشون تأکید کردن این ابزار فعلاً یه نمونه تحقیقاتی و بدون بررسی امنیتی مستقله و برای تشخیص مدل هم بیشتر شواهد آماری می‌ده تا یه تضمین قطعی. 🛡️"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک",
-   "متن‌باز"
-  ]
- },
- "updated": "2026-12-18T19:15:34+00:00",
  "ai": {
   "title": "آنتروپیک ابزار متن‌باز FlashProve را سریع‌تر و قدرتمندتر کرد",
   "short": "FlashProve سریع‌تر شد",
@@ -129,5 +89,45 @@
    "v": 2,
    "src": "0b9f83665975"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/research/progress-on-flashprove",
+   "date": 1797616796,
+   "media": [],
+   "links": [
+    "https://anthropic.com/research/progress-on-flashprove"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "domain": "anthropic.com",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+   "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک نسخه تازه ابزار متن‌باز FlashProve رو منتشر کرده",
+  "source_title": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it…",
+  "body": [
+   "آنتروپیک نسخه تازه ابزار متن‌باز FlashProve رو منتشر کرده؛ یه سیستم رمزنگاری که کمک می‌کنه مطمئن بشیم سرویس‌دهنده‌ها واقعاً دارن با همون مدل هوش مصنوعی که وعده دادن جواب می‌دن، بی‌اینکه جزئیات محرمانه مدلشون لو بره. به گفته این شرکت، نسخه جدید تا ۳۰ برابر سریع‌تر شده، متن‌های طولانی‌تر رو هم پوشش می‌ده و می‌تونه ضمن مخفی نگه داشتن ساختار مدل، ثابت کنه فیلترهای ایمنی هم روی درخواست و جواب اجرا شدن. البته خودشون تأکید کردن این ابزار فعلاً یه نمونه تحقیقاتی و بدون بررسی امنیتی مستقله و برای تشخیص مدل هم بیشتر شواهد آماری می‌ده تا یه تضمین قطعی. 🛡️"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-18T23:37:16+00:00"
 }
