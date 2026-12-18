@@ -52,5 +52,20 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-18T04:42:31+00:00"
+ "updated": "2026-12-18T04:42:31+00:00",
+ "ai": {
+  "title": "thinkymachines: رانندگی با بشقاب ماشین در دمو تعاملی",
+  "short": "رانندگی با بشقاب",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2bf7cd9e1227",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "425cfb733d0e"
+  }
+ }
 }
