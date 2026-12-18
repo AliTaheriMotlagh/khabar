@@ -18,54 +18,6 @@
   "text": "پژوهشگرهای مایکروسافت نسخه ۱.۵ «Agensh» رو معرفی کردن؛ یه بستر برای کار تیمیِ ایجنت‌های هوش مصنوعی روی پروژه‌های طولانی برنامه‌نویسی. این سیستم هیچ هماهنگ‌کننده مرکزی نداره؛ ایجنت‌ها خودجوش کار رو بین خودشون تقسیم می‌کنن و هر کدوم کارش تموم شد، یه ایجنت تازه‌نفس جاش میاد. طبق آزمایش‌هاشون، تیم ۱۶تایی توی ۶ ساعت نسبت به یه ایجنت توی ۹۶ ساعت، هم درصد قبولی تست‌ها رو بهتر کرده هم هزینه رو پایین‌تر آورده؛ خلاصه کار دسته‌جمعی برای هوش مصنوعی هم برکت داره! 😉",
   "date": "2026-12-18T00:15:24+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/omarsar0/status/2133599358574809354",
-   "domain": "x.com",
-   "author": {
-    "name": "elvis",
-    "handle": "omarsar0",
-    "avatar": "https://pbs.twimg.com/profile_images/939313677647282181/vZjFWtAn_200x200.jpg"
-   },
-   "text": "Microsoft Research released Agensh 1.5, a multi-agent harness for long coding tasks.\n\nThey show that at the same 96 agent-hours, a team of 16 agents beats a single agent on both cost and test-pass rate.\n\nI find it interesting that splitting the same budget across a team can lower cost and wall-clock time.\n\nEach run on the five hardest ProgramBench tasks (FFmpeg, gromacs, pandoc, PHP-src and ctags) gets either one agent for 96 hours or 16 agents for 6 hours. They ran it with Claude Opus 5.5 in Claude Code and GPT 6.1 Sol in Codex.\n\nAveraged over the five tasks, every point on the cost-performance frontier after the first checkpoints comes from the 16-agent team.\n\nHere is the interesting part: there is no central orchestrator.\n\nAgents claim sub-tasks, merge work into a shared Gitea repo, and message each other in Mattermost.\n\nThe main change in Agensh 1.5 is the agent lifecycle. In 1.0, long-lived agents kept refining the first area they claimed. Now each agent decides when it is done, and the harness starts a fresh agent in its place.\n\nWith Claude Opus 5.5, version 1.5 reached 75.7% test pass at $2,140 per task, against 75.0% at $2,542 for 1.0. On the 20 hardest DeepSWE tasks with 8 agents, it reached 43.3% against 33.3%.\n\nPaper: https://arxiv.org/abs/2612.26966\n\nChat with Paper: https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966",
-   "date": 1797524702,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZwRTx7bIAQ_22E.jpg?name=orig",
-     "ratio": 1.1078
-    }
-   ],
-   "links": [
-    "https://arxiv.org/abs/2612.26966",
-    "https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://arxiv.org/abs/2612.26966",
-   "domain": "arxiv.org",
-   "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
-   "description": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.",
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "site": "arXiv.org"
-  }
- ],
- "article": {
-  "title": "پژوهشگرهای مایکروسافت نسخه ۱.۵ «Agensh» رو معرفی کردن؛ یه بستر برای کار تیمیِ ایجنت‌های هوش مصنوعی روی پروژه‌های طولانی برنامه‌نویسی",
-  "source_title": "Microsoft Research released Agensh 1.5, a multi-agent harness for long coding tasks.",
-  "body": [
-   "پژوهشگرهای مایکروسافت نسخه ۱.۵ «Agensh» رو معرفی کردن؛ یه بستر برای کار تیمیِ ایجنت‌های هوش مصنوعی روی پروژه‌های طولانی برنامه‌نویسی. این سیستم هیچ هماهنگ‌کننده مرکزی نداره؛ ایجنت‌ها خودجوش کار رو بین خودشون تقسیم می‌کنن و هر کدوم کارش تموم شد، یه ایجنت تازه‌نفس جاش میاد. طبق آزمایش‌هاشون، تیم ۱۶تایی توی ۶ ساعت نسبت به یه ایجنت توی ۹۶ ساعت، هم درصد قبولی تست‌ها رو بهتر کرده هم هزینه رو پایین‌تر آورده؛ خلاصه کار دسته‌جمعی برای هوش مصنوعی هم برکت داره! 😉"
-  ],
-  "why": null,
-  "tags": [
-   "ایجنت",
-   "کدنویسی",
-   "مایکروسافت"
-  ]
- },
- "updated": "2026-12-18T00:35:00+00:00",
  "ai": {
   "title": "مایکروسافت مدل Agensh 1.5 را برای کار تیمی ایجنت‌ها در کدنویسی معرفی کرد",
   "short": "مایکروسافت: Agensh 1.5",
@@ -146,5 +98,53 @@
    "src": "a8a4080359ae",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/omarsar0/status/2133599358574809354",
+   "domain": "x.com",
+   "author": {
+    "name": "elvis",
+    "handle": "omarsar0",
+    "avatar": "https://pbs.twimg.com/profile_images/939313677647282181/vZjFWtAn_200x200.jpg"
+   },
+   "text": "Microsoft Research released Agensh 1.5, a multi-agent harness for long coding tasks.\n\nThey show that at the same 96 agent-hours, a team of 16 agents beats a single agent on both cost and test-pass rate.\n\nI find it interesting that splitting the same budget across a team can lower cost and wall-clock time.\n\nEach run on the five hardest ProgramBench tasks (FFmpeg, gromacs, pandoc, PHP-src and ctags) gets either one agent for 96 hours or 16 agents for 6 hours. They ran it with Claude Opus 5.5 in Claude Code and GPT 6.1 Sol in Codex.\n\nAveraged over the five tasks, every point on the cost-performance frontier after the first checkpoints comes from the 16-agent team.\n\nHere is the interesting part: there is no central orchestrator.\n\nAgents claim sub-tasks, merge work into a shared Gitea repo, and message each other in Mattermost.\n\nThe main change in Agensh 1.5 is the agent lifecycle. In 1.0, long-lived agents kept refining the first area they claimed. Now each agent decides when it is done, and the harness starts a fresh agent in its place.\n\nWith Claude Opus 5.5, version 1.5 reached 75.7% test pass at $2,140 per task, against 75.0% at $2,542 for 1.0. On the 20 hardest DeepSWE tasks with 8 agents, it reached 43.3% against 33.3%.\n\nPaper: https://arxiv.org/abs/2612.26966\n\nChat with Paper: https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966",
+   "date": 1797524702,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZwRTx7bIAQ_22E.jpg?name=orig",
+     "ratio": 1.1078
+    }
+   ],
+   "links": [
+    "https://arxiv.org/abs/2612.26966",
+    "https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://arxiv.org/abs/2612.26966",
+   "domain": "arxiv.org",
+   "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+   "description": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "site": "arXiv.org"
+  }
+ ],
+ "article": {
+  "title": "پژوهشگرهای مایکروسافت نسخه ۱.۵ «Agensh» رو معرفی کردن؛ یه بستر برای کار تیمیِ ایجنت‌های هوش مصنوعی روی پروژه‌های طولانی برنامه‌نویسی",
+  "source_title": "Microsoft Research released Agensh 1.5, a multi-agent harness for long coding tasks.",
+  "body": [
+   "پژوهشگرهای مایکروسافت نسخه ۱.۵ «Agensh» رو معرفی کردن؛ یه بستر برای کار تیمیِ ایجنت‌های هوش مصنوعی روی پروژه‌های طولانی برنامه‌نویسی. این سیستم هیچ هماهنگ‌کننده مرکزی نداره؛ ایجنت‌ها خودجوش کار رو بین خودشون تقسیم می‌کنن و هر کدوم کارش تموم شد، یه ایجنت تازه‌نفس جاش میاد. طبق آزمایش‌هاشون، تیم ۱۶تایی توی ۶ ساعت نسبت به یه ایجنت توی ۹۶ ساعت، هم درصد قبولی تست‌ها رو بهتر کرده هم هزینه رو پایین‌تر آورده؛ خلاصه کار دسته‌جمعی برای هوش مصنوعی هم برکت داره! 😉"
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت",
+   "کدنویسی",
+   "مایکروسافت"
+  ]
+ },
+ "updated": "2026-12-18T04:16:35+00:00"
 }

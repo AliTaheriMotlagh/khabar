@@ -18,52 +18,6 @@
   "text": "رفقا یه پژوهش تازه می‌گه زیاد کردن تعداد عامل‌های هوش مصنوعی توی کار تیمی گاهی دقت رو پایین میاره؛ چون همه اطلاعات مشترک و گمراه‌کننده رو هی تکرار می‌کنن و نکته‌ای که فقط یکیشون می‌دونه، زیر این همهمه گم می‌شه. نویسنده‌های مقاله یه راه‌حل ساده و بی‌نیاز از آموزش پیشنهاد دادن: اول هر عامل با یه نشونه کوچیک بگه چی بلده، بعد فقط چیزهایی رو ردوبدل کنن که بقیه ندارن. به گفته پژوهشگرها، با این روش دقت مدل‌های جما و کوئن از حدود ۲۰ تا ۳۰ درصد به بالای ۹۳ درصد رسیده و توکن کمتری هم مصرف شده. 🤖",
   "date": "2026-12-18T01:01:20+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/dair_ai/status/2133238732358860810",
-   "domain": "x.com",
-   "author": {
-    "name": "DAIR.AI",
-    "handle": "dair_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1643277398522187778/31dedbLo_200x200.jpg"
-   },
-   "text": "Adding agents can make a multi-agent system less accurate.\n\nThey suggest that, to make them work, agents need to be aware of what other agents already know.\n\nThis work shows that with 17 Gemma agents, accuracy fell to 10.2%.\n\nHere is how the test works. Each agent gets a few facts. The facts that lead to the right answer are spread out, so each agent holds only one. The misleading facts go to every agent.\n\nDuring the discussion, every agent repeats the misleading facts. More agents mean more repeats, and the group goes with the facts it hears most. The facts that only one agent holds get outnumbered. The authors call this echo.\n\nThe fix is simple. Each agent first sends a short tag for every fact it holds. Then each agent passes along only the facts another agent is missing. No training is needed.\n\nWith this fix, Gemma's accuracy went from 30.0% to 93.8%. Qwen3.6-Plus went from 20.7% to 96.6%. Both used fewer tokens. With 17 agents, accuracy stayed above 91%.\n\nPaper: https://arxiv.org/abs/2612.24280\n\nChat with Paper: https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280",
-   "date": 1797438722,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZrJUlMa0AANvWS.jpg?name=orig",
-     "ratio": 1.2829
-    }
-   ],
-   "links": [
-    "https://arxiv.org/abs/2612.24280",
-    "https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://arxiv.org/abs/2612.24280",
-   "domain": "arxiv.org",
-   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-   "description": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among so",
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "site": "arXiv.org"
-  }
- ],
- "article": {
-  "title": "یه پژوهش تازه می‌گه زیاد کردن تعداد عامل‌های هوش مصنوعی توی کار تیمی گاهی دقت رو پایین میاره",
-  "source_title": "Adding agents can make a multi-agent system less accurate.",
-  "body": [
-   "یه پژوهش تازه می‌گه زیاد کردن تعداد عامل‌های هوش مصنوعی توی کار تیمی گاهی دقت رو پایین میاره؛ چون همه اطلاعات مشترک و گمراه‌کننده رو هی تکرار می‌کنن و نکته‌ای که فقط یکیشون می‌دونه، زیر این همهمه گم می‌شه. نویسنده‌های مقاله یه راه‌حل ساده و بی‌نیاز از آموزش پیشنهاد دادن: اول هر عامل با یه نشونه کوچیک بگه چی بلده، بعد فقط چیزهایی رو ردوبدل کنن که بقیه ندارن. به گفته پژوهشگرها، با این روش دقت مدل‌های جما و کوئن از حدود ۲۰ تا ۳۰ درصد به بالای ۹۳ درصد رسیده و توکن کمتری هم مصرف شده. 🤖"
-  ],
-  "why": null,
-  "tags": [
-   "ایجنت"
-  ]
- },
- "updated": "2026-12-18T01:20:29+00:00",
  "ai": {
   "title": "افزایش عامل‌ها دقت سیستم‌های چندعامله را پایین می‌آورد؛ راه‌حل ساده پیشنهاد شد",
   "short": "کمک به دقت عامل‌ها",
@@ -131,5 +85,51 @@
    "v": 2,
    "src": "482b28a31a12"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/dair_ai/status/2133238732358860810",
+   "domain": "x.com",
+   "author": {
+    "name": "DAIR.AI",
+    "handle": "dair_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1643277398522187778/31dedbLo_200x200.jpg"
+   },
+   "text": "Adding agents can make a multi-agent system less accurate.\n\nThey suggest that, to make them work, agents need to be aware of what other agents already know.\n\nThis work shows that with 17 Gemma agents, accuracy fell to 10.2%.\n\nHere is how the test works. Each agent gets a few facts. The facts that lead to the right answer are spread out, so each agent holds only one. The misleading facts go to every agent.\n\nDuring the discussion, every agent repeats the misleading facts. More agents mean more repeats, and the group goes with the facts it hears most. The facts that only one agent holds get outnumbered. The authors call this echo.\n\nThe fix is simple. Each agent first sends a short tag for every fact it holds. Then each agent passes along only the facts another agent is missing. No training is needed.\n\nWith this fix, Gemma's accuracy went from 30.0% to 93.8%. Qwen3.6-Plus went from 20.7% to 96.6%. Both used fewer tokens. With 17 agents, accuracy stayed above 91%.\n\nPaper: https://arxiv.org/abs/2612.24280\n\nChat with Paper: https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280",
+   "date": 1797438722,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZrJUlMa0AANvWS.jpg?name=orig",
+     "ratio": 1.2829
+    }
+   ],
+   "links": [
+    "https://arxiv.org/abs/2612.24280",
+    "https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://arxiv.org/abs/2612.24280",
+   "domain": "arxiv.org",
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+   "description": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among so",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "site": "arXiv.org"
+  }
+ ],
+ "article": {
+  "title": "یه پژوهش تازه می‌گه زیاد کردن تعداد عامل‌های هوش مصنوعی توی کار تیمی گاهی دقت رو پایین میاره",
+  "source_title": "Adding agents can make a multi-agent system less accurate.",
+  "body": [
+   "یه پژوهش تازه می‌گه زیاد کردن تعداد عامل‌های هوش مصنوعی توی کار تیمی گاهی دقت رو پایین میاره؛ چون همه اطلاعات مشترک و گمراه‌کننده رو هی تکرار می‌کنن و نکته‌ای که فقط یکیشون می‌دونه، زیر این همهمه گم می‌شه. نویسنده‌های مقاله یه راه‌حل ساده و بی‌نیاز از آموزش پیشنهاد دادن: اول هر عامل با یه نشونه کوچیک بگه چی بلده، بعد فقط چیزهایی رو ردوبدل کنن که بقیه ندارن. به گفته پژوهشگرها، با این روش دقت مدل‌های جما و کوئن از حدود ۲۰ تا ۳۰ درصد به بالای ۹۳ درصد رسیده و توکن کمتری هم مصرف شده. 🤖"
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-18T04:16:35+00:00"
 }

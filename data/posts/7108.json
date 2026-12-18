@@ -18,51 +18,6 @@
   "text": "تیم Ai2 کدهای فاین‌تیون (تنظیم مجدد) مدل‌های ۴ و ۸ میلیاردی Molmo 3 رو منتشر کرده تا بتونین این مدل بینایی-زبان رو با داده‌های خودتون کوک کنین. طبق توضیحات گیت‌هاب و وبلاگشون، Molmo 3 کنار درک تصویر و ویدیو، تو فهم سه‌بعدی فضا، تخمین عمق و پیدا کردن نقطه‌ها تو زاویه‌های مختلف مهارت داره که برای کارهایی مثل رباتیک و واقعیت افزوده کاربردیه. وزن‌های مدل ۳ دسامبر اومده بود و به گفته خودشون مجموعه کامل داده‌های آموزشیش هم اوایل سال جدید میلادی منتشر می‌شه. 🧊",
   "date": "2026-12-17T23:26:49+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/allen_ai/status/2133640478297845912",
-   "domain": "x.com",
-   "author": {
-    "name": "Ai2",
-    "handle": "allen_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1819065604370051072/UrIOp6zI_200x200.png"
-   },
-   "text": "Molmo 3’s fine-tuning code is now available. 🧊\n\nFine-tune the 4B or 8B model on your own data to tailor it to the specific tasks you care about. A general model gets you started; your own examples adapt it for your use case.\n\nhttps://github.com/allenai/molmo3",
-   "date": 1797534505,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZw2tWQWMAASjHL.jpg?name=orig",
-     "ratio": 0.7139
-    }
-   ],
-   "links": [
-    "https://github.com/allenai/molmo3"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://github.com/allenai/molmo3",
-   "domain": "github.com",
-   "title": "GitHub - allenai/molmo3",
-   "description": "Contribute to allenai/molmo3 development by creating an account on GitHub.",
-   "image": "https://opengraph.githubassets.com/8ce2df86817005afddfd31b00b28ace074336013ded6339cfbd4e42bc99646f3/allenai/molmo3",
-   "site": "GitHub"
-  }
- ],
- "article": {
-  "title": "تیم Ai2 کدهای فاین‌تیون (تنظیم مجدد) مدل‌های ۴ و ۸ میلیاردی Molmo 3 رو منتشر کرده تا بتونین این مدل بینایی-زبان رو با داده‌های خودتون کوک کنین",
-  "source_title": "Molmo 3’s fine-tuning code is now available. 🧊",
-  "body": [
-   "تیم Ai2 کدهای فاین‌تیون (تنظیم مجدد) مدل‌های ۴ و ۸ میلیاردی Molmo 3 رو منتشر کرده تا بتونین این مدل بینایی-زبان رو با داده‌های خودتون کوک کنین. طبق توضیحات گیت‌هاب و وبلاگشون، Molmo 3 کنار درک تصویر و ویدیو، تو فهم سه‌بعدی فضا، تخمین عمق و پیدا کردن نقطه‌ها تو زاویه‌های مختلف مهارت داره که برای کارهایی مثل رباتیک و واقعیت افزوده کاربردیه. وزن‌های مدل ۳ دسامبر اومده بود و به گفته خودشون مجموعه کامل داده‌های آموزشیش هم اوایل سال جدید میلادی منتشر می‌شه. 🧊"
-  ],
-  "why": null,
-  "tags": [
-   "کدنویسی"
-  ]
- },
- "updated": "2026-12-17T23:34:47+00:00",
  "ai": {
   "title": "تیم Ai2 کدهای فاین‌تیون مدل‌های Molmo 3 را منتشر کرد",
   "short": "کدهای فاین‌تیون Molmo 3",
@@ -138,5 +93,50 @@
    "v": 2,
    "src": "8035a2056bcd"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/allen_ai/status/2133640478297845912",
+   "domain": "x.com",
+   "author": {
+    "name": "Ai2",
+    "handle": "allen_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1819065604370051072/UrIOp6zI_200x200.png"
+   },
+   "text": "Molmo 3’s fine-tuning code is now available. 🧊\n\nFine-tune the 4B or 8B model on your own data to tailor it to the specific tasks you care about. A general model gets you started; your own examples adapt it for your use case.\n\nhttps://github.com/allenai/molmo3",
+   "date": 1797534505,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZw2tWQWMAASjHL.jpg?name=orig",
+     "ratio": 0.7139
+    }
+   ],
+   "links": [
+    "https://github.com/allenai/molmo3"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/allenai/molmo3",
+   "domain": "github.com",
+   "title": "GitHub - allenai/molmo3",
+   "description": "Contribute to allenai/molmo3 development by creating an account on GitHub.",
+   "image": "https://opengraph.githubassets.com/8ce2df86817005afddfd31b00b28ace074336013ded6339cfbd4e42bc99646f3/allenai/molmo3",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "تیم Ai2 کدهای فاین‌تیون (تنظیم مجدد) مدل‌های ۴ و ۸ میلیاردی Molmo 3 رو منتشر کرده تا بتونین این مدل بینایی-زبان رو با داده‌های خودتون کوک کنین",
+  "source_title": "Molmo 3’s fine-tuning code is now available. 🧊",
+  "body": [
+   "تیم Ai2 کدهای فاین‌تیون (تنظیم مجدد) مدل‌های ۴ و ۸ میلیاردی Molmo 3 رو منتشر کرده تا بتونین این مدل بینایی-زبان رو با داده‌های خودتون کوک کنین. طبق توضیحات گیت‌هاب و وبلاگشون، Molmo 3 کنار درک تصویر و ویدیو، تو فهم سه‌بعدی فضا، تخمین عمق و پیدا کردن نقطه‌ها تو زاویه‌های مختلف مهارت داره که برای کارهایی مثل رباتیک و واقعیت افزوده کاربردیه. وزن‌های مدل ۳ دسامبر اومده بود و به گفته خودشون مجموعه کامل داده‌های آموزشیش هم اوایل سال جدید میلادی منتشر می‌شه. 🧊"
+  ],
+  "why": null,
+  "tags": [
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-18T04:16:35+00:00"
 }

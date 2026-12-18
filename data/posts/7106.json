@@ -19,60 +19,6 @@
   "text": "رفیق، نیتن لمبرت (مدیر اجرایی تریلیوم لبز) نسخه ضبط‌شده درس‌گفتارش درباره یادگیری تقویتی (RL) توی مدل‌های زبانی بزرگ رو روی یوتیوب گذاشته. به گفته خودش، این مبحث رو قبلاً توی دانشگاه‌های کرنل و MIT هم ارائه داده و اینجا از اصول پایه تا سیستم‌های غیرهمزمان، ناهماهنگی بین آموزش و اجرا و روش‌های تازه‌ای مثل score centering (تعیین مبنا برای امتیازها) رو پوشش می‌ده تا نشون بده ریاضیات روی کاغذ توی عمل چطور دچار خطا و انحراف می‌شه. 🎓",
   "date": "2026-12-17T22:08:58+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/natolambert/status/2133578721441271978",
-   "domain": "x.com",
-   "author": {
-    "name": "Nathan Lambert",
-    "handle": "natolambert",
-    "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_200x200.jpg"
-   },
-   "text": "Finally got around to re-recording my RL systems lecture from this fall :) -- From Classical RL to Frontier LLMs: Async Systems, Score Centering, and \"Modern RL\".\n\nA nice tour from recap to some more recent ideas like score centering & various clipping techniques.\n\n00:00 Introduction & post-training overview\n06:36 Lecture roadmap & notation\n09:00 Implementing RL basics with an LLM (Lecture 4 recap)\n17:04 Distributed & asynchronous RL systems (sync vs. async, long-tail rollouts, PipelineRL)\n27:50 Training-inference mismatch (TIM), LM head FP32, TIS, and routing replay\n37:07 Score centering: deriving a baseline for the score\n47:20 Practical score centering, SC + IS, and Sampler Replay\n53:51 Score centering in industry: Tinker's StableReinforce & Ripple-65B\n57:55 Takeaways & wrapping up\n\nLol the X preview makes me look so sad. I am just expending too much brain energy on these talks, can't help it.",
-   "date": 1797519781,
-   "media": [
-    {
-     "type": "video",
-     "src": "https://video.twimg.com/amplify_video/2133575102708998144/vid/avc1/1280x720/2JX2x2yx2puBSBLF.mp4?tag=29",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133575102708998144/img/gSOjmTR82UAlHWVr.jpg",
-     "ratio": 0.5625,
-     "duration": 3537.458,
-     "gif": false
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Nathan Lambert",
-     "handle": "natolambert",
-     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_200x200.jpg"
-    },
-    "text": "I've been working on a lecture this fall for intro to AI or intro to RL courses, to build on the more theoretical material on RL and explain how it translates to the more complex systems training frontier LLMs with RL. \n\nI gave the lecture twice, at Cornell and MIT, then put a few more hours into the slide deck to try and make it great.\n\nThis deck covers topics from implementing policy-gradient algorithms (recapping  lecture 4 of my course), basics of async RL and the infra we built during Olmo 3, what training-inference mismatch is, and modern algorithmic methods for managing asynchronous RL infrastructure (focusing on score-centering, a recent paper). \n\nI particularly like this because you can study the RL math, policy gradients, etc, but in the modern setting where on-policyness breaks down and new errors, bias, drift seep into the gradient.\n\nRecorded lecture coming soon to my YouTube channel, @ natolambert as well.",
-    "date": 1796735564,
-    "media": [
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HZBO_PFW8AAZma9.jpg?name=orig",
-      "ratio": 0.5625
-     }
-    ],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "نیتن لمبرت (مدیر اجرایی تریلیوم لبز) نسخه ضبط‌شده درس‌گفتارش درباره یادگیری تقویتی (RL) توی مدل‌های زبانی بزرگ رو روی یوتیوب گذاشته",
-  "source_title": "Finally got around to re-recording my RL systems lecture from this fall :) -- From Classical RL to Frontier LLMs: Async Systems, Score…",
-  "body": [
-   "نیتن لمبرت (مدیر اجرایی تریلیوم لبز) نسخه ضبط‌شده درس‌گفتارش درباره یادگیری تقویتی (RL) توی مدل‌های زبانی بزرگ رو روی یوتیوب گذاشته. به گفته خودش، این مبحث رو قبلاً توی دانشگاه‌های کرنل و MIT هم ارائه داده و اینجا از اصول پایه تا سیستم‌های غیرهمزمان، ناهماهنگی بین آموزش و اجرا و روش‌های تازه‌ای مثل score centering (تعیین مبنا برای امتیازها) رو پوشش می‌ده تا نشون بده ریاضیات روی کاغذ توی عمل چطور دچار خطا و انحراف می‌شه. 🎓"
-  ],
-  "why": null,
-  "tags": [
-   "شبکه‌های اجتماعی"
-  ]
- },
- "updated": "2026-12-17T22:26:15+00:00",
  "ai": {
   "title": "نیتن لمبرت: درس‌گفتار یادگیری تقویتی در مدل‌های زبانی بزرگ منتشر شد",
   "short": "درس RL نیتن لمبرت",
@@ -148,5 +94,59 @@
    "src": "63b5f0fcc3b0",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/natolambert/status/2133578721441271978",
+   "domain": "x.com",
+   "author": {
+    "name": "Nathan Lambert",
+    "handle": "natolambert",
+    "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_200x200.jpg"
+   },
+   "text": "Finally got around to re-recording my RL systems lecture from this fall :) -- From Classical RL to Frontier LLMs: Async Systems, Score Centering, and \"Modern RL\".\n\nA nice tour from recap to some more recent ideas like score centering & various clipping techniques.\n\n00:00 Introduction & post-training overview\n06:36 Lecture roadmap & notation\n09:00 Implementing RL basics with an LLM (Lecture 4 recap)\n17:04 Distributed & asynchronous RL systems (sync vs. async, long-tail rollouts, PipelineRL)\n27:50 Training-inference mismatch (TIM), LM head FP32, TIS, and routing replay\n37:07 Score centering: deriving a baseline for the score\n47:20 Practical score centering, SC + IS, and Sampler Replay\n53:51 Score centering in industry: Tinker's StableReinforce & Ripple-65B\n57:55 Takeaways & wrapping up\n\nLol the X preview makes me look so sad. I am just expending too much brain energy on these talks, can't help it.",
+   "date": 1797519781,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2133575102708998144/vid/avc1/1280x720/2JX2x2yx2puBSBLF.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133575102708998144/img/gSOjmTR82UAlHWVr.jpg",
+     "ratio": 0.5625,
+     "duration": 3537.458,
+     "gif": false
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Nathan Lambert",
+     "handle": "natolambert",
+     "avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_200x200.jpg"
+    },
+    "text": "I've been working on a lecture this fall for intro to AI or intro to RL courses, to build on the more theoretical material on RL and explain how it translates to the more complex systems training frontier LLMs with RL. \n\nI gave the lecture twice, at Cornell and MIT, then put a few more hours into the slide deck to try and make it great.\n\nThis deck covers topics from implementing policy-gradient algorithms (recapping  lecture 4 of my course), basics of async RL and the infra we built during Olmo 3, what training-inference mismatch is, and modern algorithmic methods for managing asynchronous RL infrastructure (focusing on score-centering, a recent paper). \n\nI particularly like this because you can study the RL math, policy gradients, etc, but in the modern setting where on-policyness breaks down and new errors, bias, drift seep into the gradient.\n\nRecorded lecture coming soon to my YouTube channel, @ natolambert as well.",
+    "date": 1796735564,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZBO_PFW8AAZma9.jpg?name=orig",
+      "ratio": 0.5625
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "نیتن لمبرت (مدیر اجرایی تریلیوم لبز) نسخه ضبط‌شده درس‌گفتارش درباره یادگیری تقویتی (RL) توی مدل‌های زبانی بزرگ رو روی یوتیوب گذاشته",
+  "source_title": "Finally got around to re-recording my RL systems lecture from this fall :) -- From Classical RL to Frontier LLMs: Async Systems, Score…",
+  "body": [
+   "نیتن لمبرت (مدیر اجرایی تریلیوم لبز) نسخه ضبط‌شده درس‌گفتارش درباره یادگیری تقویتی (RL) توی مدل‌های زبانی بزرگ رو روی یوتیوب گذاشته. به گفته خودش، این مبحث رو قبلاً توی دانشگاه‌های کرنل و MIT هم ارائه داده و اینجا از اصول پایه تا سیستم‌های غیرهمزمان، ناهماهنگی بین آموزش و اجرا و روش‌های تازه‌ای مثل score centering (تعیین مبنا برای امتیازها) رو پوشش می‌ده تا نشون بده ریاضیات روی کاغذ توی عمل چطور دچار خطا و انحراف می‌شه. 🎓"
+  ],
+  "why": null,
+  "tags": [
+   "شبکه‌های اجتماعی"
+  ]
+ },
+ "updated": "2026-12-18T04:16:35+00:00"
 }
