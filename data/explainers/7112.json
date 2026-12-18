@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "441031f22d2c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "افزایش عامل‌ها",
+     "tone": "accent",
+     "at": "افزایش"
+    },
+    {
+     "kind": "stamp",
+     "text": "دقت پایین",
+     "tone": "bad",
+     "at": "پایین"
+    },
+    {
+     "kind": "image",
+     "text": "1"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تکرار اطلاعات",
+     "sub": "مشترک و گمراه‌کننده",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "تکرار"
+    },
+    {
+     "kind": "box",
+     "text": "گم شدن نکته",
+     "sub": "زیر همهمه",
+     "tone": "bad",
+     "at": "گم"
+    },
+    {
+     "kind": "box",
+     "text": "راه‌حل ساده",
+     "sub": "بدون آموزش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "راه‌حل"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "تکرار"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "گم"
+    }
+   ]
+  }
+ ]
+}

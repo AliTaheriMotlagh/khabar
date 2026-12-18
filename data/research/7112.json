@@ -1,0 +1,72 @@
+{
+ "coverage": [
+  {
+   "title": "Google Gemini Agent & Minis: AI Coworkers With Their Own IDs",
+   "site": "AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3RoNDJtZHBiekkzYnhZemZrQWEzNjhKelF5SnNnWkdETWpoVGZzaG90REFpQm9vQUI1TmVHZElPVXRYWUlTdnlrdEpMdUUtUnlRMVFjLV9vNUNudk1DcHFFa3ZEdTMtQV9DbVAxekhGd1kyOGgyc1ZseTFoaklPTmRtV204RWlfY2pxV0hCaW5sZWNBd3Mw?oc=5",
+   "date": "2026-12-14T14:05:42+00:00"
+  },
+  {
+   "title": "Google Cloud adds Neo4j Agent to Gemini for enterprise",
+   "site": "IT Brief New Zealand",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV05FUV9mc25LOTVwUG5MeTNLT2hfNkZtRE9hM0tWNjR2eWdnVjVBeVhjZkFuTm1NMzh6bmZFNGxabTY2NXg1dEFEMkdEYV9zbzM5N3ZPQkxjRXo4cjhIS3NwbGFuN01mRWtGV2xsLVBPRUdWTmlxVkRaTHVVSm5xX1ZXdlMycm5qX3c?oc=5",
+   "date": "2026-12-15T16:30:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [
+  {
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+   "url": "https://arxiv.org/abs/2612.24280v1",
+   "authors": [
+    "Enhao Huang",
+    "Nanjun Zhou",
+    "Yiming Li"
+   ],
+   "more_authors": 4,
+   "abstract": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system g"
+  }
+ ],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-18T01:38:37+00:00",
+ "q": "Adding agents can make a multi-agent system less accurate.",
+ "errors": [],
+ "brief": {
+  "background": "پژوهش جدید نشان می‌دهد که افزایش تعداد عامل‌ها در سیستم‌های چندعامله می‌تواند دقت را کاهش دهد، زیرا عامل‌ها اطلاعات مشترک و گمراه‌کننده را تکرار کرده و نکات کلیدی را پنهان می‌کنند.",
+  "questions": [
+   {
+    "q": "این پدیده در روانشناسی اجتماعی چه نام دارد؟",
+    "search": "hidden profile trap multi agent systems"
+   },
+   {
+    "q": "آیا راه‌حل پیشنهادی نیاز به آموزش مجدد مدل‌ها دارد؟",
+    "search": "multi agent system solution without retraining"
+   },
+   {
+    "q": "چگونه می‌توان عملکرد سیستم‌های چندعامله را با این روش بهبود داد؟",
+    "search": "improve multi agent system accuracy unique information sharing"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5f866c42b3b4"
+ }
+}
