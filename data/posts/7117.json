@@ -54,5 +54,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-18T08:36:33+00:00"
+ "updated": "2026-12-18T08:36:33+00:00",
+ "ai": {
+  "title": "مگنوس کارلسن: موتورهای شطرنج حس ناتوانی می‌دهند و فقط ابزارند",
+  "short": "کارلسن: شطرنج و هوش مصنوعی",
+  "topics": [],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6d680114d135",
+  "en": {
+   "title": "Magnus Carlsen Says Phone Beats Him At Chess",
+   "short": "Carlsen: Phone beats me at chess",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "27afbd5b1e8b"
+  }
+ }
 }
