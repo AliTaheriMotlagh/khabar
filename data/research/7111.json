@@ -1,0 +1,51 @@
+{
+ "coverage": [
+  {
+   "title": "SuperSafe researchers say their humanoid can dodge without ditching the dance",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VZUFmaHFRbS1rU0h6RWs0TzZwdUhLNVc4R1VMd3czQ3k5OUoxakowNkZVckV2V3hWbWxnYXBMTXBGQQ?oc=5",
+   "date": "2026-12-17T06:17:26+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [
+  {
+   "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.22962v1",
+   "authors": [
+    "Sangli Teng",
+    "Huixuan Cheng",
+    "Andy Yat Ho Liu"
+   ],
+   "more_authors": 2,
+   "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget spec"
+  }
+ ],
+ "repos": [],
+ "models": [],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-18T01:14:44+00:00",
+ "q": "Today's humanoids can mimic diverse human motions including dancing sprinting and acrobatics. But what",
+ "errors": [],
+ "brief": {
+  "background": "پژوهشگران روشی به نام SuperSafe معرفی کردند که با استفاده از یادگیری تقویتی محدود، به ربات‌های انسان‌نما یاد می‌دهد تا در حین انجام حرکات پیچیده و سریع مانند رقص، خودکار از موانع فیزیکی دوری کنند.",
+  "questions": [
+   {
+    "q": "این روش چگونه تعارض بین پیروی از ریتم رقص و ایمنی فیزیکی را حل می‌کند؟",
+    "search": "SuperSafe humanoid motion tracking safety mechanism"
+   },
+   {
+    "q": "چرا با وجود موفقیت در شبیه‌سازی، هنوز ۱۲ درصد برخورد در محدوده امن رخ داده است؟",
+    "search": "SuperSafe 12 percent collision rate cause"
+   },
+   {
+    "q": "آیا این تکنیک برای سایر ربات‌های انسان‌نما غیر از Unitree G1 قابل استفاده است؟",
+    "search": "SuperSafe framework applicability other humanoid robots"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6ec6b2331f86"
+ }
+}

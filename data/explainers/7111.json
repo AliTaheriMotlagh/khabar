@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "2a682ef5ab65",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "SuperSafe",
+     "tone": "accent",
+     "at": "SuperSafe"
+    },
+    {
+     "kind": "stamp",
+     "text": "یادگیری خودکار",
+     "tone": "ok",
+     "at": "یاد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رقص و حرکت تند",
+     "sub": "محیط",
+     "icon": "doc",
+     "at": "رقص"
+    },
+    {
+     "kind": "box",
+     "text": "مدل واحد",
+     "sub": "۴۰ حرکت",
+     "icon": "code",
+     "tone": "accent",
+     "at": "مدل"
+    },
+    {
+     "kind": "box",
+     "text": "جاخالی از مانع",
+     "sub": "بدون برخورد",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جاخالی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "خودشون"
+    }
+   ]
+  }
+ ]
+}

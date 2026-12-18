@@ -1,16 +1,22 @@
 {
  "coverage": [
   {
+   "title": "openpilot 1.0 Unifies Driving Model",
+   "site": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xSnloVktaQWlid25MX2JnTDRTNUJaNUxGSDJxdUtodEhscGdQOVVIRWMxNV9tR3YyM3VmTXhWTjJreXpLTW9TLWNXRDZuX2RQVkRQMC1XX3hrczVSVUU2SDZ1OGpRSXZmd2NRVUpGYlVHT3FPTzNIMg?oc=5",
+   "date": "2026-12-17T22:00:38+00:00"
+  },
+  {
    "title": "Comma.ai Makes End-to-End Speed Control Standard in Openpilot 1.0",
    "site": "Unite.AI",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUZhVTY0WXQ5V25URFhBeXhMV1o5RW1QVmVZdUpxSFdzNkF0cEE3a19mcFRUWng5OFU1T2pyRnBUM1IxZHl2S05rZU1sOG9MT01CQVBKaXBiX3QtTzFTMlFWN21qdmVPNjBsclprUDhMYThFX0k1N21PNzFHS3VFVDg2YVp4aFZ3ZGttV2xWTy0?oc=5",
    "date": "2026-12-15T20:03:07+00:00"
   },
   {
-   "title": "Comma.ai's openpilot 1.0 hands steering, gas and brakes to one learned model",
-   "site": "RuntimeWire",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0hxenlxaURhajNfeE1zSFZMNE1TTU1XdGZYMWl3Y205aVVJOFlFWG96RUQyLUpzaUxVbUNaZ0psdzVncS12UGI3X2NnY1FTRUROVnltU2VoeFYta2FQQzR6MUNTb2ZFZjBqRDBMZWM4MXAzcTlHXzlWWWRaQjF3TENadkJvSFZnSEx0aF9BX3ladjA1VHV3T3pONjI0YkFySWFhOEtBT3dsQXl2Vy0tWg?oc=5",
-   "date": "2026-12-15T20:59:44+00:00"
+   "title": "openpilot 1.0 - comma's AI shifts into high gear",
+   "site": "Korben",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lejc2amFBS0VYQklBVmVOV3BET3Vtd0dwR2ZrZ1Ixelc5OXlpeEs3cUozU0tMYVpQRV9JeXRTaDJpQjZ5MXp3WWFSTk1MN0hYVVhueVBUbDRZcHU0cjZ6MTdQSWNmY2JmVWFiV1Q2ZzhLSkxPRS1FRDZwcTU?oc=5",
+   "date": "2026-12-17T14:12:07+00:00"
   },
   {
    "title": "Openpilot 1.0 and Comma Four Bring Full Camera-Based Assistance to Everyday Vehicles",
@@ -35,8 +41,8 @@
   {
    "title": "openpilot 1.0",
    "url": "https://news.ycombinator.com/item?id=50909348",
-   "points": 1117,
-   "comments": 442
+   "points": 1123,
+   "comments": 444
   }
  ],
  "papers": [],
@@ -52,7 +58,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-17T17:10:28+00:00",
+ "at": "2026-12-18T01:16:04+00:00",
  "q": "Openpilot 1.0 released after ten years in beta",
  "errors": [],
  "brief": {
