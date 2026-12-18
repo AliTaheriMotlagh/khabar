@@ -1,0 +1,70 @@
+{
+ "id": 7111,
+ "url": "https://t.me/dlmehr/7111",
+ "date": "2026-12-18T00:46:44+00:00",
+ "text": "https://fxtwitter.com/SangliTeng/status/2133200486035853391?a=7ow9tZq2ka2QScj1Iv8&s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "8ea7a0bfbe84",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/SangliTeng/status/2133200486035853391?a=7ow9tZq2ka2QScj1Iv8&s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Sangli Teng (@SangliTeng)",
+  "description": "Today's humanoids\n🤖\ncan mimic diverse human motions including dancing, sprinting, and acrobatics. But what happens when tracking the reference motion leads to a collision\n⚠️\n?\nWe introduce\n⛑️\nSuperSafe, a new framework for\n🛡️\nsafe humanoid whole-body control…",
+  "image": null
+ },
+ "gholam": {
+  "text": "پژوهشگرها روشی به اسم SuperSafe معرفی کردن که به ربات‌های انسان‌نما یاد می‌ده وسط رقص و حرکت‌های تند، خودشون جاخالی بدن. بدون دستورهای دستی مثل «چوب اومد بپر»، یه مدل واحد برای ۴۰ حرکت یاد گرفته کجا از ریتم اصلی کوتاه بیاد تا ربات به مانع نخوره. به گفته سازنده‌ها، روی ربات واقعی Unitree G1 هم مستقیم پیاده شده و تو شبیه‌سازی ۹۳.۵ درصد چوب‌های نزدیک زمین رو رد کرده؛ هرچند خودشون می‌گن حتی تو محدوده امنِ مدل هم هنوز ۱۲ درصد برخورد پیش اومده. 🤖",
+  "date": "2026-12-18T00:47:51+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SangliTeng/status/2133200486035853391",
+   "domain": "x.com",
+   "author": {
+    "name": "Sangli Teng",
+    "handle": "SangliTeng",
+    "avatar": "https://pbs.twimg.com/profile_images/2105794337825251328/hofGh8x-_200x200.jpg"
+   },
+   "text": "Today's humanoids🤖 can mimic diverse human motions including dancing, sprinting, and acrobatics. But what happens when tracking the reference motion leads to a collision⚠️?\n\nWe introduce ⛑️SuperSafe, a new framework for 🛡️safe humanoid whole-body control via constrained reinforcement learning.\n\nWe learn a SINGLE safe tracking policy🎮 and its forward invariant set as the candidate safety certificate📜 by backpropagating through a learned world model🌏. \n\nThe result?\n⚡ 40 human motions. One policy.\n🤸 Diverse evasive behaviors learned without explicit maneuver instructions.\n🤖 Zero-shot deployment on a real Unitree G1.\n\nWatch it dodge, duck, and jump while keeping up with the dance! Check our website🎬 https://supersafe-humanoid.github.io/ and paper📄 https://arxiv.org/abs/2612.22962!\n\nJoint work w/ @huixuanc20, @andyliuduoduo, @qiayuanliao, @KoushilSreenath",
+   "date": 1797429603,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2133084386946084864/vid/avc1/1280x720/TLzQ6KdD9D8Ynb1F.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133084386946084864/img/l0Nn-YgKQXTcP0H3.jpg",
+     "ratio": 0.5625,
+     "duration": 67.3,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://supersafe-humanoid.github.io/",
+    "https://arxiv.org/abs/2612.22962"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://supersafe-humanoid.github.io/",
+   "domain": "supersafe-humanoid.github.io",
+   "title": "SuperSafe: Safe Humanoid Whole-Body Control",
+   "description": "One policy tracks agile human motions on a Unitree G1 and dodges sticks and balls with whole-body motions that are not in the data.",
+   "image": "https://supersafe-humanoid.github.io/static/images/og.jpg",
+   "site": "supersafe-humanoid.github.io"
+  }
+ ],
+ "article": {
+  "title": "پژوهشگرها روشی به اسم SuperSafe معرفی کردن که به ربات‌های انسان‌نما یاد می‌ده وسط رقص و حرکت‌های تند، خودشون جاخالی بدن",
+  "source_title": "Today's humanoids🤖 can mimic diverse human motions including dancing, sprinting, and acrobatics. But what happens when tracking the…",
+  "body": [
+   "پژوهشگرها روشی به اسم SuperSafe معرفی کردن که به ربات‌های انسان‌نما یاد می‌ده وسط رقص و حرکت‌های تند، خودشون جاخالی بدن. بدون دستورهای دستی مثل «چوب اومد بپر»، یه مدل واحد برای ۴۰ حرکت یاد گرفته کجا از ریتم اصلی کوتاه بیاد تا ربات به مانع نخوره. به گفته سازنده‌ها، روی ربات واقعی Unitree G1 هم مستقیم پیاده شده و تو شبیه‌سازی ۹۳.۵ درصد چوب‌های نزدیک زمین رو رد کرده؛ هرچند خودشون می‌گن حتی تو محدوده امنِ مدل هم هنوز ۱۲ درصد برخورد پیش اومده. 🤖"
+  ],
+  "why": null,
+  "tags": [
+   "رباتیک"
+  ]
+ },
+ "updated": "2026-12-18T00:56:17+00:00"
+}
