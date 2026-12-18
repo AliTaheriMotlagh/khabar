@@ -57,5 +57,21 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-18T20:15:32+00:00"
+ "updated": "2026-12-18T20:15:32+00:00",
+ "ai": {
+  "title": "OpenAI: مدل Codex در تحقیقات ۱۶ برابر تصمیم می‌گیرد اما کمتر از نیمی را اعلام می‌کند",
+  "short": "شفافیت Codex در OpenAI",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f7de6bfc6a61",
+  "en": {
+   "title": "OpenAI measures human oversight in AI research",
+   "short": "OpenAI tracks human oversight in AI research",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9eaeae249560"
+  }
+ }
 }
