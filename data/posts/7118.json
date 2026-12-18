@@ -51,5 +51,23 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-18T17:05:52+00:00"
+ "updated": "2026-12-18T17:05:52+00:00",
+ "ai": {
+  "title": "گوگل مدل جمینای هلیوم را برای سرعت بالا در کدنویسی عرضه کرد",
+  "short": "جمینای هلیوم آمد",
+  "topics": [
+   "گوگل"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c39fa7139f27",
+  "en": {
+   "title": "Google DeepMind drops Gemini Helium model",
+   "short": "Google DeepMind drops Gemini Helium",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5a196a689e40"
+  }
+ }
 }
