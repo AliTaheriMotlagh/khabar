@@ -3,10 +3,18 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
+ "models": [
+  {
+   "id": "dad-vibes/ChatY2K-IQ8R-V4-Radiance",
+   "url": "https://huggingface.co/dad-vibes/ChatY2K-IQ8R-V4-Radiance",
+   "downloads": 0,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-17T20:18:22+00:00",
+ "at": "2026-12-18T04:29:06+00:00",
  "q": "Meet ChatY2K a 20B language model with a knowledge cutoff of December 31st 1999.",
  "errors": []
 }
