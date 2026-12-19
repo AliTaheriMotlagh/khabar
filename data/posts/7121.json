@@ -1,0 +1,61 @@
+{
+ "id": 7121,
+ "url": "https://t.me/dlmehr/7121",
+ "date": "2026-12-19T04:52:31+00:00",
+ "text": "https://fxtwitter.com/Sam_McCandlish/status/2134118897267728668?s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "58fe391280b0",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/Sam_McCandlish/status/2134118897267728668?s=35",
+  "site": "FxTwitter · anthropic.com",
+  "title": "Sam McCandlish (@Sam_McCandlish)",
+  "description": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our…",
+  "image": "https://cdn4.telesco.pe/file/GV_rKs1SZmHiIeZPGO50UDVcb99GVTY3cALjH_7s2bCCk1oElG803UyYy1jK6TdCP65uj1rSunr6NxaEal6UoXjatud3HLKobmhlRc-9UaYhI68N9UdARw3CjwybSPmcORy5gH3iubQXB8kAryALh34IyRI33kzmY6kXXf-xBRYU4WaZZnmWZ5mgOzxNshLOyEWK1IcX3h1SuNOIFTw9VVTFpdOqET6T8NruE0rLma_GaSm56vNNK-FU8yQsRytNeFjalC3jaUbUnVv20zHW2bPBlQHAEQiP_3tv2eHxEWkJXOnCEL8BubcFQbwIQyiNDnSB7Z3STuxoM0m0LLqkmA.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "سم مک‌کندلیش، هم‌بنیان‌گذار آنتروپیک، می‌گه از مدل Opus بعدی، کمک کلود برای پژوهش‌های «پیش‌آموزش» (مرحله اول ساخت مدل‌های زبانی) شفاف مسدود می‌شه و تو اپ‌ها کار به مدل قبلی برمی‌گرده. به گفته اون، کدنویسی عادی و یادگیری ماشین غیرزبانی محدود نمی‌شه، هرچند ممکنه بعضی کارهای عادی هم اشتباهی گیر بیفتن. آنتروپیک می‌گه هدفش کنترل الگوریتم‌هایی‌ئه که با سخت‌افزار کمتر مدل قوی‌تر می‌سازن تا از ساخت مدل‌های خطرناک یا پیشرفت خارج از کنترل جلوگیری کنه؛ البته مدل‌های داخلی خودشون این قفل رو ندارن و در عوض تمرین بزرگ بعدی‌شون رو حداقل شش هفته عقب انداختن. 🔒",
+  "date": "2026-12-19T04:52:55+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+   "domain": "x.com",
+   "author": {
+    "name": "Sam McCandlish",
+    "handle": "Sam_McCandlish",
+    "avatar": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_200x200.jpg"
+   },
+   "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": 1797648569,
+   "media": [],
+   "links": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "domain": "anthropic.com",
+   "title": "Expanding our safeguards on AI research",
+   "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "سم مک‌کندلیش، هم‌بنیان‌گذار آنتروپیک، می‌گه از مدل Opus بعدی، کمک کلود برای پژوهش‌های «پیش‌آموزش» (مرحله اول ساخت مدل‌های زبانی) شفاف مسدود می‌شه و تو اپ‌ها کار به مدل قبلی برمی‌گرده",
+  "source_title": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM…",
+  "body": [
+   "سم مک‌کندلیش، هم‌بنیان‌گذار آنتروپیک، می‌گه از مدل Opus بعدی، کمک کلود برای پژوهش‌های «پیش‌آموزش» (مرحله اول ساخت مدل‌های زبانی) شفاف مسدود می‌شه و تو اپ‌ها کار به مدل قبلی برمی‌گرده. به گفته اون، کدنویسی عادی و یادگیری ماشین غیرزبانی محدود نمی‌شه، هرچند ممکنه بعضی کارهای عادی هم اشتباهی گیر بیفتن. آنتروپیک می‌گه هدفش کنترل الگوریتم‌هایی‌ئه که با سخت‌افزار کمتر مدل قوی‌تر می‌سازن تا از ساخت مدل‌های خطرناک یا پیشرفت خارج از کنترل جلوگیری کنه؛ البته مدل‌های داخلی خودشون این قفل رو ندارن و در عوض تمرین بزرگ بعدی‌شون رو حداقل شش هفته عقب انداختن. 🔒"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-19T04:56:35+00:00"
+}
