@@ -19,47 +19,6 @@
   "text": "رفیق، OpenAI اعلام کرده با همکاری شرکت Etched، مدل‌های هوش مصنوعیش بدون اینکه قبلاً با تراشه اختصاصی این شرکت آشنا باشن، فقط از روی مستنداتش براش کد پایه پردازش (کرنل) نوشتن و بهینه کردن. توی گزارششون اومده این مدل‌ها ظرف ۲۸ ساعت یکی از بخش‌های Kimi-K3 رو به ۹۷ درصد سقف توان تخمینی تراشه رسوندن و سرعت اجرای Kimi-K3 و DeepSeek-V3.1 رو هم روی این سخت‌افزار بالا بردن. به گفته OpenAI، این نتایج اولیه نشون می‌ده هوش مصنوعی می‌تونه بهینه‌سازی نرم‌افزار روی سخت‌افزارهای جدید رو خیلی سریع‌تر از کار معمول تیم‌های مهندسی جلو ببره. ⚙️",
   "date": "2026-12-19T04:56:50+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/OpenAI/status/2134053666172940345",
-   "domain": "x.com",
-   "author": {
-    "name": "OpenAI",
-    "handle": "OpenAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
-   },
-   "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://openai.com/index/faster-inference-with-etched/",
-   "date": 1797633017,
-   "media": [],
-   "links": [
-    "https://openai.com/index/faster-inference-with-etched/"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://openai.com/index/faster-inference-with-etched/",
-   "domain": "openai.com",
-   "title": "From better models to faster inference with Etched",
-   "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-   "site": "OpenAI"
-  }
- ],
- "article": {
-  "title": "OpenAI اعلام کرده با همکاری شرکت Etched، مدل‌های هوش مصنوعیش بدون اینکه قبلاً با تراشه اختصاصی این شرکت آشنا باشن، فقط از روی مستنداتش براش کد پایه پردازش (کرنل) نوشتن و بهینه کردن",
-  "source_title": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28…",
-  "body": [
-   "OpenAI اعلام کرده با همکاری شرکت Etched، مدل‌های هوش مصنوعیش بدون اینکه قبلاً با تراشه اختصاصی این شرکت آشنا باشن، فقط از روی مستنداتش براش کد پایه پردازش (کرنل) نوشتن و بهینه کردن. توی گزارششون اومده این مدل‌ها ظرف ۲۸ ساعت یکی از بخش‌های Kimi-K3 رو به ۹۷ درصد سقف توان تخمینی تراشه رسوندن و سرعت اجرای Kimi-K3 و DeepSeek-V3.1 رو هم روی این سخت‌افزار بالا بردن. به گفته OpenAI، این نتایج اولیه نشون می‌ده هوش مصنوعی می‌تونه بهینه‌سازی نرم‌افزار روی سخت‌افزارهای جدید رو خیلی سریع‌تر از کار معمول تیم‌های مهندسی جلو ببره. ⚙️"
-  ],
-  "why": null,
-  "tags": [
-   "چین",
-   "تراشه",
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-19T05:23:37+00:00",
  "ai": {
   "title": "OpenAI با Etched کرنل Kimi-K3 را در ۲۸ ساعت به ۹۷ درصد بهینه‌سازی رساند",
   "short": "OpenAI و Etched: کرنل Kimi-K3",
@@ -153,5 +112,46 @@
    "v": 2,
    "src": "08fa571d8d72"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/OpenAI/status/2134053666172940345",
+   "domain": "x.com",
+   "author": {
+    "name": "OpenAI",
+    "handle": "OpenAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
+   },
+   "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://openai.com/index/faster-inference-with-etched/",
+   "date": 1797633017,
+   "media": [],
+   "links": [
+    "https://openai.com/index/faster-inference-with-etched/"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://openai.com/index/faster-inference-with-etched/",
+   "domain": "openai.com",
+   "title": "From better models to faster inference with Etched",
+   "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "site": "OpenAI"
+  }
+ ],
+ "article": {
+  "title": "OpenAI اعلام کرده با همکاری شرکت Etched، مدل‌های هوش مصنوعیش بدون اینکه قبلاً با تراشه اختصاصی این شرکت آشنا باشن، فقط از روی مستنداتش براش کد پایه پردازش (کرنل) نوشتن و بهینه کردن",
+  "source_title": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28…",
+  "body": [
+   "OpenAI اعلام کرده با همکاری شرکت Etched، مدل‌های هوش مصنوعیش بدون اینکه قبلاً با تراشه اختصاصی این شرکت آشنا باشن، فقط از روی مستنداتش براش کد پایه پردازش (کرنل) نوشتن و بهینه کردن. توی گزارششون اومده این مدل‌ها ظرف ۲۸ ساعت یکی از بخش‌های Kimi-K3 رو به ۹۷ درصد سقف توان تخمینی تراشه رسوندن و سرعت اجرای Kimi-K3 و DeepSeek-V3.1 رو هم روی این سخت‌افزار بالا بردن. به گفته OpenAI، این نتایج اولیه نشون می‌ده هوش مصنوعی می‌تونه بهینه‌سازی نرم‌افزار روی سخت‌افزارهای جدید رو خیلی سریع‌تر از کار معمول تیم‌های مهندسی جلو ببره. ⚙️"
+  ],
+  "why": null,
+  "tags": [
+   "چین",
+   "تراشه",
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-19T08:37:51+00:00"
 }

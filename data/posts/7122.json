@@ -18,58 +18,6 @@
   "text": "متا امروز مدل ۳۰ میلیارد پارامتری Muse Glimmer 1.5 رو با مجوز آزاد Apache 2.0 منتشر کرد. به گفته متا، این مدل چندرسانه‌ای (تصویر و ویدیو هم می‌فهمه) بدون نیاز به اینترنت روی مک یا پی‌سی با یه کارت گرافیک خانگی اجرا می‌شه و نسخه‌های فشرده‌ش با ۳۲ گیگ رم تا یک میلیون توکن رو تو حافظه نگه می‌داره. متا تو وبلاگش می‌گه این نسخه تو کدنویسی و انجام کارهای چندمرحله‌ای جهش بزرگی داشته و ابزار متن‌باز muse-inference رو هم برای اجرای سریع‌ترش روی سیستم شخصی داده. ⚡",
   "date": "2026-12-19T04:54:36+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AIatMeta/status/2134035004175028414",
-   "domain": "x.com",
-   "author": {
-    "name": "AI at Meta",
-    "handle": "AIatMeta",
-    "avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_200x200.png"
-   },
-   "text": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.\n\nMuse Glimmer 1.5 is built on the same efficient architecture of Muse Glimmer 1.0 and is fully retrained to reach performance previously only possible with hundreds of billions of parameters. It marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware, making it the best locally deployable model of its size.\n\nWe’re releasing Muse Glimmer 1.5 under Apache 2.0 along with muse-inference, an open source local inference package optimized for Muse Glimmer 1.5.\n\nLearn more on our research blog: https://research.meta.ai/blog/muse-glimmer-1-5",
-   "date": 1797628568,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk.jpg?name=orig",
-     "ratio": 1.0
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZ2dcilbkAAJYq6.jpg?name=orig",
-     "ratio": 1.121
-    }
-   ],
-   "links": [
-    "https://research.meta.ai/blog/muse-glimmer-1-5"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "domain": "research.meta.ai",
-   "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
-   "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
-   "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
-   "site": "Meta AI Research"
-  }
- ],
- "article": {
-  "title": "متا امروز مدل ۳۰ میلیارد پارامتری Muse Glimmer 1.5 رو با مجوز آزاد Apache 2.0 منتشر کرد",
-  "source_title": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run…",
-  "body": [
-   "متا امروز مدل ۳۰ میلیارد پارامتری Muse Glimmer 1.5 رو با مجوز آزاد Apache 2.0 منتشر کرد. به گفته متا، این مدل چندرسانه‌ای (تصویر و ویدیو هم می‌فهمه) بدون نیاز به اینترنت روی مک یا پی‌سی با یه کارت گرافیک خانگی اجرا می‌شه و نسخه‌های فشرده‌ش با ۳۲ گیگ رم تا یک میلیون توکن رو تو حافظه نگه می‌داره. متا تو وبلاگش می‌گه این نسخه تو کدنویسی و انجام کارهای چندمرحله‌ای جهش بزرگی داشته و ابزار متن‌باز muse-inference رو هم برای اجرای سریع‌ترش روی سیستم شخصی داده. ⚡"
-  ],
-  "why": null,
-  "tags": [
-   "کدنویسی",
-   "ایجنت",
-   "متن‌باز"
-  ]
- },
- "updated": "2026-12-19T04:56:34+00:00",
  "ai": {
   "title": "متا مدل متن‌باز Muse Glimmer 1.5 را با عملکرد عالی در کدنویسی منتشر کرد",
   "short": "مدل متن‌باز Muse Glimmer 1.5",
@@ -155,5 +103,57 @@
    "v": 2,
    "src": "9e6d53c04892"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AIatMeta/status/2134035004175028414",
+   "domain": "x.com",
+   "author": {
+    "name": "AI at Meta",
+    "handle": "AIatMeta",
+    "avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_200x200.png"
+   },
+   "text": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.\n\nMuse Glimmer 1.5 is built on the same efficient architecture of Muse Glimmer 1.0 and is fully retrained to reach performance previously only possible with hundreds of billions of parameters. It marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware, making it the best locally deployable model of its size.\n\nWe’re releasing Muse Glimmer 1.5 under Apache 2.0 along with muse-inference, an open source local inference package optimized for Muse Glimmer 1.5.\n\nLearn more on our research blog: https://research.meta.ai/blog/muse-glimmer-1-5",
+   "date": 1797628568,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk.jpg?name=orig",
+     "ratio": 1.0
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZ2dcilbkAAJYq6.jpg?name=orig",
+     "ratio": 1.121
+    }
+   ],
+   "links": [
+    "https://research.meta.ai/blog/muse-glimmer-1-5"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "domain": "research.meta.ai",
+   "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+   "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+   "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+   "site": "Meta AI Research"
+  }
+ ],
+ "article": {
+  "title": "متا امروز مدل ۳۰ میلیارد پارامتری Muse Glimmer 1.5 رو با مجوز آزاد Apache 2.0 منتشر کرد",
+  "source_title": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run…",
+  "body": [
+   "متا امروز مدل ۳۰ میلیارد پارامتری Muse Glimmer 1.5 رو با مجوز آزاد Apache 2.0 منتشر کرد. به گفته متا، این مدل چندرسانه‌ای (تصویر و ویدیو هم می‌فهمه) بدون نیاز به اینترنت روی مک یا پی‌سی با یه کارت گرافیک خانگی اجرا می‌شه و نسخه‌های فشرده‌ش با ۳۲ گیگ رم تا یک میلیون توکن رو تو حافظه نگه می‌داره. متا تو وبلاگش می‌گه این نسخه تو کدنویسی و انجام کارهای چندمرحله‌ای جهش بزرگی داشته و ابزار متن‌باز muse-inference رو هم برای اجرای سریع‌ترش روی سیستم شخصی داده. ⚡"
+  ],
+  "why": null,
+  "tags": [
+   "کدنویسی",
+   "ایجنت",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-19T08:37:51+00:00"
 }
