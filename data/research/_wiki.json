@@ -1573,6 +1573,14 @@
   "at": "2026-12-19T11:50:51+00:00",
   "none": true
  },
+ "PyTorch": {
+  "at": "2026-12-19T12:05:56+00:00",
+  "en": "PyTorch",
+  "en_text": "PyTorch is an open-source deep learning library, originally developed by Meta Platforms and currently developed with support from the Linux Foundation. The successor to Torch, PyTorch provides a high-level API that builds upon optimised, low-level implementations of deep learning algorithms and architectures, such as the Transformer, or SGD. Notably, this API simplifies model training and inferenc",
+  "fa": "پای‌تورچ",
+  "fa_text": "پای تورچ (به انگلیسی PyTorch) یک کتابخانه متن باز یادگیری ماشین برای پایتون براساس تورچ است که برای کاربردهایی مانند پردازش زبان طبیعی استفاده می‌شود. توسعه دهنده اصلی پای تورچ گروه پژوهش هوش مصنوعی فیسبوک است و نرم‌افزار Pyro شرکت اوبر برای برنامه نویسی احتمالاتی روی پای تورچ ساخته شده‌است.",
+  "none": false
+ },
  "Qualcomm": {
   "at": "2026-12-04T09:31:13+00:00",
   "en": "Qualcomm",
@@ -2077,6 +2085,10 @@
  },
  "finkd": {
   "at": "2026-12-09T01:21:09+00:00",
+  "none": true
+ },
+ "julien_c": {
+  "at": "2026-12-19T12:05:56+00:00",
   "none": true
  },
  "ketab-ocr": {

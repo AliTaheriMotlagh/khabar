@@ -1,0 +1,73 @@
+{
+ "coverage": [
+  {
+   "title": "Hugging Face founders each worth $1.8 billion after Nvidia deal: Who are Clement Delangue, Julien Chaumond, Thomas Wolf?",
+   "site": "MSN",
+   "url": "https://www.msn.com/en-in/news/other/hugging-face-founders-each-worth-18-billion-after-nvidia-deal-who-are-clement-delangue-julien-chaumond-thomas-wolf/ar-AA2by8Cu",
+   "date": "2026-09-04T00:15:00+00:00"
+  },
+  {
+   "title": "Julien Chaumond",
+   "site": "Observer",
+   "url": "https://observer.com/person/julien-chaumond/",
+   "date": "2026-04-26T15:43:00+00:00"
+  },
+  {
+   "title": "Hugging Face founders each worth $1.8 billion after Nvidia deal: Who are Clement Delangue, Julien Chaumond, Thomas Wolf?",
+   "site": "Mint",
+   "url": "https://www.livemint.com/companies/people/hugging-face-founders-each-worth-1-8-billion-after-nvidia-deal-who-are-clement-delangue-julien-chaumond-thomas-wolf-11788503545063.html",
+   "date": "2026-09-04T00:17:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "پایتورچ",
+   "lang": "fa",
+   "title": "پای‌تورچ",
+   "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%A7%DB%8C%E2%80%8C%D8%AA%D9%88%D8%B1%DA%86",
+   "text": "پای تورچ (به انگلیسی PyTorch) یک کتابخانه متن باز یادگیری ماشین برای پایتون براساس تورچ است که برای کاربردهایی مانند پردازش زبان طبیعی استفاده می‌شود. توسعه دهنده اصلی پای تورچ گروه پژوهش هوش مصنوعی فیسبوک است و نرم‌افزار Pyro شرکت اوبر برای برنامه نویسی احتمالاتی روی پای تورچ ساخته شده‌است."
+  },
+  {
+   "name": "هگینگ فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-19T12:05:57+00:00",
+ "q": "Julien Chaumond julien_c",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکتی آمریکایی است که در سال ۲۰۲۱ تأسیس شده و مدل‌های زبانی بزرگی به نام کلود توسعه داده است. این شرکت در حال حاضر رویکردی اتخاذ کرده که به اشتراک‌گذاری دستاوردهای هوش مصنوعی را محدود می‌کند، در حالی که اکوسیستم فعلی بر پایه ابزارهای متن‌باز و عمومی مانند پای‌تورچ و هاگینگ فیس بنا شده است.",
+  "questions": [
+   {
+    "q": "آیا محدودیت‌های جدید آنتروپیک بر پیشرفت مدل‌های آینده تأثیر منفی خواهد داشت؟",
+    "search": "Anthropic safety restrictions impact on AI progress"
+   },
+   {
+    "q": "چرا آنتروپیک تصمیم گرفته دانش خود را به صورت متن‌باز منتشر نکند؟",
+    "search": "Anthropic closed source reasoning models rationale"
+   },
+   {
+    "q": "تفاوت رویکرد ایمنی آنتروپیک با مدل‌های متن‌باز چیست؟",
+    "search": "Anthropic safety approach vs open source models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "b72a89d58d10"
+ }
+}
