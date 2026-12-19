@@ -69,5 +69,25 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-19T04:56:34+00:00"
+ "updated": "2026-12-19T04:56:34+00:00",
+ "ai": {
+  "title": "متا مدل متن‌باز Muse Glimmer 1.5 را با عملکرد عالی در کدنویسی منتشر کرد",
+  "short": "مدل متن‌باز Muse Glimmer 1.5",
+  "topics": [
+   "متا",
+   "کدنویسی",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b88d638273fb",
+  "en": {
+   "title": "Meta releases Muse Glimmer 1.5 30B open-weights model",
+   "short": "Meta releases Muse Glimmer 1.5 30B model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "897c152c1f8c"
+  }
+ }
 }

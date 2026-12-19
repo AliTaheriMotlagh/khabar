@@ -57,5 +57,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-19T04:56:35+00:00"
+ "updated": "2026-12-19T04:56:35+00:00",
+ "ai": {
+  "title": "آنتروپیک کمک کلود برای پژوهش‌های پیش‌آموزش را مسدود کرد",
+  "short": "مسدود شدن پژوهش در کلود",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ec0ed537c0b0",
+  "en": {
+   "title": "Claude to block LLM pretraining research starting with next Opus model",
+   "short": "Claude blocks LLM pretraining research",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "350809910d8e"
+  }
+ }
 }
