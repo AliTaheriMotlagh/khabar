@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "src": "b7b61cff6062",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تغییرات OpenAI",
+     "sub": "و Claude",
+     "icon": "code",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "بزرگترین تحول",
+     "tone": "ok",
+     "at": "موس"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حرف زدن با کامپیوتر",
+     "sub": "به جای کدنویسی",
+     "icon": "bolt",
+     "tone": "ok"
+    }
+   ]
+  }
+ ]
+}
