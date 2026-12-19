@@ -54,5 +54,23 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-19T11:42:29+00:00"
+ "updated": "2026-12-19T11:42:29+00:00",
+ "ai": {
+  "title": "مدل INTELLECT-4 با ۲۸۴ میلیارد پارامتر به عنوان مدل زبانی بازگشتی معرفی شد",
+  "short": "مدل INTELLECT-4",
+  "topics": [
+   "ایجنت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c92cae55a9f6",
+  "en": {
+   "title": "Prime Intellect launches INTELLECT-4 with 284B parameters and MIT license",
+   "short": "Prime Intellect releases INTELLECT-4 model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "073a4bd7ed2d"
+  }
+ }
 }
