@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "c90f04cd6d47",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "Kimi-K3",
+     "sub": "تراشه اختصاصی",
+     "icon": "chip",
+     "at": "Kimi-K3"
+    },
+    {
+     "kind": "stamp",
+     "text": "۹۷٪ بهینه",
+     "tone": "ok",
+     "at": "۹۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مستندات",
+     "sub": "فقط خواندن",
+     "icon": "doc",
+     "at": "مستنداتش"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی کرنل",
+     "sub": "پردازش پایه",
+     "icon": "code",
+     "tone": "accent",
+     "at": "کرنل"
+    },
+    {
+     "kind": "box",
+     "text": "Kimi-K3",
+     "sub": "سرعت بالا",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "Kimi-K3"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نوشتن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رسوندن"
+    }
+   ]
+  }
+ ]
+}
