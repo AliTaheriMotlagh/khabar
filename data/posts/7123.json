@@ -59,5 +59,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-19T05:23:37+00:00"
+ "updated": "2026-12-19T05:23:37+00:00",
+ "ai": {
+  "title": "OpenAI با Etched کرنل Kimi-K3 را در ۲۸ ساعت به ۹۷ درصد بهینه‌سازی رساند",
+  "short": "OpenAI و Etched: کرنل Kimi-K3",
+  "topics": [
+   "تراشه"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b5dd55b1ad24",
+  "en": {
+   "title": "OpenAI models optimize Kimi-K3 kernel to 97% performance on Etched chips",
+   "short": "OpenAI optimizes Kimi-K3 kernel on Etched chips",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0d6c48affa3d"
+  }
+ }
 }
