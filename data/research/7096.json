@@ -1,16 +1,22 @@
 {
  "coverage": [
   {
-   "title": "AMD enables local Qwen4 AI model support on Ryzen AI PCs and Radeon GPUs",
-   "site": "EOTO Tech",
-   "url": "https://eoto.tech/amd-enables-local-qwen4-ai-model-support-on-ryzen-ai-pcs-and-radeon-gpus",
-   "date": "2026-12-05T08:52:00+00:00"
+   "title": "I Ran Qwen4 on a CPU With 16GB RAM and Put It Up Against Gemini Flash",
+   "site": "HackerNoon",
+   "url": "https://hackernoon.com/i-ran-qwen4-on-a-cpu-with-16gb-ram-and-put-it-up-against-gemini-flash",
+   "date": "2026-12-09T16:00:00+00:00"
   },
   {
    "title": "AMD adds day 0 support for Qwen4 35B A3B on Ryzen AI PCs and Radeon GPUs",
    "site": "Crypto Briefing",
    "url": "https://cryptobriefing.com/amd-qwen4-35b-a3b-ryzen-local-ai/",
    "date": "2026-12-04T08:25:00+00:00"
+  },
+  {
+   "title": "Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines",
+   "site": "Unite.AI",
+   "url": "https://www.unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines/",
+   "date": "2026-12-03T18:30:00+00:00"
   }
  ],
  "discuss": [
@@ -39,7 +45,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "stars": 84633,
+   "stars": 84672,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -48,21 +54,21 @@
   {
    "id": "jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
    "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
-   "downloads": 586003,
+   "downloads": 718720,
    "likes": 68,
    "task": null
   },
   {
    "id": "google/gemma-4-31B-it",
    "url": "https://huggingface.co/google/gemma-4-31B-it",
-   "downloads": 5013511,
-   "likes": 4506,
+   "downloads": 4966747,
+   "likes": 4508,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-19T02:44:07+00:00",
+ "at": "2026-12-19T11:51:21+00:00",
  "q": "Unsloth AI Enables Free Local Fine-Tuning of Qwen4 Models",
  "errors": [],
  "brief": {

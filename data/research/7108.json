@@ -1,18 +1,5 @@
 {
- "coverage": [
-  {
-   "title": "AI2 Molmo 3 vision model beats Gemini 4 Argon on depth in own tests; code not yet posted",
-   "site": "Tech Times on MSN",
-   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai2-molmo-3-vision-model-beats-gemini-4-argon-on-depth-in-own-tests-code-not-yet-posted/ar-AA2iTNxA",
-   "date": "2026-12-04T22:47:00+00:00"
-  },
-  {
-   "title": "Introducing Molmo: A Family of State-of-the-Art Open Multimodal Models",
-   "site": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/news/introducing-molmo-family-state-art-142500107.html",
-   "date": "2024-09-25T07:24:00+00:00"
-  }
- ],
+ "coverage": [],
  "discuss": [],
  "papers": [],
  "repos": [
@@ -29,14 +16,14 @@
   {
    "id": "allenai/Molmo3-4B",
    "url": "https://huggingface.co/allenai/Molmo3-4B",
-   "downloads": 17158,
+   "downloads": 18045,
    "likes": 106,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-19T02:43:56+00:00",
+ "at": "2026-12-19T11:51:04+00:00",
  "q": "Molmo 3 fine-tuning code is now available on GitHub",
  "errors": [],
  "brief": {

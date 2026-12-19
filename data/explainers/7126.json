@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "src": "b5827d526e27",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "INTELLECT-4",
+     "tone": "accent",
+     "at": "INTELLECT-4"
+    },
+    {
+     "kind": "stamp",
+     "text": "بازگشتی",
+     "tone": "ok",
+     "at": "بازگشتی"
+    },
+    {
+     "kind": "chip",
+     "text": "۲۸۴ میلیارد",
+     "at": "۲۸۴"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "کارهای دانشی",
+     "sub": "طولانی‌مدت",
+     "icon": "doc",
+     "at": "دانشی"
+    },
+    {
+     "kind": "box",
+     "text": "هماهنگی چند عامل",
+     "sub": "هوشمند",
+     "icon": "robot",
+     "tone": "ok"
+    }
+   ]
+  }
+ ]
+}
