@@ -1,10 +1,16 @@
 {
  "coverage": [
   {
-   "title": "Molmo 3 Architecture & vLLM Plugin: Text-Free Pointing, Side Channels, and 4B vs 8B Benchmarks",
-   "site": "GitHub",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zbzd1dkxzbTZlSGRyMmY0U0pzaDE4eGFLaldyUjFDQU12SGZuZXFaeXV1N2JZWjdVWEVrMUIzVlNJVmRCQ1lFd3lOaGdvNkV1cXBseFVKbXVmams5WTRwQW92YjN6MmEwb05sWmR3VXp0aFZ3?oc=5",
-   "date": "2026-12-16T16:00:00+00:00"
+   "title": "AI2 Molmo 3 vision model beats Gemini 4 Argon on depth in own tests; code not yet posted",
+   "site": "Tech Times on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai2-molmo-3-vision-model-beats-gemini-4-argon-on-depth-in-own-tests-code-not-yet-posted/ar-AA2iTNxA",
+   "date": "2026-12-04T22:47:00+00:00"
+  },
+  {
+   "title": "Introducing Molmo: A Family of State-of-the-Art Open Multimodal Models",
+   "site": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/introducing-molmo-family-state-art-142500107.html",
+   "date": "2024-09-25T07:24:00+00:00"
   }
  ],
  "discuss": [],
@@ -14,7 +20,7 @@
    "name": "allenai/molmo3",
    "url": "https://github.com/allenai/molmo3",
    "desc": "",
-   "stars": 118,
+   "stars": 119,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -30,7 +36,7 @@
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-18T17:16:47+00:00",
+ "at": "2026-12-19T02:43:56+00:00",
  "q": "Molmo 3 fine-tuning code is now available on GitHub",
  "errors": [],
  "brief": {
