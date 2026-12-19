@@ -19,6 +19,12 @@
    "date": "2026-12-18T22:32:08+00:00"
   },
   {
+   "title": "Meta ships Muse Glimmer 1.5, a 30B open-weight model with local runtime",
+   "site": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVFrVDd6S2NDaTIwYlc5VFdvb3AyMTJnanZmZkxIU0UyeFdMSlQwRkoxaEg1MDNqVHFxY21YRmVDcDFDb3Uyd3ctZER0Vl9UTnlEVnZ0V19MRm95NG1GajZlSkVJV0ZQamd6TGJyUjZjTWU2eURVNXF4OUxESzN5Y214aE5pUWZsZDJYMEVZYkM2MzduX0N5eGNnTmlEOFZBSmNZLU5ZSQ?oc=5",
+   "date": "2026-12-19T05:27:49+00:00"
+  },
+  {
    "title": "Meta's Muse Glimmer 1.5 leads all models under 40B on Artificial Analysis Intelligence Index",
    "site": "Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvVFdpUGRMUWxma3YxWWRKZ3gyRUFPRHZlNjYxX2xNN1VzSFEyNmg5cGlNVG9OU2JFZmtYYkRacmZhblZKQlRnNmhyMVFMSUsxMlo2SEFYNmpqaGcxVWlXeDMwaHVvVGVoNERtSUg4U1MwMkVEZnVV?oc=5",
@@ -29,19 +35,13 @@
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZURqa0t3X000Y1JwclRSMzl1U1NCYTNrMzQ4RWFoa2tXcTVIR3pVSkd2T1FkSTZKY0l6QTc5eC1WYmVZRlJVcDNQWTBCdmNlY1FIeWczT0dpWF85aTd5ODl0SncyVF9jTFhPR0JJbGxDZXNCb04ydmozdW5scWpOUTlQZTNtdTNXS091ZWVmQS1YQVFOem5Z?oc=5",
    "date": "2026-12-18T22:56:04+00:00"
-  },
-  {
-   "title": "Meta Releases Muse Glimmer 1.5, a 30B Model That Runs Coding Agents Locally on One Consumer GPU",
-   "site": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1icE5JQXJzbTJsNFRHZEJJZHhtSkdEU3k1QmcyU0IyRFRrN1lSbl9rcnY0WkpPZmp0a19N?oc=5",
-   "date": "2026-12-19T04:18:51+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Muse Glimmer 1.5",
    "url": "https://news.ycombinator.com/item?id=50957468",
-   "points": 36,
+   "points": 37,
    "comments": 4
   }
  ],
@@ -49,16 +49,16 @@
  "repos": [],
  "models": [
   {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "downloads": 3,
-   "likes": 348,
+   "id": "meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
+   "downloads": 17050,
+   "likes": 10,
    "task": "image-text-to-text"
   },
   {
    "id": "TehVenom/MPT-7b-storywriter-Apache-2.0",
    "url": "https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0",
-   "downloads": 140,
+   "downloads": 144,
    "likes": 5,
    "task": "text-generation"
   }
@@ -80,7 +80,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-19T05:13:55+00:00",
+ "at": "2026-12-19T14:44:06+00:00",
  "q": "Meta releases Muse Glimmer 1.5 30B open-weights model",
  "errors": [],
  "brief": {

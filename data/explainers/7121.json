@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "798360c9f449",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کمک کلود",
+     "sub": "مسدود شد",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "مسدود"
+    },
+    {
+     "kind": "stamp",
+     "text": "پیش‌آموزش",
+     "at": "پیش‌آموزش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل Opus",
+     "sub": "نسخه جدید",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "اپ‌ها",
+     "sub": "برمی‌گرده به مدل قبلی",
+     "icon": "code",
+     "at": "اپ‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی عادی",
+     "sub": "محدود نمی‌شه",
+     "icon": "code",
+     "tone": "ok",
+     "at": "کدنویسی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برمی‌گرده"
+    },
+    {
+     "do": "check",
+     "target": 3,
+     "at": "محدود"
+    }
+   ]
+  }
+ ]
+}

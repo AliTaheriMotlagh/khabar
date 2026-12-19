@@ -19,6 +19,12 @@
    "date": "2026-12-18T00:00:00+00:00"
   },
   {
+   "title": "OpenAI says its models built and tuned a Kimi-K3 kernel in 28 hours, reaching 97% of its estimated ceiling",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16RmZGVWNpelhoaGVYV3lJRk14XzdpRk5KQWlvcWlGcUhYdWhkcUpBSEZlNURDcUxGcDFELVpXcFpBZw?oc=5",
+   "date": "2026-12-19T02:17:32+00:00"
+  },
+  {
    "title": "OpenAI models tune Etched chip kernels to 97% of roofline in 28 hours",
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenN0YmtDWWFqUnZUejM1UXRkVjRsc0JGdTN5NDhPdTVnWi1mWTEycWlhUFdFQkZ6Vjh2Y20wekVlbmhrS3oxSG1lbGd1a3VwYkRiTWZZNTlNZC15X3RwRHZZRm4xMHJsZVVIc0tCUjJYUkNOR2h6Y0NKYkVZR0hxcHg3RERGVk8zNlVobTNGdGpwT0E?oc=5",
@@ -29,12 +35,6 @@
    "site": "Superpower Daily",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWh5X0Y0bzUxTlk3TExzWnlDMUdvZFlROGhuWjNabXRrUm9lRldHR0xsb0xlNHdJS3FFd1ItSDVUQWpuQmVUV1Vmc0pOTzNYbXladXJ6MkFfNy1fN1NNektlRF9CWGlMNHJpdllIcUsyckE0WVM4c0VUUHVqaXJqTHFpTXoyekp6SkNYZ05vWk9QM25YcGRvS0xtMWhPQnJwUkZrV0hXX1BSakpyZDNlZFNLMzlDaE5yWjQyNUpnSkw4X0U?oc=5",
    "date": "2026-12-18T23:03:42+00:00"
-  },
-  {
-   "title": "OpenAI Achieves Near-Roofline Performance on Etched Chips in 28 Hours",
-   "site": "Blockchain News",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85Z1AtNFJiTU5aZTVvZmRmYzI4a0UxNm0zdS1IWlEwS2hYM3FCWVVVOVRGYjIwTlZHczByYmJtN1R2YUducC1FM2dzaTBiVUNsaDk4OTJVSGktcGltM1lJTkc3ZGhsaE9FS1pxdTVkZU0?oc=5",
-   "date": "2026-12-18T22:18:00+00:00"
   }
  ],
  "discuss": [],
@@ -44,14 +44,14 @@
   {
    "id": "moonshotai/Kimi-K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
-   "downloads": 352532,
+   "downloads": 349771,
    "likes": 11908,
    "task": "image-text-to-text"
   },
   {
    "id": "deepseek-ai/DeepSeek-V3.1",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
-   "downloads": 452172,
+   "downloads": 450075,
    "likes": 837,
    "task": "text-generation"
   }
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-19T05:33:39+00:00",
+ "at": "2026-12-19T14:44:05+00:00",
  "q": "OpenAI models optimize Kimi-K3 kernel to 97 performance on Etched chips",
  "errors": [],
  "brief": {
