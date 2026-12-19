@@ -1,0 +1,20 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Qwen/Qwen3-8B",
+   "url": "https://huggingface.co/Qwen/Qwen3-8B",
+   "downloads": 5206068,
+   "likes": 1580,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-19T12:22:20+00:00",
+ "q": "Qwen3-8B fine-tuned without modifying weights file",
+ "errors": []
+}

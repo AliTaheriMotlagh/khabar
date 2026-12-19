@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "71cbd079ba89",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Muse Glimmer 1.5",
+     "tone": "accent",
+     "at": "Muse"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "box",
+     "text": "متا",
+     "icon": "company",
+     "at": "متا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۰ میلیارد",
+     "sub": "پارامتر",
+     "tone": "accent",
+     "at": "۳۰"
+    },
+    {
+     "kind": "chip",
+     "text": "Apache 2.0",
+     "at": "Apache"
+    },
+    {
+     "kind": "chip",
+     "text": "چندرسانه‌ای",
+     "at": "چندرسانه‌ای"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۳۰"
+    }
+   ]
+  }
+ ]
+}
