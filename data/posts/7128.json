@@ -54,5 +54,23 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-19T12:14:05+00:00"
+ "updated": "2026-12-19T12:14:05+00:00",
+ "ai": {
+  "title": "برنامه‌نویس superalesha ادعا کرد Qwen3-8B را بدون تغییر بایت وزن‌ها فاین‌تیون کرد",
+  "short": "فاین‌تیون Qwen3-8B بدون تغییر وزن",
+  "topics": [
+   "کدنویسی"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "84ebe5ed0294",
+  "en": {
+   "title": "Qwen3-8B fine-tuned without modifying weights file",
+   "short": "Qwen3-8B fine-tuned without modifying weights file",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d2f71c220b99"
+  }
+ }
 }
