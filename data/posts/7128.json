@@ -18,43 +18,6 @@
   "text": "رفیق، یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده. به گفته خودش، تغییرات رو تو حافظه مجازی لینوکس نگه داشته که فقط ۱۸ تا ۲۳ کیلوبایت جا می‌گیره و فشار اضافه‌ای به CPU نمیاره؛ مثل اینکه به جای دست بردن تو متن کتاب، فقط صفحه‌هاش رو جابه‌جا کنی. ادعا می‌کنه با این روش می‌شه ده‌ها نسخه تخصصی از یه مدل رو با کیفیت ۹۹ درصد روش LoRA (تو ریاضی و SQL) و بدون کپی کردن تو رم، در ۳۸ میلی‌ثانیه عوض کرد. 🧩",
   "date": "2026-12-19T12:09:12+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/superalesha/status/2133993585678917959",
-   "domain": "x.com",
-   "author": {
-    "name": "Alexey Fateev",
-    "handle": "superalesha",
-    "avatar": "https://pbs.twimg.com/profile_images/2074424168179769344/pBJWRZvX_200x200.jpg"
-   },
-   "text": "Unreal. I fine-tuned Qwen3-8B without touching a SINGLE byte of its weights file.\n\nSame weights.bin before and after training (SHA-256 verified). The entire fine-tune is hidden inside Linux 4-KiB virtual memory page tables using mmap.\n\nIt takes just 18 to 23 KiB (90x to 114x smaller than rank-8 LoRA) and adds ZERO extra FLOPs on CPU. It matches 99% of LoRA quality on SQL and math tasks (random page swaps get 0%), hot-switches across all 8 layers in 38 ms on my AMD EPYC, and lets 3 live OS processes share one frozen copy of the weights in RAM.\n\nWhat this means in plain English: you can run dozens of specialized fine-tuned versions of the same AI model on one machine without copying gigabytes of weights in RAM or slowing inference down, and swap its skills in 38 ms.\n\nFull MIT code in the reply.",
-   "date": 1797618693,
-   "media": [
-    {
-     "type": "video",
-     "src": "https://video.twimg.com/ext_tw_video/2133993504519163904/pu/vid/avc1/1280x720/-swMsZmEP4NIif-0.mp4?tag=12",
-     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133993504519163904/pu/img/1UJV3t5qB18q_6Pg.jpg",
-     "ratio": 0.5625,
-     "duration": 30,
-     "gif": false
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده",
-  "source_title": "Unreal. I fine-tuned Qwen3-8B without touching a SINGLE byte of its weights file.",
-  "body": [
-   "یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده. به گفته خودش، تغییرات رو تو حافظه مجازی لینوکس نگه داشته که فقط ۱۸ تا ۲۳ کیلوبایت جا می‌گیره و فشار اضافه‌ای به CPU نمیاره؛ مثل اینکه به جای دست بردن تو متن کتاب، فقط صفحه‌هاش رو جابه‌جا کنی. ادعا می‌کنه با این روش می‌شه ده‌ها نسخه تخصصی از یه مدل رو با کیفیت ۹۹ درصد روش LoRA (تو ریاضی و SQL) و بدون کپی کردن تو رم، در ۳۸ میلی‌ثانیه عوض کرد. 🧩"
-  ],
-  "why": null,
-  "tags": [
-   "کدنویسی"
-  ]
- },
- "updated": "2026-12-19T12:14:05+00:00",
  "ai": {
   "title": "برنامه‌نویس superalesha ادعا کرد Qwen3-8B را بدون تغییر بایت وزن‌ها فاین‌تیون کرد",
   "short": "فاین‌تیون Qwen3-8B بدون تغییر وزن",
@@ -138,5 +101,42 @@
    "src": "4708c7046a26",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/superalesha/status/2133993585678917959",
+   "domain": "x.com",
+   "author": {
+    "name": "Alexey Fateev",
+    "handle": "superalesha",
+    "avatar": "https://pbs.twimg.com/profile_images/2074424168179769344/pBJWRZvX_200x200.jpg"
+   },
+   "text": "Unreal. I fine-tuned Qwen3-8B without touching a SINGLE byte of its weights file.\n\nSame weights.bin before and after training (SHA-256 verified). The entire fine-tune is hidden inside Linux 4-KiB virtual memory page tables using mmap.\n\nIt takes just 18 to 23 KiB (90x to 114x smaller than rank-8 LoRA) and adds ZERO extra FLOPs on CPU. It matches 99% of LoRA quality on SQL and math tasks (random page swaps get 0%), hot-switches across all 8 layers in 38 ms on my AMD EPYC, and lets 3 live OS processes share one frozen copy of the weights in RAM.\n\nWhat this means in plain English: you can run dozens of specialized fine-tuned versions of the same AI model on one machine without copying gigabytes of weights in RAM or slowing inference down, and swap its skills in 38 ms.\n\nFull MIT code in the reply.",
+   "date": 1797618693,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/ext_tw_video/2133993504519163904/pu/vid/avc1/1280x720/-swMsZmEP4NIif-0.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133993504519163904/pu/img/1UJV3t5qB18q_6Pg.jpg",
+     "ratio": 0.5625,
+     "duration": 30,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده",
+  "source_title": "Unreal. I fine-tuned Qwen3-8B without touching a SINGLE byte of its weights file.",
+  "body": [
+   "یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده. به گفته خودش، تغییرات رو تو حافظه مجازی لینوکس نگه داشته که فقط ۱۸ تا ۲۳ کیلوبایت جا می‌گیره و فشار اضافه‌ای به CPU نمیاره؛ مثل اینکه به جای دست بردن تو متن کتاب، فقط صفحه‌هاش رو جابه‌جا کنی. ادعا می‌کنه با این روش می‌شه ده‌ها نسخه تخصصی از یه مدل رو با کیفیت ۹۹ درصد روش LoRA (تو ریاضی و SQL) و بدون کپی کردن تو رم، در ۳۸ میلی‌ثانیه عوض کرد. 🧩"
+  ],
+  "why": null,
+  "tags": [
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-19T14:41:08+00:00"
 }
