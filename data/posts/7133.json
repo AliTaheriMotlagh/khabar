@@ -1,0 +1,63 @@
+{
+ "id": 7133,
+ "url": "https://t.me/dlmehr/7133",
+ "date": "2026-12-20T04:40:25+00:00",
+ "text": "https://fxtwitter.com/bneyshabur/status/2134406398704582909?s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "da336b45839e",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/bneyshabur/status/2134406398704582909?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Behnam Neyshabur (@bneyshabur)",
+  "description": "Around this time a year ago, @HarshMeh1a and I left Anthropic to start @mirendil together with @shayan_ and @tararezaeikh on the exact opposite bet: Democratizing frontier AI R&D to accelerate science and technology.\nEvery ambitious scientific effort increasingly…",
+  "image": "https://cdn4.telesco.pe/file/D3bws9O9M7y6_yhdXMl68TRxIGydVaq9muWflZLkImwueCZTWtFqg9gYClVVhKoZZSQLofLyV2zoC4y-4YCaulsIyGAlKqi8yrZsRupcrljmKCH-ypdFKDj3lLa28wL2y9HStgLAD2_8XVfgvDKd4AWc8jx6EL-ShEJ_-5HjUOirXajm-ChaT3CoN1nCFj3222F0icv69NrC3onc9ylJ9iUHDnpA93FRwi0CyxqGJ9qVBqf3Od3mM6nx984YJMl1V_iR2BSHbPUD-6ncEE2K5ghGMjnNLAcFqzCWHnh4Kkrc-YnpgcpHh16Y2-qWAWxbD9o2nGQDxSZ11lBol4yquQ.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفیق، آنتروپیک اعلام کرده برای کنترل ریسک‌های ایمنی، از مدل بعدیِ Opus به بعد تحقیقات پیش‌آموزش مدل‌های زبانی رو توی کلود مسدود می‌کنه و رشد مدل‌های عمومیش تو این کار رو هم کُند کرده، هرچند مدل‌های داخلی خودش این محدودیت رو ندارن. حالا یکی از هم‌بنیان‌گذارهای استارتاپ Mirendil که حدود یک سال پیش از آنتروپیک جدا شده، می‌گه اونا با ابزار Lor دقیقاً مسیر برعکس رو رفتن تا پژوهش پیشرفته تو انحصار چند تا آزمایشگاه نمونه. به گفته‌ی آنتروپیک، کدنویسی معمولی مسدود نمی‌شه و کاربرها می‌تونن کارهای قفل‌شده رو روی نسخه‌ی قبلی کلود ادامه بدن. 💡",
+  "date": "2026-12-20T04:40:52+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/bneyshabur/status/2134406398704582909",
+   "domain": "x.com",
+   "author": {
+    "name": "Behnam Neyshabur",
+    "handle": "bneyshabur",
+    "avatar": "https://pbs.twimg.com/profile_images/1136894710293774336/RN2vpcX0_200x200.png"
+   },
+   "text": "Around this time a year ago, @HarshMeh1a and I left Anthropic to start @mirendil together with @shayan_ and @tararezaeikh on the exact opposite bet: Democratizing frontier AI R&D to accelerate science and technology. \n\nEvery ambitious scientific effort increasingly depends on building frontier AI, and progress shouldn't be bottlenecked by a handful of labs keeping their best research capabilities internal.\n\nWe're training frontier models and building Lor to accelerate AI researchers, not block them. We've been running on Lor at @mirendil and have seen massive speedups in our own frontier AI R&D.",
+   "date": 1797717115,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Sam McCandlish",
+     "handle": "Sam_McCandlish",
+     "avatar": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_200x200.jpg"
+    },
+    "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": 1797648569,
+    "media": [],
+    "links": [
+     "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک اعلام کرده برای کنترل ریسک‌های ایمنی، از مدل بعدیِ Opus به بعد تحقیقات پیش‌آموزش مدل‌های زبانی رو توی کلود مسدود می‌کنه و رشد مدل‌های عمومیش تو این کار رو هم کُند کرده، هرچند مدل‌های داخلی خودش این محدودیت رو ندارن",
+  "source_title": "Around this time a year ago, @HarshMeh1a and I left Anthropic to start @mirendil together with @shayan_ and @tararezaeikh on the exact…",
+  "body": [
+   "آنتروپیک اعلام کرده برای کنترل ریسک‌های ایمنی، از مدل بعدیِ Opus به بعد تحقیقات پیش‌آموزش مدل‌های زبانی رو توی کلود مسدود می‌کنه و رشد مدل‌های عمومیش تو این کار رو هم کُند کرده، هرچند مدل‌های داخلی خودش این محدودیت رو ندارن. حالا یکی از هم‌بنیان‌گذارهای استارتاپ Mirendil که حدود یک سال پیش از آنتروپیک جدا شده، می‌گه اونا با ابزار Lor دقیقاً مسیر برعکس رو رفتن تا پژوهش پیشرفته تو انحصار چند تا آزمایشگاه نمونه. به گفته‌ی آنتروپیک، کدنویسی معمولی مسدود نمی‌شه و کاربرها می‌تونن کارهای قفل‌شده رو روی نسخه‌ی قبلی کلود ادامه بدن. 💡"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-20T04:56:31+00:00"
+}
