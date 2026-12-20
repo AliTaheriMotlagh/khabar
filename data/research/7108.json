@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Molmo 3 Architecture & vLLM Plugin: Text-Free Pointing, Side Channels, and 4B vs 8B Benchmarks",
+   "site": "GitHub",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zbzd1dkxzbTZlSGRyMmY0U0pzaDE4eGFLaldyUjFDQU12SGZuZXFaeXV1N2JZWjdVWEVrMUIzVlNJVmRCQ1lFd3lOaGdvNkV1cXBseFVKbXVmams5WTRwQW92YjN6MmEwb05sWmR3VXp0aFZ3?oc=5",
+   "date": "2026-12-16T16:00:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [
@@ -7,7 +14,7 @@
    "name": "allenai/molmo3",
    "url": "https://github.com/allenai/molmo3",
    "desc": "",
-   "stars": 122,
+   "stars": 124,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -17,13 +24,13 @@
    "id": "allenai/Molmo3-4B",
    "url": "https://huggingface.co/allenai/Molmo3-4B",
    "downloads": 18045,
-   "likes": 109,
+   "likes": 110,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-19T22:03:10+00:00",
+ "at": "2026-12-20T10:04:51+00:00",
  "q": "Molmo 3 fine-tuning code is now available on GitHub",
  "errors": [],
  "brief": {

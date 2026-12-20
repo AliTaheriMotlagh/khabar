@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "AMD enables local Qwen4 AI model support on Ryzen AI PCs and Radeon GPUs",
+   "site": "EOTO Tech",
+   "url": "https://eoto.tech/amd-enables-local-qwen4-ai-model-support-on-ryzen-ai-pcs-and-radeon-gpus",
+   "date": "2026-12-05T08:52:00+00:00"
+  },
+  {
    "title": "AMD adds day 0 support for Qwen4 35B A3B on Ryzen AI PCs and Radeon GPUs",
    "site": "Crypto Briefing",
    "url": "https://cryptobriefing.com/amd-qwen4-35b-a3b-ryzen-local-ai/",
@@ -33,7 +39,7 @@
    "name": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "stars": 84716,
+   "stars": 84741,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -43,20 +49,20 @@
    "id": "jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
    "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
    "downloads": 718720,
-   "likes": 80,
+   "likes": 107,
    "task": null
   },
   {
    "id": "google/gemma-4-31B-it",
    "url": "https://huggingface.co/google/gemma-4-31B-it",
-   "downloads": 4966747,
-   "likes": 4510,
+   "downloads": 4883611,
+   "likes": 4511,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-19T22:03:40+00:00",
+ "at": "2026-12-20T10:05:05+00:00",
  "q": "Unsloth AI Enables Free Local Fine-Tuning of Qwen4 Models",
  "errors": [],
  "brief": {
