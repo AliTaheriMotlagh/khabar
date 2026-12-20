@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "31278ebaf4c2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "مدل داخلی",
+     "tone": "ok",
+     "at": "داخلی"
+    },
+    {
+     "kind": "chip",
+     "text": "راه‌حل",
+     "at": "راه‌حل"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مسئله برچ و سوینرتون-دایر",
+     "sub": "۶۰ سال حل‌نشده",
+     "icon": "lock",
+     "at": "برچ"
+    },
+    {
+     "kind": "box",
+     "text": "اثبات ادعایی",
+     "sub": "۸۹۶ صفحه",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "اثبات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "اثبات"
+    }
+   ]
+  }
+ ]
+}

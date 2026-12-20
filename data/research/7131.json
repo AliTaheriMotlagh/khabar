@@ -1,0 +1,66 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI's Unreleased Model Claims Beal Conjecture Proof",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXJ0ZjFsR3Y2UzVyUnNoNFg4OGM3SW84QlI3WW9oX091VGNHMzZSNEpINUU3UjBob1BvNW5Va2hGSF8wN2tCajBqdlgweFNaT1J1VkhvWEdBamhwak5nLUlwUUNvbldOcUozczRrZEpzVkJZNjlnNmhHdURvVEZBQlN3?oc=5",
+   "date": "2026-12-15T08:34:06+00:00"
+  },
+  {
+   "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+   "site": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5",
+   "date": "2026-12-20T02:14:24+00:00"
+  },
+  {
+   "title": "OpenAI Navier-Stokes Proof: 10,000 AI Agents, 88 Hours [2026]",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UZlBrdWVSYXh6ZzI5cTBGYjFrZmw5d29yeFBFdjRoUjhrRDMtaEVja05Da1dBbW5OdnY0Z19nRTlwZlQ5VmlhdnAyYzF5OUE5cDFMRllZNWlzRGNRcXQ4c21nWURIRmh6ZEQ1RWFkdzZxNzJWVnNGb0ZB?oc=5",
+   "date": "2026-12-15T13:45:29+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://news.ycombinator.com/item?id=50972208",
+   "points": 143,
+   "comments": 115
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-20T04:47:41+00:00",
+ "q": "An internal OpenAI model just proposed a solution to one of the seven 1",
+ "errors": [],
+ "brief": {
+  "background": "مؤسسه‌ی اوپن‌ای‌آی یک پژوهشگاه آمریکایی است که هدف آن توسعه‌ی هوش مصنوعی دوستانه و انتشار عمومی تحقیقات خود است.",
+  "questions": [
+   {
+    "q": "اثبات پیشنهادی مدل اوپن‌ای‌آی تا چه حد توسط جامعه‌ی ریاضی‌دانان تایید شده است؟",
+    "search": "OpenAI internal model Birch and Swinnerton-Dyer conjecture verification"
+   },
+   {
+    "q": "چگونه مدل‌های هوش مصنوعی می‌توانند در حل مسائل پیچیده‌ی ریاضی مانند جایزه‌ی هزاره موفق شوند؟",
+    "search": "AI solving Millennium Prize Problems methodology"
+   },
+   {
+    "q": "آیا اثبات مدل اوپن‌ای‌آی برای مسئله‌ی برچ و سوینرتون-دایر قابل چاپ در مجلات معتبر ریاضی است؟",
+    "search": "OpenAI proof Birch and Swinnerton-Dyer conjecture peer review"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "68c5ee0b44f4"
+ }
+}
