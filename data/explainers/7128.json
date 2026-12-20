@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "src": "dbf8b178c924",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Qwen3-8B",
+     "tone": "accent",
+     "at": "Qwen3-8B"
+    },
+    {
+     "kind": "box",
+     "text": "superalesha",
+     "sub": "برنامه‌نویس",
+     "icon": "user",
+     "at": "superalesha"
+    },
+    {
+     "kind": "stamp",
+     "text": "فاین‌تیون",
+     "tone": "ok",
+     "at": "فاین‌تیون"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "فایل وزن‌ها",
+     "sub": "بدون تغییر",
+     "icon": "doc",
+     "at": "فایل"
+    },
+    {
+     "kind": "box",
+     "text": "حافظه مجازی",
+     "sub": "لینوکس",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "حافظه"
+    },
+    {
+     "kind": "box",
+     "text": "۱۸ تا ۲۳ کیلوبایت",
+     "sub": "حجم کم",
+     "tone": "ok",
+     "at": "۱۸"
+    },
+    {
+     "kind": "box",
+     "text": "بدون فشار CPU",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "CPU"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "نگه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "جا"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "نمیاره"
+    }
+   ]
+  }
+ ]
+}
