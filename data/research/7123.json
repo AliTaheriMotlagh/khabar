@@ -19,16 +19,16 @@
    "date": "2026-12-18T00:00:00+00:00"
   },
   {
-   "title": "OpenAI says its models built and tuned a Kimi-K3 kernel in 28 hours, reaching 97% of its estimated ceiling",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16RmZGVWNpelhoaGVYV3lJRk14XzdpRk5KQWlvcWlGcUhYdWhkcUpBSEZlNURDcUxGcDFELVpXcFpBZw?oc=5",
-   "date": "2026-12-19T02:17:32+00:00"
-  },
-  {
    "title": "OpenAI models tune Etched chip kernels to 97% of roofline in 28 hours",
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenN0YmtDWWFqUnZUejM1UXRkVjRsc0JGdTN5NDhPdTVnWi1mWTEycWlhUFdFQkZ6Vjh2Y20wekVlbmhrS3oxSG1lbGd1a3VwYkRiTWZZNTlNZC15X3RwRHZZRm4xMHJsZVVIc0tCUjJYUkNOR2h6Y0NKYkVZR0hxcHg3RERGVk8zNlVobTNGdGpwT0E?oc=5",
    "date": "2026-12-18T23:16:34+00:00"
+  },
+  {
+   "title": "OpenAI says its models built and tuned a Kimi-K3 kernel in 28 hours, reaching 97% of its estimated ceiling",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16RmZGVWNpelhoaGVYV3lJRk14XzdpRk5KQWlvcWlGcUhYdWhkcUpBSEZlNURDcUxGcDFELVpXcFpBZw?oc=5",
+   "date": "2026-12-19T02:17:32+00:00"
   },
   {
    "title": "OpenAI says its AI wrote Etched inference code near its estimated speed ceiling in 28 hours",
@@ -45,7 +45,7 @@
    "id": "moonshotai/Kimi-K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
    "downloads": 349771,
-   "likes": 11908,
+   "likes": 11909,
    "task": "image-text-to-text"
   },
   {
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-19T14:44:05+00:00",
+ "at": "2026-12-20T00:47:24+00:00",
  "q": "OpenAI models optimize Kimi-K3 kernel to 97 performance on Etched chips",
  "errors": [],
  "brief": {
