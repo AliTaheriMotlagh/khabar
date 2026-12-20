@@ -64,5 +64,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-20T04:31:31+00:00"
+ "updated": "2026-12-20T04:31:31+00:00",
+ "ai": {
+  "title": "سم آلتمن: OpenAI مسئله جایزه هزاره‌ای برچ و سوینرتون-دایر را حل کرد",
+  "short": "حل مسئله هزاره‌ای",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "037b65d9f0ff",
+  "en": {
+   "title": "Another Millennium Problem Solved: Rank Conjecture for Elliptic Curves",
+   "short": "Millennium Problem Solved: Rank Conjecture",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cc8e5d3bd5c6"
+  }
+ }
 }
