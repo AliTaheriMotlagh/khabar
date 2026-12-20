@@ -52,5 +52,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-20T17:52:39+00:00"
+ "updated": "2026-12-20T17:52:39+00:00",
+ "ai": {
+  "title": "ایجنت Model 7 در معیار سرنخ‌ها از تیم‌های بزرگ Mythos و Opus بهتر عمل کرد",
+  "short": "Model 7 برتر از تیم‌ها",
+  "topics": [
+   "آنتروپیک",
+   "ایجنت"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b5ca2dcde749",
+  "en": {
+   "title": "Single Model 7 beats 30 Mythos-5.2 or 100 Opus-5.5 agents",
+   "short": "Model 7 outperforms 30 Mythos-5.2 agents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "91bc7557dad2"
+  }
+ }
 }
