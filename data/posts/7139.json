@@ -1,0 +1,59 @@
+{
+ "id": 7139,
+ "url": "https://t.me/dlmehr/7139",
+ "date": "2026-12-20T17:17:44+00:00",
+ "text": "https://fxtwitter.com/Alex_Vainshtein/status/2134643403908432040?s=19",
+ "forwarded_from": "Parsa Razavi",
+ "digest": false,
+ "hash": "d70ebf5ee173",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/Alex_Vainshtein/status/2134643403908432040?s=19",
+  "site": "FxTwitter",
+  "title": "Alex Vainshtein (@Alex_Vainshtein)",
+  "description": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in Unreal Engine 5.9 and Blender, this time aiming for photorealistic sci-fi.\nThis is Deep Orbit: Ghost Fleet, a new first-person zero-gravity space salvage slice.\nI ran GPT 6.3 Astra…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، کاربری به اسم الکس واینشتاین نوشته برای تست توان بصری مدل GPT 6.3 Astra، با کمک آنریل انجین ۵.۹ و بلندر یه بخش کوتاه از یه بازی فضایی واقع‌گرایانه و بی‌وزنی به اسم Deep Orbit: Ghost Fleet ساخته. به گفته خودش، وقتی سقف توکن هفتگی Astra پر شده، ظریف‌کاری‌های نهایی رو با Opus 5.5 جلو برده که سرجمع حدود ۵۷ ساعت و ۲.۹۱ میلیارد توکن مصرف داشته. البته تصویر یا ویدیویی از خروجی کار اینجا در دسترس نیست که کیفیتش رو ببینیم. 🚀",
+  "date": "2026-12-20T17:18:06+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Alex_Vainshtein/status/2134643403908432040",
+   "domain": "x.com",
+   "author": {
+    "name": "Alex Vainshtein",
+    "handle": "Alex_Vainshtein",
+    "avatar": "https://pbs.twimg.com/profile_images/2102595671299641344/NZ_cqFqq_200x200.jpg"
+   },
+   "text": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in Unreal Engine 5.9 and Blender, this time aiming for photorealistic sci-fi.\n\nThis is Deep Orbit: Ghost Fleet, a new first-person zero-gravity space salvage slice.\n\nI ran GPT 6.3 Astra until I hit my weekly token limit, then continued with Opus 5.5 for the final improvements, photorealism pass, cleanup, and video capture.\n\nAstra built the core slice in 15h 46m across 13 subagents using 1.74B tokens (2.01B counting automatic safety helpers). Opus 5.5 handled the final polish and recordings across 21 subagents in roughly 41 hours (including capture and encoding) and 906M tokens. Combined, the run used 2.91B tokens over about 57 hours, with roughly 96% cached input and 126M uncached input and output.",
+   "date": 1797773621,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2134642895944605696/vid/avc1/1280x720/8xhouFUpe1kY7KrT.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134642895944605696/img/tecxqLsZgt8tLHKI.jpg",
+     "ratio": 0.5625,
+     "duration": 78.371,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "کاربری به اسم الکس واینشتاین نوشته برای تست توان بصری مدل GPT 6.3 Astra، با کمک آنریل انجین ۵.۹ و بلندر یه بخش کوتاه از یه بازی فضایی واقع‌گرایانه و بی‌وزنی به اسم Deep Orbit: Ghost Fleet ساخته",
+  "source_title": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in Unreal Engine 5.9 and Blender, this time aiming for…",
+  "body": [
+   "کاربری به اسم الکس واینشتاین نوشته برای تست توان بصری مدل GPT 6.3 Astra، با کمک آنریل انجین ۵.۹ و بلندر یه بخش کوتاه از یه بازی فضایی واقع‌گرایانه و بی‌وزنی به اسم Deep Orbit: Ghost Fleet ساخته. به گفته خودش، وقتی سقف توکن هفتگی Astra پر شده، ظریف‌کاری‌های نهایی رو با Opus 5.5 جلو برده که سرجمع حدود ۵۷ ساعت و ۲.۹۱ میلیارد توکن مصرف داشته. البته تصویر یا ویدیویی از خروجی کار اینجا در دسترس نیست که کیفیتش رو ببینیم. 🚀"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "فضا"
+  ]
+ },
+ "updated": "2026-12-20T17:21:31+00:00"
+}
