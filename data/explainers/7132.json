@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "eb13ac55fdd2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "MIT + NO CLAUDE",
+     "tone": "accent",
+     "at": "MIT"
+    },
+    {
+     "kind": "stamp",
+     "text": "تحریم آنتروپیک",
+     "tone": "bad",
+     "at": "آنتروپیک"
+    },
+    {
+     "kind": "stamp",
+     "text": "آزاد برای همه",
+     "tone": "ok",
+     "at": "همه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کد آزاد",
+     "sub": "برای گوگل و اوپن‌ای‌آی",
+     "icon": "doc",
+     "at": "آزاد"
+    },
+    {
+     "kind": "box",
+     "text": "تحریم",
+     "sub": "فقط آنتروپیک",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "تحریم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تحریم"
+    }
+   ]
+  }
+ ]
+}
