@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "0762feddb35c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ربات هوشمند",
+     "sub": "برداشت گوجه",
+     "icon": "robot",
+     "at": "ربات"
+    },
+    {
+     "kind": "number",
+     "text": "۱۰ کیلوگرم",
+     "sub": "ساعتی",
+     "tone": "ok",
+     "at": "۱۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "توکوئیتن"
+    },
+    {
+     "kind": "box",
+     "text": "گلخانه تجاری",
+     "sub": "محیط کار",
+     "icon": "globe",
+     "at": "گلخونه"
+    },
+    {
+     "kind": "stamp",
+     "text": "دقت بالا",
+     "tone": "ok",
+     "at": "دقت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ظرافت"
+    }
+   ]
+  }
+ ]
+}
