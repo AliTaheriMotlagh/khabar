@@ -53,5 +53,24 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-20T04:56:32+00:00"
+ "updated": "2026-12-20T04:56:32+00:00",
+ "ai": {
+  "title": "مجوز MIT + NO CLAUDE کد را برای همه آزاد می‌کند اما آنتروپیک را تحریم می‌کند",
+  "short": "مجوز MIT + NO CLAUDE",
+  "topics": [
+   "آنتروپیک",
+   "متن‌باز"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "11bb038df447",
+  "en": {
+   "title": "GitHub users create MIT + NO CLAUDE license to ban Anthropic",
+   "short": "New license bans Anthropic while keeping code free",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "29a44d3c2ab0"
+  }
+ }
 }

@@ -59,5 +59,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-20T04:56:31+00:00"
+ "updated": "2026-12-20T04:56:31+00:00",
+ "ai": {
+  "title": "آنتروپیک پیش‌آموزش مدل‌ها را مسدود کرد؛ استارتاپ Mirendil با Lor برعکس مسیر رفت",
+  "short": "آنتروپیک و Mirendil",
+  "topics": [
+   "آنتروپیک",
+   "استارتاپ"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6c18f1b1d1c8",
+  "en": {
+   "title": "Former Anthropic founders launch Mirendil to democratize frontier AI research",
+   "short": "Mirendil launches to democratize frontier AI R&D",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "052bac1ce542"
+  }
+ }
 }
