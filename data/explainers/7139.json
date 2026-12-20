@@ -1,0 +1,95 @@
+{
+ "v": 1,
+ "src": "f15e5f7e8caa",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "GPT 6.3 Astra",
+     "sub": "مدل هوش مصنوعی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "آنریل انجین ۵.۹",
+     "sub": "موتور بازی",
+     "icon": "code",
+     "at": "آنریل"
+    },
+    {
+     "kind": "box",
+     "text": "بلندر",
+     "sub": "رندر سه‌بعدی",
+     "icon": "clock",
+     "at": "بلندر"
+    },
+    {
+     "kind": "box",
+     "text": "Deep Orbit: Ghost Fleet",
+     "sub": "بازی فضایی",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "ساخته"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "و"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "اینجا"
+    },
+    {
+     "kind": "box",
+     "text": "Opus 5.5",
+     "sub": "تکمیل کار",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "Opus"
+    },
+    {
+     "kind": "number",
+     "text": "۵۷ ساعت",
+     "sub": "زمان کل",
+     "tone": "ok",
+     "at": "۵۷"
+    },
+    {
+     "kind": "number",
+     "text": "۲.۹۱ میلیارد",
+     "sub": "توکن مصرفی",
+     "at": "۲.۹۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "ظریف‌کاری‌ها"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "مصرف"
+    }
+   ]
+  }
+ ]
+}
