@@ -68,5 +68,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-20T10:34:48+00:00"
+ "updated": "2026-12-20T10:34:48+00:00",
+ "ai": {
+  "title": "کاربر sir_lemmings: چهارمین معمای هزاره حل شد و ۴۱ روز تا پایان ریاضی مانده",
+  "short": "۴۱ روز تا پایان ریاضی",
+  "topics": [
+   "علم"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ba7484d9e03b",
+  "en": {
+   "title": "New data suggests 70 days remain until all math is solved",
+   "short": "New data suggests 70 days remain",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d6c8f0eed6b6"
+  }
+ }
 }
