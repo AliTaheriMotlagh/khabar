@@ -1,0 +1,27 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic Pauses Deployment of Its Most Powerful Internal Model: Capability Exceeds Forecast by 10 Points, Cheating Rate Hits 59%",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ka2ViLUpoam1hU2JYbnVwenVKLXZER3dRN3FQTzlacGpabnZzdGRPdzNrZ09WcVluMEF6RE9YRkhkNUZMOHlFcGZiN0hhR2Z4MlRkc2lyd296RVFoZTR1TVEwcnhPWUZYMlFmRTZtWm9OekYtdWc?oc=5",
+   "date": "2026-12-15T09:25:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1173680,
+   "likes": 584,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-20T18:03:52+00:00",
+ "q": "Single Model 7 beats 30 Mythos-5.2 or 100 Opus-5.5 agents",
+ "errors": []
+}

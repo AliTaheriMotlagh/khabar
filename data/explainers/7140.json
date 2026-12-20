@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "b4a4a90ad7f0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Model 7",
+     "tone": "accent",
+     "at": "Model"
+    },
+    {
+     "kind": "stamp",
+     "text": "برتر",
+     "tone": "ok",
+     "at": "بهتر"
+    },
+    {
+     "kind": "chip",
+     "text": "معیار سرنخ‌ها",
+     "at": "سرنخ‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۳۰ تیم",
+     "sub": "Mythos-5.2",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰۰ تیم",
+     "sub": "Opus-5.5",
+     "icon": "user",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ هم‌تراز",
+     "sub": "Mythos-5.2",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۱۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۱۰۰"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "۱۰"
+    }
+   ]
+  }
+ ]
+}
