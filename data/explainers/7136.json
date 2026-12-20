@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "54bcfcc3c1fe",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "چهارمین معمای هزاره",
+     "sub": "حل شد",
+     "icon": "chart",
+     "tone": "accent",
+     "at": "چهارمین"
+    },
+    {
+     "kind": "number",
+     "text": "۴۱ روز",
+     "sub": "تا پایان ریاضی",
+     "at": "۴۱"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پرلمن",
+     "sub": "۲۰۰۲",
+     "icon": "doc",
+     "at": "پرلمن"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "سه مورد بعدی",
+     "icon": "company",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "ادعای BSD",
+     "sub": "۱۹ دسامبر ۲۰۲۶",
+     "icon": "doc"
+    },
+    {
+     "kind": "box",
+     "text": "۲۹ ژانویه ۲۰۲۷",
+     "sub": "پیش‌بینی حل همه",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "۲۰۲۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "اومده"
+    }
+   ]
+  }
+ ]
+}
