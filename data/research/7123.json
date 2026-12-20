@@ -7,16 +7,16 @@
    "date": "2026-12-19T03:13:00+00:00"
   },
   {
-   "title": "OpenAI, Etched Claim 97% Roofline on Unfamiliar Silicon in 28 Hours",
-   "site": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RUWlFbHlZSWtLVERNN0hLUjBHc0JKWVQtLW5WMUVpdWp5NTg0aVR5ZV9mV3BwNUVRN3VRSUI0ekRuRGpPTnMxdGh4dUtLUkhQT0pCNnNuYVNYcmdic0ZZMjE1MlZJeUc4YU1WdTZsdDkzblRST3c?oc=5",
-   "date": "2026-12-18T23:35:00+00:00"
-  },
-  {
    "title": "OpenAI Etched Kernel: 97% of Roofline in 28 Hours",
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORnRNcnNVdG56OEtPQjNjRUFoRUsxYm5ITWpoTlNmV1FTdWx1Skd6ZEhBcDNTakVYOUU0cGZoR2hwdWE3R2ZSbWQ1WVlBMV8wMXNjWV8wS2pMYzgyNFpUVmdia2xkTS0wZkxESnpiNk93YVRVWEFBNGQ5NThmVzZhRGVNWWdzT1Vhc2FNWk1VU0FoME9TNG9Vd204dkg3RVBvd0ZUdHdtR3JaQQ?oc=5",
    "date": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "title": "OpenAI, Etched Claim 97% Roofline on Unfamiliar Silicon in 28 Hours",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RUWlFbHlZSWtLVERNN0hLUjBHc0JKWVQtLW5WMUVpdWp5NTg0aVR5ZV9mV3BwNUVRN3VRSUI0ekRuRGpPTnMxdGh4dUtLUkhQT0pCNnNuYVNYcmdic0ZZMjE1MlZJeUc4YU1WdTZsdDkzblRST3c?oc=5",
+   "date": "2026-12-18T23:35:00+00:00"
   },
   {
    "title": "OpenAI models tune Etched chip kernels to 97% of roofline in 28 hours",
@@ -45,7 +45,7 @@
    "id": "moonshotai/Kimi-K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
    "downloads": 343550,
-   "likes": 11909,
+   "likes": 11910,
    "task": "image-text-to-text"
   },
   {
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-20T10:04:36+00:00",
+ "at": "2026-12-20T18:22:19+00:00",
  "q": "OpenAI models optimize Kimi-K3 kernel to 97 performance on Etched chips",
  "errors": [],
  "brief": {

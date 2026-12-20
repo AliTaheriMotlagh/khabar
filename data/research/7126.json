@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "INTELLECT-4",
+   "site": "Prime Intellect",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZLUpCVjZoVXN1QTZnZmlOMGtaQnpPa1dTNW10WnRwa1lVQ2c2a3ZPNGJub3V1NWhST3U1c1FwUEpXM05jb2dCbWJ0bGRseTdfaUJtRk1rMWF4dw?oc=5",
+   "date": "2026-12-19T04:15:55+00:00"
+  },
+  {
    "title": "INTELLECT-4 Benchmarks: 284B RLM Architecture, Harness Tax, and vLLM Setup",
    "site": "GitHub",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxSWp2NmdNRHVSVndkamlTZzNIdXFJSjBaa0k5XzJDYlBBVTh4T0luSUphenh3aHdnUjUwMWJsNlc0WVFwMGVfa0pxZHhjN1BYZEdwYmJOY2JUWmltRmFSdzZENHBxLVpNUlVqV244bVQ?oc=5",
@@ -29,21 +35,23 @@
    "site": "Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05bmcyRUI5QWZDSGFXVERITjFRNEhMQ1ZSem41SGtUWFRxRDNTbUlrZHpqeVQ0cHJBelI4ZFZpS0RrRDc5REZwcXVZVTNVam5QOHItdlE2ZmFTQnV2MXVzRVdzNHVveGpTN3h3VEFjMmZBTnhuZUJPNmJn?oc=5",
    "date": "2026-12-19T04:59:52+00:00"
-  },
-  {
-   "title": "Prime Intellect launches INTELLECT-4, built to call itself for backup",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pSzRMcmlWSlhjYkY0ZllyNkVybkdkWG1ZeHItNTlKR3dnZlVkR19UQTZWSjRvbF9xY3VZWlRVUi1qQQ?oc=5",
-   "date": "2026-12-18T08:00:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
+ "models": [
+  {
+   "id": "PrimeIntellect/INTELLECT-4",
+   "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+   "downloads": 593,
+   "likes": 76,
+   "task": "text-generation"
+  }
+ ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-20T10:04:35+00:00",
+ "at": "2026-12-20T18:22:18+00:00",
  "q": "Prime Intellect launches INTELLECT-4 with 284B parameters and MIT license",
  "errors": []
 }

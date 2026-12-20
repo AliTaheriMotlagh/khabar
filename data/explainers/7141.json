@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "adcbe2945b2c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "خودارتقای هوش مصنوعی",
+     "at": "خودارتقای"
+    },
+    {
+     "kind": "stamp",
+     "text": "محدود",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ریاضی و کدنویسی",
+     "sub": "داده مصنوعی بی‌نهایت",
+     "icon": "code",
+     "tone": "ok",
+     "at": "ریاضی"
+    },
+    {
+     "kind": "box",
+     "text": "دنیای واقعی",
+     "sub": "مثل ساخت دارو",
+     "icon": "bolt",
+     "at": "دنیای"
+    },
+    {
+     "kind": "box",
+     "text": "آزمایش طولانی",
+     "sub": "موش و انسان",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "طول"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ساخت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کرد"
+    }
+   ]
+  }
+ ]
+}
