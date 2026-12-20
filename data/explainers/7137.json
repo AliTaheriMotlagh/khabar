@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "4d6c7a03930d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "شی یوچی",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "ربات",
+     "sub": "رقیب",
+     "icon": "robot",
+     "at": "ربات"
+    },
+    {
+     "kind": "stamp",
+     "text": "۴ به ۲۱",
+     "tone": "bad",
+     "at": "۲۱"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "تشخیص حرکت",
+     "sub": "فریبنده",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "تشخیص"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تشخیص"
+    }
+   ]
+  }
+ ]
+}
