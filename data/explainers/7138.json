@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "src": "e360f0ce5e9c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Meta VR Glasses",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "بهار ۲۰۲۷",
+     "tone": "ok",
+     "at": "۲۰۲۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "تاریخ اعلام شده",
+     "sub": "بهار ۲۰۲۷",
+     "tone": "accent",
+     "at": "تاریخ"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات کمتر",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "بیاد"
+    }
+   ]
+  }
+ ]
+}
