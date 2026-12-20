@@ -74,5 +74,23 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-20T18:10:51+00:00"
+ "updated": "2026-12-20T18:10:51+00:00",
+ "ai": {
+  "title": "یان لکان: خودارتقای هوش مصنوعی فقط در حوزه‌های قابل راستی‌آزمایی ممکن است",
+  "short": "خودارتقای هوش مصنوعی",
+  "topics": [
+   "علم"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ae02280d8d24",
+  "en": {
+   "title": "Yann LeCun says recursive self-improvement limited to verifiable domains",
+   "short": "LeCun: RSI only works in verifiable domains",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c937312ddba3"
+  }
+ }
 }
