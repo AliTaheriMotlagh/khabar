@@ -1,0 +1,62 @@
+{
+ "coverage": [
+  {
+   "title": "GPT-6.3 Astra Demonstrates Advanced Visual Capabilities in Privacy Tests",
+   "site": "KuCoin",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUxFNzJ2TVdmcjAwVV9wUHhwODliZ0x4NzNVMmFwRVk4cktnakRFMjNwb05uZnQtci15eGFmVUtlWW03aEZnQXNZUFZxWUhFN0ZRYi1vTVd5UEdKV25sMmFVem5Ocjd2TkhhRzVTOVV2NnJpZ2U5UU1WVjkzOXV2QUxaeER5ZzhpdV9uV3p1RXZ4Nk9ndnB6aGNaRWpJVHpvRlJLNlY2cFc1QQ?oc=5",
+   "date": "2026-12-17T03:43:05+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 196,
+   "likes": 3,
+   "task": "text-generation"
+  },
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1173680,
+   "likes": 584,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "بلندر",
+   "lang": "fa",
+   "title": "بلندر",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A8%D9%84%D9%86%D8%AF%D8%B1",
+   "text": "بِلِندِر (به انگلیسی: Blender) یک نرم‌افزار آزاد و متن‌باز است که در زمینهٔ طراحی گرافیک رایانه‌ای سه‌بعدی برای تولید پویانمایی، کامپوزیت، جلوه‌های بصری، چاپ سه‌بعدی، طراحی گرافیک حرکت، ویرایشگر حرفه ای اپلیکیشن‌های سه‌بعدی پویا، واقعیت مجازی و بازی‌های ویدئویی مورد استفاده قرار می‌گیرد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-20T17:35:56+00:00",
+ "q": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in",
+ "errors": [],
+ "brief": {
+  "background": "بلندر یک نرم‌افزار آزاد و متن‌باز است که برای طراحی گرافیک رایانه‌ای سه‌بعدی، تولید پویانمایی، جلوه‌های بصری و ساخت بازی‌های ویدئویی مورد استفاده قرار می‌گیرد.",
+  "questions": [
+   {
+    "q": "مدل GPT 6.3 Astra دقیقاً چه قابلیت‌های بصری جدیدی دارد؟",
+    "search": "GPT 6.3 Astra visual capabilities features"
+   },
+   {
+    "q": "عملکرد مدل Astra در تولید کدهای پیچیده بازی‌سازی چگونه است؟",
+    "search": "GPT 6.3 Astra code generation performance"
+   },
+   {
+    "q": "آیا مدل‌های جدیدتر Astra از Opus 5.5 برای تکمیل پروژه‌ها استفاده می‌کنند؟",
+    "search": "GPT 6.3 Astra Opus 5.5 usage"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "737a065709e6"
+ }
+}
