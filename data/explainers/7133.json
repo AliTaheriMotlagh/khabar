@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "src": "733413db3247",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "مسدود کرد",
+     "tone": "bad",
+     "at": "مسدود"
+    },
+    {
+     "kind": "box",
+     "text": "پیش‌آموزش",
+     "sub": "تحقیقات",
+     "at": "پیش‌آموزش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Opus",
+     "sub": "مدل بعدی",
+     "icon": "model",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "محدودیت کلود",
+     "sub": "ایمنی",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "کلود"
+    },
+    {
+     "kind": "box",
+     "text": "Mirendil",
+     "sub": "استارتاپ",
+     "tone": "accent",
+     "at": "Mirendil"
+    },
+    {
+     "kind": "box",
+     "text": "Lor",
+     "sub": "ابزار",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Lor"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "رفت"
+    }
+   ]
+  }
+ ]
+}

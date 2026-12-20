@@ -1,0 +1,55 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic’s ‘only we can do AI safely’ posture is actually hindering safety, ex-researcher says",
+   "site": "Fast Company",
+   "url": "https://www.fastcompany.com/91651885/anthropics-only-we-can-do-ai-safely-posture-is-actually-hindering-safety-ex-researcher-says",
+   "date": "2026-12-03T09:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1164656,
+   "likes": 584,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-20T05:09:13+00:00",
+ "q": "Former Anthropic founders launch Mirendil to democratize frontier AI research",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "ابزار LoRA دقیقاً چگونه برای آموزش مدل‌ها استفاده می‌شود؟",
+    "search": "LoRA fine-tuning mechanism explained"
+   },
+   {
+    "q": "آیا مدل‌های کلود برای کدنویسی همچنان در دسترس هستند؟",
+    "search": "Anthropic Claude coding capabilities availability"
+   },
+   {
+    "q": "استارتاپ Mirendil چه محصولی ارائه می‌دهد؟",
+    "search": "Mirendil AI startup product"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "eec163aea332"
+ }
+}
