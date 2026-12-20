@@ -1,0 +1,36 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "شی یوچی",
+   "lang": "en",
+   "title": "Shi Yuqi",
+   "url": "https://en.wikipedia.org/wiki/Shi_Yuqi",
+   "text": "Shi Yuqi (Chinese: 石宇奇; pinyin: Shí Yǔqí; Mandarin pronunciation: [ʂɻ̩̌.ỳ tɕʰǐ]; born 28 February 1996) is a Chinese badminton player and a world champion in men's singles. He claimed his first Super Series title at the 2016 French Open."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-20T13:29:48+00:00",
+ "q": "羽毛球世界冠军石宇奇 4:21 惨败于机器人 对方已经能识别假动作了",
+ "errors": [],
+ "brief": {
+  "background": "شی یوچی بازیکن بدمینتون و قهرمان جهان در رده‌ی مردان تک‌نفره است که در سال ۲۰۱۶ عنوان سوپر سریز فرانسه را به دست آورده است.",
+  "questions": [
+   {
+    "q": "این ربات هوش مصنوعی دقیقاً چگونه حرکات فریبنده را تشخیص می‌دهد؟",
+    "search": "AI badminton robot deception detection technology"
+   },
+   {
+    "q": "آیا این مسابقه در یک تورنمنت رسمی یا نمایشی برگزار شده است؟",
+    "search": "Shi Yuqi robot match official tournament"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e82084e61530"
+ }
+}
