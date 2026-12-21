@@ -79,5 +79,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-21T05:10:29+00:00"
+ "updated": "2026-12-21T05:10:29+00:00",
+ "ai": {
+  "title": "طراحی کامل حلقه هوشمند Oura به‌همراه مدارها متن‌باز شد",
+  "short": "مدار Oura Ring متن‌باز",
+  "topics": [
+   "گجت",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "04a491d90aa7",
+  "en": {
+   "title": "Oura Ring open-sourced with editable PCBs and CAD files",
+   "short": "Oura Ring open-sourced electronics and CAD files",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "77476bd39dd0"
+  }
+ }
 }
