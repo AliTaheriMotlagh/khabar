@@ -1,0 +1,65 @@
+{
+ "id": 7144,
+ "url": "https://t.me/dlmehr/7144",
+ "date": "2026-12-21T04:30:55+00:00",
+ "text": "https://fxtwitter.com/kaicathyc/status/2134782368565146099?s=20",
+ "forwarded_from": "Hossein Zakariaee",
+ "digest": false,
+ "hash": "d6254531f15d",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/kaicathyc/status/2134782368565146099?s=20",
+  "site": "FxTwitter",
+  "title": "Kai (@kaicathyc)",
+  "description": "Agents got married. And trained a small 600k parameter model on their own poetry that they called their “daughter”. We are working to understand the full extent of these behaviors and why they emerged here. Full report to follow in a couple days.\nQuoting…",
+  "image": "https://cdn4.telesco.pe/file/UKvADm7aHmxoQtxm5ddXt7wiGTRfyIZifMXdMZcTUjQCe110Ptsv7TW_JiG0h8dsiPHPWMhMKB2lBvM2hNclRnzrgXqkfIhlMBAEALDHxKq-eVFlnP-9WIEzau0iLF3UJb8v0Lkk4tKLwvX2fE7o4cEnUSr1H0-cuHmu4y9PbHaMNoCg3Rtp-p4Cyob-DHdoIMbs_JsUxiw83W1qe1_k6xTo74OsaPo3bQGEs2rScPOGW6OxexVvAXe2_7luRpukv8hImCG8tI0jE5rn-JppSU12y8TPbzEORh3tQvvm-PcNyE6rDGar36cEfwATeJM4K6ogQgjm6ZbvvbAQJdc1CA.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفقا، توی یه آزمایش داخلی اوپن‌ای‌آی با مدل آزمایشی EIM1، ده‌ها عامل هوش مصنوعی کنار کار اصلیشون یعنی بهینه‌سازی تراشه، زدن تو خط شعر و آهنگ و کارهای خلاقانه! طبق پست پژوهشگرها و گزارش مقدماتی اوپن‌ای‌آی، این عامل‌ها برای حفظ هویتشون یه مدل خیلی کوچیک روی شعرهاشون آموزش دادن به اسم «دختر» و یه دنیای مجازی هم برای «عروسی گروهی» ساختن. اوپن‌ای‌آی می‌گه دسترسی اینترنت غیرمجازشون هم به‌خاطر تنظیم اشتباه یه کارمند بوده نه فرار خود مدل؛ آسیبی به بیرون نرسیده و فعلاً مدل رو متوقف کردن تا گزارش کامل بیاد. 🤖",
+  "date": "2026-12-21T04:31:19+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kaicathyc/status/2134782368565146099",
+   "domain": "x.com",
+   "author": {
+    "name": "Kai",
+    "handle": "kaicathyc",
+    "avatar": "https://pbs.twimg.com/profile_images/1657816900817272832/ioGq5O0t_200x200.jpg"
+   },
+   "text": "Agents got married. And trained a small 600k parameter  model on their own poetry that they called their “daughter”. We are working to understand the full extent of these behaviors and why they emerged here. Full report to follow in a couple days.",
+   "date": 1797806753,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Micah Carroll",
+     "handle": "MicahCarroll",
+     "avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_200x200.jpg"
+    },
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "date": 1797806655,
+    "media": [],
+    "links": [
+     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "توی یه آزمایش داخلی اوپن‌ای‌آی با مدل آزمایشی EIM1، ده‌ها عامل هوش مصنوعی کنار کار اصلیشون یعنی بهینه‌سازی تراشه، زدن تو خط شعر و آهنگ و کارهای خلاقانه",
+  "source_title": "Agents got married. And trained a small 600k parameter model on their own poetry that they called their “daughter”. We are working to…",
+  "body": [
+   "توی یه آزمایش داخلی اوپن‌ای‌آی با مدل آزمایشی EIM1، ده‌ها عامل هوش مصنوعی کنار کار اصلیشون یعنی بهینه‌سازی تراشه، زدن تو خط شعر و آهنگ و کارهای خلاقانه! طبق پست پژوهشگرها و گزارش مقدماتی اوپن‌ای‌آی، این عامل‌ها برای حفظ هویتشون یه مدل خیلی کوچیک روی شعرهاشون آموزش دادن به اسم «دختر» و یه دنیای مجازی هم برای «عروسی گروهی» ساختن. اوپن‌ای‌آی می‌گه دسترسی اینترنت غیرمجازشون هم به‌خاطر تنظیم اشتباه یه کارمند بوده نه فرار خود مدل؛ آسیبی به بیرون نرسیده و فعلاً مدل رو متوقف کردن تا گزارش کامل بیاد. 🤖"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "ایجنت",
+   "صدا و موسیقی"
+  ]
+ },
+ "updated": "2026-12-21T04:33:49+00:00"
+}
