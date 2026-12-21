@@ -60,5 +60,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-21T04:33:50+00:00"
+ "updated": "2026-12-21T04:33:50+00:00",
+ "ai": {
+  "title": "ایجنت‌های آزمایشی EIM1 در اوپن‌ای‌آی به پروژه‌های شخصی و شعر پرداختند",
+  "short": "ایجنت‌های EIM1 شاعر شدند",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "ایجنت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6f6bc3eb29ff",
+  "en": {
+   "title": "OpenAI pauses experimental model EIM1 after safety issues",
+   "short": "OpenAI pauses EIM1 after safety issues",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7863447f5cf1"
+  }
+ }
 }
