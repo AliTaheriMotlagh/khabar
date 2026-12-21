@@ -1,10 +1,28 @@
 {
  "coverage": [
   {
+   "title": "OpenAI’s Strategic Focus on Next-Generation AI Chips: Key Insights Into Its Custom Chip Ambitions",
+   "site": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iSGtiaUhrYU5MSUpuZlctOXN1SndiSHJRSUVjcUFxNTRsbVdVUDhEVnNDR0l4bEFMOGQ4Y2x1RTYwZzhlSFZ0MFRSczhTM0lmUUNJ?oc=5",
+   "date": "2026-12-21T01:03:04+00:00"
+  },
+  {
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSi0zUnFYV2VOakJzM3FLOEZpNFdDY0ZEeFIyYm1JMWpTUHZhd2lYUkE4cDg1UVRPLUFRUjJzaFNMa29WcVVkd0pGSzkxZmNmOGcwSkVrekhXVW5nbnc4RFd6elh6TDU1U2w4VlhtZ3ZmOC1jVHpFRTRROGpNZzFQdU9jYTNURm5wOFpLLWZiTkVfSDd4MDkycmUtUQ?oc=5",
+   "date": "2026-12-20T13:58:05+00:00"
+  },
+  {
    "title": "OpenAI models write code for Etched’s unfamiliar chips, hit 97% of peak speed in 28 hours",
    "site": "Interesting Engineering",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVCQ0hlQUp3a2JfYnN0c1dpRUJiNl9ZcG51akhnVGs5SjR0RTY5QVVQS2pJMWJVMVJHT1VmWENpQWZFU1ZOSjE0M0VNUE1oTTVrMzgwbWpObThfX0stQkJOOWxPZFFpV3MyT0VLVGpMYTBhVXVFTDhtSnhROTl6OTJ3cWVfQnJmTWdIZ3FWckNzM3JidEFUdkFrVEhoMGxhSTROVA?oc=5",
    "date": "2026-12-19T03:13:00+00:00"
+  },
+  {
+   "title": "OpenAI Models Optimize Etched Inference Kernels in Hours",
+   "site": "Emergent",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2xqbDVjNVdiTmtUQ2E2T0VXd2lxTHZ0MFpkbERZclI3RUpLU3dSdkhEdTk0V1ZnTnJjTW1IVkt5ZHBDUTZ2X3g3YXBzRkIydEZjVDZMN3M3QkpUdkxiM3NXSjRvamx1bTJZX0hzd08yTWNIaF9renA4ejIwbnhySnFoaV8?oc=5",
+   "date": "2026-12-19T01:22:42+00:00"
   },
   {
    "title": "OpenAI Etched Kernel: 97% of Roofline in 28 Hours",
@@ -17,24 +35,6 @@
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RUWlFbHlZSWtLVERNN0hLUjBHc0JKWVQtLW5WMUVpdWp5NTg0aVR5ZV9mV3BwNUVRN3VRSUI0ekRuRGpPTnMxdGh4dUtLUkhQT0pCNnNuYVNYcmdic0ZZMjE1MlZJeUc4YU1WdTZsdDkzblRST3c?oc=5",
    "date": "2026-12-18T23:35:00+00:00"
-  },
-  {
-   "title": "OpenAI models tune Etched chip kernels to 97% of roofline in 28 hours",
-   "site": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenN0YmtDWWFqUnZUejM1UXRkVjRsc0JGdTN5NDhPdTVnWi1mWTEycWlhUFdFQkZ6Vjh2Y20wekVlbmhrS3oxSG1lbGd1a3VwYkRiTWZZNTlNZC15X3RwRHZZRm4xMHJsZVVIc0tCUjJYUkNOR2h6Y0NKYkVZR0hxcHg3RERGVk8zNlVobTNGdGpwT0E?oc=5",
-   "date": "2026-12-18T23:16:34+00:00"
-  },
-  {
-   "title": "OpenAI says its models built and tuned a Kimi-K3 kernel in 28 hours, reaching 97% of its estimated ceiling",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16RmZGVWNpelhoaGVYV3lJRk14XzdpRk5KQWlvcWlGcUhYdWhkcUpBSEZlNURDcUxGcDFELVpXcFpBZw?oc=5",
-   "date": "2026-12-19T02:17:32+00:00"
-  },
-  {
-   "title": "OpenAI Etched Kimi-K3 kernel: what roofline means",
-   "site": "NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORk1BbXJaWURUb2hlNFdnWlBPeDdmNUJMOGlvNktqRXplc3d6SmJTR2YtbFRwMVVWd3FxTnFPMElYVkN3YnpfYl9ZZ3BtZXR6N25fRXhsbEJLeEtXbVhZV3F0ZEVTTkJJekRDX0p3LWV0UlJwMm0wRE53ODRoTmxibHc4Mk9QdHdpaVBGM1haVXpxck5YYWZRbHNGeGwzU25GNlE?oc=5",
-   "date": "2026-12-19T21:58:34+00:00"
   }
  ],
  "discuss": [],
@@ -45,7 +45,7 @@
    "id": "moonshotai/Kimi-K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
    "downloads": 343550,
-   "likes": 11910,
+   "likes": 11911,
    "task": "image-text-to-text"
   },
   {
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-20T18:22:19+00:00",
+ "at": "2026-12-21T02:44:34+00:00",
  "q": "OpenAI models optimize Kimi-K3 kernel to 97 performance on Etched chips",
  "errors": [],
  "brief": {

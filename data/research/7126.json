@@ -13,6 +13,12 @@
    "date": "2026-12-18T16:00:00+00:00"
   },
   {
+   "title": "Prime Intellect Releases Open-Source INTELLECT-4 Agent Model",
+   "site": "Emergent",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mTU4zWXBRT2pqbWdMMGpkMGFPWm5jY3BaZ0hIekNpVUl5WWljNVJxU05rdk5sNHc1RkRncEZNSUEtaGtmVXREXzVWNkI4SWFYTl9WV2N4dW1WYTBGOFhOaER4Y0lORkwybExSaU53WWFna2lyODJUdW1ST3M0QQ?oc=5",
+   "date": "2026-12-20T20:49:17+00:00"
+  },
+  {
    "title": "INTELLECT-4: 284B MIT Model Built for Long Agent Runs",
    "site": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkRob084N1JidXUwbEhfZGc0amNod2pqRVBsSWRHU0R2dHhrWXdnR0xvUTJxUFhET01aV2ViaElWcDhMSXJqVTR6cGZodndSSnVoUkdyZmpham5Ca3ZTaXdDY2RiT1lXUWM5QmhTa1AzZEtKRHNTaGllRHhHbnpaYTlJZ0lhUEJZUDN3RXlxOXk?oc=5",
@@ -29,12 +35,6 @@
    "site": "The Defiant",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWpZXzZRck40UGRwUm9Wa0prbDMwYUJOdW9rYjJVTlJkdEljTTg4UE13S05LTjNweWhqSjBkR2d6MmlwZkduTFNQRUhCenE3YUROSzQyVjRYXzJ5YUV1cUVOR0ZUZG1qZVItTGY2Smt5OXpkdUExbW5BY25ndWY1N21lSHA0bTRIS0I2c0Uwb19KUQ?oc=5",
    "date": "2026-12-19T05:19:50+00:00"
-  },
-  {
-   "title": "Prime Intellect releases INTELLECT-4, an open-weight recursive language model",
-   "site": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05bmcyRUI5QWZDSGFXVERITjFRNEhMQ1ZSem41SGtUWFRxRDNTbUlrZHpqeVQ0cHJBelI4ZFZpS0RrRDc5REZwcXVZVTNVam5QOHItdlE2ZmFTQnV2MXVzRVdzNHVveGpTN3h3VEFjMmZBTnhuZUJPNmJn?oc=5",
-   "date": "2026-12-19T04:59:52+00:00"
   }
  ],
  "discuss": [],
@@ -45,13 +45,13 @@
    "id": "PrimeIntellect/INTELLECT-4",
    "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
    "downloads": 593,
-   "likes": 76,
+   "likes": 117,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-20T18:22:18+00:00",
+ "at": "2026-12-21T02:44:33+00:00",
  "q": "Prime Intellect launches INTELLECT-4 with 284B parameters and MIT license",
  "errors": []
 }
