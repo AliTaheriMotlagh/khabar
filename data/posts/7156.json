@@ -76,5 +76,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-21T15:03:24+00:00"
+ "updated": "2026-12-21T15:03:24+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی مدل GPT-Ada را با امتیاز ۳۳٫۶ درصد در GDPx معرفی کرد",
+  "short": "GPT-Ada با امتیاز ۳۳٫۶",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5de8de505ec0",
+  "en": {
+   "title": "OpenAI launches Voyager program with GPT-Ada model",
+   "short": "OpenAI launches Voyager with GPT-Ada",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "64413287fb78"
+  }
+ }
 }
