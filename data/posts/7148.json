@@ -19,34 +19,6 @@
   "text": "رفیق، حساب thsottiaux می‌گه تقاضا برای مدل «GPT-6.3 Astra» از هرچی تا حالا دیده سریع‌تر رشد کرده و تیم‌های زیرساخت دارن معجزه می‌کنن تا همه‌چیز پایدار بمونه. به گفته خودش، فقط تو یه هفته تقریباً به اندازه کل حجم پردازشِ (تعداد توکن در دقیقه یا TPM) تمامِ ChatGPT در جولای گذشته، به سیستم اضافه کردن و قراره بعداً آمار و نمودارهاش رو هم بذاره. خلاصه که حسابی سرشون شلوغه! 😅",
   "date": "2026-12-21T08:15:50+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/thsottiaux/status/2134916389551132815",
-   "domain": "x.com",
-   "author": {
-    "name": "Tibo",
-    "handle": "thsottiaux",
-    "avatar": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg"
-   },
-   "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
-   "date": 1797838706,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "حساب thsottiaux می‌گه تقاضا برای مدل «GPT-6.3 Astra» از هرچی تا حالا دیده سریع‌تر رشد کرده و تیم‌های زیرساخت دارن معجزه می‌کنن تا همه‌چیز پایدار بمونه",
-  "source_title": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.",
-  "body": [
-   "حساب thsottiaux می‌گه تقاضا برای مدل «GPT-6.3 Astra» از هرچی تا حالا دیده سریع‌تر رشد کرده و تیم‌های زیرساخت دارن معجزه می‌کنن تا همه‌چیز پایدار بمونه. به گفته خودش، فقط تو یه هفته تقریباً به اندازه کل حجم پردازشِ (تعداد توکن در دقیقه یا TPM) تمامِ ChatGPT در جولای گذشته، به سیستم اضافه کردن و قراره بعداً آمار و نمودارهاش رو هم بذاره. خلاصه که حسابی سرشون شلوغه! 😅"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-21T08:19:46+00:00",
  "ai": {
   "title": "تقاضای مدل GPT-6.3 Astra از هر زمان قبلی سریع‌تر رشد کرده",
   "short": "تقاضای GPT-6.3 Astra",
@@ -120,5 +92,33 @@
    "v": 2,
    "src": "30af8dd7a86e"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/thsottiaux/status/2134916389551132815",
+   "domain": "x.com",
+   "author": {
+    "name": "Tibo",
+    "handle": "thsottiaux",
+    "avatar": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg"
+   },
+   "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+   "date": 1797838706,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "حساب thsottiaux می‌گه تقاضا برای مدل «GPT-6.3 Astra» از هرچی تا حالا دیده سریع‌تر رشد کرده و تیم‌های زیرساخت دارن معجزه می‌کنن تا همه‌چیز پایدار بمونه",
+  "source_title": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.",
+  "body": [
+   "حساب thsottiaux می‌گه تقاضا برای مدل «GPT-6.3 Astra» از هرچی تا حالا دیده سریع‌تر رشد کرده و تیم‌های زیرساخت دارن معجزه می‌کنن تا همه‌چیز پایدار بمونه. به گفته خودش، فقط تو یه هفته تقریباً به اندازه کل حجم پردازشِ (تعداد توکن در دقیقه یا TPM) تمامِ ChatGPT در جولای گذشته، به سیستم اضافه کردن و قراره بعداً آمار و نمودارهاش رو هم بذاره. خلاصه که حسابی سرشون شلوغه! 😅"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-21T14:20:35+00:00"
 }
