@@ -1,16 +1,22 @@
 {
  "coverage": [
   {
-   "title": "INTELLECT-4",
-   "site": "Prime Intellect",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZLUpCVjZoVXN1QTZnZmlOMGtaQnpPa1dTNW10WnRwa1lVQ2c2a3ZPNGJub3V1NWhST3U1c1FwUEpXM05jb2dCbWJ0bGRseTdfaUJtRk1rMWF4dw?oc=5",
-   "date": "2026-12-19T04:15:55+00:00"
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUFyeVFsV0NrWkRKN3JsTkt1YktUclgyNkVITHRLcFNDT0xPZGtaYURfLXNtZy03QkVsTHAzaHpNamhfMkc1SHY3Rjl2anNtQXZld3NibGRlLWNNc2k5NHF0THpaSmVTdV91MENhTFY4UmNKTkJDR1hZNXVPNmM4RVN30gGCAUFVX3lxTFBVQXJ5UWxXQ2taREo3cmxOS3ViS1RyWDI2RUhMdEtwU0NPTE9ka1phRF8tc21nLTdCRWxMcDNoek1qaF8yRzVIdjdGOXZqc21BdmV3c2JsZGUtY01zaTk0cXRMelpKZVN1X3UwQ2FMVjhSY0pOQkNHWFk1dU82YzhFU3c?oc=5",
+   "date": "2026-12-21T04:24:45+00:00"
   },
   {
    "title": "INTELLECT-4 Benchmarks: 284B RLM Architecture, Harness Tax, and vLLM Setup",
    "site": "GitHub",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxSWp2NmdNRHVSVndkamlTZzNIdXFJSjBaa0k5XzJDYlBBVTh4T0luSUphenh3aHdnUjUwMWJsNlc0WVFwMGVfa0pxZHhjN1BYZEdwYmJOY2JUWmltRmFSdzZENHBxLVpNUlVqV244bVQ?oc=5",
    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+   "title": "INTELLECT-4 Release: 284B MIT RLM Gets Day-0 vLLM Support",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tVnhId0ZBcFZNRHJubHV4U1B1N215WjIxMmZwNmFPZjZPUmRCbUxJaEFtaXJXbzkySG82czgtdXc1Uk5ZNzlrVHNxdHJleDh2SndHM2xxRjJ6c3J3Z0gyU2JmLUM0aGtWcXJDV0xHWGdwU085WWc?oc=5",
+   "date": "2026-12-21T10:25:56+00:00"
   },
   {
    "title": "Prime Intellect Releases Open-Source INTELLECT-4 Agent Model",
@@ -29,12 +35,6 @@
    "site": "Pasquale Pillitteri",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclFnemFxcDYzcDV5SXpObHZuYl9zQlB6RmstMThoeXBtUlVlZVZQZm1sRDd6YXRrdGZPZFV4cEtQczc0T29Zb1dMWDVxSUxKLWVNV21URHpUYVBjMENKZThPZm9NTUhNQlk5MUxiY1dMRnNfekZpMldKXzNFRjFLTGZlWW45SXprQUltLWdRNVpaRHVwMkkwZjFqU1Bmak5L?oc=5",
    "date": "2026-12-19T08:00:18+00:00"
-  },
-  {
-   "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
-   "site": "The Defiant",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWpZXzZRck40UGRwUm9Wa0prbDMwYUJOdW9rYjJVTlJkdEljTTg4UE13S05LTjNweWhqSjBkR2d6MmlwZkduTFNQRUhCenE3YUROSzQyVjRYXzJ5YUV1cUVOR0ZUZG1qZVItTGY2Smt5OXpkdUExbW5BY25ndWY1N21lSHA0bTRIS0I2c0Uwb19KUQ?oc=5",
-   "date": "2026-12-19T05:19:50+00:00"
   }
  ],
  "discuss": [],
@@ -44,14 +44,14 @@
   {
    "id": "PrimeIntellect/INTELLECT-4",
    "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
-   "downloads": 593,
-   "likes": 117,
+   "downloads": 1099,
+   "likes": 125,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-21T02:44:33+00:00",
+ "at": "2026-12-21T11:44:08+00:00",
  "q": "Prime Intellect launches INTELLECT-4 with 284B parameters and MIT license",
  "errors": []
 }
