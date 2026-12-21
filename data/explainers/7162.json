@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "1fd3f50f5a34",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گزارش فنی",
+     "sub": "آموزش و ارزیابی",
+     "icon": "doc",
+     "at": "گزارش"
+    },
+    {
+     "kind": "chip",
+     "text": "مدل کلود",
+     "tone": "ok",
+     "at": "کلود"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آموزش ایمن",
+     "sub": "مرحله اول",
+     "icon": "lock",
+     "at": "ایمن"
+    },
+    {
+     "kind": "box",
+     "text": "آموزش صادق",
+     "sub": "مرحله دوم",
+     "icon": "user",
+     "at": "صادق"
+    },
+    {
+     "kind": "box",
+     "text": "اجرای دستور",
+     "sub": "مرحله سوم",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "دستور"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "انجام"
+    }
+   ]
+  }
+ ]
+}
