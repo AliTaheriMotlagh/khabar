@@ -66,5 +66,23 @@
    "تصویر و ویدیو"
   ]
  },
- "updated": "2026-12-21T14:20:34+00:00"
+ "updated": "2026-12-21T14:20:34+00:00",
+ "ai": {
+  "title": "TBC مدل ویدیوساز Mischief 2 را معرفی کرد: ارزان‌ترین رده‌بالا با معماری سلولی",
+  "short": "مدل Mischief 2 از TBC",
+  "topics": [
+   "تصویر و ویدیو"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "74139f8f12fc",
+  "en": {
+   "title": "Mischief 2 AI video model built on MiniMax H3 dynamics",
+   "short": "Mischief 2 AI video model built on MiniMax H3",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "86f792d429d3"
+  }
+ }
 }
