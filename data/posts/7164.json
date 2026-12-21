@@ -49,5 +49,14 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-21T19:04:52+00:00"
+ "updated": "2026-12-21T19:04:52+00:00",
+ "ai": {
+  "en": {
+   "title": "GPT-6.3 Astra median output speed rose 48% in Fast mode on OpenAI API",
+   "short": "GPT-6.3 Astra output speed rose 48% in Fast mode",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d2ad9b7c9702"
+  }
+ }
 }
