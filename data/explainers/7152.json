@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "src": "f9a22741dd99",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "برنامه Voyager",
+     "sub": "برای پروژه‌های سنگین",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Voyager"
+    },
+    {
+     "kind": "chip",
+     "text": "GPT-Ada",
+     "at": "GPT-Ada"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "طراحی تراشه",
+     "sub": "از صفر",
+     "icon": "chip",
+     "at": "تراشه"
+    },
+    {
+     "kind": "box",
+     "text": "ساخت محیط بازی",
+     "icon": "globe",
+     "at": "بازی"
+    },
+    {
+     "kind": "box",
+     "text": "کنترل ربات",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "ربات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ساخت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنترل"
+    }
+   ]
+  }
+ ]
+}
