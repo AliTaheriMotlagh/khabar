@@ -49,5 +49,24 @@
    "سیاست و قانون"
   ]
  },
- "updated": "2026-12-21T16:59:02+00:00"
+ "updated": "2026-12-21T16:59:02+00:00",
+ "ai": {
+  "title": "سنای آمریکا نگران تسلط انویدیا با خرید ۱۳ میلیارد دلاری است",
+  "short": "انویدیا و خرید ۱۳ میلیارد دلاری",
+  "topics": [
+   "انویدیا",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8cfebaaccbb0",
+  "en": {
+   "title": "Democrats concerned Nvidia seeks to entrench AI dominance",
+   "short": "Democrats worry about Nvidia AI dominance",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f66790800bc4"
+  }
+ }
 }
