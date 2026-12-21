@@ -58,5 +58,14 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-21T19:15:16+00:00"
+ "updated": "2026-12-21T19:15:16+00:00",
+ "ai": {
+  "en": {
+   "title": "SubQ Savant 1.5 introduced as 4MM-token context workhorse for coding",
+   "short": "SubQ Savant 1.5 launched with 4MM-token context",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8a2318eb35a8"
+  }
+ }
 }
