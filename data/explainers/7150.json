@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "2bd2c1299963",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دانشمندان",
+     "sub": "تحقیقات سرطان",
+     "icon": "user",
+     "at": "دانشمندان"
+    },
+    {
+     "kind": "stamp",
+     "text": "جمینا",
+     "tone": "ok",
+     "at": "جمینای"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تحلیل داده",
+     "sub": "Antigravity",
+     "icon": "chart",
+     "at": "تحلیل"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "جلو انداختن کار",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جلو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کارهاشون"
+    }
+   ]
+  }
+ ]
+}
