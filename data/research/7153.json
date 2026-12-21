@@ -1,0 +1,84 @@
+{
+ "coverage": [
+  {
+   "title": "Scoop: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+   "site": "Axios on MSN",
+   "url": "https://www.msn.com/en-us/technology/tech-companies/scoop-openai-anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-ai/ar-AA2k3BS5",
+   "date": "2026-12-21T05:45:22+00:00"
+  },
+  {
+   "title": "OpenAI, Anthropic Float Selling Access to Unreleased Models in Multi-Million Dollar Deals, Axios Reports",
+   "site": "U.S. News Money",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-21/openai-anthropic-float-selling-access-to-unreleased-models-in-multi-million-dollar-deals-axios-reports",
+   "date": "2026-12-21T00:51:00+00:00"
+  },
+  {
+   "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+   "site": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+   "date": "2026-12-21T06:03:00+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI Staff Doubt Unreleased AI Models Can Ship Safely; Internal Use Is No Fix",
+   "site": "Tech Times on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-and-openai-staff-doubt-unreleased-ai-models-can-ship-safely-internal-use-is-no-fix/ar-AA2ib9PJ",
+   "date": "2026-11-25T01:41:00+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI staff warn unreleased AI models may be too risky to ship",
+   "site": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-openai-staff-warn-unreleased-models-unsafe/",
+   "date": "2026-11-24T02:48:00+00:00"
+  },
+  {
+   "title": "Anthropic, OpenAI have AI models some staff see too unsafe to release: report",
+   "site": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4676049-openai-and-anthropic-employees-say-some-ai-models-are-too-unsafe-to-ever-release-report",
+   "date": "2026-11-24T02:59:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T14:57:02+00:00",
+ "q": "OpenAI and Anthropic have floated selling access to unreleased frontier AI models with powerful",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای بشریت است و تحقیقات خود را به صورت عمومی منتشر می‌کند. آنتروپیک نیز یک شرکت آمریکایی در حوزه هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شده و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را ساخته است.",
+  "questions": [
+   {
+    "q": "فروش دسترسی به مدل‌های منتشرنشده چه تأثیری بر اخلاق و دسترسی عمومی خواهد داشت؟",
+    "search": "selling unreleased AI models ethics impact"
+   },
+   {
+    "q": "مدل GPT-Ada چه ویژگی‌هایی دارد که آن را برای پروژه Voyager مناسب می‌کند؟",
+    "search": "GPT-Ada Voyager project features"
+   },
+   {
+    "q": "محدودیت‌های جدید استفاده بیرونی از کلود چه دلایلی دارد؟",
+    "search": "Anthropic external Claude usage restrictions reasons"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ac5bbb3c06cb"
+ }
+}

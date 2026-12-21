@@ -1,0 +1,49 @@
+{
+ "coverage": [
+  {
+   "title": "GPT-Ada can build chips, robots and games. OpenAI just won’t let you near it.",
+   "site": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+   "date": "2026-12-20T22:47:00+00:00"
+  },
+  {
+   "title": "OpenAI's GPT-Ada Powers Rapid Game Development with Two Titles in Two Weeks",
+   "site": "Blockchain News",
+   "url": "https://blockchain.news/news/openai-gpt-ada-game-development",
+   "date": "2026-12-21T06:08:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T14:56:04+00:00",
+ "q": "OpenAI builds two video games from scratch in two weeks with GPT-Ada",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مدل GPT-Ada چه قابلیت‌هایی برای ساخت بازی دارد؟",
+    "search": "GPT-Ada game development capabilities"
+   },
+   {
+    "q": "چگونه می‌توان بازی ساخته شده با GPT-Ada را دانلود کرد؟",
+    "search": "download OpenAI GPT-Ada generated game"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "3d2046ff5592"
+ }
+}

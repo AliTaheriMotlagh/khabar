@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "a817422904c2",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-Ada",
+     "tone": "accent",
+     "at": "GPT-Ada"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "sub": "سازنده مدل",
+     "icon": "company"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "دانلود آماده",
+     "sub": "همین الان",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "آماده"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات کمتر",
+     "tone": "bad",
+     "at": "نیومده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "دانلود"
+    }
+   ]
+  }
+ ]
+}
