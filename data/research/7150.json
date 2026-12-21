@@ -1,0 +1,41 @@
+{
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "گوگل دیپ‌مایند",
+   "lang": "fa",
+   "title": "گوگل دیپ‌مایند",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84_%D8%AF%DB%8C%D9%BE%E2%80%8C%D9%85%D8%A7%DB%8C%D9%86%D8%AF",
+   "text": "دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر سال ۲۰۱۰ تحت عنوان فناوری‌های ذهن عمیق تأسیس شد. سپس هنگامی که در سال ۲۰۱۴ توسط شرکت گوگل خریداری شد نامش به گوگل دیپ‌مایند تغییر یافت."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T14:35:16+00:00",
+ "q": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the",
+ "errors": [
+  "coverage"
+ ],
+ "brief": {
+  "background": "گوگل دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر ۲۰۱۰ تأسیس شد و در سال ۲۰۱۴ توسط گوگل خریداری گردید.",
+  "questions": [
+   {
+    "q": "ابزارهای شبیه‌سازی متن‌باز مورد استفاده در این تحقیقات کدام‌ها هستند؟",
+    "search": "top 10 most cited open source simulation tools"
+   },
+   {
+    "q": "مدل جمینای چگونه در تحقیقات واکسن سرطان به کار می‌رود؟",
+    "search": "Gemini AI cancer vaccine research application"
+   },
+   {
+    "q": "پروژه Antigravity گوگل دیپ‌مایند چیست؟",
+    "search": "Google DeepMind Antigravity project"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0670434aa88b"
+ }
+}

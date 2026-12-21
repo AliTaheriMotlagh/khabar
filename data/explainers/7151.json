@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "e6747520e48b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mischief 2",
+     "tone": "accent",
+     "at": "Mischief"
+    },
+    {
+     "kind": "box",
+     "text": "TBC",
+     "sub": "تیم سازنده",
+     "icon": "company",
+     "at": "TBC"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "MiniMax H3",
+     "sub": "پایه مدل",
+     "icon": "chip",
+     "at": "MiniMax"
+    },
+    {
+     "kind": "box",
+     "text": "رابط سلولی",
+     "sub": "به جای LoRA",
+     "icon": "clock",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "کیفیت بالا",
+     "sub": "بدون خرابی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "کیفیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "سوار"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رفت"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "coverage": [
+  {
+   "title": "The Biological Computing Co. Launches mischief 2, Delivering 14x Faster AI Video Generation Through Discoveries from Living Neurons",
+   "site": "TMCnet",
+   "url": "https://www.tmcnet.com/usubmit/2026/12/21/10498913.htm",
+   "date": "2026-12-20T16:00:00+00:00"
+  },
+  {
+   "title": "TBC Cuts AI Video Generation Time on H100 GPUs",
+   "site": "Unite.AI",
+   "url": "https://www.unite.ai/tbc-mischief-2-ai-video-generation-h100/",
+   "date": "2026-12-21T06:00:00+00:00"
+  },
+  {
+   "title": "Video AI: MiniMax challenges ByteDance with low price, open weights for new H3 model",
+   "site": "MSN",
+   "url": "https://www.msn.com/en-xl/news/other/video-ai-minimax-challenges-bytedance-with-low-price-open-weights-for-new-h3-model/ar-AA298hCI",
+   "date": "2026-07-31T03:30:00+00:00"
+  },
+  {
+   "title": "MiniMax, ByteDance unveil upgraded AI video models",
+   "site": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4622653-minimax-bytedance-unveil-upgraded-ai-video-models",
+   "date": "2026-07-31T01:49:00+00:00"
+  },
+  {
+   "title": "China's MiniMax releases H3 video model",
+   "site": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/chinas-minimax-releases-h3-video-044250156.html",
+   "date": "2026-07-30T21:42:00+00:00"
+  },
+  {
+   "title": "MiniMax H3 Opens AI Video to Developers: Copyright Lawsuit Clouds Every Clip",
+   "site": "techtimes",
+   "url": "https://www.techtimes.com/articles/322521/20260731/minimax-h3-opens-ai-video-developers-copyright-lawsuit-clouds-every-clip.htm",
+   "date": "2026-07-31T11:55:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "OwOOwO/mistral_mischief2",
+   "url": "https://huggingface.co/OwOOwO/mistral_mischief2",
+   "downloads": 8,
+   "likes": 0,
+   "task": "text-generation"
+  },
+  {
+   "id": "Comfy-Org/MiniMax-H3",
+   "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
+   "downloads": 36442443,
+   "likes": 2857,
+   "task": null
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-21T14:35:15+00:00",
+ "q": "Mischief 2 AI video model built on MiniMax H3 dynamics",
+ "errors": []
+}
