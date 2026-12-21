@@ -55,5 +55,24 @@
    "سرگرمی"
   ]
  },
- "updated": "2026-12-21T14:42:22+00:00"
+ "updated": "2026-12-21T14:42:22+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی با مدل GPT-Ada دو بازی ویدیویی را در دو هفته ساخت",
+  "short": "دو بازی از GPT-Ada",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "سرگرمی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f3d2f979d8c8",
+  "en": {
+   "title": "OpenAI builds two video games from scratch in two weeks with GPT-Ada",
+   "short": "OpenAI builds two games in two weeks",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "393487f5501b"
+  }
+ }
 }

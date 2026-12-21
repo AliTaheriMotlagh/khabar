@@ -66,5 +66,21 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-21T14:42:24+00:00"
+ "updated": "2026-12-21T14:42:24+00:00",
+ "ai": {
+  "title": "OpenAI برنامه Voyager را راه انداخت تا شرکت‌ها از GPT-Ada برای پروژه‌های سنگین استفاده کنند",
+  "short": "OpenAI Voyager با GPT-Ada",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "082368feb6c9",
+  "en": {
+   "title": "OpenAI launches Voyager program with GPT-Ada for chip design and physics",
+   "short": "OpenAI launches Voyager program with GPT-Ada",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "308d90c2da54"
+  }
+ }
 }
