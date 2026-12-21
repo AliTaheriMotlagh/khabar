@@ -62,5 +62,22 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-21T15:26:29+00:00"
+ "updated": "2026-12-21T15:26:29+00:00",
+ "ai": {
+  "title": "پروژه TokenSpeed مجوز MIT را به MITNC تغییر داد: بدون کلود",
+  "short": "TokenSpeed مجوز MITNC شد",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5d67eec7549c",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "68ab23a7a930"
+  }
+ }
 }
