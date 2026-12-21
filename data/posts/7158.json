@@ -51,5 +51,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-21T16:17:35+00:00"
+ "updated": "2026-12-21T16:17:35+00:00",
+ "ai": {
+  "title": "مدل GPT-Ada آموزش مدل‌های کوچک را ۵ برابر سریع‌تر از بهترین روش انسانی انجام داد",
+  "short": "سرعت آموزش با GPT-Ada",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "210b040b47a5",
+  "en": {
+   "title": "GPT-Ada trains small language model 5x faster than best human solution",
+   "short": "GPT-Ada trains model 5x faster than humans",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9c56bbb0b34c"
+  }
+ }
 }
