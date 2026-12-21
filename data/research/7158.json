@@ -1,0 +1,48 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Tanaybh/nano-gpt-from-scratch",
+   "url": "https://huggingface.co/Tanaybh/nano-gpt-from-scratch",
+   "downloads": 510,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T16:29:40+00:00",
+ "q": "GPT-Ada trains small language model 5x faster than best human solution",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که تحقیقات خود را به صورت عمومی منتشر می‌کند. مدل GPT-Ada که اخیراً معرفی شده، توانسته زمان آموزش مدل‌های کوچک را با حفظ کیفیت، به طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کاهش دهد.",
+  "questions": [
+   {
+    "q": "معماری دقیق GPT-Ada چگونه به این سرعت در آموزش کمک می‌کند؟",
+    "search": "GPT-Ada architecture training speed mechanism"
+   },
+   {
+    "q": "آیا این روش بهینه‌سازی برای مدل‌های زبانی بزرگ‌تر نیز قابل استفاده است؟",
+    "search": "GPT-Ada optimization scalability large language models"
+   },
+   {
+    "q": "تفاوت اصلی میان GPT-Ada و روش‌های بهینه‌سازی انسانی در چیست؟",
+    "search": "GPT-Ada vs human optimization methods comparison"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "aa5e0d290463"
+ }
+}

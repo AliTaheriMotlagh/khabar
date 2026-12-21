@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "de7e0e192667",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-Ada",
+     "tone": "accent",
+     "at": "GPT-Ada"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "icon": "company"
+    },
+    {
+     "kind": "stamp",
+     "text": "۵ برابر سریع‌تر",
+     "tone": "ok",
+     "at": "۵"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۹۴.۶۳٪",
+     "sub": "صرفه‌جویی",
+     "tone": "ok",
+     "at": "۹۴.۶۳"
+    },
+    {
+     "kind": "number",
+     "text": "۷۲.۳۸٪",
+     "sub": "رکورد انسانی",
+     "at": "۷۲.۳۸"
+    },
+    {
+     "kind": "box",
+     "text": "تراشه H100",
+     "sub": "دو ساعت",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "H100"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۹۴.۶۳"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۷۲.۳۸"
+    }
+   ]
+  }
+ ]
+}
