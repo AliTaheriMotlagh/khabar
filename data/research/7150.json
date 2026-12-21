@@ -13,11 +13,9 @@
   }
  ],
  "v": 1,
- "at": "2026-12-21T14:58:31+00:00",
+ "at": "2026-12-21T15:19:39+00:00",
  "q": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the",
- "errors": [
-  "coverage"
- ],
+ "errors": [],
  "brief": {
   "background": "گوگل دیپ‌مایند یک شرکت بریتانیایی هوش مصنوعی است که در سپتامبر ۲۰۱۰ تأسیس شد و در سال ۲۰۱۴ توسط گوگل خریداری گردید.",
   "questions": [
@@ -37,5 +35,6 @@
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
   "src": "0670434aa88b"
- }
+ },
+ "coverage": []
 }

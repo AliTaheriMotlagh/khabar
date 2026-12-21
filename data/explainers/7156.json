@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "aabc03b5cbd7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-Ada",
+     "tone": "accent",
+     "at": "GPT-Ada"
+    },
+    {
+     "kind": "number",
+     "text": "۳۳.۶ درصد",
+     "sub": "امتیاز GDPx",
+     "tone": "ok",
+     "at": "۳۳.۶"
+    },
+    {
+     "kind": "stamp",
+     "text": "اوپن‌ای‌آی",
+     "at": "اوپن‌ای‌آی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وویجر",
+     "sub": "برنامه جدید",
+     "icon": "globe",
+     "at": "وویجر"
+    },
+    {
+     "kind": "box",
+     "text": "مسائل علمی",
+     "sub": "فنی و پیچیده",
+     "icon": "code",
+     "tone": "accent",
+     "at": "علمی"
+    },
+    {
+     "kind": "box",
+     "text": "نتیجه خوب",
+     "sub": "ربات و بازی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "خوب"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "برن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "داده"
+    }
+   ]
+  }
+ ]
+}
