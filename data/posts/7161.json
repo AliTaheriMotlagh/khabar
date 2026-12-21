@@ -57,5 +57,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-21T17:29:35+00:00"
+ "updated": "2026-12-21T17:29:35+00:00",
+ "ai": {
+  "title": "شرکت micro1 پلتفرم متن‌باز OpenHands را با بیش از ۱۰۰ میلیون دلار خرید",
+  "short": "خرید OpenHands توسط micro1",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "75f51fc8acc7",
+  "en": {
+   "title": "micro1 acquires OpenHands for more than $100 million",
+   "short": "micro1 acquires OpenHands for over $100 million",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f1a1a48e7002"
+  }
+ }
 }
