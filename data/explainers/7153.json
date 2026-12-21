@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "04b52eba82f9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "name",
+     "text": "Anthropic",
+     "at": "Anthropic"
+    },
+    {
+     "kind": "stamp",
+     "text": "بررسی فروش",
+     "at": "فروش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدل‌های منتشرنشده",
+     "sub": "پیشرفته",
+     "icon": "lock",
+     "at": "مدل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "Voyager",
+     "sub": "با GPT-Ada",
+     "icon": "code",
+     "at": "Voyager"
+    },
+    {
+     "kind": "box",
+     "text": "محدودیت دسترسی",
+     "sub": "برای آموزش",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "محدود"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "محدود"
+    }
+   ]
+  }
+ ]
+}

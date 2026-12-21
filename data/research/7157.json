@@ -1,0 +1,49 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [
+  {
+   "name": "lightseekorg/tokenspeed",
+   "url": "https://github.com/lightseekorg/tokenspeed",
+   "desc": "TokenSpeed is a speed-of-light LLM inference engine.",
+   "stars": 3104,
+   "lang": "Python",
+   "license": "MIT"
+  }
+ ],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T15:37:19+00:00",
+ "q": "TokenSpeed is now licensed under the MITNC license: MIT-Licensed + No Claude:",
+ "errors": [],
+ "brief": {
+  "background": "پروژه TokenSpeed یک موتور استنتاج مدل‌های زبانی با سرعت نور است که قبلاً تحت مجوز MIT منتشر شده بود. شرکت آنتروپیک، سازنده مدل‌های کلود، سیاست‌هایی دارد که استفاده از هوش مصنوعی در تحقیقات را محدود می‌کند.",
+  "questions": [
+   {
+    "q": "محدودیت‌های دقیق سیاست‌های آنتروپیک برای پژوهش چیست؟",
+    "search": "Anthropic AI research restrictions policy"
+   },
+   {
+    "q": "مزایای فنی موتور استنتاج TokenSpeed چیست؟",
+    "search": "TokenSpeed LLM inference engine performance"
+   },
+   {
+    "q": "آیا مجوز MITNC به‌طور دائمی باقی می‌ماند؟",
+    "search": "MITNC license permanent status"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "9a66c2a354e0"
+ }
+}
