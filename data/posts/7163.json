@@ -47,5 +47,24 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-21T18:23:52+00:00"
+ "updated": "2026-12-21T18:23:52+00:00",
+ "ai": {
+  "title": "مدل‌های Claude Opus و Sonnet نسخه ۵.۶ به کلود کد اضافه شدند",
+  "short": "Claude Opus و Sonnet ۵.۶",
+  "topics": [
+   "آنتروپیک",
+   "کدنویسی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "e7f76d8cc26d",
+  "en": {
+   "title": "Claude Code 2.1.354 Adds Claude Opus 5.6 and Sonnet 5.6",
+   "short": "Claude Code 2.1.354 adds Opus 5.6 and Sonnet 5.6",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6a0f4647cb64"
+  }
+ }
 }
