@@ -1,0 +1,61 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI Voyager and GPT-Ada: What Partners Get First",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTlIYVZMSjRvcl9feTRjWHk5ZXd5c0tSbG1PMDFMaldKbFRlcU9YaUJOSGJ4NF9Xa21HTGM3aDYyMUEzMThlRU13RXRCM3BWa0hFc21aVVhmZzVFclV1Sldta0xLd0NyNkcwdlREMHpIaXhaWU5tUGt2MDR3cHZaXzZ0cVZ3b0xyQUZWVDhWaVBrelJvRTVqbE53?oc=5",
+   "date": "2026-12-21T00:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "ای‌ام‌دی",
+   "lang": "fa",
+   "title": "ای‌ام‌دی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%E2%80%8C%D8%A7%D9%85%E2%80%8C%D8%AF%DB%8C",
+   "text": "ای‌ام‌دی (AMD) (به انگلیسی: Advanced Micro Devices) یک شرکت فناوری چندملیتی آمریکایی است که در صنعت نیمه‌رسانا (شاخه‌ای از صنعت الکترونیک) و به‌طور ویژه در زمینهٔ طراحی و توسعهٔ فناوری انواع پردازنده و چیپست فعالیت می‌کند."
+  },
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T16:49:50+00:00",
+ "q": "BREAKING NEWS OpenAI s GPT-Ada just made AMD MI355X beat the best public NVIDIA",
+ "errors": [],
+ "brief": {
+  "background": "OpenAI یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه و انتشار عمومی تحقیقات خود است. AMD و انویدیا نیز شرکت‌های فناوری آمریکایی هستند که به ترتیب در زمینه طراحی پردازنده و چیپست فعالیت می‌کنند.",
+  "questions": [
+   {
+    "q": "برنامه Voyager دقیقاً چه مکانیزمی برای بهینه‌سازی نرم‌افزاری ارائه می‌دهد؟",
+    "search": "OpenAI Voyager software optimization mechanism"
+   },
+   {
+    "q": "مدل GPT-Ada در چه حوزه‌هایی مانند طراحی تراشه یا کنترل ربات پیشرفت داشته است؟",
+    "search": "GPT-Ada chip design robotics capabilities"
+   },
+   {
+    "q": "آیا این کاهش هزینه سخت‌افزار تنها به تراشه‌های AMD محدود است یا انویدیا را نیز شامل می‌شود؟",
+    "search": "GPT-Ada hardware cost reduction AMD Nvidia"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1e6d2240de17"
+ }
+}
