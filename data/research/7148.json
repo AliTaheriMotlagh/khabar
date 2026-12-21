@@ -1,0 +1,49 @@
+{
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 196,
+   "likes": 3,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-21T08:30:53+00:00",
+ "q": "I ve never seen demand grow as fast as it has for GPT-6.3 Astra.",
+ "errors": [
+  "coverage"
+ ],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra چه ویژگی‌های جدیدی نسبت به نسخه‌های قبلی دارد؟",
+    "search": "GPT-6.3 Astra new features release"
+   },
+   {
+    "q": "تیم‌های زیرساخت اوپن‌ای‌آی چگونه با افزایش ناگهانی تقاضا مقابله می‌کنند؟",
+    "search": "OpenAI infrastructure scaling challenges"
+   },
+   {
+    "q": "آیا مدل GPT-6.3 Astra برای عموم کاربران در دسترس است؟",
+    "search": "GPT-6.3 Astra availability status"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "74e75303bd88"
+ }
+}
