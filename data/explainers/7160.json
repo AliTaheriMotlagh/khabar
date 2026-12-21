@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "7abfb2dafbb1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "انویدیا",
+     "tone": "accent",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "number",
+     "text": "۱۳ میلیارد دلار",
+     "sub": "بودجه خرید",
+     "at": "۱۳"
+    },
+    {
+     "kind": "stamp",
+     "text": "نگرانی",
+     "tone": "bad",
+     "at": "نگران"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "چاک شومر",
+     "sub": "رهبر سنای آمریکا",
+     "icon": "user",
+     "tone": "accent",
+     "at": "شومر"
+    },
+    {
+     "kind": "box",
+     "text": "تسلط در اقتصاد",
+     "sub": "هوش مصنوعی",
+     "icon": "chart",
+     "at": "تسلط"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تسلطش"
+    }
+   ]
+  }
+ ]
+}
