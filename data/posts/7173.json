@@ -55,5 +55,24 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-22T01:05:01+00:00"
+ "updated": "2026-12-22T01:05:01+00:00",
+ "ai": {
+  "title": "GPT Ada و Claude Opus 5.6 در ساخت تبلیغ کتونی با هم رقابت کردند",
+  "short": "GPT Ada در برابر Claude Opus",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "آنتروپیک"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c0495d127e6f",
+  "en": {
+   "title": "GPT Ada sneaker commercial video shown at Higgsfield Arena",
+   "short": "GPT Ada sneaker video shown at Higgsfield Arena",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "856b765f7864"
+  }
+ }
 }

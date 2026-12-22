@@ -79,5 +79,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-22T01:05:01+00:00"
+ "updated": "2026-12-22T01:05:01+00:00",
+ "ai": {
+  "title": "GPT-ADA کد AMD را به‌صرفه‌تر از انویدیا کرد اما سود اصلی به انویدیا می‌رسد",
+  "short": "GPT-ADA برتری انویدیا را چالش کرد",
+  "topics": [
+   "تراشه"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0267522ef399",
+  "en": {
+   "title": "Semi Analysis argues AI increases value of NVIDIA hardware",
+   "short": "Semi Analysis says AI boosts NVIDIA hardware value",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "bf60c3584155"
+  }
+ }
 }
