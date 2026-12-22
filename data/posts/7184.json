@@ -52,5 +52,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-22T17:04:18+00:00"
+ "updated": "2026-12-22T17:04:18+00:00",
+ "ai": {
+  "title": "Mistral AI تیم Mistral Discovery را برای دسترسی آزاد دانشمندان به هوش مصنوعی راه انداخت",
+  "short": "Mistral Discovery برای علم",
+  "topics": [],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "47d9340bbfe7",
+  "en": {
+   "title": "Mistral launches Discovery team to build open science AI",
+   "short": "Mistral launches open science AI team",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e892cf3ff812"
+  }
+ }
 }
