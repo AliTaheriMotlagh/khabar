@@ -51,5 +51,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-22T09:57:38+00:00"
+ "updated": "2026-12-22T09:57:38+00:00",
+ "ai": {
+  "title": "آنتروپیک ۵۱ درصد کارهای تحقیق و توسعه هوش مصنوعی را به اتوماسیون رساند",
+  "short": "۵۱ درصد اتوماسیون در آنتروپیک",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "252c9c6a0624",
+  "en": {
+   "title": "Anthropic AI R&D automation reaches 51% in November 2026",
+   "short": "Anthropic AI R&D automation hits 51%",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "657e59dfdac2"
+  }
+ }
 }

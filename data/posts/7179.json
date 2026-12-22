@@ -65,5 +65,20 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-22T09:57:40+00:00"
+ "updated": "2026-12-22T09:57:40+00:00",
+ "ai": {
+  "title": "تنسنت Hy World 3: تبدیل متن و عکس به دنیای سه‌بعدی قابل ویرایش",
+  "short": "Hy World 3 از تنسنت",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9b2b02fa8252",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "30351b2d98ae"
+  }
+ }
 }
