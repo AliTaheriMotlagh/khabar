@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "f9f62e4fe2f1",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Opus 5.6",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد",
+     "tone": "ok",
+     "at": "شکست"
+    },
+    {
+     "kind": "chip",
+     "text": "آنتروپیک",
+     "at": "آنتروپیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Claude Opus 5.6",
+     "sub": "کدنویسی، حقوقی، رباتیک",
+     "icon": "code",
+     "tone": "ok",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-6.3 Astra",
+     "at": "Astra"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Neon",
+     "sub": "خودکارسازی تجاری",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "Neon"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "جلوتره"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "عقب"
+    }
+   ]
+  }
+ ]
+}

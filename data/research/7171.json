@@ -1,0 +1,92 @@
+{
+ "coverage": [
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "site": "Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+   "date": "2026-12-21T20:02:35+00:00"
+  },
+  {
+   "title": "Claude Opus 5.6 vs GPT-6.3 Astra: Tied at 61, Half Price",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yNUlmN2JUcmtQaUhCSXdKcnFVa2xvcWtnd3k1Vm5yUXpFVWJmbE5abFVPNXNjQ3BRdDNhOW5nd19LUEJVNzZUUW9zV3ItUHo2M1NIVG56VEFHbEsxYVoydUQxd1RFbDB1Nl9nb01vYkc?oc=5",
+   "date": "2026-12-21T20:58:55+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra vs. Claude Opus 5.5: Which Is Better?",
+   "site": "Emergent",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tc0lmSHlhaWprOGJxT3ZKVmhFVGNFc0RUN3k3cXRLOHBSNHVLTXBzOXNHRlF6czg3QzU1V1JZZU9yel9GZm1fZmRFb0h0a3NGZE5IYmpVVEJCWE9TdHowTFZORGFhSTFJMEE?oc=5",
+   "date": "2026-12-21T05:22:31+00:00"
+  },
+  {
+   "title": "Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon: Compared",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjg0U2tTZ180MndVTkx6RzFBZjZIMWN1SVFEWmx4TkcwZzdPdjZxVWl6Z0xNeGdaRVJaWDNWdV9yUnduZ1BXOWh3VnRvSXdoVDRYeG15YURyY014Z2ZBWjc3SHhNa25VTVdwb3JjZXBheXVQX0M3NEdqeVVwV1pCbVh0WXYtRTVfaXRRejVPbnE4bDV3S1VqSFZkM2VDUFZ4?oc=5",
+   "date": "2026-12-21T00:00:00+00:00"
+  },
+  {
+   "title": "Claude Opus 5.6 & Sonnet 5.6 Tested: Real Measurements vs. GPT-6.3 Astra, Gemini 4 Neon, Helium & Local AI",
+   "site": "Hardware Busters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUZnUEprTF9iMjNlZ2NjMUs0V3ZmS2EyRURwZTdXQVN2S3h0VTZLTUR0TFRMR3gxMVAweXJFckZicWp5cTcyZWFjSW9NTmRUZ0NhbS1uWmlYcnJLMXpTTHJ0VFJQV1NJSVd6UWZYV2RCVXJHZ0stdFdSVk5QblNpVW95V0d3Z0NHNjlXUzJnemNHSGU2U05pcHppTQ?oc=5",
+   "date": "2026-12-21T22:33:11+00:00"
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "site": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
+   "date": "2026-12-21T19:55:50+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 255,
+   "likes": 3,
+   "task": "text-generation"
+  },
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 3402,
+   "likes": 86,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-22T00:57:15+00:00",
+ "q": "Opus 5.6 outperforms 6.3 Astra and 5.5",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra دقیقاً چه ویژگی‌هایی دارد که با آن مقایسه می‌شود؟",
+    "search": "GPT-6.3 Astra features release date"
+   },
+   {
+    "q": "مدل Gemini 4 Neon در چه زمینه‌هایی از Claude Opus 5.6 پیشی گرفته است؟",
+    "search": "Gemini 4 Neon commercial automation capabilities"
+   },
+   {
+    "q": "آیا مدل‌های جدید آنتروپیک برای استفاده عمومی در دسترس هستند؟",
+    "search": "Anthropic Claude Opus 5.6 availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e753f86f9cab"
+ }
+}
