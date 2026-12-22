@@ -1,0 +1,69 @@
+{
+ "id": 7179,
+ "url": "https://t.me/dlmehr/7179",
+ "date": "2026-12-22T09:53:49+00:00",
+ "text": "https://fxtwitter.com/TencentHunyuan/status/2135300770920833390?s=35\n\nغلام: تنسنت هونیوان مدل Hy World 3 رو معرفی کرده که به گفته این تیم، متن یا عکس رو به دنیای سه‌بعدی قابل ویرایش تبدیل می‌کنه. این مدل نمای ۸کی می‌سازه و تارشدگی رو کم می‌کنه و اشیا رو از پس‌زمینه جدا می‌کنه؛ می‌گن تو بلندر می‌شه صندلی رو بدون بازسازی اتاق جابه‌جا کرد. 🌍",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "90b41933107a",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/TencentHunyuan/status/2135300770920833390?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Tencent Hy (@TencentHunyuan)",
+  "description": "Meet Hy World 3. Turn text or images into a 3D world you can explore and edit.\nWe generate an 8K panorama and synthesize new views. Camera-indexed RoPE helps the model recognize a viewpoint it has seen before, even hundreds of frames later. A single forward…",
+  "image": "https://cdn4.telesco.pe/file/svSBJlCIhpZxhfwulanPPuWRj7AD-Y3sngWrmUVPMtAa7rH6c3IyS7OW7AuREuJne7p6_Z0J4YFkD4o_6QJnZOuSQJhr1R2kiPxIX-S8WmIIL0oDUjgZOnifLjHHer9035WezM7bhPDxI9xmfJb-Khp2RB1ApSRjAPxhXjkpAeaOmL3Scv8FAzUMUabyoCVfQNhmipkITZIpzccf9LV7YKTCoJQGuYzLIgGG9JCkeb6AhWB1U3sQWm5spcY57pRA73eKkL3OQ8zFE7o62tvQR09wMhbD-YN0eTsGhdJTGi-_EJ7Y8L1A-kI6xdr4oyUagrl0ZcaUzI36meYKAryPXw.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفیق، تنسنت هونیوان از Hy World 3 رونمایی کرده که می‌گه متن یا عکس رو به یه دنیای سه‌بعدی قابل گشت‌وگذار و ویرایش تبدیل می‌کنه. به گفته خودشون، با ساخت پانورامای ۸K و به خاطر سپردن زاویه‌های قبلی دوربین، جلوی تاری و دوتایی شدن تصویر رو می‌گیره و وسایل رو هم جدا از پس‌زمینه می‌سازه تا مثلاً تو بلندر بشه بدون بازسازی کل اتاق، یه صندلی رو جابه‌جا کرد. 🛠️ جزئیات گزارش فنی‌شون اینجا در دسترس نبود و بخش تستش هم ورود به حساب می‌خواد.",
+  "date": "2026-12-22T09:54:51+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/TencentHunyuan/status/2135300770920833390",
+   "domain": "x.com",
+   "author": {
+    "name": "Tencent Hy",
+    "handle": "TencentHunyuan",
+    "avatar": "https://pbs.twimg.com/profile_images/1810934469769195520/kKSVenHW_200x200.jpg"
+   },
+   "text": "Meet Hy World 3. Turn text or images into a 3D world you can explore and edit.\n\nWe generate an 8K panorama and synthesize new views. Camera-indexed RoPE helps the model recognize a viewpoint it has seen before, even hundreds of frames later. A single forward pass produces an initial 3D Gaussian scene. We then refine it against restored panoramas to reduce blur and ghosting.\n\nFor editing, we separate objects from the background. Hy3D generates textured meshes for those objects, and a coding agent refines their placement across multiple views. In Blender, you can move a chair without rebuilding the room.\n\nTry Hy World 3: https://3d.hunyuan.tencent.com/sceneTo3D\nTechnical report： https://3d-models.hunyuan.tencent.com/world/",
+   "date": 1797930350,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2135299868822577152/vid/avc1/1280x720/IvYd9Ngbojqx1qA3.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135299868822577152/img/2TqCL3FkMZHfUBh2.jpg",
+     "ratio": 0.5625,
+     "duration": 70.2,
+     "gif": false
+    }
+   ],
+   "links": [
+    "https://3d.hunyuan.tencent.com/sceneTo3D",
+    "https://3d-models.hunyuan.tencent.com/world/"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://3d.hunyuan.tencent.com/sceneTo3D",
+   "domain": "3d.hunyuan.tencent.com",
+   "title": "Tencent Hunyuan 3D",
+   "description": "Based on Tencent Hunyuan 3D Generate Large Model, it is the industry's first one-stop 3D content AI creation platform. It supports functions such as text-based 3D, image-based 3D, 3D animation generation, and texture generation.",
+   "image": "https://cdn-3d-prod.hunyuan.tencent.com/public/static/favicon/android-chrome-512x512.png",
+   "site": "Tencent Hunyuan 3D"
+  }
+ ],
+ "article": {
+  "title": "تنسنت هونیوان از Hy World 3 رونمایی کرده که می‌گه متن یا عکس رو به یه دنیای سه‌بعدی قابل گشت‌وگذار و ویرایش تبدیل می‌کنه",
+  "source_title": "Meet Hy World 3. Turn text or images into a 3D world you can explore and edit.",
+  "body": [
+   "تنسنت هونیوان از Hy World 3 رونمایی کرده که می‌گه متن یا عکس رو به یه دنیای سه‌بعدی قابل گشت‌وگذار و ویرایش تبدیل می‌کنه. به گفته خودشون، با ساخت پانورامای ۸K و به خاطر سپردن زاویه‌های قبلی دوربین، جلوی تاری و دوتایی شدن تصویر رو می‌گیره و وسایل رو هم جدا از پس‌زمینه می‌سازه تا مثلاً تو بلندر بشه بدون بازسازی کل اتاق، یه صندلی رو جابه‌جا کرد. 🛠️ جزئیات گزارش فنی‌شون اینجا در دسترس نبود و بخش تستش هم ورود به حساب می‌خواد."
+  ],
+  "why": null,
+  "tags": []
+ },
+ "updated": "2026-12-22T09:57:40+00:00"
+}
