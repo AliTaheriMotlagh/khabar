@@ -57,5 +57,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-22T00:40:00+00:00"
+ "updated": "2026-12-22T00:40:00+00:00",
+ "ai": {
+  "title": "آنتروپیک ۱۴ روز مدل جدیدش را محدود کرد تا هوش مصنوعی خودبه‌خود قوی‌تر نشود",
+  "short": "محدودیت ۱۴ روزه مدل ۸ آنتروپیک",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a744b62fa450",
+  "en": {
+   "title": "Anthropic pilots speed limit on AI self-improvement for 14 days",
+   "short": "Anthropic limits AI self-improvement for 14 days",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "4aa7bb6b3f98"
+  }
+ }
 }

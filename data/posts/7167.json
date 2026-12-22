@@ -63,5 +63,24 @@
    "امنیت"
   ]
  },
- "updated": "2026-12-22T00:40:04+00:00"
+ "updated": "2026-12-22T00:40:04+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی مدل GPT-6.2 Cyber را برای شکار حفره‌های امنیتی معرفی کرد",
+  "short": "GPT-6.2 Cyber از اوپن‌ای‌آی",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "امنیت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0d2c6921c720",
+  "en": {
+   "title": "OpenAI introduces GPT-6.2 Cyber for vulnerability research",
+   "short": "OpenAI launches GPT-6.2 Cyber model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "680871e48537"
+  }
+ }
 }
