@@ -63,5 +63,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-22T02:26:46+00:00"
+ "updated": "2026-12-22T02:26:46+00:00",
+ "ai": {
+  "title": "پیش‌مقاله امیر شانه‌ساززاده: کلود مدل‌های متن‌باز زیستی را ۱۵.۶ برابر سریع‌تر کرد",
+  "short": "کلود: ۱۵.۶ برابر سریع‌تر",
+  "topics": [
+   "آنتروپیک",
+   "متن‌باز"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "d7db3728fa57",
+  "en": {
+   "title": "Claude accelerates open-source biomolecular models 15.6x faster",
+   "short": "Claude speeds up biomolecular models 15.6x faster",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "12279c9cb7f9"
+  }
+ }
 }
