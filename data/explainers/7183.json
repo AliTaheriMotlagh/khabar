@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "c8e9c91b86f8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "F.03",
+     "tone": "accent",
+     "at": "F.03"
+    },
+    {
+     "kind": "box",
+     "text": "شرکت فیگر",
+     "icon": "company",
+     "at": "فیگر"
+    },
+    {
+     "kind": "number",
+     "text": "۴۰۰",
+     "sub": "ربات",
+     "tone": "ok",
+     "at": "۴۰۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "The Loop",
+     "sub": "مرکز تمرین",
+     "icon": "lock",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "تمرین خودکار",
+     "sub": "کار روزمره",
+     "icon": "clock",
+     "at": "خودکار"
+    },
+    {
+     "kind": "box",
+     "text": "آپدیت بی‌سیم",
+     "sub": "همه ربات‌ها",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "بی‌سیم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بشینه"
+    }
+   ]
+  }
+ ]
+}
