@@ -53,5 +53,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-22T02:46:14+00:00"
+ "updated": "2026-12-22T02:46:14+00:00",
+ "ai": {
+  "title": "مدل Martel از World Labs: ساخت دنیای سه‌بعدی پایدار از یک عکس",
+  "short": "مدل Martel از یک عکس",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "321da68efc0f",
+  "en": {
+   "title": "World Labs shares research behind Martel model for persistent 3D worlds",
+   "short": "World Labs shares Martel model research",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7ac93617c013"
+  }
+ }
 }
