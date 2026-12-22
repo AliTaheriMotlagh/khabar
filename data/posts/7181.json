@@ -51,5 +51,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-22T12:24:33+00:00"
+ "updated": "2026-12-22T12:24:33+00:00",
+ "ai": {
+  "title": "منابع آنتروپیک تأخیر شش‌هفته‌ای آموزش مدل جدید را بی‌معنی خواندند",
+  "short": "تأخیر آنتروپیک بی‌معنی",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a8fc10986cdd",
+  "en": {
+   "title": "Anthropic insiders say 6-week model delay is meaningless",
+   "short": "Insiders call Anthropic delay meaningless",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8d6462990e60"
+  }
+ }
 }
