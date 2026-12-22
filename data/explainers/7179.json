@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "85abfb9c1e40",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Hy World 3",
+     "tone": "accent",
+     "at": "Hy"
+    },
+    {
+     "kind": "box",
+     "text": "تنسنت",
+     "sub": "هونیوان",
+     "icon": "company",
+     "at": "تنسنت"
+    },
+    {
+     "kind": "stamp",
+     "text": "سه‌بعدی",
+     "tone": "ok",
+     "at": "سه‌بعدی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "متن یا عکس",
+     "sub": "ورودی",
+     "icon": "doc",
+     "at": "متن"
+    },
+    {
+     "kind": "box",
+     "text": "پانوراما ۸K",
+     "sub": "بدون تاری",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "۸K"
+    },
+    {
+     "kind": "box",
+     "text": "ویرایش جدا",
+     "sub": "بدون بازسازی اتاق",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "جدا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تبدیل"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "جابه‌جا"
+    }
+   ]
+  }
+ ]
+}
