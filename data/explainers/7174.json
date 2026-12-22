@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "4b146d83cee5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "ShellFold",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "متن‌باز",
+     "tone": "ok",
+     "at": "متن‌باز"
+    },
+    {
+     "kind": "chip",
+     "text": "زیست‌شناسی",
+     "at": "زیستی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۵.۶ برابر",
+     "sub": "سریع‌تر",
+     "tone": "accent",
+     "at": "۱۵.۶"
+    },
+    {
+     "kind": "number",
+     "text": "۱۹.۹ برابر",
+     "sub": "حالت ۸ بیتی",
+     "at": "۱۹.۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۱۵.۶"
+    }
+   ]
+  }
+ ]
+}
