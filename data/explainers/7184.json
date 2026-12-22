@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "17a1e0ed8bf0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Mistral Discovery",
+     "tone": "accent",
+     "at": "Mistral"
+    },
+    {
+     "kind": "box",
+     "text": "تیم تحقیقاتی",
+     "sub": "دسترسی آزاد",
+     "icon": "user",
+     "at": "تیم"
+    },
+    {
+     "kind": "stamp",
+     "text": "دانشمندان",
+     "tone": "ok",
+     "at": "دانشمندان"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تصمیم‌گیری محدود",
+     "sub": "شرکت‌های معدود",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "تصمیم"
+    },
+    {
+     "kind": "box",
+     "text": "دسترسی بسته",
+     "sub": "به مدل‌ها",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "دسترسی"
+    },
+    {
+     "kind": "box",
+     "text": "پژوهش باز",
+     "sub": "برای همه",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "باز"
+    }
+   ]
+  }
+ ]
+}

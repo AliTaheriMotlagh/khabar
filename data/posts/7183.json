@@ -127,6 +127,11 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "eeb901da0e42"
+  },
+  "speech": {
+   "v": 1,
+   "src": "fc042392f77f",
+   "added": 2
   }
  }
 }
