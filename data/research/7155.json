@@ -3,10 +3,49 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 409,
+   "likes": 0,
+   "task": "text-generation"
+  },
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 3402,
+   "likes": 87,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-22T00:30:55+00:00",
+ "at": "2026-12-22T08:46:31+00:00",
  "q": "",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی در زمینه هوش مصنوعی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "مدل GPT-Ada دقیقاً چگونه فرآیند طراحی تراشه را بهینه می‌کند؟",
+    "search": "GPT-Ada chip design optimization mechanism"
+   },
+   {
+    "q": "آیا مدل GPT-Ada برای استفاده عمومی در دسترس خواهد بود؟",
+    "search": "GPT-Ada public release date availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a6a6c9cc5457"
+ }
 }
