@@ -1,0 +1,50 @@
+{
+ "coverage": [
+  {
+   "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
+   "site": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+   "date": "2026-12-21T10:45:54+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-22T01:23:30+00:00",
+ "q": "Semi Analysis argues AI increases value of NVIDIA hardware",
+ "errors": [],
+ "brief": {
+  "background": "گزارش‌های جدید نشان می‌دهند که ابزار GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، اجرای آن را روی سخت‌افزار AMD به‌صرفه‌تر از انویدیا کرده است. با این حال، تحلیلگران معتقدند که به دلیل حجم بالای عرضه پردازنده‌های انویدیا در بازار، سود اصلی همچنان به اکوسیستم این شرکت می‌رسد.",
+  "questions": [
+   {
+    "q": "ابزار GPT-ADA دقیقاً چگونه کدها را بهینه می‌کند؟",
+    "search": "GPT-ADA code optimization mechanism"
+   },
+   {
+    "q": "چرا بهینه‌سازی کد سود انویدیا را افزایش می‌دهد؟",
+    "search": "Nvidia profit margin AI code optimization"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "69eb4451e36d"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "e0e686220c03",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "محدودیت ۱۴ روزه",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سرعت‌گیر",
+     "sub": "۱۴ روز",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "سرعت‌گیر"
+    },
+    {
+     "kind": "box",
+     "text": "کارهای ایمنی",
+     "sub": "دسترسی آزاد",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "ایمنی"
+    },
+    {
+     "kind": "box",
+     "text": "تحقیقات ممنوعه",
+     "sub": "متوقف شد",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "قوی‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "متوقف"
+    }
+   ]
+  }
+ ]
+}
