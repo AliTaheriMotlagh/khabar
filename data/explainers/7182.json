@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "43711113f390",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude",
+     "tone": "accent"
+    },
+    {
+     "kind": "chip",
+     "text": "ذخیره خودکار لاگین",
+     "tone": "ok",
+     "at": "لاگین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "تایید ورود",
+     "sub": "مثل مهمون باادب",
+     "icon": "user",
+     "tone": "ok",
+     "at": "تایید"
+    },
+    {
+     "kind": "chip",
+     "text": "وضعیت: بتا",
+     "at": "بتا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "عرضه"
+    }
+   ]
+  }
+ ]
+}
