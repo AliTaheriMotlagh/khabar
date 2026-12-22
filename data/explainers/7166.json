@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "5080cc5a3332",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Opus 5.6",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "name",
+     "text": "Claude Sonnet 5.6",
+     "at": "Claude"
+    },
+    {
+     "kind": "stamp",
+     "text": "آنتروپیک",
+     "at": "آنتروپیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "کلود"
+    },
+    {
+     "kind": "box",
+     "text": "کدنویسی و تحلیل",
+     "sub": "خیلی باهوش‌تر",
+     "icon": "code",
+     "tone": "ok",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "حوزه‌های پرخطر",
+     "sub": "محافظت سفت‌وسخت",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "پرخطر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "محافظت"
+    }
+   ]
+  }
+ ]
+}

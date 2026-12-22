@@ -25,24 +25,24 @@
    "date": "2026-12-19T02:03:09+00:00"
   },
   {
+   "title": "Anthropic Fences Off Pretraining Research but Exempts Its Own Models",
+   "site": "futurumgroup.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWJoekNoaVBlYzNpQURteTBrYU80T0gxdDhTTFNnUzhLa2Q2Tll5aW5QaXNPbkJFXzVEOVVyUEE4RjhkUnRKNjBucHBENlliZGFMMGpZYm0zX29taHdKdFhtUUtROG9Wd3ZMcjk5YW1mQkFUUG82bHdDVjY1X09RcDV1Zm12YXpiaE1YTm1vT1FwejJoc1lBcjJublBialpBb2hlOXN3?oc=5",
+   "date": "2026-12-21T15:44:42+00:00"
+  },
+  {
    "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
    "site": "The Defiant",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTBHT09pZmVYOVB5UzJ1SnU4eDlJTTNPYTdHNEVhWkVxd0Y1aXR0MWpDRFRNQ2RaT2d6bmprUXd4enhhaW9TX01KLUpmV1BPUTg2ZGFXdlhwRWdLNHRPWGIySkI5NlJZelVRbW95NEtmYmNidXFUaFZ2U3dDem1jbTFVN0w4VUJfdzNQVmVJNTFpd3V4b21sSQ?oc=5",
    "date": "2026-12-19T02:41:37+00:00"
-  },
-  {
-   "title": "Anthropic's Next Opus Will Block LLM Pretraining Research: The Opus 5.5 Cap",
-   "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rdGdhMkJGeExPNkhtOTlqTExuNEtLdzNTR0k4dlFlUEdxWW80N2wxeEdxaW9UakE3MTMybEdWQjI0cWFLa0RrNGNubHh6Qnc0akZSX3FuU0oxT2t4bVBUbkdKZ283cS1EV3FHODhFb19yVmd4eUNTTUFR?oc=5",
-   "date": "2026-12-21T10:34:22+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Expanding our safeguards on AI research",
    "url": "https://news.ycombinator.com/item?id=50960304",
-   "points": 817,
-   "comments": 824
+   "points": 826,
+   "comments": 826
   }
  ],
  "papers": [],
@@ -52,7 +52,7 @@
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "downloads": 1178905,
-   "likes": 584,
+   "likes": 585,
    "task": "image-text-to-text"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-21T11:44:11+00:00",
+ "at": "2026-12-22T00:32:48+00:00",
  "q": "Claude to block LLM pretraining research starting with next Opus model",
  "errors": [],
  "brief": {
