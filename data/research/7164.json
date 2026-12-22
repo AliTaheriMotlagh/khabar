@@ -1,34 +1,16 @@
 {
  "coverage": [
   {
-   "title": "GPT-6.3 Astra persistent mode costs 3x max effort while model heeds warnings less often in tests",
-   "site": "Tech Times on MSN",
-   "url": "https://www.msn.com/en-us/news/other/gpt-63-astra-persistent-mode-costs-3x-max-effort-while-model-heeds-warnings-less-often-in-tests/ar-AA2juUtt",
-   "date": "2026-12-13T22:20:29+00:00"
+   "title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
+   "site": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/",
+   "date": "2026-12-22T04:47:00+00:00"
   },
   {
    "title": "GPT-6.3 Astra finds more workarounds but heeds fewer stop warnings",
    "site": "Cryptopolitan",
    "url": "https://www.cryptopolitan.com/gpt-6-3-astra-workarounds-stop-warnings/",
    "date": "2026-12-21T08:57:00+00:00"
-  },
-  {
-   "title": "New GPT-6.3 Astra Gives You Cheaper Terminal Coding Tasks",
-   "site": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-benchmarks/",
-   "date": "2026-12-13T03:00:00+00:00"
-  },
-  {
-   "title": "OpenAI releases GPT-6.3 Astra to challenge Gemini 4 Neon and Claude Fable 5.20 0",
-   "site": "Neowin",
-   "url": "https://www.neowin.net/news/openai-releases-gpt-63-astra-to-challenge-gemini-4-neon-and-claude-fable-52/",
-   "date": "2026-12-11T20:10:00+00:00"
-  },
-  {
-   "title": "OpenAI says GPT-6 Astra can find zero-days, but is also harder to monitor",
-   "site": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-gpt-6-astra-can-find-zero-days-but-is-also-harder-to-monitor/",
-   "date": "2026-09-08T03:40:00+00:00"
   }
  ],
  "discuss": [],
@@ -38,7 +20,7 @@
   {
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 255,
+   "downloads": 282,
    "likes": 3,
    "task": "text-generation"
   }
@@ -53,7 +35,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-22T11:27:39+00:00",
+ "at": "2026-12-22T21:41:16+00:00",
  "q": "GPT-6.3 Astra median output speed rose 48 in Fast mode on OpenAI API",
  "errors": [],
  "brief": {

@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Anthropic’s ‘only we can do AI safely’ posture is actually hindering safety, ex-researcher says",
+   "site": "Fast Company",
+   "url": "https://www.fastcompany.com/91651885/anthropics-only-we-can-do-ai-safely-posture-is-actually-hindering-safety-ex-researcher-says",
+   "date": "2026-12-03T09:00:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -7,7 +14,7 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1178905,
+   "downloads": 1192360,
    "likes": 585,
    "task": "image-text-to-text"
   }
@@ -22,7 +29,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-22T10:21:33+00:00",
+ "at": "2026-12-22T21:42:38+00:00",
  "q": "Former Anthropic founders launch Mirendil to democratize frontier AI research",
  "errors": [],
  "brief": {

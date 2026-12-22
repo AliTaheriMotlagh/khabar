@@ -22,7 +22,15 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
+ "models": [
+  {
+   "id": "crosbylegal/claude-opus-5-6",
+   "url": "https://huggingface.co/crosbylegal/claude-opus-5-6",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  }
+ ],
  "wiki": [
   {
    "name": "آنتروپیک",
@@ -54,9 +62,11 @@
   }
  ],
  "v": 1,
- "at": "2026-12-22T11:27:40+00:00",
+ "at": "2026-12-22T21:41:24+00:00",
  "q": "Claude Code 2.1.354 Adds Claude Opus 5.6 and Sonnet 5.6",
- "errors": [],
+ "errors": [
+  "coverage"
+ ],
  "brief": {
   "background": "شرکت آمریکایی آنتروپیک در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است که در مارس ۲۰۲۳ به‌عنوان چت‌بات هوش مصنوعی عرضه گردید.",
   "questions": [

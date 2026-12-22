@@ -1,40 +1,10 @@
 {
  "coverage": [
   {
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-   "site": "Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-   "date": "2026-12-21T20:02:35+00:00"
-  },
-  {
-   "title": "Claude Opus 5.6 vs GPT-6.3 Astra: Tied at 61, Half Price",
-   "site": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yNUlmN2JUcmtQaUhCSXdKcnFVa2xvcWtnd3k1Vm5yUXpFVWJmbE5abFVPNXNjQ3BRdDNhOW5nd19LUEJVNzZUUW9zV3ItUHo2M1NIVG56VEFHbEsxYVoydUQxd1RFbDB1Nl9nb01vYkc?oc=5",
-   "date": "2026-12-21T20:58:55+00:00"
-  },
-  {
-   "title": "Is Claude Opus 5.6 better than GPT-6.3 Astra? On most tests, yes, and at half the price per token",
-   "site": "Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDliR0RoUEdFSnRqUnZJUmRGZWNhREJZZHBiMHJOS0ptcXBtamJCSDFiczFaWm1ScUVCNDZ1akRoTHd1VU80SnpRRWg3RExDbFBpN3l3dnZ2eE1jOUFhRkItTllnelNUSWN0SFpXOUEtVDV1cTIyQkZ2WE1mSEFJc3hqbHBwcTJoVmlLRWNRdzd1aG9wcEQzYW9XQndHUFcyNEJrODhJajVheVc4?oc=5",
-   "date": "2026-12-21T23:32:03+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra vs. Claude Opus 5.5: Which Is Better?",
-   "site": "Emergent",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tc0lmSHlhaWprOGJxT3ZKVmhFVGNFc0RUN3k3cXRLOHBSNHVLTXBzOXNHRlF6czg3QzU1V1JZZU9yel9GZm1fZmRFb0h0a3NGZE5IYmpVVEJCWE9TdHowTFZORGFhSTFJMEE?oc=5",
-   "date": "2026-12-21T05:22:31+00:00"
-  },
-  {
-   "title": "Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon: Compared",
-   "site": "explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjg0U2tTZ180MndVTkx6RzFBZjZIMWN1SVFEWmx4TkcwZzdPdjZxVWl6Z0xNeGdaRVJaWDNWdV9yUnduZ1BXOWh3VnRvSXdoVDRYeG15YURyY014Z2ZBWjc3SHhNa25VTVdwb3JjZXBheXVQX0M3NEdqeVVwV1pCbVh0WXYtRTVfaXRRejVPbnE4bDV3S1VqSFZkM2VDUFZ4?oc=5",
-   "date": "2026-12-21T00:00:00+00:00"
-  },
-  {
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-   "site": "VentureBeat",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-   "date": "2026-12-21T19:55:50+00:00"
+   "title": "Claude Opus 5.6 Released: Price, Benchmarks, Availability and vs GPT-6.3 Astra",
+   "site": "Around Prague",
+   "url": "https://aroundprague.cz/en/news/technology/claude-opus-5-6-released-price-benchmarks-availability-and-vs-gpt-6-3-astra",
+   "date": "2026-12-21T15:50:00+00:00"
   }
  ],
  "discuss": [],
@@ -44,15 +14,15 @@
   {
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 255,
+   "downloads": 282,
    "likes": 3,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 3402,
-   "likes": 87,
+   "downloads": 3629,
+   "likes": 88,
    "task": "text-generation"
   }
  ],
@@ -66,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-22T10:12:08+00:00",
+ "at": "2026-12-22T21:40:38+00:00",
  "q": "Opus 5.6 outperforms 6.3 Astra and 5.5",
  "errors": [],
  "brief": {
