@@ -1,0 +1,60 @@
+{
+ "coverage": [
+  {
+   "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+   "site": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+   "date": "2026-12-22T10:10:31+00:00"
+  },
+  {
+   "title": "Anthropic AI Self-Improvement Speed Limit Pilot: 98% Cut (2026)",
+   "site": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RWJOY01ZSEpBTGpyOFFHcWJXc0U2b1hDN0dOVVc1SER5Uy0wOWpuMlJIVkZUR2lYeG1HZXpUYzQ4d1AyT0VSV0FXMzZ4S2E1UVMwVGZfRFA0Z2VwcnVERjl4RktmeFpPa0xlN2V0N2Y0cDlhME5LSG9R?oc=5",
+   "date": "2026-12-22T00:00:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "داریو آمودی",
+   "lang": "fa",
+   "title": "داریو آمودی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1%DB%8C%D9%88_%D8%A2%D9%85%D9%88%D8%AF%DB%8C",
+   "text": "داریو آمودی (انگلیسی: Dario Amodei؛ زادهٔ ۱۹۸۳) پژوهشگر و کارآفرین آمریکایی در حوزه هوش مصنوعی است. او یکی از بنیان‌گذاران و مدیرعامل شرکت آنتروپیک است که سری مدل‌های زبانی بزرگ پیشرو به نام کلاد را توسعه داده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-22T12:37:49+00:00",
+ "q": "Anthropic insiders say 6-week model delay is meaningless",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است. داریو آمودی، بنیان‌گذار و مدیرعامل این شرکت، بر اهمیت امنیت و هم‌راستاسازی رفتار مدل با اصول ایمنی تأکید دارد.",
+  "questions": [
+   {
+    "q": "آیا تأخیر شش‌هفته‌ای در آموزش مدل جدید واقعاً باعث عقب‌افتادن برنامه‌های کلان آنتروپیک شده است؟",
+    "search": "Anthropic 6-week training delay impact timeline"
+   },
+   {
+    "q": "چگونه هم‌راستاسازی با اصول ایمنی می‌تواند سرعت آموزش مدل‌های زبانی را کاهش دهد؟",
+    "search": "AI safety alignment slowing model training process"
+   },
+   {
+    "q": "آیا شایعه نفوذ یا افشاگری توسط منابع داخلی در آنتروپیک واقعیت دارد؟",
+    "search": "Anthropic insiders leak Axios report validity"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "64d325600be5"
+ }
+}

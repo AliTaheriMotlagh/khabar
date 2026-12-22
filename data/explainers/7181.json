@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "src": "092dcfa71d22",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "بی‌معنی",
+     "at": "بی‌معنی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تحقیقات ادامه‌دار",
+     "sub": "امنیت و هم‌راستایی",
+     "icon": "lock",
+     "at": "ادامه"
+    },
+    {
+     "kind": "box",
+     "text": "آموزش سریع‌تر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "ادامه"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "سریع‌تر"
+    }
+   ]
+  }
+ ]
+}
