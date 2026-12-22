@@ -1,0 +1,72 @@
+{
+ "coverage": [
+  {
+   "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads",
+   "site": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZHJwcVlrMlh2cGx2UE5oOEx4WkNySTdyTVBJSW14a2pfNUhsbGhVMWpLRkxBUEg2VEUtM3ItdzVNSWhOYXR0RGplMVB4aWQ3dlhQSTRQdk9GT2w5a25TdlJNYXRFMXlGTnljcjFZdVNjZHFnM2FYQ0Z4WjJuVy1lalg0WkRJSUFqZDc1Sg?oc=5",
+   "date": "2026-12-22T02:23:01+00:00"
+  },
+  {
+   "title": "Kimi K3.2 Flash Leak: What Early Testers Are Running",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ITE15RGJqclhOMFVHWmhlUUpSX2R4N0lmNHhXandSY3hsY255dVB2M05pcjZwMDJrbVNkSDBJS1AzejdqWG5FU3haQ0JYRHlDRXQ4OExuRFVtMlYtUFZKSQ?oc=5",
+   "date": "2026-12-21T09:54:37+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "Kimi K3.1 Pro and K3.1 Pro Highspeed",
+   "url": "https://news.ycombinator.com/item?id=50212065",
+   "points": 1096,
+   "comments": 681
+  },
+  {
+   "title": "Kimi for Science: More scientific ideas, made possible",
+   "url": "https://news.ycombinator.com/item?id=50665920",
+   "points": 190,
+   "comments": 164
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "url": "https://news.ycombinator.com/item?id=51000756",
+   "points": 123,
+   "comments": 29
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "موشن‌اشت ای‌آی",
+   "lang": "fa",
+   "title": "مون‌شات ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%86%E2%80%8C%D8%B4%D8%A7%D8%AA_%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "مون‌شات ای‌آی (انگلیسی: Moonshot AI) (چینی: 月之暗面; پین‌یین: Yuè Zhī Ànmiàn; ت.ت. 'سمت تاریک ماه') یک شرکت هوش مصنوعی مستقر در پکن، چین است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-22T03:00:00+00:00",
+ "q": "Meet Kimi K3.2 Flash our first Flash model for everyday work built for speed",
+ "errors": [],
+ "brief": {
+  "background": "مون‌شات ای‌آی یک شرکت هوش مصنوعی مستقر در پکن، چین است که مدل‌های زبانی قدرتمندی را توسعه داده است.",
+  "questions": [
+   {
+    "q": "محدودیت‌های دقیق مدل K3.2 Flash در پردازش فایل‌های خارج از حوزه چیست؟",
+    "search": "Kimi K3.2 Flash hallucination out of distribution files"
+   },
+   {
+    "q": "چرا مدل K3.2 Flash برای کارهای سنگین توصیه نمی‌شود؟",
+    "search": "Kimi K3.2 Flash vs K3.1 Pro heavy tasks performance"
+   },
+   {
+    "q": "زمان دقیق انتشار API و وزن‌های مدل K3.2 Flash چه زمانی است؟",
+    "search": "Kimi K3.2 Flash API weights release date"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "95956e14c962"
+ }
+}

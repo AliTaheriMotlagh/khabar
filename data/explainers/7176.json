@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "0b578569ac0e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Martel",
+     "tone": "accent",
+     "at": "Martel"
+    },
+    {
+     "kind": "box",
+     "text": "World Labs",
+     "icon": "company",
+     "at": "World"
+    },
+    {
+     "kind": "stamp",
+     "text": "سه‌بعدی پایدار",
+     "tone": "ok",
+     "at": "پایدار"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ متر تا شهر",
+     "sub": "مقیاس‌پذیر",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "۱۰"
+    },
+    {
+     "kind": "chip",
+     "text": "صحنه واحد",
+     "tone": "ok",
+     "at": "صحنه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "می‌بینی"
+    }
+   ]
+  }
+ ]
+}
