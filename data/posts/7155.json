@@ -15,6 +15,19 @@
   "image": "https://cdn4.telesco.pe/file/IRUcLEuXjXWvnFUd47JXt-jLKlfoYB5k25nqPJOvtwK8afn2VeYlDJ3TvzeVhAxXQBM2YyvNrQkggMhS1WaqYRprw8lZgKuJZo-XmOA4j0gvqULsVpVcb-L7LrfBpyHQAdr_QfW7yJjaYol7hGjuQCupO5cZKgpIr5AbUUmRkwkg6SKBGtOsuEHKKoOzOZOB5HJs5lhB-Efnq2KngW0Irr40EP9j5bBbz4H7NUlLkwBjT4aH2EFkWc9L4NBQvat_IJwEj1nzqqGlZ3VG1ldP1nnZ6Z-4sBpQUt9dnN1CWJwAMo82APonaOwO7HkV4LmEkfJckcVnz1gvyj3TJswpMg.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7da4dba047dc"
+  },
+  "speech": {
+   "v": 1,
+   "src": "b7928e487764",
+   "added": 8
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -78,18 +91,5 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-21T15:03:24+00:00",
- "ai": {
-  "en": {
-   "failed": true,
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "7da4dba047dc"
-  },
-  "speech": {
-   "v": 1,
-   "src": "b7928e487764",
-   "added": 8
-  }
- }
+ "updated": "2026-12-22T00:11:32+00:00"
 }

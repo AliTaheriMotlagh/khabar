@@ -18,40 +18,6 @@
   "text": "طبق سند معرفی مدل GPT-Ada از اوپن‌ای‌آی که تو این پست نقل شده، این مدل تونسته زمان آموزش یک مدل زبانی کوچیک رو (با حفظ همون کیفیت هدف) به‌طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کم کنه؛ در حالی که بهترین روش انسانی تا الان ۷۲.۳۸ درصد صرفه‌جویی داشته. به گفته نویسنده پست، این یعنی بیش از ۵ برابر سریع‌تر از بهترین رکورد انسانی و کل این بهینه‌سازی هم با یک تراشه H100 و تو دو ساعت انجام شده؛ انگار دیگه خود هوش مصنوعی دست به آچار شده! 🔧",
   "date": "2026-12-21T16:14:32+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2135044034691227922",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "GPT-Ada (openAIs ucpmong model) found a way to train a small language model over 5x faster than the best human solution on OpenAI’s NanoGPT benchmark. (via Ada system card)\n\nOpenAI writes:\n\n\"The best human solution to date saved 72.38 percent of baseline training time.\" (...) \"GPT-Ada reduced training time by 94.63% on average relative to the baseline, compared with 89.43% for GPT-6.3 Astra.\"\n\nSame target quality. One H100. Two hours to optimize the training process.",
-   "date": 1797869139,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaEzMvbWcAAomdt.jpg?name=orig",
-     "ratio": 0.8867
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "طبق سند معرفی مدل GPT-Ada از اوپن‌ای‌آی که تو این پست نقل شده، این مدل تونسته زمان آموزش یک مدل زبانی کوچیک رو (با حفظ همون کیفیت هدف) به‌طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کم کنه",
-  "source_title": "GPT-Ada (openAIs ucpmong model) found a way to train a small language model over 5x faster than the best human solution on OpenAI’s NanoGPT…",
-  "body": [
-   "طبق سند معرفی مدل GPT-Ada از اوپن‌ای‌آی که تو این پست نقل شده، این مدل تونسته زمان آموزش یک مدل زبانی کوچیک رو (با حفظ همون کیفیت هدف) به‌طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کم کنه؛ در حالی که بهترین روش انسانی تا الان ۷۲.۳۸ درصد صرفه‌جویی داشته. به گفته نویسنده پست، این یعنی بیش از ۵ برابر سریع‌تر از بهترین رکورد انسانی و کل این بهینه‌سازی هم با یک تراشه H100 و تو دو ساعت انجام شده؛ انگار دیگه خود هوش مصنوعی دست به آچار شده! 🔧"
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-21T16:17:35+00:00",
  "ai": {
   "title": "مدل GPT-Ada آموزش مدل‌های کوچک را ۵ برابر سریع‌تر از بهترین روش انسانی انجام داد",
   "short": "سرعت آموزش با GPT-Ada",
@@ -140,5 +106,39 @@
    "src": "a22809fdbd21",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2135044034691227922",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "GPT-Ada (openAIs ucpmong model) found a way to train a small language model over 5x faster than the best human solution on OpenAI’s NanoGPT benchmark. (via Ada system card)\n\nOpenAI writes:\n\n\"The best human solution to date saved 72.38 percent of baseline training time.\" (...) \"GPT-Ada reduced training time by 94.63% on average relative to the baseline, compared with 89.43% for GPT-6.3 Astra.\"\n\nSame target quality. One H100. Two hours to optimize the training process.",
+   "date": 1797869139,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaEzMvbWcAAomdt.jpg?name=orig",
+     "ratio": 0.8867
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "طبق سند معرفی مدل GPT-Ada از اوپن‌ای‌آی که تو این پست نقل شده، این مدل تونسته زمان آموزش یک مدل زبانی کوچیک رو (با حفظ همون کیفیت هدف) به‌طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کم کنه",
+  "source_title": "GPT-Ada (openAIs ucpmong model) found a way to train a small language model over 5x faster than the best human solution on OpenAI’s NanoGPT…",
+  "body": [
+   "طبق سند معرفی مدل GPT-Ada از اوپن‌ای‌آی که تو این پست نقل شده، این مدل تونسته زمان آموزش یک مدل زبانی کوچیک رو (با حفظ همون کیفیت هدف) به‌طور میانگین ۹۴.۶۳ درصد نسبت به حالت پایه کم کنه؛ در حالی که بهترین روش انسانی تا الان ۷۲.۳۸ درصد صرفه‌جویی داشته. به گفته نویسنده پست، این یعنی بیش از ۵ برابر سریع‌تر از بهترین رکورد انسانی و کل این بهینه‌سازی هم با یک تراشه H100 و تو دو ساعت انجام شده؛ انگار دیگه خود هوش مصنوعی دست به آچار شده! 🔧"
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-22T00:11:31+00:00"
 }

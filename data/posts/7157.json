@@ -18,51 +18,6 @@
   "text": "رفیق، لایت‌سیک (lightseekorg) اعلام کرده پروژه TokenSpeed دیگه با مجوز متن‌بازِ استاندارد MIT نیست و رفته روی MITNC؛ یعنی همون مجوز قبلی ولی «بدون کلود». توی گیت‌هاب هم یه تغییر ۵ خطی با عنوان حمایت از پژوهش باز براش نهایی شده، هرچند متن دقیقش توی صفحه نیومده. به گفته لایت‌سیک، سیاست‌های آنتروپیک مانع استفاده از هوش مصنوعی توی تحقیق‌وتوسعه این حوزه‌ست و هر وقت شرکت این رویه رو برگردونه، دوباره برمی‌گردن به همون MIT عادی. 😉",
   "date": "2026-12-21T15:07:34+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/lightseekorg/status/2134579955124302252",
-   "domain": "x.com",
-   "author": {
-    "name": "LightSeek Foundation",
-    "handle": "lightseekorg",
-    "avatar": "https://pbs.twimg.com/profile_images/1988150856152477703/KDjkKvgk_200x200.jpg"
-   },
-   "text": "TokenSpeed is now licensed under the MITNC license: MIT-Licensed + No Claude:\n\nhttps://github.com/lightseekorg/tokenspeed/pull/4953\n\nOnce @AnthropicAI reverses its Luddite, anti-progress policies that hinder the use of AI in AI R&D, TokenSpeed will revert to the standard MIT license.",
-   "date": 1797758494,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HZ-NETRbkAEy3Xf.jpg?name=orig",
-     "ratio": 0.25
-    }
-   ],
-   "links": [
-    "https://github.com/lightseekorg/tokenspeed/pull/4953"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://github.com/lightseekorg/tokenspeed/pull/4953",
-   "domain": "github.com",
-   "title": "docs: affirm support for open research by lightseek-bot · Pull Request #4953 · lightseekorg/tokenspeed",
-   "description": "Summary\nWe oppose restrictions on independent research. We withdrew the proposed exclusion because it conflicted with Section 5 of the Open Source Definition. TokenSpeed remains under MIT.\nTest Pla...",
-   "image": "https://opengraph.githubassets.com/707964a0f66ff046b82eefa030edafa929789c42b4d3944d6544af520894389d/lightseekorg/tokenspeed/pull/4953",
-   "site": "GitHub"
-  }
- ],
- "article": {
-  "title": "لایت‌سیک (lightseekorg) اعلام کرده پروژه TokenSpeed دیگه با مجوز متن‌بازِ استاندارد MIT نیست و رفته روی MITNC؛ یعنی همون مجوز قبلی ولی «بدون کلود»",
-  "source_title": "TokenSpeed is now licensed under the MITNC license: MIT-Licensed + No Claude:",
-  "body": [
-   "لایت‌سیک (lightseekorg) اعلام کرده پروژه TokenSpeed دیگه با مجوز متن‌بازِ استاندارد MIT نیست و رفته روی MITNC؛ یعنی همون مجوز قبلی ولی «بدون کلود». توی گیت‌هاب هم یه تغییر ۵ خطی با عنوان حمایت از پژوهش باز براش نهایی شده، هرچند متن دقیقش توی صفحه نیومده. به گفته لایت‌سیک، سیاست‌های آنتروپیک مانع استفاده از هوش مصنوعی توی تحقیق‌وتوسعه این حوزه‌ست و هر وقت شرکت این رویه رو برگردونه، دوباره برمی‌گردن به همون MIT عادی. 😉"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-21T15:26:29+00:00",
  "ai": {
   "title": "پروژه TokenSpeed مجوز MIT را به MITNC تغییر داد: بدون کلود",
   "short": "TokenSpeed مجوز MITNC شد",
@@ -140,5 +95,50 @@
    "src": "404630dcdfb4",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/lightseekorg/status/2134579955124302252",
+   "domain": "x.com",
+   "author": {
+    "name": "LightSeek Foundation",
+    "handle": "lightseekorg",
+    "avatar": "https://pbs.twimg.com/profile_images/1988150856152477703/KDjkKvgk_200x200.jpg"
+   },
+   "text": "TokenSpeed is now licensed under the MITNC license: MIT-Licensed + No Claude:\n\nhttps://github.com/lightseekorg/tokenspeed/pull/4953\n\nOnce @AnthropicAI reverses its Luddite, anti-progress policies that hinder the use of AI in AI R&D, TokenSpeed will revert to the standard MIT license.",
+   "date": 1797758494,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HZ-NETRbkAEy3Xf.jpg?name=orig",
+     "ratio": 0.25
+    }
+   ],
+   "links": [
+    "https://github.com/lightseekorg/tokenspeed/pull/4953"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/lightseekorg/tokenspeed/pull/4953",
+   "domain": "github.com",
+   "title": "docs: affirm support for open research by lightseek-bot · Pull Request #4953 · lightseekorg/tokenspeed",
+   "description": "Summary\nWe oppose restrictions on independent research. We withdrew the proposed exclusion because it conflicted with Section 5 of the Open Source Definition. TokenSpeed remains under MIT.\nTest Pla...",
+   "image": "https://opengraph.githubassets.com/707964a0f66ff046b82eefa030edafa929789c42b4d3944d6544af520894389d/lightseekorg/tokenspeed/pull/4953",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "لایت‌سیک (lightseekorg) اعلام کرده پروژه TokenSpeed دیگه با مجوز متن‌بازِ استاندارد MIT نیست و رفته روی MITNC؛ یعنی همون مجوز قبلی ولی «بدون کلود»",
+  "source_title": "TokenSpeed is now licensed under the MITNC license: MIT-Licensed + No Claude:",
+  "body": [
+   "لایت‌سیک (lightseekorg) اعلام کرده پروژه TokenSpeed دیگه با مجوز متن‌بازِ استاندارد MIT نیست و رفته روی MITNC؛ یعنی همون مجوز قبلی ولی «بدون کلود». توی گیت‌هاب هم یه تغییر ۵ خطی با عنوان حمایت از پژوهش باز براش نهایی شده، هرچند متن دقیقش توی صفحه نیومده. به گفته لایت‌سیک، سیاست‌های آنتروپیک مانع استفاده از هوش مصنوعی توی تحقیق‌وتوسعه این حوزه‌ست و هر وقت شرکت این رویه رو برگردونه، دوباره برمی‌گردن به همون MIT عادی. 😉"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-22T00:11:32+00:00"
 }

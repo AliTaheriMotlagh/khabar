@@ -15,6 +15,20 @@
   "image": "https://cdn4.telesco.pe/file/XtoQJ--RvaZsDhax8On_ZqL5BvXmnNEIM_cVO98rCBTHCH0urrl0w9gxnlhp6GW__vTLZts0r0X0fwb3QMvaTzPeET1UROxXZXnCs9FZzBGRupHn5iqQXL3ZTH2_n-nsBrmLf5-THMVC76li2TaY92Bi-AIS6Dbn6fHyUdfy1QPcaqXQ7AZ0LsmP_ldHD2nfvHGrH0vTpp5C5pYc5n-_iOgdYYtsqP_KFsjC2A8vxElucVXt5UP2McHpoea2U57e1liW6A3vM8TZMctmilRnAQgQthO90i8R1RqS7dZerYxhvN0xITjIgETY7d6GOtMQPyHy52OylGmFVbpcLfFVJA.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "SubQ Savant 1.5 introduced as 4MM-token context workhorse for coding",
+   "short": "SubQ Savant 1.5 launched with 4MM-token context",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8a2318eb35a8"
+  },
+  "speech": {
+   "v": 1,
+   "src": "564fec5e4ae2",
+   "added": 4
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -58,19 +72,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-21T19:15:16+00:00",
- "ai": {
-  "en": {
-   "title": "SubQ Savant 1.5 introduced as 4MM-token context workhorse for coding",
-   "short": "SubQ Savant 1.5 launched with 4MM-token context",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "8a2318eb35a8"
-  },
-  "speech": {
-   "v": 1,
-   "src": "564fec5e4ae2",
-   "added": 4
-  }
- }
+ "updated": "2026-12-22T00:11:31+00:00"
 }

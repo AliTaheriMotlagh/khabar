@@ -19,45 +19,6 @@
   "text": "رفیق، شرکت micro1 خبر داده برای خرید پلتفرم متن‌باز OpenHands (ابزار ساخت و اجرای دستیارهای خودکار هوش مصنوعی) به توافق رسیده؛ معامله‌ای که ارزشش رو با بسته‌های نگهداشت نیرو بالای ۱۰۰ میلیون دلار اعلام کردن. به گفته وبلاگ این شرکت، با اومدن بنیان‌گذارها و حدود ۲۵ متخصص OpenHands، قراره این ابزار با سیستم ارزیابی Cortex ترکیب بشه تا ایجنت‌ها از کارهای واقعی یاد بگیرن و هی بهتر بشن. micro1 می‌گه برای کاربران فعلی چیزی تغییر نمی‌کنه و به توسعه‌دهنده‌هایی که با داده‌هاشون به آموزش مدل‌ها کمک کنن، اعتبار رایگان هم می‌ده. 🤝",
   "date": "2026-12-21T17:26:57+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/aliansarinik/status/2135055193805144390",
-   "domain": "x.com",
-   "author": {
-    "name": "Ali Ansari",
-    "handle": "aliansarinik",
-    "avatar": "https://pbs.twimg.com/profile_images/2017151410253737984/r2KW2Beg_200x200.jpg"
-   },
-   "text": "Today, micro1 is announcing we have entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents.\n\nThe deal is valued at more than $100 million, including retention packages.\n\nWe’re welcoming @rbren_dev, co-founder and CEO, @gneubig, co-founder, Chief Scientist, and Professor of Computer Science at Carnegie Mellon, plus an incredible team of ~25 more, including several frontier researchers who will significantly expand our research capabilities.\n\nReal-world agent data from OpenHands will help fuel the next generation of frontier models. And by integrating OpenHands with Cortex, our evaluation platform, an agent’s work is evaluated and fed back to improve it, creating a self-improving loop for enterprise agents.\n\nhttps://www.micro1.ai/blog/micro1-acquires-openhands",
-   "date": 1797871800,
-   "media": [],
-   "links": [
-    "https://www.micro1.ai/blog/micro1-acquires-openhands"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
-   "domain": "micro1.ai",
-   "title": "micro1 acquires OpenHands",
-   "description": "micro1 has entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents.",
-   "image": "https://www.micro1.ai/blog/images/micro1-acquires-openhands/og.jpg",
-   "site": "micro1"
-  }
- ],
- "article": {
-  "title": "شرکت micro1 خبر داده برای خرید پلتفرم متن‌باز OpenHands (ابزار ساخت و اجرای دستیارهای خودکار هوش مصنوعی) به توافق رسیده؛ معامله‌ای که ارزشش رو با بسته‌های نگهداشت نیرو بالای ۱۰۰ میلیون دلار اعلام کردن",
-  "source_title": "Today, micro1 is announcing we have entered into an agreement to acquire OpenHands, an open-source platform for building and running AI…",
-  "body": [
-   "شرکت micro1 خبر داده برای خرید پلتفرم متن‌باز OpenHands (ابزار ساخت و اجرای دستیارهای خودکار هوش مصنوعی) به توافق رسیده؛ معامله‌ای که ارزشش رو با بسته‌های نگهداشت نیرو بالای ۱۰۰ میلیون دلار اعلام کردن. به گفته وبلاگ این شرکت، با اومدن بنیان‌گذارها و حدود ۲۵ متخصص OpenHands، قراره این ابزار با سیستم ارزیابی Cortex ترکیب بشه تا ایجنت‌ها از کارهای واقعی یاد بگیرن و هی بهتر بشن. micro1 می‌گه برای کاربران فعلی چیزی تغییر نمی‌کنه و به توسعه‌دهنده‌هایی که با داده‌هاشون به آموزش مدل‌ها کمک کنن، اعتبار رایگان هم می‌ده. 🤝"
-  ],
-  "why": null,
-  "tags": [
-   "متن‌باز"
-  ]
- },
- "updated": "2026-12-21T17:29:35+00:00",
  "ai": {
   "title": "شرکت micro1 پلتفرم متن‌باز OpenHands را با بیش از ۱۰۰ میلیون دلار خرید",
   "short": "خرید OpenHands توسط micro1",
@@ -136,5 +97,44 @@
    "src": "61193656f3a4",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/aliansarinik/status/2135055193805144390",
+   "domain": "x.com",
+   "author": {
+    "name": "Ali Ansari",
+    "handle": "aliansarinik",
+    "avatar": "https://pbs.twimg.com/profile_images/2017151410253737984/r2KW2Beg_200x200.jpg"
+   },
+   "text": "Today, micro1 is announcing we have entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents.\n\nThe deal is valued at more than $100 million, including retention packages.\n\nWe’re welcoming @rbren_dev, co-founder and CEO, @gneubig, co-founder, Chief Scientist, and Professor of Computer Science at Carnegie Mellon, plus an incredible team of ~25 more, including several frontier researchers who will significantly expand our research capabilities.\n\nReal-world agent data from OpenHands will help fuel the next generation of frontier models. And by integrating OpenHands with Cortex, our evaluation platform, an agent’s work is evaluated and fed back to improve it, creating a self-improving loop for enterprise agents.\n\nhttps://www.micro1.ai/blog/micro1-acquires-openhands",
+   "date": 1797871800,
+   "media": [],
+   "links": [
+    "https://www.micro1.ai/blog/micro1-acquires-openhands"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+   "domain": "micro1.ai",
+   "title": "micro1 acquires OpenHands",
+   "description": "micro1 has entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents.",
+   "image": "https://www.micro1.ai/blog/images/micro1-acquires-openhands/og.jpg",
+   "site": "micro1"
+  }
+ ],
+ "article": {
+  "title": "شرکت micro1 خبر داده برای خرید پلتفرم متن‌باز OpenHands (ابزار ساخت و اجرای دستیارهای خودکار هوش مصنوعی) به توافق رسیده؛ معامله‌ای که ارزشش رو با بسته‌های نگهداشت نیرو بالای ۱۰۰ میلیون دلار اعلام کردن",
+  "source_title": "Today, micro1 is announcing we have entered into an agreement to acquire OpenHands, an open-source platform for building and running AI…",
+  "body": [
+   "شرکت micro1 خبر داده برای خرید پلتفرم متن‌باز OpenHands (ابزار ساخت و اجرای دستیارهای خودکار هوش مصنوعی) به توافق رسیده؛ معامله‌ای که ارزشش رو با بسته‌های نگهداشت نیرو بالای ۱۰۰ میلیون دلار اعلام کردن. به گفته وبلاگ این شرکت، با اومدن بنیان‌گذارها و حدود ۲۵ متخصص OpenHands، قراره این ابزار با سیستم ارزیابی Cortex ترکیب بشه تا ایجنت‌ها از کارهای واقعی یاد بگیرن و هی بهتر بشن. micro1 می‌گه برای کاربران فعلی چیزی تغییر نمی‌کنه و به توسعه‌دهنده‌هایی که با داده‌هاشون به آموزش مدل‌ها کمک کنن، اعتبار رایگان هم می‌ده. 🤝"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-22T00:11:31+00:00"
 }
