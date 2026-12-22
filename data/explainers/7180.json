@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "311549849eff",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۵۱ درصد",
+     "sub": "اتوماسیون",
+     "tone": "ok",
+     "at": "۵۱"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ژانویه ۲۰۲۶",
+     "sub": "شروع",
+     "icon": "clock",
+     "at": "ژانویه"
+    },
+    {
+     "kind": "box",
+     "text": "نوامبر ۲۰۲۶",
+     "sub": "پایان",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "نوامبر"
+    },
+    {
+     "kind": "box",
+     "text": "تحت نظارت انسان",
+     "sub": "هدایت کلی",
+     "icon": "user",
+     "at": "نظارت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رسیده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "جلو"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "coverage": [
+  {
+   "title": "5 Hyper3D tools that turn text and images into 3D models",
+   "site": "Man of Many on MSN",
+   "url": "https://www.msn.com/en-au/news/other/5-hyper3d-tools-that-turn-text-and-images-into-3d-models/ar-AA2j9WdY",
+   "date": "2026-12-07T16:25:00+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "Hunyan World 1.0 – The First Open-Source 3D World Generation Model",
+   "url": "https://news.ycombinator.com/item?id=44698464",
+   "points": 5,
+   "comments": 0
+  }
+ ],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "تنسنت",
+   "lang": "fa",
+   "title": "تنسنت",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%86%D8%B3%D9%86%D8%AA",
+   "text": "تِنسِنت (به انگلیسی: Tencent) (به چینی: 腾讯控股有限公司) شرکت هلدینگ چینی است، که در زمینه ارائه خدمات شبکه‌های اجتماعی، رسانه‌های گروهی، پورتال‌های وب، تجارت الکترونیک، آنتی‌ویروس‌ها، مرورگر وب، بازی‌های چندنفره آنلاین (مانند پابجی موبایل)، بازی‌های ویدیویی و خدمات ارزش افزوده مخابرات فعالیت می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-22T10:11:12+00:00",
+ "q": "Meet Hy World 3. Turn text or images into a 3D world you can",
+ "errors": [],
+ "brief": {
+  "background": "تِنسِنت یک شرکت هلدینگ چینی بزرگ است که در زمینه شبکه‌های اجتماعی، بازی‌های ویدیویی و خدمات مخابرات فعالیت می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این قابلیت تبدیل متن به سه‌بعدی با مدل‌های فعلی مانند Sora یا Gen-3 مقایسه شده است؟",
+    "search": "Tencent Hy World 3 vs Sora Gen-3 comparison"
+   },
+   {
+    "q": "آیا این ابزار برای توسعه‌دهندگان بازی‌های ویدیویی در دسترس است؟",
+    "search": "Hy World 3 Blender integration developer access"
+   },
+   {
+    "q": "کیفیت خروجی ۸K در این ابزار نسبت به رقبا چقدر بهتر است؟",
+    "search": "Hy World 3 8K panorama quality benchmark"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "570c31f6b440"
+ }
+}
