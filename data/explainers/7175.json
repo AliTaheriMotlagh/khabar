@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "src": "abc23c05f9bb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "K3.2 Flash",
+     "tone": "accent",
+     "at": "K3.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "کیمی",
+     "at": "کیمی"
+    },
+    {
+     "kind": "chip",
+     "text": "سرعت و هزینه کمتر",
+     "tone": "ok",
+     "at": "هزینه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تصویر و ویدیو",
+     "sub": "درک مستقیم",
+     "icon": "bolt",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "یک میلیون توکن",
+     "sub": "پردازش هم‌زمان",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "API و وزن‌ها",
+     "sub": "هفته‌های آینده",
+     "icon": "doc",
+     "at": "API"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پردازش"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "میاد"
+    }
+   ]
+  }
+ ]
+}

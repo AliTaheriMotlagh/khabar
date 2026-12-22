@@ -7,25 +7,61 @@
    "date": "2026-12-13T22:20:29+00:00"
   },
   {
-   "title": "New OpenAI GPT-6.3 Astra Builds Working Apps on Your Computer",
-   "site": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-apps/",
-   "date": "2026-12-15T06:13:00+00:00"
+   "title": "GPT-6.3 Astra finds more workarounds but heeds fewer stop warnings",
+   "site": "Cryptopolitan",
+   "url": "https://www.cryptopolitan.com/gpt-6-3-astra-workarounds-stop-warnings/",
+   "date": "2026-12-21T08:57:00+00:00"
   },
   {
-   "title": "OpenAI releases GPT-6.3 Astra to challenge Gemini 4 Neon and Claude Fable 5.20 0",
-   "site": "Neowin",
-   "url": "https://www.neowin.net/news/openai-releases-gpt-63-astra-to-challenge-gemini-4-neon-and-claude-fable-52/",
-   "date": "2026-12-11T20:10:00+00:00"
+   "title": "New GPT-6.3 Astra Gives You Cheaper Terminal Coding Tasks",
+   "site": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-benchmarks/",
+   "date": "2026-12-13T03:00:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 255,
+   "likes": 3,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-21T19:09:46+00:00",
+ "at": "2026-12-22T03:16:15+00:00",
  "q": "GPT-6.3 Astra median output speed rose 48 in Fast mode on OpenAI API",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "OpenAI یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "تفاوت فنی بین حالت Fast و حالت‌های دیگر API چیست؟",
+    "search": "OpenAI API Fast mode technical difference"
+   },
+   {
+    "q": "آیا این افزایش سرعت بر دقت مدل تأثیر منفی گذاشته است؟",
+    "search": "GPT-6.3 Astra speed accuracy trade-off"
+   },
+   {
+    "q": "آیا این مدل جدیداً منتشر شده یا نسخه‌ای از GPT-6.3 است؟",
+    "search": "GPT-6.3 Astra release date announcement"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "7c6ac2394492"
+ }
 }
