@@ -18,52 +18,6 @@
   "text": "امیر شانه‌ساززاده و همکاراش توی یه پیش‌مقاله (که هنوز داوری علمی نشده) می‌گن با کمک هوش مصنوعی کلود، مدل‌های متن‌بازِ پیش‌بینی ساختار مولکول‌های زیستی رو با دقت مشابه، به‌طور میانگین ۱۵.۶ برابر (و در حالت ۸ بیتی ۱۹.۹ برابر) سریع‌تر کردن. توی این آپدیت سه‌تا مدل دیگه هم بهینه شدن، اما کد این سرعت‌بخشی‌های جدید رو منتشر نکردن و فقط نتایجش رو به اشتراک گذاشتن. در عوض یه روش تازه به اسم ShellFold برای سیستم‌های متقارن بزرگ ساختن که کدش متن‌باز شده. 🧬",
   "date": "2026-12-22T02:23:26+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/amirshanehsaz/status/2135181888188752296",
-   "domain": "x.com",
-   "author": {
-    "name": "Amir Shanehsazzadeh",
-    "handle": "amirshanehsaz",
-    "avatar": "https://pbs.twimg.com/profile_images/1469848771303378946/HiHJVs70_200x200.jpg"
-   },
-   "text": "We've updated our work on accelerating open-source biomolecular models. Claude has now made open-source folding models 15.6x faster on average (19.9x in 8-bit mode), up from 4.1x in September, with comparable accuracy. We also optimized three new models: BindCraft2 from @MartinPacesa; RFD4-Proteina from @nscorley, @DidiKieran, @UWproteindesign and @NVIDIAHealth; and Mol-1 from @MolenceBio. While we aren't releasing the code for these new speedups, I wanted to share the results to demonstrate what's possible. If you're interested in pursuing optimizations of these models, please reach out to me!\n\nUsing Claude, we also developed ShellFold, a new method for folding large symmetric systems, and we've open-sourced the code. More on it at the end of the thread.\n\nPreprint: https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2",
-   "date": 1797902006,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaGwlcSWcAAi0I_.jpg?name=orig",
-     "ratio": 0.8085
-    }
-   ],
-   "links": [
-    "https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2",
-   "domain": "biorxiv.org",
-   "title": "Accelerating open-source biomolecular models with Claude",
-   "description": "Open-source deep-learning models for biomolecular structure prediction, protein design, genomics, and protein language modeling are widely used. Running them at scale is expensive, and modeling the largest molecular machines requires more GPU memory than a single node provides. We asked Claude to optimize inference for these models. Supervised primarily by two scientists experienced in biomolecula",
-   "image": "https://www.biorxiv.org/sites/default/files/images/biorxiv_logo_homepage7-5-small.png",
-   "site": "bioRxiv"
-  }
- ],
- "article": {
-  "title": "امیر شانه‌ساززاده و همکاراش توی یه پیش‌مقاله (که هنوز داوری علمی نشده) می‌گن با کمک هوش مصنوعی کلود، مدل‌های متن‌بازِ پیش‌بینی ساختار مولکول‌های زیستی رو با دقت مشابه، به‌طور میانگین ۱۵.۶ برابر (و در حالت ۸ بیتی ۱۹.۹ برابر) سریع‌تر کردن",
-  "source_title": "We've updated our work on accelerating open-source biomolecular models. Claude has now made open-source folding models 15.6x faster on…",
-  "body": [
-   "امیر شانه‌ساززاده و همکاراش توی یه پیش‌مقاله (که هنوز داوری علمی نشده) می‌گن با کمک هوش مصنوعی کلود، مدل‌های متن‌بازِ پیش‌بینی ساختار مولکول‌های زیستی رو با دقت مشابه، به‌طور میانگین ۱۵.۶ برابر (و در حالت ۸ بیتی ۱۹.۹ برابر) سریع‌تر کردن. توی این آپدیت سه‌تا مدل دیگه هم بهینه شدن، اما کد این سرعت‌بخشی‌های جدید رو منتشر نکردن و فقط نتایجش رو به اشتراک گذاشتن. در عوض یه روش تازه به اسم ShellFold برای سیستم‌های متقارن بزرگ ساختن که کدش متن‌باز شده. 🧬"
-  ],
-  "why": null,
-  "tags": [
-   "متن‌باز",
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-22T02:26:46+00:00",
  "ai": {
   "title": "پیش‌مقاله امیر شانه‌ساززاده: کلود مدل‌های متن‌باز زیستی را ۱۵.۶ برابر سریع‌تر کرد",
   "short": "کلود: ۱۵.۶ برابر سریع‌تر",
@@ -153,5 +107,51 @@
    "src": "086dbf43125f",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/amirshanehsaz/status/2135181888188752296",
+   "domain": "x.com",
+   "author": {
+    "name": "Amir Shanehsazzadeh",
+    "handle": "amirshanehsaz",
+    "avatar": "https://pbs.twimg.com/profile_images/1469848771303378946/HiHJVs70_200x200.jpg"
+   },
+   "text": "We've updated our work on accelerating open-source biomolecular models. Claude has now made open-source folding models 15.6x faster on average (19.9x in 8-bit mode), up from 4.1x in September, with comparable accuracy. We also optimized three new models: BindCraft2 from @MartinPacesa; RFD4-Proteina from @nscorley, @DidiKieran, @UWproteindesign and @NVIDIAHealth; and Mol-1 from @MolenceBio. While we aren't releasing the code for these new speedups, I wanted to share the results to demonstrate what's possible. If you're interested in pursuing optimizations of these models, please reach out to me!\n\nUsing Claude, we also developed ShellFold, a new method for folding large symmetric systems, and we've open-sourced the code. More on it at the end of the thread.\n\nPreprint: https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2",
+   "date": 1797902006,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaGwlcSWcAAi0I_.jpg?name=orig",
+     "ratio": 0.8085
+    }
+   ],
+   "links": [
+    "https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770035v2",
+   "domain": "biorxiv.org",
+   "title": "Accelerating open-source biomolecular models with Claude",
+   "description": "Open-source deep-learning models for biomolecular structure prediction, protein design, genomics, and protein language modeling are widely used. Running them at scale is expensive, and modeling the largest molecular machines requires more GPU memory than a single node provides. We asked Claude to optimize inference for these models. Supervised primarily by two scientists experienced in biomolecula",
+   "image": "https://www.biorxiv.org/sites/default/files/images/biorxiv_logo_homepage7-5-small.png",
+   "site": "bioRxiv"
+  }
+ ],
+ "article": {
+  "title": "امیر شانه‌ساززاده و همکاراش توی یه پیش‌مقاله (که هنوز داوری علمی نشده) می‌گن با کمک هوش مصنوعی کلود، مدل‌های متن‌بازِ پیش‌بینی ساختار مولکول‌های زیستی رو با دقت مشابه، به‌طور میانگین ۱۵.۶ برابر (و در حالت ۸ بیتی ۱۹.۹ برابر) سریع‌تر کردن",
+  "source_title": "We've updated our work on accelerating open-source biomolecular models. Claude has now made open-source folding models 15.6x faster on…",
+  "body": [
+   "امیر شانه‌ساززاده و همکاراش توی یه پیش‌مقاله (که هنوز داوری علمی نشده) می‌گن با کمک هوش مصنوعی کلود، مدل‌های متن‌بازِ پیش‌بینی ساختار مولکول‌های زیستی رو با دقت مشابه، به‌طور میانگین ۱۵.۶ برابر (و در حالت ۸ بیتی ۱۹.۹ برابر) سریع‌تر کردن. توی این آپدیت سه‌تا مدل دیگه هم بهینه شدن، اما کد این سرعت‌بخشی‌های جدید رو منتشر نکردن و فقط نتایجش رو به اشتراک گذاشتن. در عوض یه روش تازه به اسم ShellFold برای سیستم‌های متقارن بزرگ ساختن که کدش متن‌باز شده. 🧬"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-22T08:43:49+00:00"
 }

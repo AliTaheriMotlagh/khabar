@@ -18,68 +18,6 @@
   "text": "رفیق، گزارش جدید SemiAnalysis می‌گه ابزار هوش مصنوعی GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، حتی کارت AMD رو از پیاده‌سازی عمومی انویدیا به‌صرفه‌تر کرده و برتری نرم‌افزاری انویدیا رو به چالش کشیده. اما نویسنده این پست معتقده تحلیل‌گرها عینک اشتباهی زدن و این پیشرفت‌ها اتفاقاً ارزش سخت‌افزار رو بیشتر می‌کنه. از نظرش چون تعداد پردازنده‌های انویدیا توی بازار خیلی بیشتره، هر چقدر هوش مصنوعی کدها رو بهتر کنه، باز هم سود اصلیش نصیب اکوسیستم خود انویدیا می‌شه. 💡",
   "date": "2026-12-22T00:41:34+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/Midnight_Captl/status/2135097822324339128",
-   "domain": "x.com",
-   "author": {
-    "name": "Nick Dorsey",
-    "handle": "Midnight_Captl",
-    "avatar": "https://pbs.twimg.com/profile_images/2075243967147327488/FSOMcYvf_200x200.jpg"
-   },
-   "text": "The new fake news post from the guys over at Semi Analysis this morning really goes to show how framing / the lenses you view data through changes everything\n\nThe correct framing is “wow look at how much extra value AI is creating on top of the existing computing stack”, in particular NVIDIA gear (hmm wonder why that is, see attached post)\n\nInstead you’re force fed “this is so bearish NVIDIA”, so bearish Silicon IP\n\nAll the hardware is getting MORE not less valuable with these efficiency gains, and there is no “glut” of supply. Each incremental computing resource will be consumed by training and pressing into new domains",
-   "date": 1797881963,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaFkJ1IbgAADDkF.jpg?name=orig",
-     "ratio": 1.4742
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaFkJ1LaQAAvhRu.jpg?name=orig",
-     "ratio": 1.6926
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Nick Dorsey",
-     "handle": "Midnight_Captl",
-     "avatar": "https://pbs.twimg.com/profile_images/2075243967147327488/FSOMcYvf_200x200.jpg"
-    },
-    "text": "I think Wall Street has the $NVDA story completely backwards.\n\nEveryone is focused on AI making it cheaper to write software for custom silicon.\n\nI’m considerably more interested in AI making it cheaper to write custom software for general-purpose silicon.\n\nI fully expect competing architectures to realize disproportionately large initial performance gains.\n\nWhere I fundamentally disagree is the assumption that AI will help NVIDIA’s competitors approach the performance frontier faster than it will enable NVIDIA to advance it.\n\nConsider what SemiAnalysis documented back in August on its DeepSeek V4 Pro AgentX benchmark.\n\nAMD’s MI355X running SGLang reached performance-per-dollar parity with NVIDIA’s B200 running vLLM.\n\nNVIDIA and Inferact subsequently optimized vLLM and the B200 pulled ahead again. \n\nNow consider the economics of pursuing these optimizations.\n\nAn organization operating 40,000 NVIDIA GPUs and 4,000 comparable AMD GPUs unlocks the equivalent of 400 additional NVIDIA GPUs through a 1% efficiency improvement. Across AMD, just 40.\n\nBoth fleets can grow 100% YoY and the absolute disparity in the value of that 1% improvement doubles every year.\n\nExtrapolate this across thousands of independently incentivized organizations equipped with AI agents continuously optimizing NVIDIA’s hardware.\n\nSome of that work enters the open-source ecosystem through projects like DeepSeek’s DeepGEMM. Other discoveries inform subsequent generations of NVIDIA hardware through architectural co-design.\n\nAI accelerates that entire process.\n\nOne thing I think gets lost in the GPU vs. ASIC debate is the fragmentation of the underlying engineering ecosystems.\n\nYou can aggregate ASIC market share in a spreadsheet. You cannot aggregate the benefits of hardware-specific software optimization nearly as easily.\n\nAn incremental dollar spent optimizing OpenAI’s proprietary silicon does very little for Anthropic’s.\n\nMeanwhile, consider the trajectory of open models.\n\nBetween October 2025 and September 2026, weekly open-weight model consumption across OpenRouter’s top 50 models grew from 1.3 TRILLION to 83.5 TRILLION tokens. Their share of token volume increased from 27% to 72%. \n\nI also think people fundamentally misunderstand the economic incentives of the hyperscalers.\n\nAmazon, Microsoft and Google have every incentive to foster a robust, diverse model ecosystem across their respective cloud platforms. \n\nConsider the alternative.\n\nA handful of vertically integrated frontier labs own the models, design the silicon, operate their own infrastructure and directly own the customer relationship.\n\nWhere exactly does that leave the traditional cloud provider?\n\nThe hyperscalers want customers to be able to switch models without switching clouds.\n\nIronically, the very companies investing billions to compete with NVIDIA in silicon are also economically incentivized to cultivate the diversity of workloads that makes general-purpose accelerated computing so valuable.\n\nThe more fragmented intelligence production becomes, the more valuable the common computing platform underneath it becomes.\n\nThe beauty of NVIDIA’s business is that nobody has to care about widening its moat. They just have to care about their own cost per token.\n\nAI is effectively turning some of the most sophisticated engineering organizations on the planet into extensions of NVIDIA’s R&D department, on their own dime.",
-    "date": 1797479553,
-    "media": [
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HZtlFI_aoAApjUT.jpg?name=orig",
-      "ratio": 0.9841
-     },
-     {
-      "type": "image",
-      "src": "https://pbs.twimg.com/media/HZtlFI-aEAAKqjL.jpg?name=orig",
-      "ratio": 0.8374
-     }
-    ],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "گزارش جدید SemiAnalysis می‌گه ابزار هوش مصنوعی GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، حتی کارت AMD رو از پیاده‌سازی عمومی انویدیا به‌صرفه‌تر کرده و برتری نرم‌افزاری انویدیا رو به چالش کشیده",
-  "source_title": "The new fake news post from the guys over at Semi Analysis this morning really goes to show how framing / the lenses you view data through…",
-  "body": [
-   "گزارش جدید SemiAnalysis می‌گه ابزار هوش مصنوعی GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، حتی کارت AMD رو از پیاده‌سازی عمومی انویدیا به‌صرفه‌تر کرده و برتری نرم‌افزاری انویدیا رو به چالش کشیده. اما نویسنده این پست معتقده تحلیل‌گرها عینک اشتباهی زدن و این پیشرفت‌ها اتفاقاً ارزش سخت‌افزار رو بیشتر می‌کنه. از نظرش چون تعداد پردازنده‌های انویدیا توی بازار خیلی بیشتره، هر چقدر هوش مصنوعی کدها رو بهتر کنه، باز هم سود اصلیش نصیب اکوسیستم خود انویدیا می‌شه. 💡"
-  ],
-  "why": null,
-  "tags": [
-   "انویدیا",
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-22T01:05:01+00:00",
  "ai": {
   "title": "GPT-ADA کد AMD را به‌صرفه‌تر از انویدیا کرد اما سود اصلی به انویدیا می‌رسد",
   "short": "GPT-ADA برتری انویدیا را چالش کرد",
@@ -154,5 +92,67 @@
    "v": 2,
    "src": "b098248a5661"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Midnight_Captl/status/2135097822324339128",
+   "domain": "x.com",
+   "author": {
+    "name": "Nick Dorsey",
+    "handle": "Midnight_Captl",
+    "avatar": "https://pbs.twimg.com/profile_images/2075243967147327488/FSOMcYvf_200x200.jpg"
+   },
+   "text": "The new fake news post from the guys over at Semi Analysis this morning really goes to show how framing / the lenses you view data through changes everything\n\nThe correct framing is “wow look at how much extra value AI is creating on top of the existing computing stack”, in particular NVIDIA gear (hmm wonder why that is, see attached post)\n\nInstead you’re force fed “this is so bearish NVIDIA”, so bearish Silicon IP\n\nAll the hardware is getting MORE not less valuable with these efficiency gains, and there is no “glut” of supply. Each incremental computing resource will be consumed by training and pressing into new domains",
+   "date": 1797881963,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaFkJ1IbgAADDkF.jpg?name=orig",
+     "ratio": 1.4742
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaFkJ1LaQAAvhRu.jpg?name=orig",
+     "ratio": 1.6926
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Nick Dorsey",
+     "handle": "Midnight_Captl",
+     "avatar": "https://pbs.twimg.com/profile_images/2075243967147327488/FSOMcYvf_200x200.jpg"
+    },
+    "text": "I think Wall Street has the $NVDA story completely backwards.\n\nEveryone is focused on AI making it cheaper to write software for custom silicon.\n\nI’m considerably more interested in AI making it cheaper to write custom software for general-purpose silicon.\n\nI fully expect competing architectures to realize disproportionately large initial performance gains.\n\nWhere I fundamentally disagree is the assumption that AI will help NVIDIA’s competitors approach the performance frontier faster than it will enable NVIDIA to advance it.\n\nConsider what SemiAnalysis documented back in August on its DeepSeek V4 Pro AgentX benchmark.\n\nAMD’s MI355X running SGLang reached performance-per-dollar parity with NVIDIA’s B200 running vLLM.\n\nNVIDIA and Inferact subsequently optimized vLLM and the B200 pulled ahead again. \n\nNow consider the economics of pursuing these optimizations.\n\nAn organization operating 40,000 NVIDIA GPUs and 4,000 comparable AMD GPUs unlocks the equivalent of 400 additional NVIDIA GPUs through a 1% efficiency improvement. Across AMD, just 40.\n\nBoth fleets can grow 100% YoY and the absolute disparity in the value of that 1% improvement doubles every year.\n\nExtrapolate this across thousands of independently incentivized organizations equipped with AI agents continuously optimizing NVIDIA’s hardware.\n\nSome of that work enters the open-source ecosystem through projects like DeepSeek’s DeepGEMM. Other discoveries inform subsequent generations of NVIDIA hardware through architectural co-design.\n\nAI accelerates that entire process.\n\nOne thing I think gets lost in the GPU vs. ASIC debate is the fragmentation of the underlying engineering ecosystems.\n\nYou can aggregate ASIC market share in a spreadsheet. You cannot aggregate the benefits of hardware-specific software optimization nearly as easily.\n\nAn incremental dollar spent optimizing OpenAI’s proprietary silicon does very little for Anthropic’s.\n\nMeanwhile, consider the trajectory of open models.\n\nBetween October 2025 and September 2026, weekly open-weight model consumption across OpenRouter’s top 50 models grew from 1.3 TRILLION to 83.5 TRILLION tokens. Their share of token volume increased from 27% to 72%. \n\nI also think people fundamentally misunderstand the economic incentives of the hyperscalers.\n\nAmazon, Microsoft and Google have every incentive to foster a robust, diverse model ecosystem across their respective cloud platforms. \n\nConsider the alternative.\n\nA handful of vertically integrated frontier labs own the models, design the silicon, operate their own infrastructure and directly own the customer relationship.\n\nWhere exactly does that leave the traditional cloud provider?\n\nThe hyperscalers want customers to be able to switch models without switching clouds.\n\nIronically, the very companies investing billions to compete with NVIDIA in silicon are also economically incentivized to cultivate the diversity of workloads that makes general-purpose accelerated computing so valuable.\n\nThe more fragmented intelligence production becomes, the more valuable the common computing platform underneath it becomes.\n\nThe beauty of NVIDIA’s business is that nobody has to care about widening its moat. They just have to care about their own cost per token.\n\nAI is effectively turning some of the most sophisticated engineering organizations on the planet into extensions of NVIDIA’s R&D department, on their own dime.",
+    "date": 1797479553,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZtlFI_aoAApjUT.jpg?name=orig",
+      "ratio": 0.9841
+     },
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HZtlFI-aEAAKqjL.jpg?name=orig",
+      "ratio": 0.8374
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "گزارش جدید SemiAnalysis می‌گه ابزار هوش مصنوعی GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، حتی کارت AMD رو از پیاده‌سازی عمومی انویدیا به‌صرفه‌تر کرده و برتری نرم‌افزاری انویدیا رو به چالش کشیده",
+  "source_title": "The new fake news post from the guys over at Semi Analysis this morning really goes to show how framing / the lenses you view data through…",
+  "body": [
+   "گزارش جدید SemiAnalysis می‌گه ابزار هوش مصنوعی GPT-ADA از OpenAI با بهینه‌سازی خودکار کدها، حتی کارت AMD رو از پیاده‌سازی عمومی انویدیا به‌صرفه‌تر کرده و برتری نرم‌افزاری انویدیا رو به چالش کشیده. اما نویسنده این پست معتقده تحلیل‌گرها عینک اشتباهی زدن و این پیشرفت‌ها اتفاقاً ارزش سخت‌افزار رو بیشتر می‌کنه. از نظرش چون تعداد پردازنده‌های انویدیا توی بازار خیلی بیشتره، هر چقدر هوش مصنوعی کدها رو بهتر کنه، باز هم سود اصلیش نصیب اکوسیستم خود انویدیا می‌شه. 💡"
+  ],
+  "why": null,
+  "tags": [
+   "انویدیا",
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-22T08:43:49+00:00"
 }

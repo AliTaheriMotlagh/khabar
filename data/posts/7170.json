@@ -19,45 +19,6 @@
   "text": "رفقا، آنتروپیک می‌گه یه «سرعت‌گیر» ۱۴ روزه روی مدل جدید داخلیش (مدل ۸) تست کرده تا هوش مصنوعی بدون نظارت آدم‌ها نیفته تو دورِ قوی‌تر کردنِ خودش. تو این دو هفته، مدل برای کارهای ایمنی و سایر کارهای مجاز در دسترس بوده، ولی تحقیقاتی که مدل‌های بعدی رو قوی‌تر می‌کنه متوقف شده. طبق برآورد اولیه خودشون، با نظارت دستیارهای هوشمند، مصرف مدل تو بخش‌های ممنوعه از حدود ۱۲ درصد در مدل قبلی به ۰.۳ درصد رسیده؛ هرچند می‌گن این روش برای جلوگیری از دور زدنِ عمدی طراحی نشده. 🚦",
   "date": "2026-12-22T00:33:10+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/news/piloting-a-speed-limit",
-   "date": 1797897700,
-   "media": [],
-   "links": [
-    "https://www.anthropic.com/news/piloting-a-speed-limit"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "domain": "anthropic.com",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "description": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "آنتروپیک می‌گه یه «سرعت‌گیر» ۱۴ روزه روی مدل جدید داخلیش (مدل ۸) تست کرده تا هوش مصنوعی بدون نظارت آدم‌ها نیفته تو دورِ قوی‌تر کردنِ خودش",
-  "source_title": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other…",
-  "body": [
-   "آنتروپیک می‌گه یه «سرعت‌گیر» ۱۴ روزه روی مدل جدید داخلیش (مدل ۸) تست کرده تا هوش مصنوعی بدون نظارت آدم‌ها نیفته تو دورِ قوی‌تر کردنِ خودش. تو این دو هفته، مدل برای کارهای ایمنی و سایر کارهای مجاز در دسترس بوده، ولی تحقیقاتی که مدل‌های بعدی رو قوی‌تر می‌کنه متوقف شده. طبق برآورد اولیه خودشون، با نظارت دستیارهای هوشمند، مصرف مدل تو بخش‌های ممنوعه از حدود ۱۲ درصد در مدل قبلی به ۰.۳ درصد رسیده؛ هرچند می‌گن این روش برای جلوگیری از دور زدنِ عمدی طراحی نشده. 🚦"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-22T00:40:00+00:00",
  "ai": {
   "title": "آنتروپیک ۱۴ روز مدل جدیدش را محدود کرد تا هوش مصنوعی خودبه‌خود قوی‌تر نشود",
   "short": "محدودیت ۱۴ روزه مدل ۸ آنتروپیک",
@@ -126,5 +87,44 @@
    "v": 2,
    "src": "2ba3f8740e23"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": 1797897700,
+   "media": [],
+   "links": [
+    "https://www.anthropic.com/news/piloting-a-speed-limit"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "domain": "anthropic.com",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "description": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک می‌گه یه «سرعت‌گیر» ۱۴ روزه روی مدل جدید داخلیش (مدل ۸) تست کرده تا هوش مصنوعی بدون نظارت آدم‌ها نیفته تو دورِ قوی‌تر کردنِ خودش",
+  "source_title": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other…",
+  "body": [
+   "آنتروپیک می‌گه یه «سرعت‌گیر» ۱۴ روزه روی مدل جدید داخلیش (مدل ۸) تست کرده تا هوش مصنوعی بدون نظارت آدم‌ها نیفته تو دورِ قوی‌تر کردنِ خودش. تو این دو هفته، مدل برای کارهای ایمنی و سایر کارهای مجاز در دسترس بوده، ولی تحقیقاتی که مدل‌های بعدی رو قوی‌تر می‌کنه متوقف شده. طبق برآورد اولیه خودشون، با نظارت دستیارهای هوشمند، مصرف مدل تو بخش‌های ممنوعه از حدود ۱۲ درصد در مدل قبلی به ۰.۳ درصد رسیده؛ هرچند می‌گن این روش برای جلوگیری از دور زدنِ عمدی طراحی نشده. 🚦"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-22T08:43:49+00:00"
 }
