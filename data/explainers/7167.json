@@ -1,0 +1,81 @@
+{
+ "v": 1,
+ "src": "5ee87c6eab9a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-6.2 Cyber",
+     "tone": "accent",
+     "at": "GPT-6.2"
+    },
+    {
+     "kind": "box",
+     "text": "اوپن‌ای‌آی",
+     "sub": "شرکت سازنده",
+     "icon": "company",
+     "at": "اوپن‌ای‌آی"
+    },
+    {
+     "kind": "stamp",
+     "text": "امنیتی",
+     "tone": "ok",
+     "at": "امنیتی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "شکار حفره",
+     "sub": "پیدا کردن باگ",
+     "icon": "money",
+     "at": "شکار"
+    },
+    {
+     "kind": "box",
+     "text": "بستن باگ",
+     "sub": "ترمیم کد",
+     "icon": "code",
+     "tone": "ok",
+     "at": "بستن"
+    },
+    {
+     "kind": "box",
+     "text": "حمله آزمایشی",
+     "sub": "تست وصله",
+     "icon": "bolt",
+     "at": "حمله"
+    },
+    {
+     "kind": "box",
+     "text": "Daybreak Red",
+     "sub": "مشتریان منتخب",
+     "icon": "user",
+     "tone": "accent",
+     "at": "Daybreak"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پیدا"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنه"
+    }
+   ]
+  }
+ ]
+}
