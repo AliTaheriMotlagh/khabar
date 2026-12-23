@@ -56,5 +56,23 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-12-23T17:58:06+00:00"
+ "updated": "2026-12-23T17:58:06+00:00",
+ "ai": {
+  "title": "تسلا اولین سایبرکب را به مشتری تحویل داد و خودش رانندگی کرد",
+  "short": "تحویل سایبرکب تسلا",
+  "topics": [
+   "ایلان ماسک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "2bf6e6c88cb7",
+  "en": {
+   "title": "Tesla Delivers First Cybercab With No Steering Wheel",
+   "short": "Tesla delivers first Cybercab to customer",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "afcafe507b18"
+  }
+ }
 }
