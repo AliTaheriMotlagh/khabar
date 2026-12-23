@@ -54,5 +54,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-23T01:36:55+00:00"
+ "updated": "2026-12-23T01:36:55+00:00",
+ "ai": {
+  "title": "هاگینگ‌فیس جدول رده‌بندی مدل‌های محلی را منتشر کرد",
+  "short": "جدول مدل‌های محلی",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1437eb322130",
+  "en": {
+   "title": "Hugging Face launches Local LLM Leaderboard with 12,000 GPU hours",
+   "short": "Hugging Face launches Local LLM Leaderboard",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6a4e55a8fb75"
+  }
+ }
 }
