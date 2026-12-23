@@ -1,0 +1,51 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI Rolls Out Financial-Services ChatGPT Backed by GPT-6.3 Astra",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10eXQ5eTlJbjU4UTJBZ0hKZnJlXzdXVmxCc1lPLW1FSlJiSkp5anlxZGl4aHpiSVpZVlZSYzdEU2hlTjlfcFR0bm4xMEtmMXBiazBodUNIbE8ybnVqQ1hDcDJFWWRBSHgtZU1qQlVJckhRR2VSQ0E?oc=5",
+   "date": "2026-12-22T19:55:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 282,
+   "likes": 4,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T01:27:29+00:00",
+ "q": "ChatGPT for Financial Services just got a big upgrade pairing GPT-6.3 Astra s stronger",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد.",
+  "questions": [
+   {
+    "q": "مدل GPT-6.3 Astra چه ویژگی‌های منحصر‌به‌فردی برای تحلیل مالی دارد؟",
+    "search": "GPT-6.3 Astra financial reasoning capabilities"
+   },
+   {
+    "q": "داده‌های جدید LSEG و Grata چه اطلاعاتی را به چت‌جی‌پی‌تی اضافه می‌کنند؟",
+    "search": "LSEG Grata data integration ChatGPT financial"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5fde108c9a9c"
+ }
+}
