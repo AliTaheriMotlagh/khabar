@@ -1,0 +1,62 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gpt-6.3-astra-persistent",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
+   "downloads": 282,
+   "likes": 4,
+   "task": "text-generation"
+  },
+  {
+   "id": "crosbylegal/gemini-4-carbon",
+   "url": "https://huggingface.co/crosbylegal/gemini-4-carbon",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T02:12:08+00:00",
+ "q": "Top 9 LLMs Disagree on Right Age to Tell Children About Santa",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکتی آمریکایی است که در سال ۲۰۲۱ تأسیس شده و مدل‌های زبانی کلود را توسعه داده است. گوگل نیز شرکتی چندملیتی در حوزه فناوری است که محصولات متنوعی از جمله سیستم‌عامل و رایانش ابری ارائه می‌دهد.",
+  "questions": [
+   {
+    "q": "چرا پاسخ مدل‌های هوش مصنوعی به سوال بابانوئل با افزایش سن تغییر می‌کند؟",
+    "search": "LLM age reasoning Santa Claus question"
+   },
+   {
+    "q": "آیا مدل‌های جدیدتر هوش مصنوعی در درک مفاهیم نمادین بهتر عمل می‌کنند؟",
+    "search": "LLM symbolic reasoning benchmarks 2026"
+   },
+   {
+    "q": "تفاوت عملکرد مدل‌های مختلف در سن‌های پایین‌تر (زیر ۱۲ سال) چیست؟",
+    "search": "comparison GPT Claude Gemini Santa question"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "36b0284d3523"
+ }
+}
