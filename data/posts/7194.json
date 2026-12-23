@@ -51,5 +51,25 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-23T01:58:25+00:00"
+ "updated": "2026-12-23T01:58:25+00:00",
+ "ai": {
+  "title": "تست ۹ مدل هوش مصنوعی: پاسخ‌های متفاوت به سوال بابانوئل",
+  "short": "تست هوش مصنوعی و بابانوئل",
+  "topics": [
+   "گوگل",
+   "آنتروپیک",
+   "اوپن‌ای‌آی"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "28f0aaa78e2e",
+  "en": {
+   "title": "Top 9 LLMs Disagree on Right Age to Tell Children About Santa",
+   "short": "LLMs disagree on age to tell kids about Santa",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ce55b2feda2d"
+  }
+ }
 }
