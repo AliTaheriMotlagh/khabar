@@ -1,0 +1,69 @@
+{
+ "coverage": [
+  {
+   "title": "NVIDIA Dory Uses Looped Layers to Scale Inference Compute",
+   "site": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/nvidia-dory-looped-transformer/",
+   "date": "2026-11-03T04:43:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "downloads": 2,
+   "likes": 32,
+   "task": "text-generation"
+  },
+  {
+   "id": "Qwen/Qwen3.6-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+   "downloads": 3217147,
+   "likes": 3268,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "انوویا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  },
+  {
+   "name": "قوئن ۳.۶",
+   "lang": "fa",
+   "title": "کوئن",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A6%D9%86",
+   "text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T03:00:46+00:00",
+ "q": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B a looped language model whose accuracy improves with inference compute allowing",
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری آمریکایی است که مدل‌های زبانی بزرگی توسعه می‌دهد. کوئن نیز خانواده‌ای از مدل‌های زبانی است که توسط علی‌بابا کلود ساخته شده و در تست‌های اخیر با این مدل جدید مقایسه شد.",
+  "questions": [
+   {
+    "q": "مکانیسم دقیق «مدل حلقه‌ای» (looped model) چگونه عمل می‌کند؟",
+    "search": "NVIDIA Nemotron Dory 2.0 looped language model mechanism"
+   },
+   {
+    "q": "آیا استفاده از این مدل برای محاسبات چندگانه هزینه‌بر است؟",
+    "search": "NVIDIA Nemotron Dory 2.0 inference compute cost"
+   },
+   {
+    "q": "چرا این مدل در کدنویسی ضعیف‌تر از مدل‌های بزرگتر است؟",
+    "search": "NVIDIA Nemotron Dory 2.0 coding performance limitations"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ebc9f0c55c55"
+ }
+}

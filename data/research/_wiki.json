@@ -1843,6 +1843,14 @@
   "at": "2026-12-19T12:22:20+00:00",
   "none": true
  },
+ "Qwen3.6": {
+  "at": "2026-12-23T03:00:45+00:00",
+  "en": "Qwen",
+  "en_text": "Qwen (also known as Tongyi Qianwen, Chinese: 通义千问; pinyin: Tōngyì Qiānwèn) is a family of predominantly open-weights large and small language models (LLM and SLM) developed by Alibaba Cloud. In August 2026, Qwen was the most downloaded open-weight model, with more than 3 billion downloads in the past six months, more than Meta and Google's model downloads.",
+  "fa": "کوئن",
+  "fa_text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است. در ژوئیه ۲۰۲۴، در برخی بنچمارک‌ها به‌عنوان برترین مدل زبانی چینی رتبه‌بندی شد و در سطح جهانی پس از مدل‌های برتر آنتروپیک و اوپن‌ای‌آی در جایگاه سوم قرار گرفت.",
+  "none": false
+ },
  "Qwen3.8-27B": {
   "at": "2026-12-04T21:47:16+00:00",
   "none": true
