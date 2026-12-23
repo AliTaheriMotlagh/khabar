@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "eb525eea0e4b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "کاشت تحریک‌کننده نخاع",
+     "tone": "accent",
+     "at": "کاشت"
+    },
+    {
+     "kind": "number",
+     "text": "۴۷ بیمار",
+     "sub": "فلج",
+     "tone": "ok",
+     "at": "۴۷"
+    },
+    {
+     "kind": "stamp",
+     "text": "حرکت مفاصل پا",
+     "tone": "ok",
+     "at": "حرکت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آسیب نخاعی",
+     "sub": "بدون تمرین قبلی",
+     "at": "آسیب"
+    },
+    {
+     "kind": "box",
+     "text": "تحریک الکتریکی",
+     "sub": "ستون فقرات",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "تحریک‌کننده"
+    },
+    {
+     "kind": "box",
+     "text": "پیام مغز",
+     "sub": "مسیرهای باقی‌مانده",
+     "tone": "ok",
+     "at": "پیام‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کمک"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رد"
+    }
+   ]
+  }
+ ]
+}

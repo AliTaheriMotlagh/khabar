@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "Claude Opus 5.6 and Sonnet 5.6 Just Released: What Got Better and Worse",
-   "site": "Medium",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2t4N29zNmJuUWlGYThGalJnYUc2SU1GeThnb1RVanpNUmpGcGlseHhuSjlPRE16ekhSbkg0S2M2dE84cnRuY0ZaTmVJVnU1LXRERldJRm9LZmt0MEpOMFM2dnA5OE5YY1Jja1ZjVjlTVHZmYmZ6cUhOUy01Ql9zZTNqVWpOalp3ZmZMN28wc0xFdFh0d1BsM2M3RlFVdjNBNUIxeGM4OUxYckx0NXBLRnRpR0dwS2NSSjZ4c1JZLW9KdEhD?oc=5",
-   "date": "2026-12-22T11:09:15+00:00"
-  },
-  {
    "title": "The Ultimate Claude Model Comparison: Claude 4 to Fable 5.2",
    "site": "Fello AI",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mWjlfRXNYLV81SWtXV09lOVhpelBOTTlBbmtnNTdDQnd5Wmw2OXIyRDVZVm1aRFlVVDU3TVZOVGJrczl0VmVRN3R6UnZtWC1aYWkxSW5OUnJ3bWVEc084YUcycw?oc=5",
    "date": "2026-12-19T08:00:00+00:00"
+  },
+  {
+   "title": "Claude Opus 5.6 and Sonnet 5.6 Just Released: What Got Better and Worse",
+   "site": "Medium",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2t4N29zNmJuUWlGYThGalJnYUc2SU1GeThnb1RVanpNUmpGcGlseHhuSjlPRE16ekhSbkg0S2M2dE84cnRuY0ZaTmVJVnU1LXRERldJRm9LZmt0MEpOMFM2dnA5OE5YY1Jja1ZjVjlTVHZmYmZ6cUhOUy01Ql9zZTNqVWpOalp3ZmZMN28wc0xFdFh0d1BsM2M3RlFVdjNBNUIxeGM4OUxYckx0NXBLRnRpR0dwS2NSSjZ4c1JZLW9KdEhD?oc=5",
+   "date": "2026-12-22T11:09:15+00:00"
   }
  ],
  "discuss": [],
@@ -20,14 +20,14 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1192360,
-   "likes": 585,
+   "downloads": 1202964,
+   "likes": 586,
    "task": "image-text-to-text"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-23T01:29:28+00:00",
+ "at": "2026-12-23T14:09:04+00:00",
  "q": "Single Model 7 beats 30 Mythos-5.2 or 100 Opus-5.5 agents",
  "errors": []
 }

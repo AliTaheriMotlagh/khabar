@@ -14,15 +14,15 @@
   {
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 282,
+   "downloads": 300,
    "likes": 4,
    "task": "text-generation"
   },
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1192360,
-   "likes": 585,
+   "downloads": 1202964,
+   "likes": 586,
    "task": "image-text-to-text"
   }
  ],
@@ -36,9 +36,11 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T01:29:29+00:00",
+ "at": "2026-12-23T14:09:06+00:00",
  "q": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in",
- "errors": [],
+ "errors": [
+  "coverage"
+ ],
  "brief": {
   "background": "بلندر یک نرم‌افزار آزاد و متن‌باز است که برای طراحی گرافیک رایانه‌ای سه‌بعدی، تولید پویانمایی، جلوه‌های بصری و ساخت بازی‌های ویدئویی مورد استفاده قرار می‌گیرد.",
   "questions": [
