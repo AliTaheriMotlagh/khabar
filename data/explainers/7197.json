@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "e3fe71de0ef8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "۴ میلیارد پارامتر",
+     "at": "۴"
+    },
+    {
+     "kind": "stamp",
+     "text": "ترفند جالب",
+     "tone": "ok",
+     "at": "جالب"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مرور جواب‌ها",
+     "sub": "چند بار",
+     "icon": "clock",
+     "at": "مرور"
+    },
+    {
+     "kind": "box",
+     "text": "دور محاسبه",
+     "sub": "بیشتر شدن",
+     "icon": "clock",
+     "tone": "accent",
+     "at": "دور"
+    },
+    {
+     "kind": "box",
+     "text": "دقت بالا",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "دقت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بیشتر"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "بالا"
+    }
+   ]
+  }
+ ]
+}
