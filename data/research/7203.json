@@ -1,0 +1,36 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T14:31:10+00:00",
+ "q": "Opus 5.6 Turns Normal iPad Into Vision Pro With Zero Extra Hardware",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "مدل Opus 5.6 دقیقاً چه قابلیت‌هایی دارد که ادعای تبدیل آیپد به ویژن پرو را توجیه کند؟",
+    "search": "Anthropic Opus 5.6 features capabilities"
+   },
+   {
+    "q": "آیا مدل‌های جدید آنتروپیک قابلیت پردازش تصویر پیشرفته برای شبیه‌سازی واقعیت مجازی دارند؟",
+    "search": "Anthropic Opus 5.6 vision capabilities"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c9e224f5cc04"
+ }
+}
