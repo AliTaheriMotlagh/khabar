@@ -74,5 +74,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-23T02:17:27+00:00"
+ "updated": "2026-12-23T02:17:27+00:00",
+ "ai": {
+  "title": "OpenAI قابلیت Skydive را برای کنترل دستگاه‌ها با دستورات صوتی و متنی عرضه کرد",
+  "short": "Skydive در OpenAI",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c8d360e2aaed",
+  "en": {
+   "title": "Skydive AI lets users drive and control machines via ChatGPT",
+   "short": "Skydive AI controls machines via ChatGPT",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "552e16d5946f"
+  }
+ }
 }
