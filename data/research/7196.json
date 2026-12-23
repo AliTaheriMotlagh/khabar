@@ -19,31 +19,55 @@
    "date": "2026-12-23T00:28:00+00:00"
   },
   {
+   "title": "Nvidia chips 'found in Iranian drones' used to attack US troops",
+   "site": "The National",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDNvUHgxMFUzeld6RV9FdTN2dnd6Ymx5RjdxM09YRXZHOURuRlpUandKanpCUHBaTllNaWdkQXFhMC1NUldhdFdwOUdQdzMxZXB0ckJVR1R3eHBPVl9sOHk5blRuNHVKdTNtV0dDQjdjSkd6THhGekxyRjFoRVVjd2lZVlktRXFxNEw5c09MeXhtUW9CQW1kY1FDS0QtNWJjb3VWOFFEeG4zaWNMc3ROcmxKQmlhZw?oc=5",
+   "date": "2026-12-23T05:24:00+00:00"
+  },
+  {
+   "title": "Nvidia Chips Found In Iranian Drones, NYT Reports",
+   "site": "Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Qa0s4enFMbWVDSGc2ZFkxZlJNcVo0T1ZyUkxIRWVlZ3NWSHF6SU1TbjdrOXI5MVc2b0ZXbHp1TXNCZGtObEJzVzhidEIySUVqRUw4UTVR?oc=5",
+   "date": "2026-12-23T04:16:49+00:00"
+  },
+  {
    "title": "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report",
    "site": "Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdl9VNEZZV0w5OFY0MDZWemJ3WUpFaDZhQ3Z1QThkX0NkMUtZUldCN1EyNXg3YzFjZDJBVFZUWTUza0k2WVdNR0xkb0lmS2pQZXRDTGxlQk9qcmFUN245ZkJONjNScmxvX2JpejBYVjY1TWlCTXFIeE1RTGphb2UwemZOTGo2d1R0OUgwa2wtd2VjVlQyTkY2eG5jOHljRFNjNWU0THlETjJiOUFmaGM4cE5kQlN1QQ?oc=5",
    "date": "2026-12-22T21:53:34+00:00"
-  },
-  {
-   "title": "Nvidia Jetson Chips Found in Iranian Drones Striking US Forces",
-   "site": "AI Weekly",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbDg0V2Y3X1hBQTAxN2lUbjRscTdJMzc5blFJWnVLaVJyMkJhSjlhNEhXLWNsSDBJMVRzQ0NvUThpazFnVDZEWGxSeS1uSWUxQlpWRDB6NHlsY2ZTSldBbm0yVEJaOUNNZ3M2T0VWM3F2WXdDWnFDdGhWQzA0QWpzQ1FvMW9pNGlMR0ZNeTNyUHNfaEE?oc=5",
-   "date": "2026-12-22T22:59:22+00:00"
-  },
-  {
-   "title": "Nvidia chips found in Iranian drones used to attack US forces",
-   "site": "Ynetnews",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLTDJjVlVnN2sxWmVZVmsyQkI1ZFpYMi1NYlRkaHJVWGhwaGg1aFVIVWVZMl9iQ2ZTOGZXMjVZUHNzdkowVVduZmRhRmJrS2RqRDlIX3BWc0lhY3dUZ2k4TW14akFEQThYYVpXdw?oc=5",
-   "date": "2026-12-23T01:14:31+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-23T03:03:14+00:00",
+ "at": "2026-12-23T11:24:52+00:00",
  "q": "Nvidia chips were found this year in Iranian drones that were used to attack",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا کالیفرنیا قرار دارد.",
+  "questions": [
+   {
+    "q": "چگونه تراشه‌های انویدیا به پهپادهای ایرانی نفوذ کرده‌اند؟",
+    "search": "how Nvidia chips smuggled into Iranian drones"
+   },
+   {
+    "q": "آیا این موضوع باعث تحریم‌های جدیدی برای انویدیا می‌شود؟",
+    "search": "Nvidia sanctions new drone smuggling"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "d473d2dc5f66"
+ }
 }

@@ -1,12 +1,53 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Claude can now turn artifacts into semi-independent Mac apps",
+   "site": "AppleInsider",
+   "url": "https://appleinsider.com/articles/26/11/24/claude-can-now-turn-artifacts-into-semi-independent-mac-apps",
+   "date": "2026-11-24T13:27:00+00:00"
+  },
+  {
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "site": "TechCrunch on MSN",
+   "url": "https://www.msn.com/en-us/news/other/claude-s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/ar-AA2jdnBt",
+   "date": "2026-12-09T11:00:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-23T01:29:05+00:00",
+ "at": "2026-12-23T11:28:20+00:00",
  "q": "Users can now use camera and microphone in artifacts",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا استفاده از دوربین و میکروفون در آرتیفکت‌ها امنیت حریم خصوصی را به خطر می‌اندازد؟",
+    "search": "Claude artifacts camera microphone privacy security"
+   },
+   {
+    "q": "چه محدودیت‌هایی برای استفاده از این قابلیت در پلن‌های سازمانی وجود دارد؟",
+    "search": "Claude artifacts camera microphone enterprise limitations"
+   },
+   {
+    "q": "آیا این قابلیت روی اپلیکیشن‌های موبایل کلود نیز فعال خواهد شد؟",
+    "search": "Claude artifacts camera microphone mobile app availability"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4623cbbe7beb"
+ }
 }

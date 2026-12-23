@@ -1,12 +1,5 @@
 {
- "coverage": [
-  {
-   "title": "NVIDIA Dory Uses Looped Layers to Scale Inference Compute",
-   "site": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/nvidia-dory-looped-transformer/",
-   "date": "2026-11-03T04:43:00+00:00"
-  }
- ],
+ "coverage": [],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -15,14 +8,14 @@
    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
    "downloads": 2,
-   "likes": 32,
+   "likes": 46,
    "task": "text-generation"
   },
   {
    "id": "Qwen/Qwen3.6-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-   "downloads": 3217147,
-   "likes": 3268,
+   "downloads": 3190030,
+   "likes": 3267,
    "task": "image-text-to-text"
   }
  ],
@@ -43,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T03:00:46+00:00",
+ "at": "2026-12-23T11:24:50+00:00",
  "q": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B a looped language model whose accuracy improves with inference compute allowing",
  "errors": [],
  "brief": {

@@ -3,10 +3,46 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "LoyalAI/Loyal-Puli-30B",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+   "downloads": 0,
+   "likes": 53,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-23T01:55:21+00:00",
+ "at": "2026-12-23T11:26:51+00:00",
  "q": "Loyal releases 6.9 GB Puli 30B ternary model for local AI",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "تیم Loyal مدل «Loyal Puli 30B» را به عنوان نسخه‌ای فشرده از Muse Glimmer 1.5 متا منتشر کرده که با استفاده از کوانتیزاسیون با سه مقدار، حجم آن را به ۶.۹ گیگابایت رسانده تا روی مک‌بوک‌ها اجرا شود.",
+  "questions": [
+   {
+    "q": "آیا محدودیت‌های لایسنس این مدل برای شرکت‌هایی مثل آنتروپیک و کلود تا پایان سال ۲۰۲۶ هم ادامه دارد؟",
+    "search": "Loyal Puli 30B license restrictions update 2026"
+   },
+   {
+    "q": "عملکرد این مدل در مقایسه با نسخه اصلی Muse Glimmer 1.5 در وظایف پیچیده چقدر افت داشته است؟",
+    "search": "Loyal Puli 30B vs Muse Glimmer 1.5 performance drop"
+   },
+   {
+    "q": "آیا تیم Loyal برنامه‌ای برای توسعه نسخه‌های بزرگتر یا پشتیبانی از سخت‌افزارهای غیر از مک دارد؟",
+    "search": "Loyal AI future roadmap models beyond Puli 30B"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "fe5482c6e406"
+ }
 }

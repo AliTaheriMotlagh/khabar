@@ -1,12 +1,47 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Hugging Face Launches Local LLM Leaderboard Preview",
+   "site": "Emergent",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n?oc=5",
+   "date": "2026-12-23T09:10:39+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-23T01:55:20+00:00",
+ "at": "2026-12-23T11:26:11+00:00",
  "q": "Hugging Face launches Local LLM Leaderboard with 12 000 GPU hours",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "هاگینگ‌فیس یک شرکت آمریکایی است که ابزارهای محاسباتی برای توسعه برنامه‌های مبتنی بر یادگیری ماشین ارائه می‌دهد. این شرکت اخیراً یک جدول رده‌بندی جدید برای مقایسه مدل‌های هوش مصنوعی بهینه‌سازی شده برای اجرا روی سیستم‌های شخصی راه‌اندازی کرده است.",
+  "questions": [
+   {
+    "q": "معیارهای دقیق مقایسه در این جدول رده‌بندی چیست؟",
+    "search": "Hugging Face Local LLM leaderboard criteria"
+   },
+   {
+    "q": "چگونه می‌توان مدل‌های این جدول را بر اساس سخت‌افزار فیلتر کرد؟",
+    "search": "filter Hugging Face local LLM by hardware"
+   },
+   {
+    "q": "آیا این جدول شامل مدل‌های زبانی بزرگ غیرکوانت شده نیز می‌شود؟",
+    "search": "Hugging Face leaderboard quantized vs full models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "58e4ed609660"
+ }
 }

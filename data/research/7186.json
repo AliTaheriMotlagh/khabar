@@ -7,22 +7,22 @@
    "date": "2026-12-17T03:46:38+00:00"
   },
   {
-   "title": "LZ Sees Surprising Result in Search for Dark Matter",
-   "site": "Department of Energy (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjlNM3F4QVh6eVM1UVZhV0RlU3pKR0FDbTB1R0hWaDZGOVNiclN4T1MtaVplbFFselVXMDdQeFFNLVZsaUxRWXVnT3E4Y29yQ2hBTnBnNE5BTjNKSFhvTXhjanZpUGtnb2ZSdnctbVB5M013cjFvb1NkZnB4RTR6Y0E2SjdRVEhZY1d3aw?oc=5",
-   "date": "2026-12-19T15:08:34+00:00"
-  },
-  {
-   "title": "A mystery particle? Hidden black holes? Five theories of dark matter",
-   "site": "Aeon",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcTc0MHhYblhZdWdtdE1leHEwYkJySTBpUE41NHRBbF9NeFV4bVZqbDdEcHdpV2F0UGVwb252TjlvalJja1JUempUUWpxVmdXS1d6bWNWRTM2dS1ucm92Q0tIaDl3WWgxZnZ5eVF2OE9DZU1kaDJka01EY3lBajhmdDJ4NTdFa3NMT1dmV3Mxd2R0bUk?oc=5",
-   "date": "2026-12-17T11:01:00+00:00"
+   "title": "The strongest evidence against dark matter just evaporated",
+   "site": "Big Think",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2JhRXlzWDFlOGJfdTdSUGRDSDh5RWF4SGRGNWxFQUxNSkZpX3NLaDB0RDhlQm1nNGxXUUpITXI1d1Z1eWZxWjhKNHVjVUF0Rlp4MUppVGk3YXotR1RRN2x5MlRPQUQxRUE2VUxpYjdvOXZnYnlUQ0FsUUNQNXBvX3hOMHlYYWs?oc=5",
+   "date": "2026-12-23T07:00:00+00:00"
   },
   {
    "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
    "site": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0N3aExWbzYyWUg3Vm83Ym1zRlNoNFNsY2dfUWVuaGJIeVpiNlUyamhkZHIwal96N1VTbTlONnhEdDllSE5Jc2ZDeGpnVDVybjZWbEszZzVKMzcwRkxDM1NoT0NXS25iREhjUm5NZXUtU1I1aEc0WHk2OEFTSkIwU2Q1NjFPN0lXc3U3ajdn?oc=5",
    "date": "2026-12-21T10:00:21+00:00"
+  },
+  {
+   "title": "A mystery particle? Hidden black holes? Five theories of dark matter",
+   "site": "Aeon",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcTc0MHhYblhZdWdtdE1leHEwYkJySTBpUE41NHRBbF9NeFV4bVZqbDdEcHdpV2F0UGVwb252TjlvalJja1JUempUUWpxVmdXS1d6bWNWRTM2dS1ucm92Q0tIaDl3WWgxZnZ5eVF2OE9DZU1kaDJka01EY3lBajhmdDJ4NTdFa3NMT1dmV3Mxd2R0bUk?oc=5",
+   "date": "2026-12-17T11:01:00+00:00"
   },
   {
    "title": "A Dark Matter Detector Has Picked Up a Mysterious Signal Physicists Can't Explain",
@@ -41,9 +41,37 @@
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2026-12-23T01:29:04+00:00",
+ "at": "2026-12-23T11:27:43+00:00",
  "q": "Dark matter makes up most of the matter in the universe yet we don",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آکسیون چیست و چرا به عنوان ماده تاریک در نظر گرفته می‌شود؟",
+    "search": "axion particle dark matter hypothesis"
+   },
+   {
+    "q": "نقش دقیق کد متن‌باز کلود در طراحی آشکارساز چیست؟",
+    "search": "Claude open source code particle detector design"
+   },
+   {
+    "q": "آزمایش کشف آکسیون در دانشگاه برکلی چه زمانی آغاز می‌شود؟",
+    "search": "Berkeley axion experiment 2027 timeline"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "371d22ebe3b7"
+ }
 }
