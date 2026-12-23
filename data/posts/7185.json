@@ -46,5 +46,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-23T01:10:34+00:00"
+ "updated": "2026-12-23T01:10:34+00:00",
+ "ai": {
+  "title": "کلود قابلیت دوربین و میکروفون را به آرتیفکت‌ها اضافه کرد",
+  "short": "دوربین و میکروفون در آرتیفکت‌ها",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "72c550d7c320",
+  "en": {
+   "title": "Users can now use camera and microphone in artifacts",
+   "short": "Camera and microphone now available in artifacts",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5cb69aef1bca"
+  }
+ }
 }
