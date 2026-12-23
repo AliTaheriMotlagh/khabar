@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "0bf08625b86a",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-Ada",
+     "tone": "accent",
+     "at": "GPT-Ada"
+    },
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "icon": "company",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "انیمیشن سه‌بعدی",
+     "tone": "ok",
+     "at": "انیمیشن"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کدنویسی",
+     "icon": "code",
+     "at": "کدنویسی"
+    },
+    {
+     "kind": "box",
+     "text": "ابزارهای سه‌بعدی",
+     "icon": "model",
+     "at": "ابزارها"
+    },
+    {
+     "kind": "box",
+     "text": "انیمیشن ویرایش‌پذیر",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "انیمیشن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "می‌سازه"
+    }
+   ]
+  }
+ ]
+}
