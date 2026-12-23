@@ -87,5 +87,21 @@
    "صدا و موسیقی"
   ]
  },
- "updated": "2026-12-23T03:50:30+00:00"
+ "updated": "2026-12-23T03:50:30+00:00",
+ "ai": {
+  "title": "ویویکس مدل A1.2 را با کاراکترهای سه‌بعدی و تعاملی معرفی کرد",
+  "short": "ویویکس مدل A1.2",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "48445c38ca4a",
+  "en": {
+   "title": "Vivix launches private beta for interactive AI character model A1.2",
+   "short": "Vivix launches private beta for A1.2",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c1ff30f528f5"
+  }
+ }
 }
