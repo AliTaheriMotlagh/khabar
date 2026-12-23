@@ -62,5 +62,23 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-23T13:46:29+00:00"
+ "updated": "2026-12-23T13:46:29+00:00",
+ "ai": {
+  "title": "کاشت تحریک‌کننده نخاع به ۴۷ بیمار فلج کمک کرد تا مفاصل پا را حرکت دهند",
+  "short": "تحریک نخاع و فلج",
+  "topics": [
+   "سلامت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "89bd0a51b61c",
+  "en": {
+   "title": "Implant Restores Movement in 47 Patients With Severe Spinal Injuries",
+   "short": "Implant restores movement in 47 patients",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0e5f1f71577f"
+  }
+ }
 }

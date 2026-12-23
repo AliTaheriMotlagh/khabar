@@ -72,5 +72,25 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-23T13:46:30+00:00"
+ "updated": "2026-12-23T13:46:30+00:00",
+ "ai": {
+  "title": "مدیران امنیت برای جایگزینی رمزنگاری تا نیمه اول ۲۰۲۷ آماده می‌شوند",
+  "short": "رمزنگاری تا ۲۰۲۷",
+  "topics": [
+   "امنیت",
+   "آنتروپیک",
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0ea8a2fbae52",
+  "en": {
+   "title": "Security leaders prepare to replace encryption within six months",
+   "short": "AI breakthroughs cut encryption survival clock",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "fe83e88dd49c"
+  }
+ }
 }
