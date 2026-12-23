@@ -6,7 +6,9 @@
 // shows the voice's state too. Below the downloadable voices, three more ways («راه‌های دیگر»): any voice of the device
 // by name, a speech service the reader connects with their own key (src/scripts/tts-remote.ts), and a model file of
 // their own (src/scripts/voice.ts, `saveCustomVoice`).
-import { $, $$, esc, fmtNum, store, toast } from './core';
+import { $, $$, esc, fmtNum, isEn, store, toast } from './core';
+import { player } from './listen';
+import { listenEn } from './en-listen';
 import { chosenDeviceVoice, deviceVoices, hasPersianVoice, persianVoice, systemVoice } from './speech';
 import { REMOTE_DEFAULTS, REMOTE_KINDS, remoteAudio, remoteConfig, remoteMissing, setRemoteConfig, type Remote, type RemoteKind } from './tts-remote';
 import {
@@ -41,13 +43,15 @@ let progress: { id: string; loaded: number; total: number } | null = null;
 const errors = new Map<string, string>(); // the last failed download's message, by family
 const mb = (n: number) => fmtNum(Math.round(n / 1e6));
 
-/** "Listen" makes sense here: there is a Persian voice, or one can be downloaded. */
+/** "Listen" makes sense here: there is a voice for this page's language, or one can be downloaded. */
 export async function canListen() {
+  if (isEn()) return (await player().english()) !== 'none';
   return (await persianVoice()) !== null || voiceSupported();
 }
 
 /** For the tap on a "listen" button: plays at once when there is a voice, otherwise offers the download first. */
 export function listenOr(play: () => void) {
+  if (isEn()) return listenEn(player().voiceEn, play);
   if (hasPersianVoice() || !dlg) return play();
   openVoice(play);
 }

@@ -5,7 +5,7 @@
 // waits for the connection instead of using up its addresses. When all failed, the whole list is tried once more,
 // then the item falls back: a gallery shows "not loaded" with retry + a link to the post, a cover drops out, and small
 // decorative images (avatars, thumbnails) turn into a neutral icon instead of a broken-image glyph.
-import { $$, esc } from './core';
+import { $$, L, esc } from './core';
 
 const RETRY_MS = 2500;
 /** An image that hasn't arrived this long after it started loading is treated as failed (a video: twice as long). */
@@ -116,15 +116,15 @@ export function showImage(el: HTMLImageElement, src: string, alt = '') {
 
 function gone(fig: Element, el: MediaEl, href: string) {
   originals.set(fig, [...fig.childNodes]);
-  const where = /^https:\/\/t\.me\//.test(href) ? 'دیدن در تلگرام' : 'دیدن در منبع';
+  const where = /^https:\/\/t\.me\//.test(href) ? L('دیدن در تلگرام', 'See it on Telegram') : L('دیدن در منبع', 'See it at the source');
   const box = document.createElement('div');
   box.className = 'media-gone';
   // A video that won't play here still shows its picture (the poster comes through the image proxy).
   const poster = el instanceof HTMLVideoElement ? el.getAttribute('poster') : null;
   if (poster) box.style.setProperty('--poster', `url("${poster.replace(/["\\]/g, '')}")`);
   box.innerHTML = `<img src="${PLACEHOLDER}" alt="" width="28" height="28">
-    <span>${el instanceof HTMLVideoElement ? 'ویدیو با این اتصال باز نشد' : 'تصویر بارگذاری نشد'}</span>
-    <span class="mg-actions"><button type="button" data-media-retry>تلاش دوباره</button><a href="${esc(href)}" target="_blank" rel="noopener">${where}</a></span>`;
+    <span>${el instanceof HTMLVideoElement ? L('ویدیو با این اتصال باز نشد', 'The video didn’t open on this connection') : L('تصویر بارگذاری نشد', 'The picture didn’t load')}</span>
+    <span class="mg-actions"><button type="button" data-media-retry>${L('تلاش دوباره', 'Try again')}</button><a href="${esc(href)}" target="_blank" rel="noopener">${where}</a></span>`;
   fig.replaceChildren(box);
 }
 

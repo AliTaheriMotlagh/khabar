@@ -6,9 +6,11 @@ import EnTimeline from '../../components/EnTimeline.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import Icon from '../../components/Icon.astro';
 import Masthead from '../../components/Masthead.astro';
+import TodayPlaylist from '../../components/TodayPlaylist.astro';
 import { url } from '../../lib/posts';
 import { frontEn } from '../../lib/front';
 import { EN, EN_PAGE_SIZE, enDigest, enListLd, enTopicHref, enTopics, getEn } from '../../lib/en';
+import { enLine } from '../../lib/en-lines';
 
 const all = getEn();
 const first = all.slice(0, EN_PAGE_SIZE);
@@ -17,12 +19,14 @@ const lead = front.leadPost;
 const rest = first.filter((e) => e !== lead);
 const next = all.length > EN_PAGE_SIZE ? url('en/page/2/') : null;
 const digest = enDigest();
-const items = digest?.items.slice(0, 6) ?? [];
+const items = digest?.items ?? [];
+// What «Listen» on it reads: line 0 says what it is, then a line per item (src/scripts/reader.ts initBrief).
+const briefLines = digest ? [enLine(digest.id, 0, `The last 24 hours, ${items.length} ${items.length === 1 ? 'story' : 'stories'}.`), ...items.map((i, k) => enLine(digest.id, k + 1, i.text))] : [];
 const topics = enTopics().slice(0, 10);
 ---
 <Base lang="en" alternates={{ fa: url() }} image={lead?.post.cover?.src} jsonLd={enListLd(`${EN.name} — ${EN.tagline}`, 'en/', first, true)} next={next}>
   <div class="container home">
-    <Masthead lang="en" lead={front.lead} top={front.top} />
+    <Masthead lang="en" lead={front.lead} top={front.top}><TodayPlaylist lang="en" /></Masthead>
     <div class="layout home-layout">
       <div class="col-main">
         {
@@ -31,7 +35,7 @@ const topics = enTopics().slice(0, 10);
               <summary class="brief-sum">
                 <span class="brief-icon" aria-hidden="true"><Icon name="bolt" /></span>
                 <span class="brief-sum-text">
-                  <b id="brief-title">The last 24 hours <small>· {digest.items.length} stories · <time datetime={digest.date} data-f="rel"></time></small></b>
+                  <b id="brief-title">The last 24 hours <small>· {items.length} {items.length === 1 ? 'story' : 'stories'} · <time datetime={digest.date} data-f="rel"></time></small></b>
                   <span class="brief-first">{items[0].text}</span>
                 </span>
                 <span class="chev" aria-hidden="true"></span>
@@ -42,6 +46,11 @@ const topics = enTopics().slice(0, 10);
                     <li>{i.href ? <a href={i.href}>{i.text}</a> : <span>{i.text}</span>}</li>
                   ))}
                 </ol>
+                <div class="brief-acts">
+                  <button class="btn sm primary listen" type="button" data-brief-listen data-lines={JSON.stringify(briefLines)} aria-pressed="false" hidden>
+                    <Icon name="volume" class="when-idle" /><Icon name="pause" class="when-playing" /><span data-listen-label>Listen</span>
+                  </button>
+                </div>
               </div>
             </details>
           )

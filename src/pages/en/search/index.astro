@@ -1,16 +1,53 @@
 ---
-// English search is the explorer (English pages skip Pagefind: the file budget): /en/search/?q=… forwards there, the
-// query kept. Not indexed (the sitemap leaves out /search/ pages too).
+// English search (src/scripts/en-search.ts, src/lib/search.ts): every English story by its headline, names and text,
+// with an answer on top for a word of the glossary, a name, a topic, an episode or a page of the site. All in the
+// reader's browser: nothing they type is sent anywhere. Not indexed, like any page of results.
 import Base from '../../../layouts/Base.astro';
+import Icon from '../../../components/Icon.astro';
 import { url } from '../../../lib/posts';
-const to = url('en/investigate/');
+import { enTopicHref, enTopics, getEn } from '../../../lib/en';
+import { SITE } from '../../../site';
+const topics = enTopics().slice(0, 12);
 ---
-<Base lang="en" title="Search" noindex alternates={{ fa: url('search/') }} description="Search every English story: the explorer finds any company, person, model, topic or words.">
-  <meta slot="head" http-equiv="refresh" content={`0; url=${to}`} />
-  <div class="container narrow">
-    <header class="page-head"><h1>Search</h1><p>Search lives in the <a href={to}>news explorer</a>: type any company, person, model, topic or words.</p></header>
+<Base lang="en" title="Search" noindex alternates={{ fa: url('search/') }} description="Search every English story by any word, company, person, model or topic.">
+  <div class="container narrow sr-page" data-sr>
+    <header class="page-head"><h1><Icon name="search" /> Search</h1><p>{getEn().length.toLocaleString('en-US')} stories, the glossary, videos and more.</p></header>
+    <form class="gl-search" role="search" action={url('en/search/')} data-sr-form hidden>
+      <label class="sr-only" for="sr-q">Search the news</label>
+      <input id="sr-q" type="search" name="q" data-sr-q placeholder="A company, model, person or any words" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
+    </form>
+    <p class="sr-status muted" data-sr-status role="status"></p>
+    <div data-sr-start>
+      <section data-sr-recent hidden>
+        <h2 class="section-title">Your recent searches <button class="linklike" type="button" data-sr-forget>Clear</button></h2>
+        <ul class="gl-start" data-sr-recent-list></ul>
+      </section>
+      <section data-sr-hot hidden>
+        <h2 class="section-title">In the news this week</h2>
+        <ul class="gl-start" data-sr-hot-list></ul>
+      </section>
+      <section>
+        <h2 class="section-title">Topics</h2>
+        <ul class="gl-start">{topics.map((t) => <li><a class="chip" href={enTopicHref(t.slug)}>{t.en} <small>{t.count}</small></a></li>)}</ul>
+      </section>
+      <p class="muted sr-tips" data-sr-tips hidden>Put words in “quotes” to find them exactly as written, or a minus before a word to leave it out: <button class="linklike" type="button" data-sr-try="openai -musk">openai -musk</button></p>
+    </div>
+    <div data-sr-out hidden>
+      <div class="sr-answers" data-sr-answers></div>
+      <div class="sr-filters" data-sr-filters role="group" aria-label="Narrow the results"></div>
+      <ol class="sr-list" data-sr-list></ol>
+      <p class="pager-nav"><button class="btn primary" type="button" data-sr-more hidden>More results</button></p>
+    </div>
+    <noscript>
+      <form class="gl-search" action="https://www.google.com/search" method="get" role="search">
+        <input type="hidden" name="sitesearch" value={`${new URL(SITE.url).host}/en`} />
+        <input type="search" name="q" aria-label="Search the news" placeholder="Search with Google" /><button class="btn primary">Search</button>
+      </form>
+      <p>Search here needs JavaScript. The form above asks Google; the <a href={url('en/topics/')}>topics</a> and the <a href={url('en/archive/')}>archive</a> work without it.</p>
+    </noscript>
   </div>
-  <script is:inline define:vars={{ to }}>
-    location.replace(to + location.search + location.hash);
-  </script>
 </Base>
+<script>
+  import { initEnSearch } from '../../../scripts/en-search';
+  initEnSearch();
+</script>

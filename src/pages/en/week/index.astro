@@ -1,6 +1,6 @@
 ---
 // The week's most read, English (src/scripts/week.ts): the stories of /week/ that have an English page, by their English
-// headline. The model's weekly recap and the read-aloud queue are Persian, so they stay on /week/.
+// headline, to read or to hear one after another. The model's weekly recap is Persian, so it stays on /week/.
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import { url } from '../../../lib/posts';
@@ -9,6 +9,17 @@ import { EN } from '../../../lib/en';
 <Base lang="en" title="Most read this week" alternates={{ fa: url('week/') }} description={`The stories on ${EN.name} that the most readers opened in the last seven days.`}>
   <div class="container narrow">
     <header class="page-head"><div><h1><Icon name="trending" /> Most read this week</h1><p>The stories most readers opened in the last seven days; each reader counts once.</p></div></header>
+    <section class="playlist" data-wk-listen hidden aria-labelledby="wk-listen-title">
+      <button class="pl-play" type="button" data-wk-play aria-describedby="wk-listen-meta">
+        <Icon name="headphones" class="when-idle" />
+        <Icon name="pause" class="when-playing" />
+        <span class="sr-only" data-wk-label>Play</span>
+      </button>
+      <div class="pl-text">
+        <b id="wk-listen-title">Listen to the week's most read</b>
+        <small id="wk-listen-meta" data-wk-meta></small>
+      </div>
+    </section>
     <ol class="wk-list" data-wk-list aria-busy="true">
       {Array.from({ length: 4 }, () => <li class="wk-item skeleton" aria-hidden="true"></li>)}
     </ol>

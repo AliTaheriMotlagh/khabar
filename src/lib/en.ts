@@ -25,6 +25,9 @@ export const STATUS_EN: Record<string, { label: string; title: string; cls: stri
   'گزارش': { label: 'Reported', title: 'Reported by a newsroom or analyst; the maker has not said it yet', cls: 'is-report' },
   'شایعه': { label: 'Unconfirmed', title: 'A leak or a claim nobody has officially confirmed yet', cls: 'is-rumor' },
 };
+const PUBLISHER_EN: Record<string, string> = { 'BBC فارسی': 'BBC Persian', 'ایسنا': 'ISNA', 'ایرنا': 'IRNA', 'زومیت': 'Zoomit', 'دیجیاتو': 'Digiato' };
+/** A publisher as an English page names it (src/lib/source.ts names Iranian ones in Persian). */
+export const publisherEn = (name: string) => PUBLISHER_EN[name] ?? name;
 export const enTopic = (fa: string) => (TOPIC_EN[fa] ? { fa, en: TOPIC_EN[fa][0], slug: TOPIC_EN[fa][1] } : null);
 export const enTopicHref = (slug: string) => url(`en/topic/${slug}/`);
 
@@ -112,7 +115,7 @@ function shapeEn(p: Post, sharedTitles?: Set<string>): EnPost | null {
   const title = (ai && !ai.failed && ai.title) || pageTitle || headline(body);
   const quoteText = tweet?.quote?.text ? clean(tweet.quote.text) : '';
   const author = tweet?.author;
-  const publisher = tweet ? publisherOf(page?.url ?? '') || 'X' : publisherOf(page?.url ?? p.preview?.url ?? '') || p.preview?.site || '';
+  const publisher = publisherEn(tweet ? publisherOf(page?.url ?? '') || 'X' : publisherOf(page?.url ?? p.preview?.url ?? '') || p.preview?.site || '');
   const by = author?.name ? `${author.name}${author.handle ? ` (@${author.handle.replace(/^@/, '')})` : ''}` : publisher;
   const rest = body.join(' ');
   const at = rest.indexOf(title.replace(/…$/, ''));

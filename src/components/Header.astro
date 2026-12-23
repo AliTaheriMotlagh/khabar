@@ -42,8 +42,8 @@ const nav = [
       {navEn.map((n) => <a href={n.href} aria-current={hereEn(n.href)}>{n.label}</a>)}
     </nav>
     <div class="tools">
-      <a class="lang-switch" href={switchHref ?? url()} hreflang="fa" lang="fa" data-lang-switch="fa" title="نسخه‌ی فارسی">فا</a>
-      <a class="icon-btn" href={url('en/investigate/')} aria-label="Search" title="Search (/)"><Icon name="search" /></a>
+      <a class="lang-switch" href={switchHref ?? url()} hreflang="fa" data-lang-switch="fa" title="Persian edition" aria-label="Persian edition">FA</a>
+      <a class="icon-btn" href={url('en/search/')} aria-label="Search" title="Search (/)"><Icon name="search" /></a>
       <button class="icon-btn hide-sm" type="button" data-theme-toggle aria-label="Light / dark" title="Light / dark (t)">
         <Icon name="moon" class="if-light" /><Icon name="sun" class="if-dark" />
       </button>
@@ -87,7 +87,7 @@ const nav = [
 <nav class="tabbar" aria-label="Bottom">
   <a href={homeEn} aria-current={hereEn(homeEn)}><Icon name="home" /><span>Home</span></a>
   <a href={url('en/topics/')} aria-current={hereEn(url('en/topics/'))}><Icon name="hash" /><span>Topics</span></a>
-  <a class="tab-today" href={url('en/investigate/')} aria-current={hereEn(url('en/investigate/'))}><Icon name="search" /><span>Investigate</span></a>
+  <a class="tab-today" href={url('en/search/')} aria-current={hereEn(url('en/search/'))}><Icon name="search" /><span>Search</span></a>
   <a href={url('en/archive/')} aria-current={hereEn(url('en/archive/'))}><Icon name="calendar" /><span>Archive</span></a>
   <a href={url('en/saved/')} aria-current={hereEn(url('en/saved/'))}><Icon name="bookmark" /><span>Saved</span></a>
 </nav>

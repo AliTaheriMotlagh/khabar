@@ -81,31 +81,31 @@ const switchHref = en ? alternates.fa ?? url() : alternates.en ?? url('en/');
 const org = {
   '@type': 'NewsMediaOrganization',
   '@id': `${SITE.url}/#org`,
-  name: SITE.name,
-  alternateName: SITE.nameLatin,
+  name: siteName,
+  alternateName: en ? SITE.name : SITE.nameLatin,
   url: abs(''),
   logo: { '@type': 'ImageObject', url: abs('icon-512.png'), width: 512, height: 512 },
   sameAs: [`https://t.me/${SITE.channel}`, SITE.owner.url],
-  founder: { '@type': 'Person', name: SITE.owner.nameLatin, alternateName: SITE.owner.name, url: SITE.owner.url },
+  founder: { '@type': 'Person', name: SITE.owner.nameLatin, ...(!en && { alternateName: SITE.owner.name }), url: SITE.owner.url },
 };
 const ld = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE.url}/#website`,
-    name: SITE.name,
-    alternateName: SITE.nameLatin,
+    name: siteName,
+    alternateName: en ? SITE.name : SITE.nameLatin,
     url: abs(''),
     inLanguage: ['fa-IR', 'en'],
     publisher: { '@id': `${SITE.url}/#org` },
-    potentialAction: { '@type': 'SearchAction', target: `${abs(en ? 'en/investigate/' : 'search/')}?q={query}`, 'query-input': 'required name=query' },
+    potentialAction: { '@type': 'SearchAction', target: `${abs(en ? 'en/search/' : 'search/')}?q={query}`, 'query-input': 'required name=query' },
   },
   { '@context': 'https://schema.org', ...org },
   ...jsonLd,
 ];
 ---
 <!doctype html>
-<html lang={en ? 'en' : 'fa'} dir={en ? 'ltr' : 'rtl'} data-alt-lang={switchHref} data-build-latest={rev.latest} data-build-count={rev.count} data-theme="light" data-view="cards" data-media="show" data-size="m" data-spacing="m" data-focus="off">
+<html lang={en ? 'en' : 'fa'} dir={en ? 'ltr' : 'rtl'} data-alt-lang={switchHref} data-build-latest={rev.latest} data-build-count={rev.count} data-theme="light" data-view="cards" data-media="show" data-size="m" data-spacing="m" data-focus="off" data-terms="normal">
   <head>
     <meta charset="utf-8" />
     <link rel="preload" as="font" type="font/woff2" href={lang === 'en' ? fontEn : fontFa} crossorigin />
@@ -124,11 +124,11 @@ const ld = [
     <meta name="color-scheme" content="light dark" />
     <meta name="author" content={en ? SITE.owner.nameLatin : SITE.owner.name} />
     <meta name="application-name" content={siteName} />
-    <meta name="apple-mobile-web-app-title" content={SITE.name} />
+    <meta name="apple-mobile-web-app-title" content={siteName} />
     <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={url('icon-192.png')} />
-    <link rel="manifest" href={url('manifest.webmanifest')} />
+    <link rel="manifest" href={url(en ? 'en/manifest.webmanifest' : 'manifest.webmanifest')} />
     {feeds.map((f) => <link rel="alternate" type="application/rss+xml" title={f.title} href={url(f.path)} />)}
     <link rel="sitemap" href={url('sitemap-index.xml')} />
     {prev && <link rel="prev" href={absPage(prev)} />}
@@ -177,7 +177,7 @@ const ld = [
         var t = s.theme || 'auto';
         if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         d.dataset.theme = t;
-        ['size', 'spacing', 'focus', 'view', 'media'].forEach(function (k) { if (s[k]) d.dataset[k] = s[k]; });
+        ['size', 'spacing', 'focus', 'view', 'media', 'terms'].forEach(function (k) { if (s[k]) d.dataset[k] = s[k]; });
         // A page opened in the player's shell (src/scripts/listen.ts): the bar of the window that plays is shown instead.
         try { if (window.top !== window && window.frameElement && window.frameElement.hasAttribute('data-shell-frame')) d.dataset.framed = ''; } catch (e) {}
       })();
@@ -195,7 +195,10 @@ const ld = [
     <Footer lang={lang} switchHref={switchHref} />
     {
       en ? (
-        <Settings lang="en" />
+        <>
+          <ListenBar lang="en" />
+          <Settings lang="en" />
+        </>
       ) : (
         <>
           <ListenBar />

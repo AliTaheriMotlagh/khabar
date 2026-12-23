@@ -12,7 +12,7 @@
 // previous one (it's a right-to-left page), swipe sideways for the same, hold to pause, swipe down or Esc to leave.
 import { $, $$, esc, fmtNum, listenPart, store, toast, track } from './core';
 import { wordAt } from './words';
-import { shownAt } from '../lib/lines';
+import { shownAt, spokenLine } from '../lib/lines';
 import { markSeen, unreadTest } from './game';
 import { STORY_SHOW, nextUnseen, pickStories, type StoryOrder, type StoryShow } from '../lib/time';
 import { Speaker, canSpeakPersian, getReady, type Line } from './speech';
@@ -287,7 +287,7 @@ function init(player: HTMLElement) {
     // The reader's «گوش دادن» setting: only the headline, or the first paragraph; otherwise the scene's short read.
     const part = listenPart();
     const head = { text: $('h2', s)?.textContent?.replace(/…$/, '').trim() ?? '', post, i: 0 };
-    if (part === 'title' && head.text) return [head];
+    if (part === 'title' && head.text) return [spokenLine(head)];
     if (part === 'lead' && all.length > 1) return all.slice(0, 1);
     return all;
   }

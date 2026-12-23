@@ -1,7 +1,7 @@
 // Gamification without signup: points, levels, badges and daily streaks live in this browser,
 // plus "what's new since your last visit" — unread new stories stay marked during that visit, until they are read.
 import { SITE } from '../site';
-import { $, $$, BASE, L, esc, fmtNum, getHistory, guest, hue, initial, myName, setMyName, store, toast, type Entry } from './core';
+import { $, $$, BASE, L, esc, fmtNum, getHistory, guest, hue, initial, isEn, myName, setMyName, store, toast, type Entry } from './core';
 
 type Stats = {
   xp: number;
@@ -85,6 +85,8 @@ export function award(action: Action, extra?: { tags?: string[] }) {
   s.badges.push(...fresh.map((b) => b.id));
   save(s);
   const after = level(s.xp);
+  // The points are the Persian site's: kept on an English page, never announced there.
+  if (isEn()) return renderMe();
   if (fresh.length) {
     toast(`${fresh[0].emoji} نشان تازه: «${fresh[0].name}» — ${fresh[0].desc}`, 'reward');
     burst();

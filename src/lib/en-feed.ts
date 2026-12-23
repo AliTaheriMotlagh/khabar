@@ -123,7 +123,7 @@ export async function enVideoFeedResponse() {
       const thumb = feedPicture(v.thumb);
       const page = abs(`en/videos/${v.id}/`);
       const title = videoTitleEn(v.title);
-      const chapters = v.chapters ?? [];
+      const chapters = chaptersEn(v.chapters);
       const story = v.post ? enOf(Number(v.post)) : null;
       return {
         title: clean(title),
@@ -138,4 +138,16 @@ export async function enVideoFeedResponse() {
 }
 
 /** A video's own title without the «[Persian]» tag the channel adds. */
-export const videoTitleEn = (t: string) => t.replace(/\s*\[Persian\]\s*$/i, '').trim();
+const FA = /[\u0600-\u06ff]/;
+/** The English half of a text in both languages («مقدمه | Intro»), '' when it has none. */
+export const latinHalf = (t: string) => t.split(/\s*\|\s*/).filter((p) => /[a-z]/i.test(p) && !FA.test(p)).join(' | ').trim();
+/** An episode's title in English: «53. کلاد کد… | How Claude Code Works [Persian]» → «53. How Claude Code Works». */
+export function videoTitleEn(t: string) {
+  const s = t.replace(/\s*\[Persian\]\s*$/i, '').trim();
+  if (!FA.test(s)) return s;
+  const n = s.match(/^\d+\.\s/)?.[0] ?? '';
+  const en = latinHalf(s);
+  return en ? (en.startsWith(n) ? en : n + en) : `${n}Episode in Persian`;
+}
+/** Its chapters that have an English title. */
+export const chaptersEn = (list?: { t: number; title: string }[] | null) => (list ?? []).map((c) => ({ ...c, title: FA.test(c.title) ? latinHalf(c.title) : c.title })).filter((c) => c.title);

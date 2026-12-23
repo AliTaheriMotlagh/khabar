@@ -1,0 +1,91 @@
+---
+// The English glossary (src/lib/glossary-en.ts, data/glossary-en.json): the technical words of the news, each in one
+// plain sentence, most with an everyday comparison, and the newest stories that use it. A to Z; filtered as the reader
+// types or by subject (src/scripts/extras.ts glossarySearch). Story pages underline the same words and link here.
+import Base from '../../../layouts/Base.astro';
+import Icon from '../../../components/Icon.astro';
+import { abs, url } from '../../../lib/posts';
+import { breadcrumbs } from '../../../lib/seo';
+import { EN } from '../../../lib/en';
+import { enGlossary, enTermCats, otherName, storiesWith, termSlug, termsOfWeek, type EnTerm } from '../../../lib/glossary-en';
+
+const cats = new Map(enTermCats);
+const letterOf = (t: EnTerm) => (/^[a-z]/i.test(t.term) ? t.term[0].toUpperCase() : '0–9');
+const groups: { letter: string; items: EnTerm[] }[] = [];
+for (const t of enGlossary) {
+  const letter = letterOf(t);
+  const g = groups.find((x) => x.letter === letter);
+  if (g) g.items.push(t);
+  else groups.push({ letter, items: [t] });
+}
+const start = enGlossary.filter((t) => t.start).sort((a, b) => a.start! - b.start!);
+const week = termsOfWeek(12);
+const most = [...enGlossary].sort((a, b) => storiesWith(b).length - storiesWith(a).length);
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    name: `AI glossary — ${EN.name}`,
+    url: abs('en/glossary/'),
+    inLanguage: 'en',
+    hasDefinedTerm: most.slice(0, 120).map((t) => ({ '@type': 'DefinedTerm', name: t.term, ...(otherName(t) && { alternateName: otherName(t) }), description: t.def, url: `${abs('en/glossary/')}#${termSlug(t.term)}` })),
+  },
+  breadcrumbs([{ name: 'Glossary', path: 'en/glossary/' }], 'en'),
+];
+---
+<Base
+  lang="en"
+  title="AI glossary in plain English"
+  alternates={{ fa: url('glossary/') }}
+  description={`${enGlossary.length} AI and tech words from the news, each in one plain sentence: ${start.slice(1, 7).map((t) => t.term.toLowerCase().replace(/^ai\b/, 'AI')).join(', ')} and more, with the stories that use them.`}
+  jsonLd={jsonLd}
+>
+  <div class="container narrow">
+    <header class="page-head"><div><h1><Icon name="book" /> AI glossary</h1><p>The technical words in the news, each in one plain sentence. Most come with an everyday comparison.</p></div></header>
+    <form class="gl-search" role="search" data-gl-search hidden onsubmit="return false">
+      <label class="sr-only" for="gl-q">Search the glossary</label>
+      <input id="gl-q" type="search" name="q" placeholder={`Look up one of ${enGlossary.length} words…`} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+      <output class="muted" data-gl-count aria-live="polite"></output>
+    </form>
+    <div class="gl-intro" data-gl-intro>
+      <section>
+        <h2 class="section-title">New to AI? Start with these</h2>
+        <ol class="gl-start">{start.map((t) => <li><a class="chip" href={`#${termSlug(t.term)}`}>{t.term}</a></li>)}</ol>
+      </section>
+      {week.length > 3 && (
+        <section>
+          <h2 class="section-title">In the news this week</h2>
+          <ul class="gl-start">{week.map((w) => <li><a class="chip" href={`#${termSlug(w.t.term)}`}>{w.t.term} <small>{w.n}</small></a></li>)}</ul>
+        </section>
+      )}
+      <nav class="gl-letters" aria-label="Letters">{groups.map((g) => <a href={`#l-${g.letter === '0–9' ? '0' : g.letter}`}>{g.letter}</a>)}</nav>
+    </div>
+    <div class="gl-cats" role="group" aria-label="Subject" data-gl-cats hidden>
+      <button class="chip" type="button" aria-pressed="true" data-cat="">All</button>
+      {enTermCats.map(([key, label]) => <button class="chip" type="button" aria-pressed="false" data-cat={key}>{label}</button>)}
+    </div>
+    <p class="gl-none" data-gl-none hidden></p>
+    {
+      groups.map((g) => (
+        <section class="gl-group" id={`l-${g.letter === '0–9' ? '0' : g.letter}`}>
+          <h2 class="section-title">{g.letter}</h2>
+          <dl class="gl-list">
+            {g.items.map((t) => {
+              const uses = storiesWith(t);
+              return (
+                <div id={termSlug(t.term)} data-cat={t.cat} data-names={[...(t.aliases ?? []), ...(t.exact ?? [])].join('|') || undefined}>
+                  <dt>{t.term}{otherName(t) && <small> · {otherName(t)}</small>}</dt>
+                  <dd>
+                    {t.def}
+                    {t.simple && <span class="gl-simple">{t.simple}</span>}
+                    <span class="gl-uses"><small>{cats.get(t.cat)}</small>{uses.slice(0, 2).map((e) => <a href={e.href}>{e.short}</a>)}{uses.length > 2 && <a class="gl-more" href={url(`en/search/?q=${encodeURIComponent(t.term)}`)} rel="nofollow">More stories</a>}</span>
+                  </dd>
+                </div>
+              );
+            })}
+          </dl>
+        </section>
+      ))
+    }
+  </div>
+</Base>

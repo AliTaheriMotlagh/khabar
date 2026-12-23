@@ -12,7 +12,7 @@ import { initVoiceOffer } from './voice-offer';
 import { applyFollowFilter, initFollow } from './follow';
 import { initNotify } from './notify';
 import { initPlaylist } from './playlist';
-import { initListen } from './listen';
+import { initListen, player } from './listen';
 
 export { getSaved, getHistory, rowHtml, store } from './core';
 
@@ -33,6 +33,7 @@ function applySettings() {
   root.dataset.view = settings.view;
   root.dataset.media = settings.media;
   root.dataset.words = settings.words;
+  root.dataset.terms = settings.terms;
   $$('[data-set-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setView === settings.view)));
   $$('[data-focus-toggle]').forEach((b) => b.setAttribute('aria-pressed', String(settings.focus === 'on')));
 }
@@ -176,7 +177,7 @@ async function share(urlStr: string, title: string) {
   if (navigator.share) {
     try {
       // Messengers keep the text and drop the title: the headline and the site's name go in the text.
-      await navigator.share({ title, text: `${title}\n— ${SITE.name}`, url: full });
+      await navigator.share({ title, text: `${title}\n— ${L(SITE.name, SITE.nameLatin)}`, url: full });
       award('share');
       track('share');
       return;
@@ -193,7 +194,7 @@ async function copy(text: string) {
     award('share');
     track('share');
   } catch {
-    prompt('پیوند را کپی کنید:', text);
+    prompt(L('پیوند را کپی کنید:', 'Copy the link:'), text);
   }
 }
 
@@ -250,14 +251,18 @@ function makeVideo(href: string, d: DOMStringMap = {}) {
   import('./video').then((m) => m.makeVideo(href, ac, false, opts), () => (ac?.close().catch(() => {}), toast('اتصال اینترنت را بررسی کنید')));
 }
 
-// Only one video plays at a time.
-document.addEventListener('play', (e) => $$<HTMLVideoElement>('video').forEach((v) => v !== e.target && !v.loop && v.pause()), true);
+// Only one video plays at a time, and one with sound pauses what is being read aloud.
+document.addEventListener('play', (e) => {
+  $$<HTMLVideoElement>('video').forEach((v) => v !== e.target && !v.loop && v.pause());
+  const v = e.target as HTMLMediaElement;
+  if (v.tagName === 'VIDEO' && !v.muted && !v.loop && ['playing', 'loading'].includes(player().state)) player().pause();
+}, true);
 
 // ---------- load more (progressive: the link is a normal pagination link) ----------
 async function loadMore(link: HTMLAnchorElement) {
   link.setAttribute('aria-busy', 'true');
   const label = link.innerHTML;
-  link.textContent = 'در حال بارگذاری…';
+  link.textContent = L('در حال بارگذاری…', 'Loading…');
   try {
     const doc = new DOMParser().parseFromString(await (await fetch(link.href)).text(), 'text/html');
     const tl = $('[data-tl]')!;
@@ -338,7 +343,12 @@ document.addEventListener('keydown', (e) => {
     case 'o': case 'Enter': if (focused) $<HTMLAnchorElement>('h3 a', focused)?.click(); else return; break;
     case 'n': $<HTMLAnchorElement>('[data-next]')?.click(); break;
     case 'p': $<HTMLAnchorElement>('[data-prev]')?.click(); break;
-    case '/': location.href = EN_PAGE ? `${BASE}/en/investigate/` : `${BASE}/search/`; break;
+    case '/': {
+      const box = $<HTMLInputElement>('[data-sr-q], [data-gl-search] input');
+      if (box) { box.focus(); box.select(); break; }
+      location.href = EN_PAGE ? `${BASE}/en/search/` : `${BASE}/search/`;
+      break;
+    }
     case 't': toggleTheme(); break;
     case 'v': {
       const link = focused && $<HTMLAnchorElement>('h3 a', focused);
@@ -434,9 +444,8 @@ initPeek();
 initVoiceOffer();
 initReader(() => settings, saveSettings);
 initExtras();
-// The English edition's «Listen» (the device's or the downloaded English voice) and the ad slots: loaded only where a
-// page has them. The English sheet's voice row looks at the store when the sheet first opens, not on every page.
-if ($('[data-en-listen]')) import('./en-listen').then((m) => m.initEnListen());
+// Loaded only where a page has them. The English sheet's voice row looks at the store when the sheet first opens, not on
+// every page.
 if ($('[data-en-voice]')) $$('[data-open-settings]').forEach((b) => b.addEventListener('click', () => void import('./en-voice-row').then((m) => m.initEnVoiceRow()), { once: true }));
 if ($('[data-ad]')) import('./ads').then((m) => m.initAds());
 if ($('[data-cinema]')) import('./cinema').then((m) => m.initCinema());

@@ -39,7 +39,7 @@ const rumor = e.status?.cls === 'is-rumor';
       )
     )}
     <footer class="story-foot">
-      <a class="meta-btn" href={e.faHref} hreflang="fa" lang="fa" title="Read it in Persian">فا</a>
+      <a class="meta-btn" href={e.faHref} hreflang="fa" title="Read it in Persian" aria-label="Read it in Persian">FA</a>
       <span class="meta-btn views" data-views={e.id} title="Views (each reader once a day)" hidden><Icon name="eye" /><span></span></span>
       <div class="actions">
         <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="Save for later" data-save data-id={e.id} data-title={e.title} data-href={e.href} data-cover={p.cover ? picture(p.cover.src || p.cover.poster, 'small').src : ''} data-date={e.date}>

@@ -11,7 +11,9 @@ nothing in it is the model's invention.
     python -m pipeline.podcast                 # the newest Tehran day's episode, if not written yet
     python -m pipeline.podcast --day 2026-11-27 --force
     python -m pipeline.podcast --no-model      # only the fixed exchanges (no llama-server needed)
-    python -m pipeline.podcast --yesterday     # yesterday's (Tehran) episode: the morning run
+    python -m pipeline.podcast --yesterday     # yesterday's (Tehran) episode
+    python -m pipeline.podcast --missing       # the last three whole days' that aren't made yet: the morning run
+    python -m pipeline.podcast --missing --list  # only their dates
 """
 from __future__ import annotations
 
@@ -191,12 +193,32 @@ def episode(posts: list[dict], day: Optional[str] = None, use_model: bool = True
     return out
 
 
+def missing(posts: list[dict], today: Optional[str] = None, days: int = 3) -> list[str]:
+    """The last whole days (Tehran) without a finished episode, oldest first: GitHub starts a scheduled job hours late,
+    or not at all, and a day skipped then was never made."""
+    now = datetime.fromisoformat(today) if today else datetime.now(timezone(timedelta(hours=3, minutes=30)))
+    had = {tehran_day(p["date"]) for p in stories(posts)}
+    out = []
+    for k in range(days, 0, -1):
+        day = (now - timedelta(days=k)).date().isoformat()
+        f = DIR / f"{day}.json"
+        if day in had and (not f.exists() or not json.loads(f.read_text("utf-8")).get("audio")):
+            out.append(day)
+    return out
+
+
 def main(argv: list[str]) -> None:
     posts = [json.loads(f.read_text("utf-8")) for f in sorted(config.POSTS_DIR.glob("*.json"))]
     day = argv[argv.index("--day") + 1] if "--day" in argv else None
     # The morning run: yesterday's whole day (Tehran), every story in it.
     if "--yesterday" in argv:
         day = (datetime.now(timezone(timedelta(hours=3, minutes=30))) - timedelta(days=1)).date().isoformat()
+    if "--missing" in argv:
+        if "--list" in argv:
+            return print(" ".join(missing(posts)))
+        for d in missing(posts):
+            episode(posts, d, use_model="--no-model" not in argv)
+        return
     episode(posts, day, use_model="--no-model" not in argv, force="--force" in argv)
 
 

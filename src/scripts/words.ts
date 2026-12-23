@@ -8,8 +8,9 @@ import { align, words as split, type Span } from '../lib/align';
 export type Clock =
   /** A clip: `text` (a paragraph, or one sentence of it for the on-device voice) starts at `offset` in the line. */
   | { kind: 'clip'; src: string; text: string; offset: number; t: number }
-  /** The device's voice: the last boundary it reported (or none), and how long it has been speaking the line. */
-  | { kind: 'device'; text: string; boundary: number | null; elapsed: number; rate: number };
+  /** The device's voice, saying `text` (a line, or a sentence of it) that starts at `offset` in the line: the last
+   *  boundary it reported in it (or none), and how long it has been speaking it. */
+  | { kind: 'device'; text: string; offset: number; boundary: number | null; elapsed: number; rate: number };
 
 /** A word of a line: where it is in the line's text. */
 export type Word = { from: number; to: number };
@@ -72,12 +73,15 @@ export function wordAt(c: Clock, lead = 0.06): Word | null {
     }
     return ws[lo] ?? null;
   }
-  const ws = wordOffsets(c.text);
-  if (c.boundary != null) return ws.find((w) => c.boundary! >= w.from && c.boundary! < w.to + 1) ?? null;
+  const ws = wordOffsets(c.text, c.offset);
+  if (c.boundary != null) {
+    const at = c.offset + c.boundary;
+    return ws.find((w) => at >= w.from && at < w.to + 1) ?? null;
+  }
   // No boundary events: by length, at the learned pace.
   let chars = (c.elapsed + lead) * pace * c.rate;
   for (const w of ws) {
-    chars -= c.text.slice(w.from, w.to).length + 1;
+    chars -= w.to - w.from + 1;
     if (chars < 0) return w;
   }
   return ws[ws.length - 1] ?? null;

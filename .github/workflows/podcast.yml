@@ -1,4 +1,5 @@
-# «پادکست خبر» every morning (07:30 Tehran): yesterday's stories as a talk between Gholam and Parisa, written by the
+# «پادکست خبر» every morning (07:30 Tehran, and twice later: GitHub starts a schedule hours late or skips it, so each
+# run makes whichever of the last three days has no episode yet and ends at once when all do): a day's stories as a talk between Gholam and Parisa, written by the
 # model on the runner (pipeline/podcast.py; a fixed exchange from the story's own sentences wherever the model's fails
 # its checks), spoken by the live site's studio page with the site's own voices (scripts/podcast.mjs), published to R2
 # (functions/media) and to the feed (/podcast.xml), then the site redeployed so /podcast/ plays it. Free: public repo,
@@ -9,10 +10,12 @@ name: podcast
 on:
   schedule:
     - cron: '0 4 * * *' # 07:30 Tehran
+    - cron: '17 7 * * *'
+    - cron: '43 12 * * *'
   workflow_dispatch:
     inputs:
       day:
-        description: 'Tehran day (YYYY-MM-DD); empty: yesterday'
+        description: 'Tehran day (YYYY-MM-DD); empty: the last three days not made yet'
         required: false
         default: ''
 
@@ -26,7 +29,7 @@ concurrency:
 jobs:
   podcast:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
         with:
@@ -37,19 +40,35 @@ jobs:
           cache: pip
           cache-dependency-path: pipeline/requirements.txt
       - run: pip install -r pipeline/requirements.txt
+      - name: Which days
+        id: days
+        env:
+          DAY: ${{ inputs.day }}
+        run: |
+          days="${DAY:-$(python -m pipeline.podcast --missing --list)}"
+          echo "to make: ${days:-none}"
+          echo "days=$days" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v6
+        if: steps.days.outputs.days != ''
         with:
           path: ~/.cache/khabar-ai
           key: ai-${{ runner.os }}-${{ hashFiles('scripts/ai-server.sh') }}
       - run: SERVE=llm scripts/ai-server.sh
+        if: steps.days.outputs.days != ''
       - name: Write the talk
-        run: python -m pipeline.podcast ${{ inputs.day && format('--day {0}', inputs.day) || '--yesterday' }}
+        if: steps.days.outputs.days != ''
+        env:
+          DAYS: ${{ steps.days.outputs.days }}
+        run: for day in $DAYS; do python -m pipeline.podcast --day "$day"; done
       - uses: actions/setup-node@v7
+        if: steps.days.outputs.days != ''
         with:
           node-version: 24
           cache: npm
       - run: for i in 1 2 3; do npm ci --no-audit --no-fund && break; sleep $((i * 20)); done
+        if: steps.days.outputs.days != ''
       - name: The Chrome profile with the voices
+        if: steps.days.outputs.days != ''
         uses: actions/cache@v6
         with:
           path: .cache/film-profile
@@ -58,23 +77,31 @@ jobs:
             podcast-profile-v1-
             film-profile-v1-
       - name: ffmpeg (no longer on GitHub's runner image)
+        if: steps.days.outputs.days != ''
         timeout-minutes: 25
         run: scripts/ffmpeg.sh
       - name: Make the sound and publish it
         id: sound
+        if: steps.days.outputs.days != ''
         env:
+          DAYS: ${{ steps.days.outputs.days }}
           SITE: ${{ vars.API_URL || 'https://blog.remixt.app' }}
           MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
           CHROME_PATH: /usr/bin/google-chrome
         run: |
           [ -n "$MEDIA_KEY" ] || { echo "::warning::MEDIA_KEY is not set: the episode's sound can't be published"; exit 0; }
-          day="${{ inputs.day }}"
-          [ -n "$day" ] || day=$(TZ=Asia/Tehran date -d yesterday +%F)
-          [ -f "data/podcast/$day.json" ] || { echo "no episode for $day"; exit 0; }
-          node scripts/podcast.mjs --day "$day"
-          echo "day=$day" >> "$GITHUB_OUTPUT"
+          made= failed=
+          for day in $DAYS; do
+            [ -f "data/podcast/$day.json" ] || { echo "no episode for $day"; continue; }
+            if node scripts/podcast.mjs --day "$day"; then made="$made $day"; else failed="$failed $day"; fi
+          done
+          echo "day=${made# }" >> "$GITHUB_OUTPUT"
+          # One day failing doesn't lose the others; the next run tries it again.
+          [ -z "$failed" ] || echo "::warning::no sound for$failed"
+          [ -n "$made" ] || [ -z "$failed" ] || exit 1
       - name: Commit the episode
         run: |
+          [ -n "$(git status --porcelain data/podcast)" ] || { echo 'nothing new'; exit 0; }
           git add data/podcast
           git diff --cached --quiet && { echo 'nothing new'; exit 0; }
           git config --global user.name 'github-actions[bot]'

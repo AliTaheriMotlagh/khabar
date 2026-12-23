@@ -3,7 +3,8 @@
 // being said as a caption, the stories as chapters, the transcript lit as it goes; lock-screen controls (Media
 // Session). The sound is the runner's (scripts/podcast.mjs → /media/podcast/<day>.mp3); before it's made, the
 // transcript can be read.
-import { $, $$, BASE, fmtNum, track } from './core';
+import { $, $$, BASE, fmtNum, toast, track } from './core';
+import { soundStarts } from './speech';
 import { drawAnchor, drawCohost, faceAt } from './anchor';
 
 type Line = { who: 'g' | 'p'; text: string; id?: number; at?: number; end?: number };
@@ -33,14 +34,20 @@ export function initPodcast() {
   let level = 0;
   let current = -1;
   let speed = 0;
+  let ac: AudioContext | null = null;
+  let counted = ''; // the episode counted as listened to
 
   function load(e: Ep) {
     ep = e;
     audio.pause();
     current = -1;
+    seek.value = '0';
+    $('[data-pod-at]', root)!.textContent = clock(0);
     const has = !!e.audio && e.lines.some((l) => l.at != null);
     $('[data-pod-soon]', root)!.hidden = has;
     play.disabled = !has;
+    // A new file starts at the default speed: the reader's becomes the default.
+    audio.defaultPlaybackRate = SPEEDS[speed];
     if (has) audio.src = `${BASE}/media/podcast/${e.day}.mp3`;
     else audio.removeAttribute('src');
     $('[data-pod-title]', root)!.textContent = `${e.title} · ${e.label}`;
@@ -94,18 +101,26 @@ export function initPodcast() {
     // The analyser joins on the first tap (an audio context starts only from one).
     if (!analyser) {
       try {
-        const ac = new AudioContext();
+        ac = new AudioContext();
         const src = ac.createMediaElementSource(audio);
         analyser = ac.createAnalyser();
         analyser.fftSize = 1024;
         buf = new Float32Array(analyser.fftSize);
         src.connect(analyser);
         analyser.connect(ac.destination);
-        void ac.resume();
       } catch {}
     }
-    await audio.play().catch(() => {});
-    track('playlist');
+    // Suspended by the phone meanwhile (a call, another app): silent without this.
+    void ac?.resume().catch(() => {});
+    try {
+      await audio.play();
+    } catch (e) {
+      // AbortError: another episode was picked, or paused, before it started.
+      if ((e as Error).name !== 'AbortError') toast('این قسمت پخش نشد؛ اتصال اینترنت را بررسی کنید و دوباره بزنید');
+      return;
+    }
+    if (counted !== ep.day) track('playlist');
+    counted = ep.day;
   }
 
   function lineAt(t: number) {
@@ -215,12 +230,14 @@ export function initPodcast() {
   }
 
   play.addEventListener('click', () => (audio.paused ? void start() : audio.pause()));
-  audio.addEventListener('play', () => (play.dataset.state = 'playing'));
+  // One sound at a time: the site's player stops when an episode starts, and the other way round.
+  audio.addEventListener('play', () => (soundStarts(audio), (play.dataset.state = 'playing')));
+  document.addEventListener('speaker-start', (e) => (e as CustomEvent).detail !== audio && audio.pause());
   audio.addEventListener('pause', () => (play.dataset.state = 'idle'));
   seek.addEventListener('input', () => audio.duration && (audio.currentTime = (Number(seek.value) / 1000) * audio.duration));
   speedBtn.addEventListener('click', () => {
     speed = (speed + 1) % SPEEDS.length;
-    audio.playbackRate = SPEEDS[speed];
+    audio.defaultPlaybackRate = audio.playbackRate = SPEEDS[speed];
     speedBtn.textContent = `${fmtNum(SPEEDS[speed])}×`;
   });
   for (const t of $$<HTMLButtonElement>('[data-pod-ep]', root)) t.addEventListener('click', () => load(eps.find((e) => e.day === t.dataset.podEp) ?? eps[0]));

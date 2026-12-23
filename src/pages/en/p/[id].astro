@@ -1,7 +1,7 @@
 ---
 // A story in the English edition: the source's own words (the tweet, the article it links, the post it quotes), its
 // pictures and video, where it stands (official / reported / unconfirmed), who it names, related stories, and a link
-// to the Persian page with Gholam's translation. Read aloud by the device's English voice (src/scripts/en-listen.ts).
+// to the Persian page with Gholam's translation. Read aloud by the site's player in an English voice (src/scripts/reader.ts).
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import Media from '../../../components/Media.astro';
@@ -12,6 +12,7 @@ import { abs, lastingPicture, pic, picture, sized, url } from '../../../lib/post
 import { shortUrl, translateUrl } from '../../../lib/source';
 import { EN, enCanonical, enDate, enIndexed, enRelated, enTopicHref, getEn, type EnPost } from '../../../lib/en';
 import { filmOf } from '../../../lib/films';
+import { termHref, wordsOf } from '../../../lib/glossary-en';
 
 export function getStaticPaths() {
   const all = getEn();
@@ -28,6 +29,10 @@ const rel = enRelated(e);
 const tr = e.lang !== 'en' ? translateUrl(e.body.join(' '))?.replace('tl=fa', 'tl=en') ?? null : null;
 const mentions = p.entities.map((x) => ({ '@type': x.kind === 'person' ? 'Person' : x.kind === 'company' ? 'Organization' : 'Thing', name: x.name_en }));
 const words = (e.body.join(' ') + ' ' + (e.quote?.text ?? '')).split(/\s+/).filter(Boolean).length;
+// The words this story uses, explained in English (src/lib/glossary-en.ts): listed under it, underlined in the text by
+// src/scripts/extras.ts. What shows is the reader's setting `terms`; without a script, the least common ones.
+const explained = wordsOf(e);
+const shown = explained.filter((w) => !w.more).length;
 // The story's film, when one is published (narrated in Persian: src/lib/films.ts).
 const film = await filmOf(e.id);
 const jsonLd = [
@@ -110,12 +115,12 @@ const jsonLd = [
           <span>{e.minutes} min read</span>
           {e.status && <span class={`status ${e.status.cls}`} title={e.status.title}>{e.status.label}</span>}
           {(p.importance ?? 0) >= 4 && <span class="must">Must read</span>}
-          <a class="views-link" href={p.href} hreflang="fa" lang="fa" title="Gholam's Persian translation">فارسی</a>
+          <a class="views-link" href={p.href} hreflang="fa" title="This story in Persian, translated by Gholam">Persian</a>
         </div>
       </header>
 
       <div class="reader-bar" role="toolbar" aria-label="Reading tools" data-pagefind-ignore>
-        <button class="rb-btn listen" type="button" data-en-listen aria-pressed="false" hidden>
+        <button class="rb-btn listen" type="button" data-listen aria-pressed="false" hidden>
           <Icon name="volume" class="when-idle" /><Icon name="pause" class="when-playing" /><span data-listen-label>Listen</span>
         </button>
         <button class="rb-btn" type="button" data-open-settings aria-label="Text size and display" title="Text size (+ / -)"><span class="aa" aria-hidden="true">Aa</span></button>
@@ -147,19 +152,28 @@ const jsonLd = [
         )
       }
       {tr && <p class="muted"><a href={tr} target="_blank" rel="noopener">Translate this source into English</a></p>}
+      {
+        explained.length > 0 && (
+          <details class="terms-box" data-story-words data-only-more={shown ? undefined : ''} data-pagefind-ignore>
+            <summary>Words in this story <small data-words-n>{shown || explained.length}</small></summary>
+            <dl>{explained.map((w) => <div data-w={w.word} data-more={w.more ? '' : undefined}><dt><a href={termHref(w.t)}>{w.t.term}</a></dt><dd>{w.t.def}{w.t.simple && <span class="tb-simple">{w.t.simple}</span>}</dd></div>)}</dl>
+            <p class="tb-foot"><a href={url('en/glossary/')}>Full glossary</a> · <button type="button" class="linklike" data-tb-settings>Explain more or fewer words</button></p>
+          </details>
+        )
+      }
       <section class="en-source" data-pagefind-ignore>
         <h2 class="section-title">Source</h2>
         <a class="en-source-main" href={e.sourceUrl} target="_blank" rel="noopener">
           <Icon name="external" /> <b>{e.by || e.publisher}</b> <span>{shortUrl(e.sourceUrl, 52)}</span>
         </a>
         {e.cited.length > 0 && <ul class="en-cited">{e.cited.map((c) => <li><a href={c} target="_blank" rel="noopener">{shortUrl(c, 60)}</a></li>)}</ul>}
-        <p class="muted">First shared on <a href={p.url} target="_blank" rel="noopener" referrerpolicy="origin">@{SITE.channel}</a> · <a href={p.href} hreflang="fa" lang="fa">نسخه‌ی فارسی با ترجمه‌ی داش غلام</a></p>
+        <p class="muted">First shared on <a href={p.url} target="_blank" rel="noopener" referrerpolicy="origin">@{SITE.channel}</a> · <a href={p.href} hreflang="fa">Persian version, translated by Gholam</a></p>
       </section>
 
       {
         p.entities.length > 0 && (
           <nav class="who-chips" aria-label="People and companies in this story" data-pagefind-ignore>
-            {p.entities.map((x) => <a href={url(`en/investigate/?q=${encodeURIComponent(x.name_en)}`)} rel="nofollow">{x.name_en}</a>)}
+            {p.entities.map((x) => <a href={url(`en/search/?q=${encodeURIComponent(x.name_en)}`)} rel="nofollow">{x.name_en}</a>)}
           </nav>
         )
       }

@@ -1,6 +1,7 @@
 // The site's one player: a story read aloud (src/scripts/reader.ts), the morning brief, today's podcast
 // (src/scripts/playlist.ts) and the week's most read (src/scripts/week.ts) all play here, with one bar
-// (src/components/ListenBar.astro), the lock screen's controls and one speed.
+// (src/components/ListenBar.astro), the lock screen's controls and one speed. Both editions: an English line says so
+// (Line.lang), and the voice follows it (src/scripts/speech.ts); the bar speaks the language of the page it is on.
 //
 // It keeps playing while the reader moves around the site. A page is its own document, and leaving it ends its sound,
 // so while something plays (or is paused) a tap on a link of the site opens that page in the shell: a frame over the
@@ -12,23 +13,32 @@
 // iOS lets audio start only inside a tap: a page in the frame calls this window's player straight from its tap, nothing
 // awaits on that path, and the audio element here has played before (that is what opened the frame).
 import { SITE } from '../site';
-import { $, $$, BASE, esc, fmtNum, listenPart, store, toast } from './core';
+import { $, $$, BASE, L, esc, fmtNum, listenPart, store, toast } from './core';
 import { markSeen } from './game';
-import { cardLines, shownAt, type Card, type Line } from '../lib/lines';
+import { afterHeadline, cardLines, shownAt, spokenLine, type Card, type Lex, type Line } from '../lib/lines';
+import { enStoryLines } from '../lib/en-lines';
 import { toSaid } from '../../server/_say.js';
 import { tehranDay } from '../lib/time';
-import { Speaker, getReady, type SpeechState } from './speech';
+import { Speaker, englishVoice, getReady, hasPersianVoice, loadEnglish, type SpeechState } from './speech';
+import { enTextOf } from './en-listen';
 import { voiceStates } from './voice';
 import { timeOf, wordAt } from './words';
 
-/** What plays: `key` names it for the pages ('story:<id>', 'brief', 'playlist', 'week'). */
-export type Track = { key: string; title: string; href: string; cover?: string; artist?: string; unit?: string };
-/** A story of a queue: its headline is read, then its text (from its card.json). */
+/** What the bar's steps are: a story's paragraphs, or stories. */
+export type Unit = 'part' | 'story';
+/** What plays: `key` names it for the pages ('story:<id>', 'en:<id>' on the English edition, 'brief', 'playlist',
+ *  'week'…); `end` is told when it is over. */
+export type Track = { key: string; title: string; href: string; cover?: string; artist?: string; unit?: Unit; end?: string };
+/** A story of a queue: its headline is read, then its text (from its card.json, or from its English page). */
 export type QItem = {
   id: number;
   t: string;
   h: string;
   c?: string;
+  /** How its headline's Latin names are said (a Persian one). */
+  x?: Lex;
+  /** An English story: its headline as it is said (src/lib/en-lines.ts enHeadline). */
+  head?: Line;
   /** Said before its headline / after its text: the morning podcast's host lines (src/scripts/playlist.ts). */
   pre?: Line[];
   post?: Line[];
@@ -42,11 +52,16 @@ export type Snap = {
   title: string;
   href: string;
   rate: number;
+  /** The story of a queue playing. */
+  id?: number;
 };
 
 const RATES = [1, 1.25, 1.5, 1.75, 2, 0.85];
 const root = document.documentElement;
 type Spots = Record<string, number>;
+
+/** Where a story's listening spot is kept: by its id, the English page's apart («en7198»). */
+export const spotOf = (key: string) => key.match(/^(?:story:(\d+)|(en):(\d+))$/)?.slice(1).join('') ?? '';
 
 class Player {
   private speaker: Speaker;
@@ -59,7 +74,7 @@ class Player {
   private between = false;
   /** Paused in that moment: the text waits here until resumed. */
   private held: Line[] | null = null;
-  private bodies = new Map<number, Promise<Line[]>>();
+  private bodies = new Map<string, Promise<Line[]>>();
   private subs = new Set<(s: Snap) => void>();
   private emitting = false;
   /** Bumps whenever what plays changes: a story's text that arrives late is dropped. */
@@ -94,6 +109,7 @@ class Player {
       title: item?.t ?? this.track?.title ?? '',
       href: item?.h ?? this.track?.href ?? '',
       rate: this.speaker.rate,
+      id: item?.id,
     };
   }
 
@@ -111,7 +127,7 @@ class Player {
     this.reset();
     this.track = track;
     this.lines = lines;
-    this.metadata(track.title, track.artist ?? SITE.name, track.cover);
+    this.metadata(track.title, track.cover);
     this.speaker.start(lines, Math.max(0, Math.min(from, lines.length - 1)));
     this.emit();
   }
@@ -175,17 +191,26 @@ class Player {
     const line = this.speaker.lines[this.speaker.at];
     if (!w || !line) return null;
     // The clock counts in what the voice says; the page shows the original (src/lib/lines.ts).
-    return { step: this.queue ? this.at : this.speaker.at, from: shownAt(line, w.from), to: Math.max(shownAt(line, w.to), shownAt(line, w.from) + 1), text: line.text };
+    const { text } = line;
+    let from = shownAt(line, w.from);
+    let to = Math.max(shownAt(line, w.to), from + 1);
+    if (line.lang && line.map) {
+      // English: several words may be said for one mark («$5B»), which is lit whole; words of ours aren't on the page.
+      if (line.map.some(([sf, , sl, tl]) => !tl && w.from >= sf && w.from < sf + sl)) return null;
+      while (from > 0 && /\S/.test(text[from - 1])) from--;
+      while (to < text.length && /\S/.test(text[to])) to++;
+    }
+    return { step: this.queue ? this.at : this.speaker.at, from, to, text };
   }
   /** A tapped word of the paragraph playing: from there (the cloud's or a service's clip by time, the on-device voice by
-   *  sentence). False when it can't, and the caller reads the paragraph from its start instead. */
+   *  sentence, the device's own by word). False when it can't. */
   seekWord(step: number, shown: number): boolean {
     if (this.queue || step !== this.speaker.at || this.held) return false;
     const line = this.speaker.lines[this.speaker.at];
     const char = line?.map?.length ? toSaid(line.map, shown) : shown;
     const c = this.speaker.clock();
-    if (c?.kind !== 'clip') return false;
-    if (char >= c.offset && char <= c.offset + c.text.length) {
+    if (!c) return false;
+    if (c.kind === 'clip' && char >= c.offset && char <= c.offset + c.text.length) {
       const t = timeOf(c, char);
       if (t === null) return false;
       this.speaker.seekClip(t);
@@ -209,6 +234,20 @@ class Player {
   ready() {
     getReady();
   }
+  /** An English page asks this window, the one that plays, to have its English voices ready: which one will read. */
+  async english() {
+    await loadEnglish();
+    return englishVoice();
+  }
+  /** The same without waiting (in a tap), once english() has answered. */
+  get voiceEn() {
+    return englishVoice();
+  }
+  /** The reader changed the English voice in the settings: an English story goes on with the new one. */
+  async revoice() {
+    await loadEnglish();
+    this.speaker.revoice();
+  }
 
   // ---------- inside ----------
   private reset() {
@@ -229,35 +268,43 @@ class Player {
     this.at = Math.max(0, Math.min(k, q.length - 1));
     this.phase = 'title';
     const item = q[this.at];
-    this.speaker.start([...(item.pre ?? []), { text: item.t, post: item.id, i: 0 }]);
+    this.speaker.start([...(item.pre ?? []), item.head ?? spokenLine({ text: item.t.replace(/…$/, ''), post: item.id, i: 0 }, item.x)]);
     this.body(item); // the text, while the headline plays
     if (q[this.at + 1]) this.body(q[this.at + 1]);
     markSeen(item.id);
-    if (this.track?.key === 'playlist') store.set('playlist-at', { day: tehranDay(Date.now()), id: item.id });
-    this.metadata(item.t, this.track?.artist ?? SITE.name, item.c);
+    if (this.track?.key.startsWith('playlist')) store.set(`${this.track.key}-at`, { day: tehranDay(Date.now()), id: item.id });
+    this.metadata(item.t, item.c);
     this.emit();
   }
 
   /** A story's text (not its headline), fetched once; empty when it has none beyond the headline. */
   private body(item: QItem) {
-    if (!this.bodies.has(item.id)) {
-      this.bodies.set(
-        item.id,
-        fetch(`${BASE}/p/${item.id}/card.json`)
-          .then((r) => (r.ok ? (r.json() as Promise<Card>) : Promise.reject(new Error(String(r.status)))))
-          // The part the reader chose (settings); the queue reads the headline before it either way.
-          .then((card) => cardLines(card, false, listenPart()).filter((l) => l.i > 0))
-          .catch(() => []),
-      );
+    // The part the reader chose (settings); the queue reads the headline before it either way.
+    const part = listenPart();
+    const key = `${item.head ? 'en' : ''}${item.id}:${part}`;
+    if (!this.bodies.has(key)) {
+      const get = (path: string) => fetch(`${BASE}${path}`).then((r) => (r.ok ? r : Promise.reject(new Error(String(r.status)))));
+      const lines = item.head
+        ? get(`/en/p/${item.id}/`)
+            .then((r) => r.text())
+            .then((html) => enStoryLines(item.id, enTextOf(new DOMParser().parseFromString(html, 'text/html')).text, part, item.head!.text))
+        : get(`/p/${item.id}/card.json`)
+            .then((r) => r.json() as Promise<Card>)
+            .then((card) => cardLines(card, false, part).filter((l) => l.i > 0))
+            // A story named by its first sentence: that isn't said twice. (The cloud's clips are whole paragraphs.)
+            .then((all) => (hasPersianVoice() === 'cloud' ? all : afterHeadline(all, item.t)));
+      this.bodies.set(key, lines);
+      // Offline for a moment: only its headline this time, and asked for again the next.
+      lines.catch(() => this.bodies.delete(key));
     }
-    return this.bodies.get(item.id)!;
+    return this.bodies.get(key)!.catch((): Line[] => []);
   }
 
   private async ended() {
     const q = this.queue;
     if (!q) {
       // A story heard to the end: next time it starts from the top.
-      if (this.track?.key.startsWith('story:')) this.keepSpot(null);
+      this.keepSpot(null);
       return this.emit();
     }
     const item = q[this.at];
@@ -279,29 +326,31 @@ class Player {
     }
     if (this.at + 1 < q.length) return this.playItem(this.at + 1);
     // The end of the queue.
-    if (this.track?.key === 'playlist') store.set('playlist-at', null);
+    if (this.track?.key.startsWith('playlist')) store.set(`${this.track.key}-at`, null);
     this.between = false;
     this.queue = null;
     this.emit();
-    toast(this.track?.key === 'week' ? 'پربازدیدهای هفته تمام شد 🎧' : 'خبرهای امروز تمام شد 🎧', 'reward');
+    if (this.track?.end) toast(this.track.end, 'reward');
   }
 
   private lineChanged() {
-    if (!this.queue && this.track?.key.startsWith('story:')) this.keepSpot(this.speaker.at);
+    if (!this.queue) this.keepSpot(this.speaker.at);
     this.emit();
   }
 
   /** Where the reader is in a story, so «ادامه‌ی گوش دادن» goes on from there (src/scripts/reader.ts reads it). */
   private keepSpot(n: number | null) {
-    const id = this.track!.key.slice(6);
+    const id = spotOf(this.track?.key ?? '');
+    if (!id) return;
     const all = store.get<Spots>('listen-at', {});
     delete all[id];
     if (n) all[id] = n;
     store.set('listen-at', Object.fromEntries(Object.entries(all).slice(-40)));
   }
 
-  private metadata(title: string, artist: string, cover?: string) {
+  private metadata(title: string, cover?: string) {
     if (!('mediaSession' in navigator)) return;
+    const artist = this.track?.artist ?? L(SITE.name, SITE.nameLatin);
     try {
       navigator.mediaSession.metadata = new MediaMetadata({ title, artist, artwork: cover ? [{ src: new URL(cover, location.href).href }] : [] });
     } catch {}
@@ -319,7 +368,7 @@ class Player {
 
   emit() {
     const s = this.snap();
-    paintBar(s, this.queue ? 'خبر' : (this.track?.unit ?? 'بند'));
+    paintBar(s, this.queue ? 'story' : (this.track?.unit ?? 'part'));
     caption(this, s.state === 'playing');
     root.toggleAttribute('data-listening', s.state !== 'idle');
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = s.state === 'playing' ? 'playing' : s.state === 'paused' ? 'paused' : 'none';
@@ -373,15 +422,17 @@ function caption(p: Player, on: boolean) {
   capLoop = requestAnimationFrame(tick);
 }
 
-function paintBar(s: Snap, unit: string) {
+const UNITS: Record<Unit, [string, string]> = { part: ['بند', 'Part'], story: ['خبر', 'Story'] };
+function paintBar(s: Snap, u: Unit) {
   if (!bar || framed) return;
+  const unit = L(...UNITS[u]);
   bar.hidden = s.state === 'idle';
   bar.dataset.state = s.state;
   if (s.state === 'idle') return;
   const now = $<HTMLAnchorElement>('[data-lb-now]', bar)!;
   now.textContent = s.title;
   now.href = s.href || '#';
-  $('[data-lb-pos]', bar)!.textContent = s.total > 1 ? `${unit} ${fmtNum(s.step + 1)} از ${fmtNum(s.total)}` : '';
+  $('[data-lb-pos]', bar)!.textContent = s.total > 1 ? `${unit} ${fmtNum(s.step + 1)} ${L('از', 'of')} ${fmtNum(s.total)}` : '';
   const track = $('[data-lb-track]', bar)!;
   const shape = `${s.key}:${s.total}`;
   if (shape !== drawn) {
@@ -396,9 +447,9 @@ function paintBar(s: Snap, unit: string) {
   const next = $<HTMLButtonElement>('[data-lb="next"]', bar)!;
   prev.disabled = s.step <= 0;
   next.disabled = s.step >= s.total - 1;
-  prev.setAttribute('aria-label', `${unit} قبلی`);
-  next.setAttribute('aria-label', `${unit} بعدی`);
-  $('[data-lb="toggle"]', bar)!.setAttribute('aria-label', s.state === 'paused' ? 'ادامه' : 'مکث');
+  prev.setAttribute('aria-label', L(`${unit} قبلی`, `Previous ${unit.toLowerCase()}`));
+  next.setAttribute('aria-label', L(`${unit} بعدی`, `Next ${unit.toLowerCase()}`));
+  $('[data-lb="toggle"]', bar)!.setAttribute('aria-label', s.state === 'paused' ? L('ادامه', 'Resume') : L('مکث', 'Pause'));
   $('[data-lb="rate"]', bar)!.textContent = `${fmtNum(s.rate)}×`;
 }
 
@@ -449,7 +500,7 @@ function openShell(url: string, push = true) {
   frame = document.createElement('iframe');
   frame.className = 'shell-frame';
   frame.dataset.shellFrame = '';
-  frame.title = 'صفحه';
+  frame.title = L('صفحه', 'Page');
   frame.src = url;
   frame.addEventListener('load', () => {
     try {
@@ -518,6 +569,7 @@ function initShell(p: Player) {
   // Another page (the frame) changed the display settings or the voice: follow.
   addEventListener('storage', (e) => {
     if (e.key === 'khabar:voice' || e.key === 'khabar:voice-custom') voiceStates().catch(() => {});
+    if (e.key === 'khabar:en-voice' || e.key === 'khabar:en-speaker') p.revoice().catch(() => {});
   });
   addEventListener('pagehide', () => p.stop());
 }
@@ -551,6 +603,7 @@ function initFramed(p: Player) {
 
 // ---------- boot ----------
 export function initListen() {
+  document.addEventListener('en-voice-change', () => player().revoice().catch(() => {}));
   if (framed) {
     root.dataset.framed = '';
     return initFramed(player());

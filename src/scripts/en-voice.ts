@@ -3,7 +3,8 @@
 // Persian voices — files kept once by SHA-256, so the 12 MB runtime one of those brought isn't downloaded again; a
 // Persian voice's removal keeps what this one uses (voice.ts removeVoice), and this one's removal keeps theirs.
 // The reader's choice: `en-voice` = 'kitten' (only once downloaded) | '' (the device's voice), `en-speaker` = sid.
-// Read by src/scripts/en-listen.ts (playback) and its settings row (download, speaker, preview, remove).
+// Read by src/scripts/speech.ts (playback, a sentence at a time: src/lib/en-lines.ts) and its settings row
+// (src/scripts/en-voice-row.ts: download, speaker, preview, remove).
 import { store } from './core';
 import { ALL_PACKS, EN_SPEAKERS, EN_VOICE, VOICE_STORE, mirrors, voiceKeys, type VoiceFile } from '../lib/voices';
 
@@ -111,6 +112,7 @@ export async function removeEnVoice() {
 // ---------- text → audio ----------
 type Pending = { resolve(url: string): void; reject(e: Error): void; text: string };
 let speaker: Worker | null = null;
+let madeBy = -1; // the speaker its clips are in
 let seq = 0;
 const pending = new Map<number, Pending>();
 const clips = new Map<string, Promise<string>>();
@@ -133,7 +135,10 @@ addEventListener('pagehide', () => {
 });
 
 function getSpeaker() {
+  // Another speaker was chosen, maybe on the page open in this window's frame (src/scripts/listen.ts).
+  if (speaker && madeBy !== enSpeaker().sid) stopSpeaker('dropped');
   if (speaker) return speaker;
+  madeBy = enSpeaker().sid;
   const worker = new Worker(new URL('./voice-worker.ts', import.meta.url));
   worker.postMessage({ t: 'init', cache: VOICE_STORE, keys: KEYS, bases: mirrors(EN_VOICE.id), files: EN_VOICE.files, config: EN_VOICE.config, sid: enSpeaker().sid, extra: [] });
   worker.onmessage = (e) => {
@@ -186,43 +191,4 @@ export function enClip(text: string, urgent = false): Promise<string> {
   }
   worker.postMessage({ t: 'say', id, text, urgent });
   return clip;
-}
-
-/** English text in pieces of about a sentence (the first one short, so the voice starts sooner): ends of sentences,
- *  not decimals («4.5») nor common abbreviations («U.S.», «Dr.»); a long one cut at a comma. */
-export function enSentences(text: string): string[] {
-  const out: string[] = [];
-  // «Dr.», «Inc.», and one letter then a dot («U.S.», «e.g.», «J. Smith»): not an end.
-  const ABBR = /\b(?:Mr|Mrs|Ms|Dr|Prof|Inc|Ltd|Co|Corp|vs|etc|St|Jr|Sr|No|[A-Za-z])\.$/;
-  let buf = '';
-  const rest = text.replace(/\s+/g, ' ').trim();
-  for (const m of rest.matchAll(/[^.!?…]+(?:[.!?…]+["'”’)]*|$)\s*/g)) {
-    buf += m[0];
-    if (ABBR.test(buf.trim()) || (/\d\.$/.test(buf) && /^\d/.test(rest.slice(m.index! + m[0].length)))) continue;
-    push(buf.trim());
-    buf = '';
-  }
-  if (buf.trim()) push(buf.trim());
-  function push(t: string) {
-    if (!t) return;
-    const last = out.length - 1;
-    if (last >= 0 && (t.length < 24 || out[last].length < 24) && out[last].length + t.length < 220) return void (out[last] += ` ${t}`);
-    if (t.length <= 240) return void out.push(t);
-    let piece = '';
-    for (const c of t.match(/[^,;]+[,;]?/g) ?? [t]) {
-      if (piece && piece.length + c.length > 200) {
-        out.push(piece.trim());
-        piece = '';
-      }
-      piece += c;
-    }
-    if (piece.trim()) out.push(piece.trim());
-  }
-  // A long first piece is cut at its first comma past 30 characters, so the first clip comes sooner.
-  const first = out[0];
-  if (first && first.length > 110) {
-    const at = first.slice(30, 110).search(/[,;:]\s/);
-    if (at >= 0 && first.length - (at + 31) >= 25) out.splice(0, 1, first.slice(0, at + 31).trim(), first.slice(at + 31).trim());
-  }
-  return out;
 }

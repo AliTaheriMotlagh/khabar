@@ -1,16 +1,18 @@
 // Reading tools on a story page: listen aloud, text size and line spacing, focus mode,
 // time left, "continue where you left off", and sharing a selected quote.
-import { $, $$, cardNow, fmtNum, listenPart, store, toast, track } from './core';
+import { $, $$, L, cardNow, fmtNum, isEn, listenPart, store, toast, track } from './core';
 import { award } from './game';
 import type { Line } from './speech';
-import { player, type Snap } from './listen';
+import { player, spotOf, type Snap } from './listen';
+import { enTextOf } from './en-listen';
 import { storyLines } from '../lib/lines';
+import { enStoryLines } from '../lib/en-lines';
 import { canListen, listenOr } from './voice-offer';
 import { charAt, clearWord, showWord } from './highlight';
 
 type Prefs = Record<string, string>;
 const SIZES = ['s', 'm', 'l', 'xl'];
-const SIZE_NAMES: Prefs = { s: 'کوچک', m: 'معمولی', l: 'بزرگ', xl: 'خیلی بزرگ' };
+const SIZE_NAMES: Prefs = isEn() ? { s: 'small', m: 'normal', l: 'large', xl: 'huge' } : { s: 'کوچک', m: 'معمولی', l: 'بزرگ', xl: 'خیلی بزرگ' };
 const SPACINGS = ['s', 'm', 'l'];
 const SPACING_NAMES: Prefs = { s: 'فشرده', m: 'معمولی', l: 'باز' };
 
@@ -23,7 +25,7 @@ let save: (patch: Prefs) => void = () => {};
 export function stepSize(delta: number) {
   const i = Math.max(0, Math.min(SIZES.length - 1, SIZES.indexOf(prefs().size) + delta));
   save({ size: SIZES[i] });
-  toast(`اندازه‌ی متن: ${SIZE_NAMES[SIZES[i]]}`);
+  toast(L(`اندازه‌ی متن: ${SIZE_NAMES[SIZES[i]]}`, `Text size: ${SIZE_NAMES[SIZES[i]]}`));
 }
 function stepSpacing() {
   const next = SPACINGS[(SPACINGS.indexOf(prefs().spacing) + 1) % SPACINGS.length];
@@ -37,7 +39,7 @@ export function toggleFocus() {
   const top = anchor?.getBoundingClientRect().top ?? 0;
   save({ focus: on ? 'on' : 'off' });
   if (anchor) scrollBy({ top: anchor.getBoundingClientRect().top - top, behavior: 'instant' });
-  toast(on ? 'حالت مطالعه روشن شد' : 'حالت مطالعه خاموش شد');
+  toast(on ? L('حالت مطالعه روشن شد', 'Reading mode is on') : L('حالت مطالعه خاموش شد', 'Reading mode is off'));
 }
 
 // ---------- time left ----------
@@ -49,7 +51,8 @@ export function readerProgress(ratio: number) {
   lastRatio = ratio;
   if (!timeLeft) return;
   // Blank at the top: the meta line above already says how long the story is.
-  timeLeft.textContent = ratio > 0.97 ? 'تا آخر خواندید' : ratio < 0.03 ? '' : `${fmtNum(Math.max(1, Math.ceil(minutes * (1 - ratio))))} دقیقه مانده`;
+  const left = fmtNum(Math.max(1, Math.ceil(minutes * (1 - ratio))));
+  timeLeft.textContent = ratio > 0.97 ? L('تا آخر خواندید', 'Finished') : ratio < 0.03 ? '' : L(`${left} دقیقه مانده`, `${left} min left`);
 }
 
 // ---------- continue where you left off ----------
@@ -81,14 +84,18 @@ function offerResume() {
 // The site's player reads the story; this page shows it: the button, the paragraph being read (a tap on another one
 // reads from there), and following along. Where the reader stopped is kept per story (listen.ts): «ادامه‌ی گوش دادن»
 // goes on from that paragraph. The player plays on while the reader goes to other pages, and this page picks it up
-// again when it is opened while its story plays.
+// again when it is opened while its story plays. An English page is read the same way, by the English voices, and keeps
+// a spot of its own.
 const listenBtn = $('[data-listen]');
-const key = `story:${id}`;
+const key = `${L('story', 'en')}:${id}`;
 let paragraphs: HTMLElement[] = [];
 let lines: Line[] = [];
 type Spots = Record<string, number>;
-const listenSpot = () => store.get<Spots>('listen-at', {})[id] ?? 0;
-const idleLabel = () => (listenSpot() ? 'ادامه‌ی گوش دادن' : 'گوش دادن');
+const listenSpot = () => store.get<Spots>('listen-at', {})[spotOf(key)] ?? 0;
+const idleLabel = () => (listenSpot() ? L('ادامه‌ی گوش دادن', 'Keep listening') : L('گوش دادن', 'Listen'));
+/** A listen button's label for what its sound is doing (`idle`: what it says when nothing plays). */
+const labelOf = (state: Snap['state'], idle: string) =>
+  state === 'playing' ? L('مکث', 'Pause') : state === 'loading' ? L('آماده‌سازی…', 'Getting ready…') : state === 'paused' ? L('ادامه', 'Resume') : idle;
 let touchedAt = 0; // last time the reader scrolled by hand
 for (const type of ['wheel', 'touchmove', 'keydown']) addEventListener(type, () => (touchedAt = Date.now()), { passive: true });
 
@@ -97,6 +104,12 @@ for (const type of ['wheel', 'touchmove', 'keydown']) addEventListener(type, () 
 function readLines() {
   const text = (el: Element) => el.textContent!.replace(/\s+/g, ' ').trim();
   const h1 = $('h1', article!)!;
+  if (isEn()) {
+    const page = enTextOf(document);
+    lines = enStoryLines(id, page.text, listenPart());
+    paragraphs = lines.map((l) => (l.i ? page.els[l.i - 1] : h1));
+    return;
+  }
   const els = $$('.prose p, .why p, .digest-list li', article!).filter((el) => text(el));
   const why = els.filter((el) => el.closest('.why')).length;
   // Latin names the lexicon's way, once the story's card.json is here (fetched on idle by extras.ts); the part of the
@@ -112,7 +125,7 @@ function show(s: Snap) {
   if (listenBtn) {
     listenBtn.dataset.state = state;
     listenBtn.setAttribute('aria-pressed', String(state === 'playing' || state === 'loading'));
-    $('[data-listen-label]', listenBtn)!.textContent = state === 'playing' ? 'مکث' : state === 'loading' ? 'آماده‌سازی…' : state === 'paused' ? 'ادامه' : idleLabel();
+    $('[data-listen-label]', listenBtn)!.textContent = labelOf(state, idleLabel());
   }
   $$('[data-rate]').forEach((b) => (b.textContent = `${fmtNum(s.rate)}×`));
   const n = state === 'idle' ? -1 : s.step;
@@ -136,9 +149,9 @@ function toggleListen() {
   readLines();
   // Where the reader stopped last time (a paragraph that is still there, when the whole story is read), else the top.
   const from = listenPart() === 'all' && listenSpot() < paragraphs.length ? listenSpot() : 0;
-  if (from) toast(`ادامه از بند ${fmtNum(from + 1)}؛ با نوار پایین صفحه به هر بند می‌روید`);
+  if (from) toast(L(`ادامه از بند ${fmtNum(from + 1)}؛ با نوار پایین صفحه به هر بند می‌روید`, `From part ${fmtNum(from + 1)}; the bar below goes to any part`));
   const d = article!.dataset;
-  p.playLines({ key, title: d.title ?? document.title, href: d.href ?? location.pathname, cover: d.cover || undefined, unit: 'بند' }, lines, from);
+  p.playLines({ key, title: d.title ?? document.title, href: d.href ?? location.pathname, cover: d.cover || undefined, unit: 'part' }, lines, from);
   track('listen');
 }
 
@@ -245,14 +258,14 @@ function initBrief() {
   const lines = JSON.parse(btn.dataset.lines ?? '[]') as Line[];
   const label = $('[data-listen-label]', btn)!;
   const p = player();
-  // The word being said, lit inside the item (PLAN.md P1-D): an item's line is «۳ — text» and its link shows the text,
-  // so the voice's characters are shifted by the number in front.
+  // The word being said, lit inside the item (PLAN.md P1-D): a Persian item's line is «۳ — text» and its link shows the
+  // text, so the voice's characters are shifted by the number in front.
   let loop = 0;
   let lastKey = '';
   const tick = () => {
     loop = requestAnimationFrame(tick);
     const w = p.key === 'brief' ? p.word() : null;
-    const el = w ? $('a', items[w.step - 1] ?? document.createElement('i')) : null;
+    const el = w ? $('a, span', items[w.step - 1] ?? document.createElement('i')) : null;
     const key = w && el ? `${w.step}:${w.from}` : '';
     if (key === lastKey) return;
     lastKey = key;
@@ -274,7 +287,7 @@ function initBrief() {
     const state = s.key === 'brief' ? s.state : 'idle';
     btn.dataset.state = state;
     btn.setAttribute('aria-pressed', String(state === 'playing' || state === 'loading'));
-    label.textContent = state === 'playing' ? 'مکث' : state === 'loading' ? 'آماده‌سازی…' : state === 'paused' ? 'ادامه' : 'گوش دادن';
+    label.textContent = labelOf(state, L('گوش دادن', 'Listen'));
     // Line 0 is the summary's heading, then one line per item.
     items.forEach((li, k) => li.classList.toggle('is-speaking', state !== 'idle' && k === s.step - 1));
     briefWords(state === 'playing');
@@ -283,7 +296,8 @@ function initBrief() {
   addEventListener('pagehide', off);
   const toggle = () => {
     if (p.key === 'brief') return p.toggle();
-    p.playLines({ key: 'brief', title: 'خلاصه‌ی خبرهای صبح', href: `${location.pathname}#brief`, unit: 'خبر' }, lines);
+    track('listen');
+    p.playLines({ key: 'brief', title: L('خلاصه‌ی خبرهای صبح', 'The last 24 hours'), href: `${location.pathname}#brief`, unit: 'story' }, lines);
   };
   canListen().then((ok) => (btn.hidden = !ok || !lines.length));
   btn.addEventListener('pointerdown', () => p.ready(), { once: true });

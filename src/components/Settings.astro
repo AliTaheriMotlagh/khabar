@@ -63,6 +63,13 @@ const sizesEn = [{ v: 's', l: 'Small' }, { v: 'm', l: 'Normal' }, { v: 'l', l: '
           <label class="tile"><input type="radio" name="view" value="list" /><span class="tile-box"><Icon name="list" /><span>Compact list</span></span></label>
         </div>
       </fieldset>
+      <fieldset class="set-row set-stack">
+        <legend>Explain technical words</legend>
+        <div class="seg seg-fill">
+          {[{ v: 'more', l: 'More' }, { v: 'normal', l: 'Normal' }, { v: 'off', l: 'Off' }].map((c) => <label><input type="radio" name="terms" value={c.v} /><span>{c.l}</span></label>)}
+        </div>
+        <small class="set-hint">Underlined words open a short explanation. “More” adds the common ones too, like “AI model” or “token”: good if you’re new to this.</small>
+      </fieldset>
       <label class="set-row set-switch">
         <span class="set-text"><b>Reading mode</b><small>Only the story on a story page, nothing around it</small></span>
         <input type="checkbox" role="switch" name="focus" data-on="on" data-off="off" />
@@ -71,6 +78,20 @@ const sizesEn = [{ v: 's', l: 'Small' }, { v: 'm', l: 'Normal' }, { v: 'l', l: '
       <label class="set-row set-switch">
         <span class="set-text"><b>Data saver</b><small>Pictures and video load only when tapped</small></span>
         <input type="checkbox" role="switch" name="media" data-on="tap" data-off="show" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+    </section>
+    <section class="set-group" aria-labelledby="set-sound">
+      <h3 id="set-sound"><Icon name="headphones" /> Listening</h3>
+      <fieldset class="set-row set-stack">
+        <legend>What “Listen” reads</legend>
+        <div class="seg seg-fill">
+          {[{ v: 'all', l: 'Whole story' }, { v: 'lead', l: 'Headline and first part' }, { v: 'title', l: 'Headline' }].map((c) => <label><input type="radio" name="listen" value={c.v} /><span>{c.l}</span></label>)}
+        </div>
+      </fieldset>
+      <label class="set-row set-switch">
+        <span class="set-text"><b>Light up words</b><small>Each word is marked as it is said</small></span>
+        <input type="checkbox" role="switch" name="words" data-on="on" data-off="off" />
         <span class="switch" aria-hidden="true"></span>
       </label>
       <div class="set-row set-stack env" data-en-voice hidden>
@@ -93,7 +114,7 @@ const sizesEn = [{ v: 's', l: 'Small' }, { v: 'm', l: 'Normal' }, { v: 'l', l: '
       </div>
     </section>
     <div class="sheet-foot set-foot">
-      <a class="btn" href={`${BASE}/`} hreflang="fa" lang="fa" data-lang-switch="fa">فارسی</a>
+      <a class="btn" href={`${BASE}/`} hreflang="fa" data-lang-switch="fa">Persian edition</a>
       <button class="btn primary" type="button" data-close>Done</button>
     </div>
   </form>

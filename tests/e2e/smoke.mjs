@@ -46,7 +46,7 @@ const videos = fs.existsSync('dist/videos') ? fs.readdirSync('dist/videos').filt
 const who = fs.existsSync('dist/who') ? fs.readdirSync('dist/who').filter((d) => fs.existsSync(`dist/who/${d}/index.html`)) : [];
 const story = `/p/${build.latest}/`;
 
-const PAGES = ['/', '/page/2/', story, '/today/', '/cinema/', '/podcast/', '/videos/', videos[0] && `/videos/${videos[0]}/`, '/tags/', '/who/', who[0] && `/who/${who[0]}/`, '/saved/', '/search/', '/week/', '/glossary/', '/feeds/', '/about/', '/me/', '/stats/', '/offline/', '/investigate/?q=OpenAI', '/archive/', '/en/', '/en/page/2/', fs.existsSync(`dist/en/p/${build.latest}`) && `/en/p/${build.latest}/`, '/en/topics/', '/en/investigate/?q=NVIDIA&vs=AMD', '/en/archive/', '/en/videos/', videos[0] && `/en/videos/${videos[0]}/`, '/en/about/', '/en/feeds/', '/en/calendar/', '/calendar/', '/en/models/', '/models/', '/en/who/', '/en/today/', '/en/cinema/', '/en/week/', '/en/stats/', '/en/saved/', '/en/offline/'].filter(Boolean);
+const PAGES = ['/', '/page/2/', story, '/today/', '/cinema/', '/podcast/', '/videos/', videos[0] && `/videos/${videos[0]}/`, '/tags/', '/who/', who[0] && `/who/${who[0]}/`, '/saved/', '/search/', '/week/', '/glossary/', '/feeds/', '/about/', '/me/', '/stats/', '/offline/', '/investigate/?q=OpenAI', '/archive/', '/en/', '/en/page/2/', fs.existsSync(`dist/en/p/${build.latest}`) && `/en/p/${build.latest}/`, '/en/topics/', '/en/investigate/?q=NVIDIA&vs=AMD', '/en/archive/', '/en/videos/', videos[0] && `/en/videos/${videos[0]}/`, '/en/about/', '/en/feeds/', '/en/calendar/', '/calendar/', '/en/models/', '/models/', '/en/who/', '/en/today/', '/en/cinema/', '/en/week/', '/en/stats/', '/en/search/?q=openai', '/en/glossary/', '/en/saved/', '/en/offline/'].filter(Boolean);
 for (const path of PAGES) {
   await check(`page ${path} opens without a script error`, async () => {
     const { p, errors } = await page(path);
@@ -286,6 +286,103 @@ for (const [name, ua, want] of [['iPhone', IPHONE, /^webcal:\/\//], ['Android', 
     }
   });
 }
+
+// A voice for the listen buttons that says nothing: what it was asked to say is kept in window.__said.
+const fakeVoice = () => {
+  window.__said = [];
+  const voices = [{ name: 'Test English', lang: 'en-US', voiceURI: 'en', localService: true, default: true }, { name: 'Test Persian', lang: 'fa-IR', voiceURI: 'fa', localService: true }];
+  let timer = 0;
+  let now = null;
+  const synth = {
+    getVoices: () => voices, addEventListener() {}, removeEventListener() {}, pause() {}, resume() {}, speaking: false,
+    speak(u) {
+      now = u;
+      window.__said.push(`${u.voice?.lang ?? ''}: ${u.text}`);
+      timer = setTimeout(() => (u.onstart?.({ type: 'start' }), (timer = setTimeout(() => ((now = null), u.onend?.({ type: 'end' })), 60 + u.text.length))), 5);
+    },
+    cancel() {
+      clearTimeout(timer);
+      const u = now;
+      now = null;
+      if (u) setTimeout(() => u.onerror?.({ type: 'error', error: 'interrupted' }), 5);
+    },
+  };
+  Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
+  window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; this.rate = 1; } };
+};
+async function voicePage(path) {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const errors = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  await p.addInitScript(fakeVoice);
+  await p.goto(`${ORIGIN}${path}`, { waitUntil: 'domcontentloaded' });
+  return { p, errors };
+}
+const enStories = fs.readdirSync('dist/en/p').map(Number).filter(Boolean).sort((a, b) => b - a);
+
+for (const [path, lang] of [['/', 'fa'], ['/en/', 'en'], ['/en/today/', 'en']]) {
+  await check(`listen: the day's news on ${path}, story after story, in its own language`, async () => {
+    const { p, errors } = await voicePage(path);
+    await p.locator('[data-playlist-play]').click({ timeout: 8000 });
+    await p.waitForFunction(() => window.__said.length > 3, null, { timeout: 10000 });
+    const said = await p.evaluate(() => window.__said);
+    for (const s of said) assert.ok(s.startsWith(lang), s);
+    if (lang === 'en') for (const s of said) assert.doesNotMatch(s, /[\u0600-\u06ff]|https?:|…$/, s);
+    assert.ok(await p.locator('[data-listen-bar]').isVisible(), 'the bar');
+    const now = await p.locator('[data-lb-now]').textContent();
+    await p.locator('[data-lb="next"]').click();
+    await p.waitForFunction((t) => document.querySelector('[data-lb-now]').textContent !== t, now);
+    await p.locator('[data-lb="stop"]').click();
+    assert.ok(await p.locator('[data-listen-bar]').isHidden(), 'closed');
+    assert.deepEqual(errors, []);
+    await p.close();
+  });
+}
+await check('listen: an English story, and it goes on while another page opens', async () => {
+  const { p, errors } = await voicePage(`/en/p/${enStories[0]}/`);
+  await p.locator('[data-listen]').click({ timeout: 8000 });
+  await p.waitForSelector('.is-speaking');
+  await p.locator('.site-header .brand').click();
+  await p.waitForSelector('iframe[data-shell-frame]');
+  assert.ok(await p.locator('[data-listen-bar]').isVisible());
+  assert.deepEqual(errors, []);
+  await p.close();
+});
+
+await check('English words: underlined in the story, explained in a card, in English', async () => {
+  const id = enStories.find((n) => /data-w="[^"]+">/.test(fs.readFileSync(`dist/en/p/${n}/index.html`, 'utf8')));
+  const { p, errors } = await page(`/en/p/${id}/`);
+  await p.locator('.term').first().click({ timeout: 8000 });
+  const text = await p.locator('.term-card').innerText();
+  assert.ok(text.length > 20 && !/[\u0600-\u06ff]/.test(text), text);
+  assert.deepEqual(errors, []);
+  await p.close();
+});
+
+await check('English search: results as typed, a slip corrected, filters, back, a Persian query', async () => {
+  const { p, errors } = await page('/en/search/');
+  const status = p.locator('[data-sr-status]');
+  const done = (re) => p.waitForFunction((r) => new RegExp(r).test(document.querySelector('[data-sr-status]').textContent), re, { timeout: 10000 });
+  await p.fill('[data-sr-q]', 'openai');
+  await done('^[\\d,]+ stories$');
+  assert.equal(await p.locator('.sr-item').count(), 20);
+  assert.match(p.url(), /\?q=openai$/);
+  await p.locator('[data-f-group="sort"][data-f-value="new"]').click();
+  await p.locator('.sr-item a').first().click();
+  await p.waitForURL('**/en/p/**', { waitUntil: 'commit' });
+  await p.goBack({ waitUntil: 'commit' });
+  await p.waitForSelector('.sr-item');
+  assert.equal(await p.inputValue('[data-sr-q]'), 'openai');
+  await p.fill('[data-sr-q]', 'antropic');
+  await done('Showing results for anthropic');
+  await p.fill('[data-sr-q]', 'qwertyzxcv');
+  await done('Nothing found');
+  await p.fill('[data-sr-q]', 'هوش مصنوعی');
+  await done('Persian edition');
+  assert.match(await status.locator('a').getAttribute('href'), /\/search\/\?q=/);
+  assert.deepEqual(errors, []);
+  await p.close();
+});
 
 await browser.close();
 server.kill();

@@ -3,6 +3,8 @@
 import type { APIRoute } from 'astro';
 import { explainPlan, faNum, filmPlan, getPosts, picture, videoPlan, whyLabel, type Post } from '../../../lib/posts';
 import { lexFor, termsIn } from '../../../lib/knowledge';
+import { enOf } from '../../../lib/en';
+import { enHeadline } from '../../../lib/en-lines';
 
 // Every story's text, for how common each glossary term is (computed once per build).
 const texts = () => getPosts().map((p) => p.article.body.join('\n'));
@@ -24,6 +26,8 @@ export const GET: APIRoute = ({ props }) => {
     return [x.src, ...(x.alt?.split(' ') ?? [])];
   };
   const body = p.kind === 'digest' ? p.digestItems.map((i) => `${faNum(i.n)} — ${i.text}`) : a.body;
+  const e = enOf(p.id);
+  const said = e && enHeadline({ title: e.title, paragraphs: e.body });
   const lex = lexFor([a.title, ...body, a.why ?? '']);
   const card = {
     id: p.id,
@@ -46,6 +50,8 @@ export const GET: APIRoute = ({ props }) => {
     // picks for this story, then every reviewed glossary term the text uses (src/lib/knowledge.ts termsIn).
     ...(terms.length && { terms }),
     ...(p.short !== a.title && { short: p.short }),
+    // Its English page's headline, and how it is said when the page cuts it short (src/scripts/week.ts).
+    ...(e && { en: { t: e.title, ...(said !== e.title && { s: said }) } }),
     // 1–5 by the model (the cinema's and YouTube's order: the most important first).
     ...(p.importance && { importance: p.importance }),
     ...(p.translated && { translated: true }),

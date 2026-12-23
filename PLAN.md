@@ -830,3 +830,9 @@ For each spoken line it gives `Span[]` (word → start/end in the clip), plus `w
   3-sentence «…» headline (6732, the English home's lead): sentences now start with any letter (abbreviations, initials and
   list numbers joined back), and an all-lower-case first word is capitalised. 146 of 1,903 English headlines changed, all
   shorter/cleaner.
+
+## 2026-12-23: the English edition's words and search, listening everywhere
+- [x] English glossary, word cards and `/en/glossary/`; real English search at `/en/search/`; no Persian text on English pages.
+- [x] One player for both editions (story, brief, today, week); paragraphs no longer talk over each other; headlines not said twice; Latin names said right in the playlist.
+- [x] `/podcast/`: speed, errors, one sound at a time; skipped days are made later. Host lines (`pipeline/daily.py`): rewritten as the day grows, no count or time of day.
+- [ ] New English terms by the model (a small step like `pipeline/glossary.py`): `data/glossary-en.json` is edited by hand for now.

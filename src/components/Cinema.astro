@@ -30,7 +30,7 @@ const item = (p: (typeof stories)[number]) => {
     thumb: p.cover ? picture(p.cover.src || p.cover.poster, 'small').src : '',
     pic: p.cover ? picture(p.cover.src || p.cover.poster, 'medium').src : '',
     imp: p.kind === 'digest' ? 9 : (p.importance ?? 0),
-    type: p.kind === 'digest' ? 'خلاصه‌ی ۲۴ ساعت' : p.type ? (en ? (TYPE_EN[p.type] ?? p.type) : p.type) : null,
+    type: p.kind === 'digest' ? (en ? 'Daily summary' : 'خلاصه‌ی ۲۴ ساعت') : p.type ? (en ? (TYPE_EN[p.type] ?? p.type) : p.type) : null,
     status: p.status ? (en ? STATUS_EN[p.status] : STATUS_FA[p.status]) : null,
     clip: p.gallery.some((m) => m.type === 'video'),
   };
@@ -119,7 +119,7 @@ const kinds = [...new Set(lists.flatMap((l) => l.items.map((i) => i.type)).filte
         <button class="icon-btn" type="button" data-cin-next aria-label={T.next}><Icon name="skip-fwd" /></button>
         <span class="cin-time" data-cin-time dir="ltr"></span>
         <span class="cin-now" data-cin-now></span>
-        <button class="cin-pill-btn" type="button" data-cin-rate aria-label={T.speed}>۱×</button>
+        <button class="cin-pill-btn" type="button" data-cin-rate aria-label={T.speed}>{en ? '1×' : '۱×'}</button>
         <button class="icon-btn" type="button" data-cin-mute aria-label={T.mute} aria-pressed="false"><Icon name="volume" class="when-on" /><Icon name="volume-off" class="when-off" /></button>
         <div class="seg sm cin-shape" role="radiogroup" aria-label={T.shape}>
           <button type="button" data-cin-shape="h" aria-pressed="true">{T.h}</button>

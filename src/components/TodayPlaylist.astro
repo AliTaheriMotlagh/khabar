@@ -2,20 +2,42 @@
 // «پادکست امروز» on the home page: today's stories read one after another (src/scripts/playlist.ts) — each one's
 // headline, then its text — with the screen locked too. A circle beside the stories one in the home's dateline. The
 // stories of the last three days are here; the browser keeps today's (Tehran), or the last 24 hours after a quiet day,
-// in the order the reader set for stories.
+// in the order the reader set for stories. The English home has the same («Listen»), of the stories with an English
+// page; `all` is /en/today/'s button, for every story of that page.
 import Icon from './Icon.astro';
-import { picture, storyItems } from '../lib/posts';
-const items = storyItems().map(({ p, at }) => ({ id: p.id, t: p.article.title, at, h: p.href, m: p.minutes, c: p.cover ? picture(p.cover.src || p.cover.poster, 'small').src : '', ...(p.importance && { i: p.importance }) }));
+import { picture, storyItems, type Post } from '../lib/posts';
+import { lexFor } from '../lib/knowledge';
+import { enOf } from '../lib/en';
+import { enHeadline } from '../lib/en-lines';
+interface Props { lang?: 'fa' | 'en'; all?: boolean }
+const { lang = 'fa', all = false } = Astro.props;
+const en = lang === 'en';
+const shared = (p: Post, at: number) => ({ id: p.id, at, c: p.cover ? picture(p.cover.src || p.cover.poster, 'small').src : '', ...(p.importance && { i: p.importance }) });
+const items = storyItems().flatMap(({ p, at }) => {
+  if (!en) {
+    const x = lexFor([p.article.title]);
+    return [{ ...shared(p, at), t: p.article.title, h: p.href, m: p.minutes, ...(Object.keys(x).length && { x }) }];
+  }
+  const e = enOf(p.id);
+  if (!e) return [];
+  const s = enHeadline({ title: e.title, paragraphs: e.body });
+  return [{ ...shared(p, at), t: e.title, h: e.href, m: e.minutes, ...(s !== e.title && { s }) }];
+});
 ---
-{
-  items.length > 0 && (
-    <section class="pod" data-playlist={JSON.stringify(items)} aria-labelledby="playlist-title">
-      <button class="pod-btn" type="button" data-playlist-play aria-describedby="playlist-meta">
-        <span class="ring"><span><Icon name="headphones" class="when-idle" /><Icon name="pause" class="when-playing" /></span></span>
-        <span class="sr-only" data-playlist-label>پخش</span>
-        <small id="playlist-title">پادکست</small>
-      </button>
-      <small id="playlist-meta" class="sr-only" data-playlist-meta></small>
-    </section>
-  )
-}
+{items.length > 0 && (all ? (
+  <div class="listen-all" data-playlist={JSON.stringify(items)} data-playlist-all hidden>
+    <button class="btn primary listen" type="button" data-playlist-play aria-pressed="false" aria-describedby="playlist-meta">
+      <Icon name="headphones" class="when-idle" /><Icon name="pause" class="when-playing" /> <span data-playlist-label>Listen to all</span> <small data-playlist-min></small>
+    </button>
+    <small id="playlist-meta" class="sr-only" data-playlist-meta></small>
+  </div>
+) : (
+  <section class="pod" data-playlist={JSON.stringify(items)} aria-labelledby="playlist-title">
+    <button class="pod-btn" type="button" data-playlist-play aria-describedby="playlist-meta">
+      <span class="ring"><span><Icon name="headphones" class="when-idle" /><Icon name="pause" class="when-playing" /></span></span>
+      <span class="sr-only" data-playlist-label>{en ? "Play today's news" : 'پخش'}</span>
+      <small id="playlist-title">{en ? 'Listen' : 'پادکست'}</small>
+    </button>
+    <small id="playlist-meta" class="sr-only" data-playlist-meta></small>
+  </section>
+))}

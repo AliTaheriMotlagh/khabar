@@ -486,7 +486,11 @@ test('English edition: each page with a Persian twin names it, and the language 
     for (const [, j] of e.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) assert.ok(JSON.parse(j)['@type'], `${en}: JSON-LD`);
   }
   assert.ok(fs.existsSync(path.join(dist, 'en/404.html')), "the English 404 where Cloudflare Pages looks for it");
-  assert.match(html('en/search/index.html'), /location\.replace\(/, '/en/search/ forwards to the explorer');
+  // English search: its files hold every English story once.
+  const found = JSON.parse(html('en/search/data.json'));
+  const rows = found.shards.flatMap((n) => JSON.parse(html(`en/search/text-${n}.json`)));
+  assert.ok(found.stories.length > 100);
+  assert.deepEqual(rows.map((r) => r[0]).sort((a, b) => a - b), found.stories.map((s) => s[0]).sort((a, b) => a - b));
   // The sitemap pairs the twins.
   const map = html('sitemap-0.xml');
   for (const [fa, en] of pairs.filter(([, en]) => !/saved|offline/.test(en))) {
@@ -530,5 +534,19 @@ test('English feeds: English, absolute links, every story its English page, pict
   for (const [, loc, lang] of news.matchAll(/<url><loc>([^<]+)<\/loc>[\s\S]*?<news:language>(\w+)<\/news:language>/g)) {
     assert.equal(lang, /\/en\/p\//.test(loc) ? 'en' : 'fa', `${loc}: its language`);
     if (lang === 'en') assert.ok(enPages.has(Number(loc.match(/\/(\d+)\/$/)[1])), `${loc}: built`);
+  }
+});
+
+test('scripts every page loads have no lookbehind (iOS before 16.4 cannot parse a file with one)', { skip: !fs.existsSync(path.join(dist, '_astro')) }, () => {
+  for (const f of fs.readdirSync(path.join(dist, '_astro')).filter((n) => n.endsWith('.js') && !n.startsWith('cilla')))
+    assert.doesNotMatch(fs.readFileSync(path.join(dist, '_astro', f), 'utf8'), /\(\?<[!=]/, f);
+});
+
+test('English pages show no Persian text', { skip: !fs.existsSync(path.join(dist, 'en')) }, () => {
+  const pages = fs.readdirSync(path.join(dist, 'en'), { recursive: true }).filter((f) => f.endsWith('.html') && !f.includes('stats'));
+  for (const f of pages) {
+    const text = fs.readFileSync(path.join(dist, 'en', f), 'utf8').replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/ data-[\w-]+="[^"]*"/g, '');
+    const at = text.search(/[\u0600-\u06ff]/);
+    assert.ok(at < 0, `${f}: ${text.slice(Math.max(0, at - 80), at + 40)}`);
   }
 });

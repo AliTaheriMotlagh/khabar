@@ -46,7 +46,7 @@ async function load() {
   if (data) return data;
   const raw: Raw = await fetch(`${BASE}/investigate.json`).then((r) => r.json());
   const stories = raw.s
-    .map(([id, min, fa, en, topics, ents, status, imp, who, thread]) => ({ id, at: min * 60000, fa, en, topics, ents, status, imp, who, thread }))
+    .map(([id, min, fa, en, topics, ents, status, imp, who, thread]) => ({ id, at: min * 60000, fa, en, topics, ents, status, imp, who: EN ? (PUBLISHER_EN[who] ?? who) : who, thread }))
     .filter((s) => !EN || s.en)
     .sort((a, b) => a.at - b.at);
   return (data = { raw, stories });
@@ -66,7 +66,10 @@ function resolve(raw: Raw, q: string): Subject | null {
   return { kind: 'text', key: n, label: q.trim() };
 }
 const matches = (s: Story, sub: Subject) =>
-  sub.kind === 'ent' ? s.ents.includes(sub.key as number) : sub.kind === 'topic' ? s.topics.includes(sub.key as number) : norm(`${s.fa} ${s.en} ${s.who}`).includes(sub.key as string);
+  sub.kind === 'ent' ? s.ents.includes(sub.key as number) : sub.kind === 'topic' ? s.topics.includes(sub.key as number) : EN
+        ? // From the start of a word, in the English words only: «meta» isn't in «dismetal».
+          ` ${norm(`${s.en} ${s.who}`).replace(/[^\p{L}\p{N}.]+/gu, ' ')}`.includes(` ${(sub.key as string).replace(/[^\p{L}\p{N}.]+/gu, ' ').trim()}`)
+        : norm(`${s.fa} ${s.en} ${s.who}`).includes(sub.key as string);
 
 const WEEK = 7 * 864e5;
 const weekOf = (ms: number) => Math.floor((ms + 3 * 864e5) / WEEK); // weeks start on Saturday in Tehran… close enough: Monday-based count
@@ -98,6 +101,7 @@ function chart(series: { label: string; list: Story[]; cls: string }[], from: nu
   return `<figure class="iv-chart"><figcaption>${T.weekly}</figcaption><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${T.weekly}">${bars}</svg><div class="iv-axis"><span>${fmtDay(from)}</span><span>${fmtDay(to)}</span></div>${legend}</figure>`;
 }
 
+const PUBLISHER_EN: Record<string, string> = { 'BBC فارسی': 'BBC Persian', 'ایسنا': 'ISNA', 'ایرنا': 'IRNA', 'زومیت': 'Zoomit', 'دیجیاتو': 'Digiato' };
 const chip = (status: number) => (status ? `<span class="status ${['', 'is-official', 'is-report', 'is-rumor'][status]}">${T.status[status]}</span>` : '');
 const row = (s: Story) =>
   `<li><time>${fmtDay(s.at)}</time>${chip(s.status)}<a href="${href(s)}">${esc(title(s))}</a>${s.who ? `<small>${esc(s.who)}</small>` : ''}</li>`;

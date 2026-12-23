@@ -9,7 +9,7 @@ import { breadcrumbs } from '../../../lib/seo';
 import { SITE } from '../../../site';
 import { getVideos, ytTime, type Video } from '../../../lib/videos';
 import { EN, enDate, enOf } from '../../../lib/en';
-import { videoTitleEn } from '../../../lib/en-feed';
+import { chaptersEn, videoTitleEn } from '../../../lib/en-feed';
 
 export function getStaticPaths() {
   const all = getVideos();
@@ -18,10 +18,12 @@ export function getStaticPaths() {
 const { video: v, newer, older } = Astro.props as { video: Video; newer: Video | null; older: Video | null };
 const title = videoTitleEn(v.title);
 const label = v.n == null ? '' : v.live ? `Live ${v.n}` : `Episode ${v.n}`;
-const chapters = v.chapters ?? [];
+const chapters = chaptersEn(v.chapters);
+// The channel writes both languages: only the English lines here.
+const about = (v.description ?? '').split('\n').filter((l) => !/[\u0600-\u06ff]/.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
 const story = v.post ? enOf(Number(v.post)) : null;
 const clock = (s: number) => (s >= 3600 ? `${Math.floor(s / 3600)}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
-const description = (story?.excerpt || (chapters.length ? `${label ? `${label} of ${SITE.owner.nameLatin}'s AI series (in Persian)` : `${SITE.owner.nameLatin}'s video (in Persian)`}: ${chapters.map((c) => c.title).join('; ')}` : v.description || title)).slice(0, 300);
+const description = (story?.excerpt || (chapters.length ? `${label ? `${label} of ${SITE.owner.nameLatin}'s AI series (in Persian)` : `${SITE.owner.nameLatin}'s video (in Persian)`}: ${chapters.map((c) => c.title).join('; ')}` : about || title)).slice(0, 300);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
@@ -53,7 +55,7 @@ const crumbs = breadcrumbs([{ name: `${SITE.owner.nameLatin}'s videos`, path: 'e
     <a class="vd-watch" href={v.youtube} target="_blank" rel="noopener">
       <span class="vd-thumb"><img {...pic(v.thumb, 'large')} alt={title} decoding="async" referrerpolicy="no-referrer" /><span class="vd-play"><Icon name="youtube" /></span></span>
     </a>
-    <p class="row"><a class="btn primary" href={v.youtube} target="_blank" rel="noopener"><Icon name="youtube" /> Watch on YouTube</a><a class="btn" href={v.href} hreflang="fa"><span lang="fa">خلاصه‌ی فارسی</span></a></p>
+    <p class="row"><a class="btn primary" href={v.youtube} target="_blank" rel="noopener"><Icon name="youtube" /> Watch on YouTube</a><a class="btn" href={v.href} hreflang="fa">Summary in Persian</a></p>
     {
       story && (
         <section>
@@ -92,10 +94,10 @@ const crumbs = breadcrumbs([{ name: `${SITE.owner.nameLatin}'s videos`, path: 'e
       )
     }
     {
-      v.description && (
+      about.length > 60 && (
         <details class="vd-desc">
           <summary>Description on YouTube</summary>
-          <p dir="auto">{v.description}</p>
+          <p dir="auto">{about}</p>
         </details>
       )
     }

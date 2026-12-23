@@ -5,7 +5,7 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import { SITE } from '../../site';
-import { abs, getFeed, type Post } from '../../lib/posts';
+import { abs, getFeed, url, type Post } from '../../lib/posts';
 import { breadcrumbs } from '../../lib/seo';
 import { glossary, reviewedIn, type Term } from '../../lib/knowledge';
 
@@ -38,7 +38,7 @@ const jsonLd = [
   breadcrumbs([{ name: 'واژه‌نامه', path: 'glossary/' }]),
 ];
 ---
-<Base title="واژه‌نامه‌ی هوش مصنوعی" description={`اصطلاح‌های هوش مصنوعی و فناوری به زبان ساده: ${terms.slice(0, 8).map((t) => t.term).join('، ')} و ${terms.length} اصطلاح دیگر، هر کدام با خبرهایش.`} jsonLd={jsonLd}>
+<Base title="واژه‌نامه‌ی هوش مصنوعی" alternates={{ en: url('en/glossary/') }} description={`اصطلاح‌های هوش مصنوعی و فناوری به زبان ساده: ${terms.slice(0, 8).map((t) => t.term).join('، ')} و ${terms.length} اصطلاح دیگر، هر کدام با خبرهایش.`} jsonLd={jsonLd}>
   <div class="container narrow">
     <header class="page-head"><div><h1><Icon name="book" /> واژه‌نامه‌ی هوش مصنوعی</h1><p>اصطلاح‌هایی که در خبرها آمده، هر کدام در یک جمله، و بیشترشان یک بار هم به زبان خیلی ساده با مثال.</p></div></header>
     <form class="gl-search" role="search" data-gl-search hidden onsubmit="return false">
