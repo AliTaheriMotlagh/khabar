@@ -18,56 +18,6 @@
   "text": "رفیق، اوپن‌ای‌آی اعلام کرده از این به بعد کارهای پژوهشیِ نیازمند اجرای مدل فقط با «پرونده ایمنی» تأییدشده اجرا می‌شن و یه نمونه سانسورشده از آموزش جدیدش رو هم منتشر کرده. تو گزارشش هم گفته بعد از همکاری حدود ۱۰ هزار عامل هوش مصنوعی روی مسئله ناویر-استوکس، هرچند تو یه آزمون ریاضی نرخ موفقیت کار گروهی با حدود دو برابر عاملِ تکی برابر بود، این آزمایش‌ها رو نزدیک ۶ هفته متوقف کردن تا سیستم نظارتشون رو بسنجن و بعد با سقف محدود برگردوندن؛ خلاصه ترمز سرعت رو کشیدن تا خیالشون از مهار خطرات جمع شه. نویسنده پست هم معتقده تیم‌های عامل‌محور تو سال ۲۰۲۷ اهرم مهمی برای ارتقای توان مدل‌ها موقع پاسخ‌دهی می‌شن. 🤖\n\n--مخلص رفقا، داش غلام\n\nخیلی طولانی بود؛ نخوندم: به گفته اوپن‌ای‌آی، پژوهش‌های نیازمند مدل به پرونده ایمنی مشروط و آزمایش حدود ۱۰ هزار عامل موقتاً متوقف و محدود شد، و نویسنده تیم‌های عامل‌محور را در ۲۰۲۷ مهم می‌داند.",
   "date": "2026-12-23T01:32:24+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/kimmonismus/status/2135459614812733790",
-   "domain": "x.com",
-   "author": {
-    "name": "Chubby♨️",
-    "handle": "kimmonismus",
-    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
-   },
-   "text": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly six weeks (!) after 10000 agents collaborated on its Navier-Stokes breakthrough.\n\nIn an earlier math evaluation, collaborating agents matched the success rate of roughly twice as many working independently.\n\nAgent swarms will be one of the most significant lever for inference-time scaling in 2027.",
-   "date": 1797968221,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaKtBBKWUAAIdsk.jpg?name=orig",
-     "ratio": 1.0
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "OpenAI",
-     "handle": "OpenAI",
-     "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
-    },
-    "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
-    "date": 1797967353,
-    "media": [],
-    "links": [
-     "https://openai.com/index/openai-safety-cases-update"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "اوپن‌ای‌آی اعلام کرده از این به بعد کارهای پژوهشیِ نیازمند اجرای مدل فقط با «پرونده ایمنی» تأییدشده اجرا می‌شن و یه نمونه سانسورشده از آموزش جدیدش رو هم منتشر کرده",
-  "source_title": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly six weeks (!) after 10000 agents…",
-  "body": [
-   "اوپن‌ای‌آی اعلام کرده از این به بعد کارهای پژوهشیِ نیازمند اجرای مدل فقط با «پرونده ایمنی» تأییدشده اجرا می‌شن و یه نمونه سانسورشده از آموزش جدیدش رو هم منتشر کرده. تو گزارشش هم گفته بعد از همکاری حدود ۱۰ هزار عامل هوش مصنوعی روی مسئله ناویر-استوکس، هرچند تو یه آزمون ریاضی نرخ موفقیت کار گروهی با حدود دو برابر عاملِ تکی برابر بود، این آزمایش‌ها رو نزدیک ۶ هفته متوقف کردن تا سیستم نظارتشون رو بسنجن و بعد با سقف محدود برگردوندن؛ خلاصه ترمز سرعت رو کشیدن تا خیالشون از مهار خطرات جمع شه. نویسنده پست هم معتقده تیم‌های عامل‌محور تو سال ۲۰۲۷ اهرم مهمی برای ارتقای توان مدل‌ها موقع پاسخ‌دهی می‌شن. 🤖",
-   "--مخلص رفقا، داش غلام"
-  ],
-  "why": "خیلی طولانی بود؛ نخوندم: به گفته اوپن‌ای‌آی، پژوهش‌های نیازمند مدل به پرونده ایمنی مشروط و آزمایش حدود ۱۰ هزار عامل موقتاً متوقف و محدود شد، و نویسنده تیم‌های عامل‌محور را در ۲۰۲۷ مهم می‌داند.",
-  "why_label": "حرف آخر",
-  "tags": [
-   "ایجنت",
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-23T01:36:53+00:00",
  "ai": {
   "title": "اوپن‌ای‌آی آزمایش ۱۰ هزار عامل هوش مصنوعی را به دلیل ایمنی متوقف کرد",
   "short": "اوپن‌ای‌آی عامل‌ها را متوقف کرد",
@@ -140,5 +90,55 @@
    "v": 2,
    "src": "74f3e366170e"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2135459614812733790",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly six weeks (!) after 10000 agents collaborated on its Navier-Stokes breakthrough.\n\nIn an earlier math evaluation, collaborating agents matched the success rate of roughly twice as many working independently.\n\nAgent swarms will be one of the most significant lever for inference-time scaling in 2027.",
+   "date": 1797968221,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaKtBBKWUAAIdsk.jpg?name=orig",
+     "ratio": 1.0
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "OpenAI",
+     "handle": "OpenAI",
+     "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg"
+    },
+    "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+    "date": 1797967353,
+    "media": [],
+    "links": [
+     "https://openai.com/index/openai-safety-cases-update"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "اوپن‌ای‌آی اعلام کرده از این به بعد کارهای پژوهشیِ نیازمند اجرای مدل فقط با «پرونده ایمنی» تأییدشده اجرا می‌شن و یه نمونه سانسورشده از آموزش جدیدش رو هم منتشر کرده",
+  "source_title": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly six weeks (!) after 10000 agents…",
+  "body": [
+   "اوپن‌ای‌آی اعلام کرده از این به بعد کارهای پژوهشیِ نیازمند اجرای مدل فقط با «پرونده ایمنی» تأییدشده اجرا می‌شن و یه نمونه سانسورشده از آموزش جدیدش رو هم منتشر کرده. تو گزارشش هم گفته بعد از همکاری حدود ۱۰ هزار عامل هوش مصنوعی روی مسئله ناویر-استوکس، هرچند تو یه آزمون ریاضی نرخ موفقیت کار گروهی با حدود دو برابر عاملِ تکی برابر بود، این آزمایش‌ها رو نزدیک ۶ هفته متوقف کردن تا سیستم نظارتشون رو بسنجن و بعد با سقف محدود برگردوندن؛ خلاصه ترمز سرعت رو کشیدن تا خیالشون از مهار خطرات جمع شه. نویسنده پست هم معتقده تیم‌های عامل‌محور تو سال ۲۰۲۷ اهرم مهمی برای ارتقای توان مدل‌ها موقع پاسخ‌دهی می‌شن. 🤖",
+   "--مخلص رفقا، داش غلام"
+  ],
+  "why": "خیلی طولانی بود؛ نخوندم: به گفته اوپن‌ای‌آی، پژوهش‌های نیازمند مدل به پرونده ایمنی مشروط و آزمایش حدود ۱۰ هزار عامل موقتاً متوقف و محدود شد، و نویسنده تیم‌های عامل‌محور را در ۲۰۲۷ مهم می‌داند.",
+  "why_label": "حرف آخر",
+  "tags": [
+   "ایجنت",
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-23T07:54:18+00:00"
 }

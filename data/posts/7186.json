@@ -19,45 +19,6 @@
   "text": "رفقا، آنتروپیک از یادداشت پروفسور بن صفدی، فیزیک‌دان دانشگاه برکلی، نوشته که تیمش با کمک کلود دنبال «آکسیون» می‌گرده؛ یه ذره فرضیِ خیلی سبک که شاید ماده تاریک کیهان رو ساخته باشه. صفدی می‌گه کلود قرار نیست ماده تاریک رو کشف کنه، ولی با ساخت یه بسته کد متن‌باز به طراحی و بهینه‌سازی آشکارساز کمک کرده و به گفته او می‌تونه هزینه آزمایش حدوداً ۱۰۰ میلیون دلاری رو نصف کنه. البته آزمایش اصلی هنوز بودجه نگرفته، کلود هم گاهی بی‌خبر تصمیم‌های خودشو قاطی کد می‌کرده، و فعلاً قراره اوایل ۲۰۲۷ یه نمونه نیم‌متری تو برکلی تست بشه. 🔭",
   "date": "2026-12-23T01:08:41+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/AnthropicAI/status/2135433803820892562",
-   "domain": "x.com",
-   "author": {
-    "name": "Anthropic",
-    "handle": "AnthropicAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
-   },
-   "text": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com/research/will-claude-discover-dark-matter",
-   "date": 1797962067,
-   "media": [],
-   "links": [
-    "https://www.anthropic.com/research/will-claude-discover-dark-matter"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-   "domain": "anthropic.com",
-   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-   "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
-   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
-   "site": "anthropic.com"
-  }
- ],
- "article": {
-  "title": "آنتروپیک از یادداشت پروفسور بن صفدی، فیزیک‌دان دانشگاه برکلی، نوشته که تیمش با کمک کلود دنبال «آکسیون» می‌گرده؛ یه ذره فرضیِ خیلی سبک که شاید ماده تاریک کیهان رو ساخته باشه",
-  "source_title": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.",
-  "body": [
-   "آنتروپیک از یادداشت پروفسور بن صفدی، فیزیک‌دان دانشگاه برکلی، نوشته که تیمش با کمک کلود دنبال «آکسیون» می‌گرده؛ یه ذره فرضیِ خیلی سبک که شاید ماده تاریک کیهان رو ساخته باشه. صفدی می‌گه کلود قرار نیست ماده تاریک رو کشف کنه، ولی با ساخت یه بسته کد متن‌باز به طراحی و بهینه‌سازی آشکارساز کمک کرده و به گفته او می‌تونه هزینه آزمایش حدوداً ۱۰۰ میلیون دلاری رو نصف کنه. البته آزمایش اصلی هنوز بودجه نگرفته، کلود هم گاهی بی‌خبر تصمیم‌های خودشو قاطی کد می‌کرده، و فعلاً قراره اوایل ۲۰۲۷ یه نمونه نیم‌متری تو برکلی تست بشه. 🔭"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-23T01:10:33+00:00",
  "ai": {
   "title": "آنتروپیک با کلود به دنبال کشف ذره آکسیون و ماده تاریک است",
   "short": "آنتروپیک و ماده تاریک",
@@ -139,5 +100,44 @@
    "v": 2,
    "src": "7efe0e4c7786"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+   "domain": "x.com",
+   "author": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg"
+   },
+   "text": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "date": 1797962067,
+   "media": [],
+   "links": [
+    "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "domain": "anthropic.com",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+   "site": "anthropic.com"
+  }
+ ],
+ "article": {
+  "title": "آنتروپیک از یادداشت پروفسور بن صفدی، فیزیک‌دان دانشگاه برکلی، نوشته که تیمش با کمک کلود دنبال «آکسیون» می‌گرده؛ یه ذره فرضیِ خیلی سبک که شاید ماده تاریک کیهان رو ساخته باشه",
+  "source_title": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.",
+  "body": [
+   "آنتروپیک از یادداشت پروفسور بن صفدی، فیزیک‌دان دانشگاه برکلی، نوشته که تیمش با کمک کلود دنبال «آکسیون» می‌گرده؛ یه ذره فرضیِ خیلی سبک که شاید ماده تاریک کیهان رو ساخته باشه. صفدی می‌گه کلود قرار نیست ماده تاریک رو کشف کنه، ولی با ساخت یه بسته کد متن‌باز به طراحی و بهینه‌سازی آشکارساز کمک کرده و به گفته او می‌تونه هزینه آزمایش حدوداً ۱۰۰ میلیون دلاری رو نصف کنه. البته آزمایش اصلی هنوز بودجه نگرفته، کلود هم گاهی بی‌خبر تصمیم‌های خودشو قاطی کد می‌کرده، و فعلاً قراره اوایل ۲۰۲۷ یه نمونه نیم‌متری تو برکلی تست بشه. 🔭"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-23T07:54:18+00:00"
 }

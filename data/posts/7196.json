@@ -19,37 +19,6 @@
   "text": "نیویورک تایمز تو پستش خبر داده که امسال توی پهپادهای ایرانی که برای حمله به نیروهای آمریکایی به کار رفتن، تراشه‌های شرکت انویدیا پیدا شده و این موضوع هم‌زمان با بالا گرفتن نگرانی‌ها درباره قاچاق تراشه مطرح شده. متن کامل مقاله لینک‌شده اینجا در دسترس نیست و غیر از تیتر، جزئیات بیشتری از گزارش دیده نمی‌شه.",
   "date": "2026-12-23T02:26:30+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/nytimes/status/2135494206630289786",
-   "domain": "x.com",
-   "author": {
-    "name": "The New York Times",
-    "handle": "nytimes",
-    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
-   },
-   "text": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces, as chip smuggling concerns rise. https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&smid=%3Fsmtyp%3Dcur%26smid%3Dtw-nytimes",
-   "date": 1797976469,
-   "media": [],
-   "links": [
-    "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&smid=%3Fsmtyp%3Dcur%26smid%3Dtw-nytimes"
-   ]
-  }
- ],
- "article": {
-  "title": "نیویورک تایمز تو پستش خبر داده که امسال توی پهپادهای ایرانی که برای حمله به نیروهای آمریکایی به کار رفتن، تراشه‌های شرکت انویدیا پیدا شده و این موضوع هم‌زمان با بالا گرفتن نگرانی‌ها درباره قاچاق تراشه مطرح شده",
-  "source_title": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces, as chip smuggling concerns rise.",
-  "body": [
-   "نیویورک تایمز تو پستش خبر داده که امسال توی پهپادهای ایرانی که برای حمله به نیروهای آمریکایی به کار رفتن، تراشه‌های شرکت انویدیا پیدا شده و این موضوع هم‌زمان با بالا گرفتن نگرانی‌ها درباره قاچاق تراشه مطرح شده. متن کامل مقاله لینک‌شده اینجا در دسترس نیست و غیر از تیتر، جزئیات بیشتری از گزارش دیده نمی‌شه."
-  ],
-  "why": null,
-  "tags": [
-   "تراشه",
-   "انویدیا"
-  ]
- },
- "updated": "2026-12-23T02:42:25+00:00",
  "ai": {
   "title": "نیویورک تایمز: تراشه‌های انویدیا در پهپادهای ایرانی برای حمله به آمریکا یافت شد",
   "short": "تراشه انویدیا در پهپاد ایرانی",
@@ -118,5 +87,36 @@
    "v": 2,
    "src": "2b99a6a26a9e"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/nytimes/status/2135494206630289786",
+   "domain": "x.com",
+   "author": {
+    "name": "The New York Times",
+    "handle": "nytimes",
+    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
+   },
+   "text": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces, as chip smuggling concerns rise. https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&smid=%3Fsmtyp%3Dcur%26smid%3Dtw-nytimes",
+   "date": 1797976469,
+   "media": [],
+   "links": [
+    "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&smid=%3Fsmtyp%3Dcur%26smid%3Dtw-nytimes"
+   ]
+  }
+ ],
+ "article": {
+  "title": "نیویورک تایمز تو پستش خبر داده که امسال توی پهپادهای ایرانی که برای حمله به نیروهای آمریکایی به کار رفتن، تراشه‌های شرکت انویدیا پیدا شده و این موضوع هم‌زمان با بالا گرفتن نگرانی‌ها درباره قاچاق تراشه مطرح شده",
+  "source_title": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces, as chip smuggling concerns rise.",
+  "body": [
+   "نیویورک تایمز تو پستش خبر داده که امسال توی پهپادهای ایرانی که برای حمله به نیروهای آمریکایی به کار رفتن، تراشه‌های شرکت انویدیا پیدا شده و این موضوع هم‌زمان با بالا گرفتن نگرانی‌ها درباره قاچاق تراشه مطرح شده. متن کامل مقاله لینک‌شده اینجا در دسترس نیست و غیر از تیتر، جزئیات بیشتری از گزارش دیده نمی‌شه."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه",
+   "انویدیا"
+  ]
+ },
+ "updated": "2026-12-23T07:54:18+00:00"
 }

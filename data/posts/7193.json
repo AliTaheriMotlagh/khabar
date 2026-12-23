@@ -18,41 +18,6 @@
   "text": "رفیق، سازمان METR می‌گه از اواسط اکتبر تا اوایل دسامبر ۲۰۲۶ سیستم‌های کنترل و نظارت آنتروپیک رو مستقل بررسی کرده تا ببینه ایجنت‌های هوشمند داخلیش می‌تونن نظارت و توسعه مدل‌ها رو تضعیف کنن یا نه. به گفته این تیم، با دسترسی نزدیک به کارمندها دنبال ایرادهای سیستم کنترل تو کدها گشتن و یه تست زنده هم گرفتن ببینن آنتروپیک تلاش‌ها برای حمله رو می‌گیره یا نه؛ البته نتیجه تو همین پست نیومده. 🔍",
   "date": "2026-12-23T01:46:19+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/METR_Evals/status/2135453474666189127",
-   "domain": "x.com",
-   "author": {
-    "name": "METR",
-    "handle": "METR_Evals",
-    "avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_200x200.jpg"
-   },
-   "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks.",
-   "date": 1797966757,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg?name=orig",
-     "ratio": 0.6667
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "سازمان METR می‌گه از اواسط اکتبر تا اوایل دسامبر ۲۰۲۶ سیستم‌های کنترل و نظارت آنتروپیک رو مستقل بررسی کرده تا ببینه ایجنت‌های هوشمند داخلیش می‌تونن نظارت و توسعه مدل‌ها رو تضعیف کنن یا نه",
-  "source_title": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.",
-  "body": [
-   "سازمان METR می‌گه از اواسط اکتبر تا اوایل دسامبر ۲۰۲۶ سیستم‌های کنترل و نظارت آنتروپیک رو مستقل بررسی کرده تا ببینه ایجنت‌های هوشمند داخلیش می‌تونن نظارت و توسعه مدل‌ها رو تضعیف کنن یا نه. به گفته این تیم، با دسترسی نزدیک به کارمندها دنبال ایرادهای سیستم کنترل تو کدها گشتن و یه تست زنده هم گرفتن ببینن آنتروپیک تلاش‌ها برای حمله رو می‌گیره یا نه؛ البته نتیجه تو همین پست نیومده. 🔍"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک",
-   "ایجنت"
-  ]
- },
- "updated": "2026-12-23T01:58:26+00:00",
  "ai": {
   "title": "METR بررسی امنیتی ایجنت‌های آنتروپیک را آغاز کرد",
   "short": "بررسی ایجنت‌های آنتروپیک",
@@ -120,5 +85,40 @@
    "v": 2,
    "src": "7f33ce0298a1"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/METR_Evals/status/2135453474666189127",
+   "domain": "x.com",
+   "author": {
+    "name": "METR",
+    "handle": "METR_Evals",
+    "avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_200x200.jpg"
+   },
+   "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks.",
+   "date": 1797966757,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg?name=orig",
+     "ratio": 0.6667
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "سازمان METR می‌گه از اواسط اکتبر تا اوایل دسامبر ۲۰۲۶ سیستم‌های کنترل و نظارت آنتروپیک رو مستقل بررسی کرده تا ببینه ایجنت‌های هوشمند داخلیش می‌تونن نظارت و توسعه مدل‌ها رو تضعیف کنن یا نه",
+  "source_title": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.",
+  "body": [
+   "سازمان METR می‌گه از اواسط اکتبر تا اوایل دسامبر ۲۰۲۶ سیستم‌های کنترل و نظارت آنتروپیک رو مستقل بررسی کرده تا ببینه ایجنت‌های هوشمند داخلیش می‌تونن نظارت و توسعه مدل‌ها رو تضعیف کنن یا نه. به گفته این تیم، با دسترسی نزدیک به کارمندها دنبال ایرادهای سیستم کنترل تو کدها گشتن و یه تست زنده هم گرفتن ببینن آنتروپیک تلاش‌ها برای حمله رو می‌گیره یا نه؛ البته نتیجه تو همین پست نیومده. 🔍"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-23T07:54:18+00:00"
 }
