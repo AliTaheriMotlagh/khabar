@@ -1521,6 +1521,14 @@
   "at": "2026-12-11T05:29:03+00:00",
   "none": true
  },
+ "Navier-Stokes": {
+  "at": "2026-12-23T01:52:45+00:00",
+  "en": "Navier–Stokes equations",
+  "en_text": "The Navier–Stokes equations ( nav-YAY STOHKS) describe the motion of viscous fluids. This system of partial differential equations was named after Claude-Louis Navier and George Gabriel Stokes, who developed them over a few decades of progressive work, from 1822 (Navier) to 1842–1850 (Stokes).",
+  "fa": "معادلات ناویه–استوکس",
+  "fa_text": "معادلات ناویه–استوکس ( nav-YAY STOHKS) حرکت سیالات گران‌روی را توصیف می‌کنند. این سامانه از معادله دیفرانسیل با مشتقات جزئی به نام کلود-لویی ناویه و سر جرج گابریل استوکس، بارونت اول نام‌گذاری‌شده است که آن‌ها را طی چند دهه کار پیشرو، از ۱۸۲۲ (ناویه) تا ۱۸۴۲–۱۸۵۰ (استوکس) توسعه دادند.",
+  "none": false
+ },
  "NeDO": {
   "at": "2026-12-06T17:38:35+00:00",
   "none": true

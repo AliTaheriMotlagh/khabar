@@ -1,0 +1,62 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+   "site": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+   "date": "2026-12-21T00:34:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "At1uri/fourier-neural-operator-2d-navier-stokes",
+   "url": "https://huggingface.co/At1uri/fourier-neural-operator-2d-navier-stokes",
+   "downloads": 66,
+   "likes": 0,
+   "task": null
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  },
+  {
+   "name": "ناویر-استوکس",
+   "lang": "fa",
+   "title": "معادلات ناویه–استوکس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA_%D9%86%D8%A7%D9%88%DB%8C%D9%87%E2%80%93%D8%A7%D8%B3%D8%AA%D9%88%DA%A9%D8%B3",
+   "text": "معادلات ناویه–استوکس ( nav-YAY STOHKS) حرکت سیالات گران‌روی را توصیف می‌کنند. این سامانه از معادله دیفرانسیل با مشتقات جزئی به نام کلود-لویی ناویه و سر جرج گابریل استوکس، بارونت اول نام‌گذاری‌شده است که آن‌ها را طی چند دهه کار پیشرو، از ۱۸۲۲ (ناویه) تا ۱۸۴۲–۱۸۵۰ (استوکس) توسعه دادند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T01:52:46+00:00",
+ "q": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد. این آزمایش بر روی مسئله‌ای متمرکز بود که حرکت سیالات گران‌روی را توصیف می‌کند.",
+  "questions": [
+   {
+    "q": "محدودیت‌های جدید ایمنی دقیقاً چه تغییراتی در فرآیند پژوهشی ایجاد کرده‌اند؟",
+    "search": "OpenAI safety protocol restrictions research impact"
+   },
+   {
+    "q": "آیا توقف آزمایش‌ها بر پیشرفت مدل‌های عامل‌محور در سال ۲۰۲۷ تأثیر منفی خواهد داشت؟",
+    "search": "OpenAI agent team pause 2027 impact"
+   },
+   {
+    "q": "چرا حل معادلات ناویه-استوکس به عنوان یک چالش مناسب برای ۱۰ هزار عامل انتخاب شد؟",
+    "search": "Navier-Stokes equation AI agent simulation difficulty"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "f8938216d5b7"
+ }
+}
