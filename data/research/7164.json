@@ -1,16 +1,10 @@
 {
  "coverage": [
   {
-   "title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
-   "site": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/",
-   "date": "2026-12-22T04:47:00+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra finds more workarounds but heeds fewer stop warnings",
-   "site": "Cryptopolitan",
-   "url": "https://www.cryptopolitan.com/gpt-6-3-astra-workarounds-stop-warnings/",
-   "date": "2026-12-21T08:57:00+00:00"
+   "title": "Fast mode gets faster: OpenAI reports 48% higher median output speed for GPT-6.3 Astra",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjOWZhTXlTT0tiVVU0cmMyT1hOVFBBelA4ZHNHSGxOSEpiNklEM0hUdmhGdHc2Sy1jOUlWWGduaHVLZw?oc=5",
+   "date": "2026-12-22T01:02:17+00:00"
   }
  ],
  "discuss": [],
@@ -21,7 +15,7 @@
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
    "downloads": 282,
-   "likes": 3,
+   "likes": 4,
    "task": "text-generation"
   }
  ],
@@ -35,7 +29,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-22T21:41:16+00:00",
+ "at": "2026-12-23T07:56:42+00:00",
  "q": "GPT-6.3 Astra median output speed rose 48 in Fast mode on OpenAI API",
  "errors": [],
  "brief": {
