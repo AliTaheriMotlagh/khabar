@@ -1,0 +1,63 @@
+{
+ "coverage": [
+  {
+   "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+   "site": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVBaSGY1aDRyNmJ0WURad3pQd1ZtdXJKNzJEWWJDUFZuZVlMSVhzVEdmQVFYRE1rTGYtLW1fNjk3cTFiZjJ1TURxY2w1MDdQOXU1T3hNMThvVklvQmxTZXJXNTVacXFOVzREOFliakFDZVpkYTBzcHVjN0lUNWt2WUh4MFd4QzlBOUtZaS1jY2k5MVNBMlJ5eFRTWGg4Z1ZmZlNHSmppaWstbk5CYjdrVWtpSEI3c0l5Vmoxd09MM003dw?oc=5",
+   "date": "2026-12-23T16:00:00+00:00"
+  },
+  {
+   "title": "Fortytwo Launches Laser Blue, Reporting Gains in GPU Optimization and Token Efficiency",
+   "site": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRl9OY0hFYWVMS19KbEhiLUVXLTFDR0pWR0R1em9TSEdFY1VmOHE3b1Joc3gyeXh2ZC1YSkcyUXZ5a0FMWnF1cE9nd0tGWElRUzNESmgwVDZQSkplMEV5Tkd0Y0VGY0JKVEFHRi1GUzlhbFhzQWRVeFNRb0hKa2k3Wjc1M0ZfSDNWanJJbg?oc=5",
+   "date": "2026-12-23T16:29:25+00:00"
+  },
+  {
+   "title": "Fortytwo launches Laser Blue, claims up to 90% lower token use",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNDhPVDBXck5waElFZTFqNXVCMUt4LWtFTWwtT0FPSEJzRUxvZHUta0JqV3ZIQU9FTlJOclZFbXUzVTl0TGF1TjRJLVZyWVVXS29LeUhHbU1sX3ZPTnAwa3pWcGNRLXV0bjVSdkR5ZW5Mak0?oc=5",
+   "date": "2026-12-23T16:14:42+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V3.2",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+   "downloads": 14072859,
+   "likes": 1544,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "دیپ‌سیک",
+   "lang": "fa",
+   "title": "دیپ‌سیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%BE%E2%80%8C%D8%B3%DB%8C%DA%A9",
+   "text": "دیپ‌سیک (به انگلیسی: DeepSeek)(چینی: 深度求索; پین‌یین: Shēndù Qiúsuǒ) یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-23T17:53:44+00:00",
+ "q": "Fortytwo introduces Laser Blue post-trained AI model for software development",
+ "errors": [],
+ "brief": {
+  "background": "دیپ‌سیک یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد.",
+  "questions": [
+   {
+    "q": "مدل Laser Blue دقیقاً چگونه مصرف توکن را کاهش می‌دهد؟",
+    "search": "Laser Blue token efficiency mechanism"
+   },
+   {
+    "q": "آیا مدل Laser Blue در دقت از دیپ‌سیک بهتر است؟",
+    "search": "Laser Blue vs DeepSeek accuracy benchmark"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "08f807553a7c"
+ }
+}

@@ -4,7 +4,7 @@
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "site": "Anthropic",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-   "date": "2026-12-21T20:02:35+00:00"
+   "date": "2026-12-22T03:31:56+00:00"
   },
   {
    "title": "GPT-6.3 Astra vs Claude Opus 5.5: Score, Cost, Verdict",
@@ -44,14 +44,14 @@
   {
    "id": "PreTrainBench/gpt-6.3-astra-persistent",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 282,
+   "downloads": 300,
    "likes": 4,
    "task": "text-generation"
   },
   {
    "id": "PreTrainBench/gemini-4-neon-seed2",
    "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
-   "downloads": 3629,
+   "downloads": 3786,
    "likes": 88,
    "task": "text-generation"
   }
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T07:56:37+00:00",
+ "at": "2026-12-23T17:54:40+00:00",
  "q": "Opus 5.6 outperforms 6.3 Astra and 5.5",
  "errors": [],
  "brief": {
