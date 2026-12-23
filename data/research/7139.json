@@ -22,7 +22,7 @@
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "downloads": 1202964,
-   "likes": 586,
+   "likes": 584,
    "task": "image-text-to-text"
   }
  ],
@@ -36,11 +36,9 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T14:31:55+00:00",
+ "at": "2026-12-23T15:20:13+00:00",
  "q": "I wanted to test how far GPT 6.3 Astra's visual capabilities actually go in",
- "errors": [
-  "coverage"
- ],
+ "errors": [],
  "brief": {
   "background": "بلندر یک نرم‌افزار آزاد و متن‌باز است که برای طراحی گرافیک رایانه‌ای سه‌بعدی، تولید پویانمایی، جلوه‌های بصری و ساخت بازی‌های ویدئویی مورد استفاده قرار می‌گیرد.",
   "questions": [

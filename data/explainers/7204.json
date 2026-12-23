@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "344e411603f9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "هوش مصنوعی روی لپ‌تاپ",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "وزن‌باز",
+     "sub": "قابل دانلود",
+     "icon": "doc",
+     "tone": "ok",
+     "at": "وزن‌باز"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۱ ماه پیش",
+     "at": "۱۱"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ژانویه ۲۰۲۴",
+     "sub": "شروع تغییر",
+     "icon": "clock",
+     "at": "ژانویه"
+    },
+    {
+     "kind": "box",
+     "text": "مک‌بوک پرو ۴۸ گیگ",
+     "sub": "قدرت پردازش",
+     "icon": "device",
+     "tone": "accent",
+     "at": "مک‌بوک"
+    },
+    {
+     "kind": "box",
+     "text": "سطح برترین مدل‌ها",
+     "sub": "هدف نهایی",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "برترین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "می‌رسن"
+    }
+   ]
+  }
+ ]
+}
