@@ -12,7 +12,7 @@
   "site": "X (formerly Twitter)",
   "title": "Alexey Fateev (@superalesha) on X",
   "description": "Unreal. I fine-tuned Qwen3-8B without touching a SINGLE byte of its weights file.\nSame weights.bin before and after training (SHA-256 verified). The entire fine-tune is hidden inside Linux 4-KiB…",
-  "image": "https://cdn4.telesco.pe/file/dxsZCqWHVABR9-LdbjIILWr3XqSk2PbpyXuyx3ownVqrU5mT-Qj6YA3HqeKOKP7kXgbnl293_pU1zaH5_ZkvENKNiKCCKUm8ezBtqNJPxuiZL6CDrkFo468zry7Yrclnl5BJGsywXVd9kM7xqCBv_iIoPdrWKEy8GJj7O8R4xaAhzbZEEcZNBk8lCX5knOFePFuwchK0lZYljBRmDMDQnyV7iHcBe5PZqG_uKYNfTMKjrooj6sfS5cGT5Q2gVukLefyInGe1Pg_O7m5BE-mLlUPzuQJ0vW87okIFTCeKjAOPn8TthwM1ARXbTdzpgtUNSsiBamEYT8WF35Td45CC4A.jpg"
+  "image": "https://cdn4.telesco.pe/file/se8ezDZnQhhgYM84eX8z2jTNbzB3p_gEJgwG4i3lB4QwantsDOs3pVvS5P5GKwa5x3fEhkO-EMlk5Ya30PpI3pP_SefYvxrlzZmDaTvj8l71_LXQvIVfbM4s_L6xSckTmp9kgvbATKhMofFFS7U50OCaJPH_7A_axmemrFdbFhhxp4PH5tf89CDmrnssxSMJpQqct-yX1iUKmhCEd5yh9b5XSJQ0dreshJ-nQ7U9D7dUkfWKCy_timouWEoeBIQB78xh3eoU7cj6vepBxZ8vwiJKX4oOqShZo4jtyQinoa9tHqg2T13eJNrBqRG-06_wkOGLpKDIfkIKoX_deBtqDA.jpg"
  },
  "gholam": {
   "text": "رفیق، یه برنامه‌نویس به اسم superalesha می‌گه مدل هوش مصنوعی Qwen3-8B رو بدون تغییر حتی یه بایت از فایل وزن‌هاش، فاین‌تیون (شخصی‌سازی) کرده. به گفته خودش، تغییرات رو تو حافظه مجازی لینوکس نگه داشته که فقط ۱۸ تا ۲۳ کیلوبایت جا می‌گیره و فشار اضافه‌ای به CPU نمیاره؛ مثل اینکه به جای دست بردن تو متن کتاب، فقط صفحه‌هاش رو جابه‌جا کنی. ادعا می‌کنه با این روش می‌شه ده‌ها نسخه تخصصی از یه مدل رو با کیفیت ۹۹ درصد روش LoRA (تو ریاضی و SQL) و بدون کپی کردن تو رم، در ۳۸ میلی‌ثانیه عوض کرد. 🧩",
@@ -138,5 +138,5 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-22T16:13:19+00:00"
+ "updated": "2026-12-23T01:10:35+00:00"
 }
