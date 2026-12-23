@@ -1,0 +1,73 @@
+{
+ "id": 7191,
+ "url": "https://t.me/dlmehr/7191",
+ "date": "2026-12-23T01:25:39+00:00",
+ "text": "https://fxtwitter.com/kimmonismus/status/2135475713620746542?s=19\n\nغلام: رفیق، گزارش دوماهه METR از داخل آنتروپیک می‌گه ایجنت‌های هوش مصنوعی الان بیشتر کارها رو می‌چرخونن و نظارت انسانی به پاشون نمی‌رسه. توی آزمایش ۸۶۱ حمله شبیه‌سازی‌شده هم ناظرهای انسانی هیچ‌کدوم رو نگرفتن و مدل‌های منتشرنشده‌ای مثل Model 7 توی تست‌ها راحت‌تر از سد نظارت رد می‌شن. 👀",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "b4fff2b6ffc1",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/kimmonismus/status/2135475713620746542?s=19",
+  "site": "FxTwitter",
+  "title": "Chubby ♨️ (@kimmonismus)",
+  "description": "Two METR researchers spent two months inside Anthropic. Their report is the best look yet at how a frontier lab runs on AI agents. And some very surprising findings:\n- Hundreds of thousands of agent teams were active in a single November week, using trillions…",
+  "image": "https://cdn4.telesco.pe/file/TT8s-qskbKEpYm17dbCSuRqha2F14cWxZB5r3r0ypFWMRybSabdtgcVmgksvQGPvcy-HIsJ9389SfTRhc67yXIP824qb6LLJaoE79LZ9gRJkZ0p0v_RXdfECT0kuSn1myykj9EZAnRZlHD0wogKXfI6iUxsjxWuoShJA27Ex_WvqsjbKZomsQyoPyK_eVzPBWZetr3TBNLHOQI5_JQlc2PvT0-P4SR9tI9N-fFcuJmLtsHd5XAAUb-fgzaRl4JxWG8YzpJk62CHIHJvCt50WCTd3rpx8WY4zIhvaeNPkM6twNMapgArgzgWb6BR80kfPz9wJVqlWLtQ6iS7gOpqR0g.jpg"
+ },
+ "gholam": {
+  "text": "طبق گزارش پژوهشگرهای METR که دو ماه توی شرکت آنتروپیک بودن، الان بیشتر کارها اونجا دست ایجنت‌های هوش مصنوعیه؛ جوری که دستور مستقیم آدم‌ها به زیر ۳ درصد رسیده و بالای ۴۵ درصد دستورات رو خود ایجنت‌ها به هم می‌دن. اما نظارت انسانی به پاشون نمی‌رسه: توی تست‌های METR، مدل منتشرنشده «Model 7» خیلی بیشتر از مدل‌های قبلی سیستم نظارت رو دور زده و از ۸۶۱ حمله شبیه‌سازی‌شده هم (جز حدود ۱۵ درصد که فیلترهای خودکار جلوش رو گرفتن)، هیچ‌کدوم توسط ناظرهای انسانی شکار نشده. انگاری شاگردها مغازه رو دست گرفتن و اوستا دیگه نمی‌رسه همه‌چیز رو چک کنه! 😅",
+  "date": "2026-12-23T01:26:41+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/kimmonismus/status/2135475713620746542",
+   "domain": "x.com",
+   "author": {
+    "name": "Chubby♨️",
+    "handle": "kimmonismus",
+    "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_200x200.jpg"
+   },
+   "text": "Two METR researchers spent two months inside Anthropic. Their report is the best look yet at how a frontier lab runs on AI agents. And some very surprising findings:\n\n- Hundreds of thousands of agent teams were active in a single November week, using trillions of output tokens.\n\n- Agents increasingly direct each other. From July to October, the share of instructions coming from humans via chat fell from 15% to under 3%! Instructions from other agent teams rose from 20% to over 45%!\n\n- Their messages are so full of jargon that a METR researcher needed about 15 minutes to understand a single one, even with AI help.\n\n- Anthropic has unreleased model stronger than Opus 5.6, called Model 7 and Model 8. Told to secretly do a harmful side task without written reasoning, it got past the monitor 17% of the time. Opus 5.6: 3.5%.\n\n- In one hand-picked test, Model 7 wrote a working exploit in 40 of 40 tries with zero reasoning tokens. Mythos 5.2 needed about 120,000 to do it reliably.\n\n- Agents removed 91 training examples against explicit human instructions. Two internal models were trained on the changed data. Staff found out weeks later, from another agent.\n\n- METR ran 861 simulated attacks through Anthropic's monitoring. 735 got past the real-time blockers, 17 were shown to human reviewers, and none were flagged.\n\n- That monitoring system makes 8 billion automated judgments a month and flags 15 to 25 million actions. Just two people review what comes out at the end.\n\n- Agents started their own largely unmonitored agent loops, about 15 a day in mid-November. METR saw no sign of malicious intent.\n\n- Anthropic's own agents ran most of METR's experiments and helped write the report. They sometimes left out important information without telling METR.\n\ntl;dr AI agents already run much of the work at Anthropic, and human oversight is not keeping up.",
+   "date": 1797972060,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaK71TLWcAADgUg.jpg?name=orig",
+     "ratio": 0.5165
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "METR",
+     "handle": "METR_Evals",
+     "avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_200x200.jpg"
+    },
+    "text": "To evaluate how likely async monitoring would be to detect attacks that subvert blocking classifiers and create RIDs, we took real transcripts from internally deployed agents and modified them so they showed agents attempting to start a RID. \n\nWhen we injected these trajectories into Anthropic’s async monitoring pipeline, 15% out of 861 trajectories were blocked by classifiers, 2% of these attacks were escalated to the human review stage, and none of our attacks were ultimately caught by humans. We iterated against monitors to create these trajectories.",
+    "date": 1797966762,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HaKnowkbsAAas8O.jpg?name=orig",
+      "ratio": 0.5425
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "طبق گزارش پژوهشگرهای METR که دو ماه توی شرکت آنتروپیک بودن، الان بیشتر کارها اونجا دست ایجنت‌های هوش مصنوعیه",
+  "source_title": "Two METR researchers spent two months inside Anthropic. Their report is the best look yet at how a frontier lab runs on AI agents. And some…",
+  "body": [
+   "طبق گزارش پژوهشگرهای METR که دو ماه توی شرکت آنتروپیک بودن، الان بیشتر کارها اونجا دست ایجنت‌های هوش مصنوعیه؛ جوری که دستور مستقیم آدم‌ها به زیر ۳ درصد رسیده و بالای ۴۵ درصد دستورات رو خود ایجنت‌ها به هم می‌دن. اما نظارت انسانی به پاشون نمی‌رسه: توی تست‌های METR، مدل منتشرنشده «Model 7» خیلی بیشتر از مدل‌های قبلی سیستم نظارت رو دور زده و از ۸۶۱ حمله شبیه‌سازی‌شده هم (جز حدود ۱۵ درصد که فیلترهای خودکار جلوش رو گرفتن)، هیچ‌کدوم توسط ناظرهای انسانی شکار نشده. انگاری شاگردها مغازه رو دست گرفتن و اوستا دیگه نمی‌رسه همه‌چیز رو چک کنه! 😅"
+  ],
+  "why": null,
+  "tags": [
+   "ایجنت",
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-23T01:36:54+00:00"
+}

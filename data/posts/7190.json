@@ -1,0 +1,58 @@
+{
+ "id": 7190,
+ "url": "https://t.me/dlmehr/7190",
+ "date": "2026-12-23T01:16:25+00:00",
+ "text": "https://fxtwitter.com/NielsRogge/status/2135395429667750331?s=35\n\nغلام: رفیق، نیلز روگه از هاگینگ‌فیس خبر داده یه جدول جدید برای مقایسه مدل‌های هوش مصنوعی روی سیستم شخصی راه انداختن. می‌گه با ۱۲ هزار ساعت پردازش گرافیکی، نسخه‌های سبک‌شده مدل‌ها رو از نظر هوش، سرعت و حافظه سنجیدن تا مدلِ جور با سخت‌افزارت رو راحت پیدا کنی. 🔥",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "927bb10186aa",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/NielsRogge/status/2135395429667750331?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Niels Rogge (@NielsRogge)",
+  "description": "Introducing the Local LLM Leaderboard!\n🔥\nFind the best local AI model for your device.\nInspired by @ArtificialAnlys, we @huggingface burned 12,000 GPU hours to create a Local AI Intelligence Index, with v0.1 being 50% DeepSWE + 50% Terminal-Bench 2.1.\n…",
+  "image": null
+ },
+ "gholam": {
+  "text": "رفیق، هاگینگ‌فیس یه جدول رده‌بندی جدید راه انداخته تا راحت‌تر بتونی بهترین مدل هوش مصنوعی رو برای اجرا روی سیستم خودت پیدا کنی. نیلز روگه از این تیم می‌گه ۱۲ هزار ساعت پردازش گرافیکی خرج کردن تا نسخه‌های سبک‌سازی‌شدهٔ مدل‌ها (کوانت) رو از نظر هوش، سرعت و مصرف حافظه مقایسه کنن و بشه بر اساس سخت‌افزار فیلترشون کرد. به گفتهٔ اون، فعلاً مدل‌هایی مثل Inkling 2 Mini برای حجم‌های خیلی کوچیک و Muse Glimmer 1.5 (که روی کارت گرافیک ۲۴ گیگی هم جا می‌شه) بهترین تعادل رو تو این جدول دارن. 🚀",
+  "date": "2026-12-23T01:17:02+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/NielsRogge/status/2135395429667750331",
+   "domain": "x.com",
+   "author": {
+    "name": "Niels Rogge",
+    "handle": "NielsRogge",
+    "avatar": "https://pbs.twimg.com/profile_images/1828883496066060288/n0OUAXhz_200x200.jpg"
+   },
+   "text": "Introducing the Local LLM Leaderboard! 🔥\n\nFind the best local AI model for your device.\n\nInspired by @ArtificialAnlys, we @huggingface burned 12,000 GPU hours to create a Local AI Intelligence Index, with v0.1 being 50% DeepSWE + 50% Terminal-Bench 2.1.\n\nThis lets us compare quants from @UnslothAI, @nvidia, @atomic_chat_hq, @BottleCapAI, @MiaAI_lab, and community members like @mhelcig.\n\nThe Pareto frontier today consists of Inkling 2 Mini at the smallest sizes, Muse Glimmer 1.5 from ~20–35 GB, and DeepSeek-V4.1-Flash for 300 GB+. Muse Glimmer 1.5 is particularly impressive: its NVFP4 scores 70 in just 21 GB, so it fits on a 24 GB GPU. 🏆\n\nThe leaderboard includes:\n> Compare quants within a model family\n> Find the Pareto frontier on intelligence vs. memory, output tokens per task, and time per task\n> Filter by hardware, inference engine, and memory\n> Explore benchmarks like DeepSWE and Terminal-Bench 2.1\n\nPlanned:\n> Terminal-Bench 4.1 in the Index\n> More attempts per task, for tighter confidence intervals\n> Submit your own quants for evaluation\n\nAll compute runs on @huggingface Jobs.",
+   "date": 1797952918,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2135390962792722432/vid/avc1/1280x720/PjAZPuc1FYdrBKaL.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135390962792722432/img/zRfqCFTWqdC6UJqS.jpg",
+     "ratio": 0.5625,
+     "duration": 30.08,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "هاگینگ‌فیس یه جدول رده‌بندی جدید راه انداخته تا راحت‌تر بتونی بهترین مدل هوش مصنوعی رو برای اجرا روی سیستم خودت پیدا کنی",
+  "source_title": "Introducing the Local LLM Leaderboard! 🔥",
+  "body": [
+   "هاگینگ‌فیس یه جدول رده‌بندی جدید راه انداخته تا راحت‌تر بتونی بهترین مدل هوش مصنوعی رو برای اجرا روی سیستم خودت پیدا کنی. نیلز روگه از این تیم می‌گه ۱۲ هزار ساعت پردازش گرافیکی خرج کردن تا نسخه‌های سبک‌سازی‌شدهٔ مدل‌ها (کوانت) رو از نظر هوش، سرعت و مصرف حافظه مقایسه کنن و بشه بر اساس سخت‌افزار فیلترشون کرد. به گفتهٔ اون، فعلاً مدل‌هایی مثل Inkling 2 Mini برای حجم‌های خیلی کوچیک و Muse Glimmer 1.5 (که روی کارت گرافیک ۲۴ گیگی هم جا می‌شه) بهترین تعادل رو تو این جدول دارن. 🚀"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-23T01:36:55+00:00"
+}
