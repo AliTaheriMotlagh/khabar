@@ -19,45 +19,6 @@
   "text": "رفیق، مصطفی سلیمان می‌گه هوش مصنوعی‌ای که ۱۱ ماه پیش فقط دستِ پیشتازهای بازار بود، الان به‌شکل مدل وزن‌باز (قابل دانلود و اجرا) روی یه لپ‌تاپ قوی هم راه می‌افته. گزارش Epoch AI هم توضیح می‌ده از ژانویه ۲۰۲۴ مدل‌هایی که روی مک‌بوک پرو ۴۸ گیگی جا می‌شن، طبق شاخص این مؤسسه به‌طور میانگین ۱۱.۲ ماه بعد به سطح برترین مدل‌ها می‌رسن. به گفته این گزارش، آزمایش کدنویسی با سه تا از بهترین‌های این دسته نشون داده بدون نیاز به سرویس ابری و API هم عملاً کارراه‌اندازن. 💻",
   "date": "2026-12-23T15:07:22+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/mustafasuleyman/status/2135752556836188189",
-   "domain": "x.com",
-   "author": {
-    "name": "Mustafa Suleyman",
-    "handle": "mustafasuleyman",
-    "avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_200x200.jpg"
-   },
-   "text": "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.\n\nhttps://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "date": 1798038064,
-   "media": [],
-   "links": [
-    "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "domain": "epoch.ai",
-   "title": "Laptop-sized open models match frontier 11 months later",
-   "description": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
-   "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
-   "site": "Epoch AI"
-  }
- ],
- "article": {
-  "title": "مصطفی سلیمان می‌گه هوش مصنوعی‌ای که ۱۱ ماه پیش فقط دستِ پیشتازهای بازار بود، الان به‌شکل مدل وزن‌باز (قابل دانلود و اجرا) روی یه لپ‌تاپ قوی هم راه می‌افته",
-  "source_title": "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.",
-  "body": [
-   "مصطفی سلیمان می‌گه هوش مصنوعی‌ای که ۱۱ ماه پیش فقط دستِ پیشتازهای بازار بود، الان به‌شکل مدل وزن‌باز (قابل دانلود و اجرا) روی یه لپ‌تاپ قوی هم راه می‌افته. گزارش Epoch AI هم توضیح می‌ده از ژانویه ۲۰۲۴ مدل‌هایی که روی مک‌بوک پرو ۴۸ گیگی جا می‌شن، طبق شاخص این مؤسسه به‌طور میانگین ۱۱.۲ ماه بعد به سطح برترین مدل‌ها می‌رسن. به گفته این گزارش، آزمایش کدنویسی با سه تا از بهترین‌های این دسته نشون داده بدون نیاز به سرویس ابری و API هم عملاً کارراه‌اندازن. 💻"
-  ],
-  "why": null,
-  "tags": [
-   "متن‌باز"
-  ]
- },
- "updated": "2026-12-23T15:10:33+00:00",
  "ai": {
   "title": "مدل‌های هوش مصنوعی ۱۱ ماه پیش، الان روی لپ‌تاپ به‌صورت وزن‌باز اجرا می‌شوند",
   "short": "مدل‌های قدیمی وزن‌باز شد",
@@ -130,5 +91,44 @@
    "v": 2,
    "src": "166823906d92"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/mustafasuleyman/status/2135752556836188189",
+   "domain": "x.com",
+   "author": {
+    "name": "Mustafa Suleyman",
+    "handle": "mustafasuleyman",
+    "avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_200x200.jpg"
+   },
+   "text": "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.\n\nhttps://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "date": 1798038064,
+   "media": [],
+   "links": [
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "domain": "epoch.ai",
+   "title": "Laptop-sized open models match frontier 11 months later",
+   "description": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+   "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+   "site": "Epoch AI"
+  }
+ ],
+ "article": {
+  "title": "مصطفی سلیمان می‌گه هوش مصنوعی‌ای که ۱۱ ماه پیش فقط دستِ پیشتازهای بازار بود، الان به‌شکل مدل وزن‌باز (قابل دانلود و اجرا) روی یه لپ‌تاپ قوی هم راه می‌افته",
+  "source_title": "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.",
+  "body": [
+   "مصطفی سلیمان می‌گه هوش مصنوعی‌ای که ۱۱ ماه پیش فقط دستِ پیشتازهای بازار بود، الان به‌شکل مدل وزن‌باز (قابل دانلود و اجرا) روی یه لپ‌تاپ قوی هم راه می‌افته. گزارش Epoch AI هم توضیح می‌ده از ژانویه ۲۰۲۴ مدل‌هایی که روی مک‌بوک پرو ۴۸ گیگی جا می‌شن، طبق شاخص این مؤسسه به‌طور میانگین ۱۱.۲ ماه بعد به سطح برترین مدل‌ها می‌رسن. به گفته این گزارش، آزمایش کدنویسی با سه تا از بهترین‌های این دسته نشون داده بدون نیاز به سرویس ابری و API هم عملاً کارراه‌اندازن. 💻"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-23T20:54:40+00:00"
 }
