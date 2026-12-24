@@ -18,53 +18,6 @@
   "text": "تنسنت مدل جدید Hy4.1 flash رو با وزن‌های باز (قابل دانلود و اجرا) و پشتیبانی روز اول در vLLM و SGLang منتشر کرده. طبق مستنداتش، این مدل متن و تصویر رو می‌فهمه، تا یک میلیون توکن حافظه متنی داره و از ۲۲۰ میلیارد پارامترش موقع جواب دادن فقط ۱۲ میلیاردتا فعال می‌شه. تنسنت می‌گه تو کارهای اداری، کدنویسی فرانت‌اند و کار خودکار با کامپیوتر پیشرفت زیادی داشته و در نمودار بنچمارک داخلی خودش با هزینه خیلی کمتر، امتیازی نزدیک به مدل‌های گرون‌تر گرفته. ⚡",
   "date": "2026-12-24T05:29:32+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/TencentHunyuan/status/2135963306020180200",
-   "domain": "x.com",
-   "author": {
-    "name": "Tencent Hy",
-    "handle": "TencentHunyuan",
-    "avatar": "https://pbs.twimg.com/profile_images/1810934469769195520/kKSVenHW_200x200.jpg"
-   },
-   "text": "⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash!\n\n👉Everyday productivity:  Stronger at editing slides, working with documents, and handling spreadsheets.\n\n🎦Frontend generation:​  Builds better frontends from a single prompt, especially SVGs, 2D animations, and Code2Img.\n\n🖥️Computer use:​  Achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash.\n\nOpen weights available now, with day-0 support in vLLM and SGLang. \n\nHuggingFace: https://huggingface.co/tencent/Hy4.1-flash \nGithub: https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "date": 1798088311,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaR1fbgbMAETc1Q.jpg?name=orig",
-     "ratio": 0.6764
-    }
-   ],
-   "links": [
-    "https://huggingface.co/tencent/Hy4.1-flash",
-    "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
-   ]
-  },
-  {
-   "kind": "link",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "domain": "huggingface.co",
-   "title": "tencent/Hy4.1-flash · Hugging Face",
-   "description": "Image-Text-to-Text model with 220B parameters. Download, explore files and run it on Hugging Face.",
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
-   "site": "huggingface.co"
-  }
- ],
- "article": {
-  "title": "تنسنت مدل جدید Hy4.1 flash رو با وزن‌های باز (قابل دانلود و اجرا) و پشتیبانی روز اول در vLLM و SGLang منتشر کرده",
-  "source_title": "⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash!",
-  "body": [
-   "تنسنت مدل جدید Hy4.1 flash رو با وزن‌های باز (قابل دانلود و اجرا) و پشتیبانی روز اول در vLLM و SGLang منتشر کرده. طبق مستنداتش، این مدل متن و تصویر رو می‌فهمه، تا یک میلیون توکن حافظه متنی داره و از ۲۲۰ میلیارد پارامترش موقع جواب دادن فقط ۱۲ میلیاردتا فعال می‌شه. تنسنت می‌گه تو کارهای اداری، کدنویسی فرانت‌اند و کار خودکار با کامپیوتر پیشرفت زیادی داشته و در نمودار بنچمارک داخلی خودش با هزینه خیلی کمتر، امتیازی نزدیک به مدل‌های گرون‌تر گرفته. ⚡"
-  ],
-  "why": null,
-  "tags": [
-   "متن‌باز",
-   "کدنویسی"
-  ]
- },
- "updated": "2026-12-24T05:33:07+00:00",
  "ai": {
   "title": "تنسنت مدل متن‌تصویری Hy4.1 flash را با ۲۲۰ میلیارد پارامتر منتشر کرد",
   "short": "مدل Hy4.1 flash از تنسنت",
@@ -148,5 +101,52 @@
    "src": "070c4b5e2e59",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/TencentHunyuan/status/2135963306020180200",
+   "domain": "x.com",
+   "author": {
+    "name": "Tencent Hy",
+    "handle": "TencentHunyuan",
+    "avatar": "https://pbs.twimg.com/profile_images/1810934469769195520/kKSVenHW_200x200.jpg"
+   },
+   "text": "⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash!\n\n👉Everyday productivity:  Stronger at editing slides, working with documents, and handling spreadsheets.\n\n🎦Frontend generation:​  Builds better frontends from a single prompt, especially SVGs, 2D animations, and Code2Img.\n\n🖥️Computer use:​  Achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash.\n\nOpen weights available now, with day-0 support in vLLM and SGLang. \n\nHuggingFace: https://huggingface.co/tencent/Hy4.1-flash \nGithub: https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "date": 1798088311,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaR1fbgbMAETc1Q.jpg?name=orig",
+     "ratio": 0.6764
+    }
+   ],
+   "links": [
+    "https://huggingface.co/tencent/Hy4.1-flash",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "domain": "huggingface.co",
+   "title": "tencent/Hy4.1-flash · Hugging Face",
+   "description": "Image-Text-to-Text model with 220B parameters. Download, explore files and run it on Hugging Face.",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
+   "site": "huggingface.co"
+  }
+ ],
+ "article": {
+  "title": "تنسنت مدل جدید Hy4.1 flash رو با وزن‌های باز (قابل دانلود و اجرا) و پشتیبانی روز اول در vLLM و SGLang منتشر کرده",
+  "source_title": "⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash!",
+  "body": [
+   "تنسنت مدل جدید Hy4.1 flash رو با وزن‌های باز (قابل دانلود و اجرا) و پشتیبانی روز اول در vLLM و SGLang منتشر کرده. طبق مستنداتش، این مدل متن و تصویر رو می‌فهمه، تا یک میلیون توکن حافظه متنی داره و از ۲۲۰ میلیارد پارامترش موقع جواب دادن فقط ۱۲ میلیاردتا فعال می‌شه. تنسنت می‌گه تو کارهای اداری، کدنویسی فرانت‌اند و کار خودکار با کامپیوتر پیشرفت زیادی داشته و در نمودار بنچمارک داخلی خودش با هزینه خیلی کمتر، امتیازی نزدیک به مدل‌های گرون‌تر گرفته. ⚡"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز",
+   "کدنویسی"
+  ]
+ },
+ "updated": "2026-12-24T11:23:24+00:00"
 }

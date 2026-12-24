@@ -19,35 +19,6 @@
   "text": "رفیق، @sama از طرف OpenAI تو پستی گفته مدل‌های هوش مصنوعی تو بعضی زمینه‌ها از آدما باهوش‌تر شدن و دولت آمریکا باید جدی ورود کنه. به گفته این شرکت، خودشون برای تمرکز روی ایمنی و امنیت، سرعت پیشرفت مدل‌هاشون رو کم کردن و پیشنهاد دادن یه نهاد فدرال هم دسترسی عمومی به این فناوری رو حفظ کنه، هم جلوی خطرات فاجعه‌بار رو بگیره. طبق این پیشنهاد، این نهاد باید بتونه شرکت‌های پیشرو رو بازرسی کنه و در نهایت برای هوش مدل‌ها سقف بذاره تا کنترل دست آدما بمونه؛ یه جورایی می‌خوان قبل از اینکه شاگرد از استاد جلو بزنه، براش ترمز ایمنی ببندن. 😅",
   "date": "2026-12-24T03:33:05+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/sama/status/2135841878721589325",
-   "domain": "x.com",
-   "author": {
-    "name": "Sam Altman",
-    "handle": "sama",
-    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg"
-   },
-   "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
-   "date": 1798059360,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "@sama از طرف OpenAI تو پستی گفته مدل‌های هوش مصنوعی تو بعضی زمینه‌ها از آدما باهوش‌تر شدن و دولت آمریکا باید جدی ورود کنه",
-  "source_title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires…",
-  "body": [
-   "@sama از طرف OpenAI تو پستی گفته مدل‌های هوش مصنوعی تو بعضی زمینه‌ها از آدما باهوش‌تر شدن و دولت آمریکا باید جدی ورود کنه. به گفته این شرکت، خودشون برای تمرکز روی ایمنی و امنیت، سرعت پیشرفت مدل‌هاشون رو کم کردن و پیشنهاد دادن یه نهاد فدرال هم دسترسی عمومی به این فناوری رو حفظ کنه، هم جلوی خطرات فاجعه‌بار رو بگیره. طبق این پیشنهاد، این نهاد باید بتونه شرکت‌های پیشرو رو بازرسی کنه و در نهایت برای هوش مدل‌ها سقف بذاره تا کنترل دست آدما بمونه؛ یه جورایی می‌خوان قبل از اینکه شاگرد از استاد جلو بزنه، براش ترمز ایمنی ببندن. 😅"
-  ],
-  "why": null,
-  "tags": [
-   "سیاست و قانون",
-   "اوپن‌ای‌آی"
-  ]
- },
- "updated": "2026-12-24T04:02:08+00:00",
  "ai": {
   "title": "سام آلتمن: هوش مصنوعی از انسان هوشمندتر شد و نیاز به نظارت فدرال دارد",
   "short": "سام آلتمن: نیاز به نظارت فدرال",
@@ -121,5 +92,34 @@
    "v": 2,
    "src": "e16bea5549e3"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "domain": "x.com",
+   "author": {
+    "name": "Sam Altman",
+    "handle": "sama",
+    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg"
+   },
+   "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+   "date": 1798059360,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "@sama از طرف OpenAI تو پستی گفته مدل‌های هوش مصنوعی تو بعضی زمینه‌ها از آدما باهوش‌تر شدن و دولت آمریکا باید جدی ورود کنه",
+  "source_title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires…",
+  "body": [
+   "@sama از طرف OpenAI تو پستی گفته مدل‌های هوش مصنوعی تو بعضی زمینه‌ها از آدما باهوش‌تر شدن و دولت آمریکا باید جدی ورود کنه. به گفته این شرکت، خودشون برای تمرکز روی ایمنی و امنیت، سرعت پیشرفت مدل‌هاشون رو کم کردن و پیشنهاد دادن یه نهاد فدرال هم دسترسی عمومی به این فناوری رو حفظ کنه، هم جلوی خطرات فاجعه‌بار رو بگیره. طبق این پیشنهاد، این نهاد باید بتونه شرکت‌های پیشرو رو بازرسی کنه و در نهایت برای هوش مدل‌ها سقف بذاره تا کنترل دست آدما بمونه؛ یه جورایی می‌خوان قبل از اینکه شاگرد از استاد جلو بزنه، براش ترمز ایمنی ببندن. 😅"
+  ],
+  "why": null,
+  "tags": [
+   "سیاست و قانون",
+   "اوپن‌ای‌آی"
+  ]
+ },
+ "updated": "2026-12-24T11:23:24+00:00"
 }
