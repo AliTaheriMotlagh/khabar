@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "7a2252793079",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "OpenAI",
+     "icon": "company"
+    },
+    {
+     "kind": "stamp",
+     "text": "نیاز به نظارت",
+     "tone": "bad",
+     "at": "نظارت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تمرکز روی ایمنی",
+     "icon": "lock",
+     "at": "ایمنی"
+    },
+    {
+     "kind": "box",
+     "text": "کاهش سرعت",
+     "sub": "پیشرفت مدل‌ها",
+     "icon": "clock",
+     "at": "سرعت"
+    },
+    {
+     "kind": "box",
+     "text": "نهاد فدرال",
+     "sub": "بازرسی شرکت‌ها",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "فدرال"
+    },
+    {
+     "kind": "box",
+     "text": "سقف هوش",
+     "sub": "کنترل انسان",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "سقف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "بمونه"
+    }
+   ]
+  }
+ ]
+}

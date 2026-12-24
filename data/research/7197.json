@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Nvidia's looped 4B Dory2.0 model tops a 35B rival on math benchmarks",
+   "site": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0FpNGZxWmlmRXNjWE1RV0h1OU81cUF6QnJRZlRzUWFYOUtWUWNqdDZnUUstT1NON2t3NFA5S3pmbUFqYVhfejlMVTd6ajdiRG9vWmRmaXVDQUJUMUFGVkNoaEdnLXpiSkFKbFBfWlRGX0NUSDlCVGFrRnVVTnRJYWdQQ0FVVXI5OUNCNUJ1dWY?oc=5",
+   "date": "2026-12-23T22:59:19+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -8,7 +15,7 @@
    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
    "downloads": 645,
-   "likes": 86,
+   "likes": 136,
    "task": "text-generation"
   },
   {
@@ -36,7 +43,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T21:03:13+00:00",
+ "at": "2026-12-24T05:13:50+00:00",
  "q": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B a looped language model whose accuracy improves with inference compute allowing",
  "errors": [],
  "brief": {

@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Loyal AI Releases Open Weights Loyal Puli 30B Model With A \"No Anthropic\" License",
+   "site": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU5TU3hzS0Z0YTFRcWcxMnA3MkY2SVNhVFZlYk5oT09HcHk0dHlKU1BTSVpOZzJxX245QTYwbVBCRFVKbnE1T3FCY2VGQVlOT2o0VlFRQ1VidFY3Ym1mU1JtU3RtR3pyYjlBaFdfWVl2V1RWYWdhR1NMSk82NVJWQ21mRUxSeE4zaW1EY3hwZ2FuM2dveUwtVXNPMFJFc2pER2VjNnBMRzJ3dw?oc=5",
+   "date": "2026-12-23T21:11:07+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -8,7 +15,7 @@
    "id": "LoyalAI/Loyal-Puli-30B",
    "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
    "downloads": 242,
-   "likes": 82,
+   "likes": 123,
    "task": "text-generation"
   }
  ],
@@ -22,7 +29,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-23T21:04:06+00:00",
+ "at": "2026-12-24T05:13:58+00:00",
  "q": "Loyal releases 6.9 GB Puli 30B ternary model for local AI",
  "errors": [],
  "brief": {
