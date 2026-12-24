@@ -47,5 +47,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-24T04:02:08+00:00"
+ "updated": "2026-12-24T04:02:08+00:00",
+ "ai": {
+  "title": "سام آلتمن: هوش مصنوعی از انسان هوشمندتر شد و نیاز به نظارت فدرال دارد",
+  "short": "سام آلتمن: نیاز به نظارت فدرال",
+  "topics": [
+   "سیاست و قانون"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5af98b92d5bb",
+  "en": {
+   "title": "Sam Altman Urges Federal AI Regulation Amid Qualitative Shift",
+   "short": "Altman calls for federal AI safety standards",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "670eaae7d757"
+  }
+ }
 }

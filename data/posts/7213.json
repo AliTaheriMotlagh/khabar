@@ -52,5 +52,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-24T04:02:07+00:00"
+ "updated": "2026-12-24T04:02:07+00:00",
+ "ai": {
+  "title": "مدل جهان Atlas: یادگیری نقشه‌کشی برای به خاطر سپردن مکان اشیاء",
+  "short": "مدل جهان Atlas",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "31a4b189b213",
+  "en": {
+   "title": "Atlas world model uses map-grounded memory to remember locations",
+   "short": "Atlas world model uses map-grounded memory",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5f3ecad39023"
+  }
+ }
 }
