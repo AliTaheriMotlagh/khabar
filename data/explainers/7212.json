@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "92e1f8482828",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "ChatGPT",
+     "sub": "و Codex",
+     "icon": "code",
+     "at": "ChatGPT"
+    },
+    {
+     "kind": "stamp",
+     "text": "ارتقا یافت",
+     "tone": "ok",
+     "at": "ارتقا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "box",
+     "text": "افکت‌های طبیعی",
+     "sub": "صدای محیط",
+     "icon": "money",
+     "at": "افکت‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "موسیقی بی‌کلام",
+     "sub": "گفتار",
+     "at": "موسیقی"
+    },
+    {
+     "kind": "box",
+     "text": "کیفیت استریو",
+     "sub": "لایه‌لایه",
+     "tone": "ok",
+     "at": "کیفیت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "کیفیت"
+    }
+   ]
+  }
+ ]
+}
