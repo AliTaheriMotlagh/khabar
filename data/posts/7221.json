@@ -74,5 +74,23 @@
    "رباتیک"
   ]
  },
- "updated": "2026-12-24T12:40:33+00:00"
+ "updated": "2026-12-24T12:40:33+00:00",
+ "ai": {
+  "title": "فدکس ربات‌های هوش مصنوعی دو دست مک را برای بارگیری کامیون‌ها به کار گرفت",
+  "short": "ربات مک در فدکس",
+  "topics": [
+   "رباتیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ed6b3ce20f18",
+  "en": {
+   "title": "FedEx deploys two-armed AI robots to automate truck loading at U.S. hubs",
+   "short": "FedEx uses AI robots to automate truck loading",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "52cf0ae5efd7"
+  }
+ }
 }
