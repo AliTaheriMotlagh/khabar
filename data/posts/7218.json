@@ -51,5 +51,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-24T06:30:33+00:00"
+ "updated": "2026-12-24T06:30:33+00:00",
+ "ai": {
+  "title": "جرمی هاوارد: مدل Opus 5.6 پیشنهاد داد خودش را کنار بگذارد",
+  "short": "Opus 5.6 پیشنهاد عجیب",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "69a3c674b230",
+  "en": {
+   "title": "Opus 5.6 Suggests Switching Models After Failing to Follow Instructions",
+   "short": "Opus 5.6 Advises Switching Models",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "113ee18a450a"
+  }
+ }
 }
