@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "b04f00327ce5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۱ برابر",
+     "sub": "رشد دستیارها",
+     "tone": "ok",
+     "at": "۱۱"
+    },
+    {
+     "kind": "number",
+     "text": "۹ به ۲۲",
+     "sub": "امتیاز مدل‌ها",
+     "tone": "ok",
+     "at": "۲۲"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "پژوهشگران",
+     "sub": "کار با دستیار",
+     "icon": "user",
+     "at": "پژوهشگرهاش"
+    },
+    {
+     "kind": "box",
+     "text": "دستیار کدنویسی",
+     "sub": "۱۱ برابر",
+     "icon": "code",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "توانمندی مدل",
+     "sub": "۹ به ۲۲",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "توانمندی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "مدل‌ها"
+    }
+   ]
+  }
+ ]
+}
