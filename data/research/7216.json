@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "Tencent Open-Sources Hunyuan Hy4.1 flash: 74.9% Success Rate on Computer-Use Tasks, Pricing Unchanged From Previous Generation",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oOGkzNkx6WXFnZ0s2N0FUdTd5ZWRGUnUzSWFGQ0hOeHVKLUZYLUZGT291RGk2X3BMbVdYQUFlYnJOUlNpTVdxUXcyYVBvLVdieUg4a1JkU29mM2RpWU1OT3o4dEJWb0MtdlQ0Q3dFMDJYR3NzcFE?oc=5",
+   "date": "2026-12-24T07:05:00+00:00"
+  },
+  {
    "title": "Moonshot AI and Tencent Unveil AI Models Focused on Cost-Efficiency Over Peak Performance",
    "site": "재경일보",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmd1h3RUp3ME5hSHdPRXEwelNiT0Y4SXdqcFhHekVLRWdYbjNpUkJrMXVQTmxmWnBJODJYLUFnd2JGTFVzSFlaMnRHdlRQUTBlb3dHTzROYU14aDUxd0FsSVln?oc=5",
@@ -17,8 +23,8 @@
   {
    "title": "Tencent Hy4.1 Flash",
    "url": "https://news.ycombinator.com/item?id=51033239",
-   "points": 14,
-   "comments": 3
+   "points": 26,
+   "comments": 5
   }
  ],
  "papers": [],
@@ -27,7 +33,7 @@
    "name": "Tencent-Hunyuan/Hy4.1-flash",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "desc": "",
-   "stars": 8,
+   "stars": 39,
    "lang": null,
    "license": "NOASSERTION"
   }
@@ -36,8 +42,8 @@
   {
    "id": "tencent/Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "downloads": 6,
-   "likes": 58,
+   "downloads": 167,
+   "likes": 209,
    "task": "image-text-to-text"
   }
  ],
@@ -51,7 +57,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-24T05:44:05+00:00",
+ "at": "2026-12-24T13:44:19+00:00",
  "q": "Tencent releases Hy4.1 flash model with improved productivity and computer use",
  "errors": [],
  "brief": {

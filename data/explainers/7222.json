@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "77d9e46cf804",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    },
+    {
+     "kind": "box",
+     "text": "مدیر تجربه حضوری",
+     "sub": "سخت‌افزار",
+     "icon": "user"
+    },
+    {
+     "kind": "number",
+     "text": "۴۲۳ هزار دلار",
+     "sub": "سالانه",
+     "tone": "ok",
+     "at": "۴۲۳"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "خرید جانی آیو",
+     "sub": "طراح اپل",
+     "icon": "company",
+     "at": "خریده"
+    },
+    {
+     "kind": "box",
+     "text": "فروشگاه‌های سخت‌افزار",
+     "sub": "راه‌اندازی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "فروشگاه‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "فوریه ۲۰۲۷",
+     "sub": "تاریخ عرضه",
+     "icon": "clock",
+     "at": "فوریه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "خریده"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "عرضه"
+    }
+   ]
+  }
+ ]
+}
