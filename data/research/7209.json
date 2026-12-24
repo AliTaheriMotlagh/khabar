@@ -1,12 +1,5 @@
 {
- "coverage": [
-  {
-   "title": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
-   "site": "Uber",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdVlHZmpUY2VUR1RKX0Zrd1dEaXhxZ3FsS3Rkb1NXeGVxNlotR01qMGtraUFxUGxHTEJLc1dwX3c4R2Vacjh3YmhOa1NSY1ZaenZJVWloQVpFN3JJb19CQg?oc=5",
-   "date": "2026-12-17T09:54:28+00:00"
-  }
- ],
+ "coverage": [],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -21,7 +14,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-24T03:52:33+00:00",
+ "at": "2026-12-24T12:57:30+00:00",
  "q": "Our engineers built internal agents to review pull requests and track down flaky tests.",
  "errors": [],
  "brief": {

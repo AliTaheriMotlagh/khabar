@@ -127,6 +127,14 @@
   "at": "2026-12-20T13:31:11+00:00",
   "none": true
  },
+ "Android": {
+  "at": "2026-12-24T12:57:32+00:00",
+  "en": "Android (operating system)",
+  "en_text": "Android is an operating system developed by Google, designed primarily for smartphones and tablets (touchscreen-based mobile devices originally; later for other devices, such as TVs), based on a modified version of the Linux kernel and other open-source software. First released in 2008, Android is the most popular operating system in the world with 4 billion users, and the most used operating syst",
+  "fa": "اندروید",
+  "fa_text": "اَندروید (به انگلیسی: Android) یک سیستم‌عامل موبایل بر پایهٔ نسخهٔ اصلاح‌شده‌ای از هستهٔ لینوکس و دیگر نرم‌افزارهای متن‌باز می‌باشد که نخست در دستگاه‌های لمسی مانند تلفن هوشمند و تبلت استفاده شد، اما به‌تازگی گوگل اندروید تی‌وی را برای تلویزیون، اندروید اوتو برای خودرو و ور اواس را برای پوشیدنی‌ها (مانند ساعت‌هوشمند) توسعه داده است. اندروید از سال ۲۰۱۱ پرکاربردترین سیستم‌عامل موبایل و از سال ۲۰۱۳ ",
+  "none": false
+ },
  "Anna": {
   "at": "2026-12-04T09:30:26+00:00",
   "none": true
@@ -682,6 +690,14 @@
  "Fable 5.2": {
   "at": "2026-12-08T20:25:26+00:00",
   "none": true
+ },
+ "FedEx": {
+  "at": "2026-12-24T12:54:29+00:00",
+  "en": "FedEx",
+  "en_text": "FedEx Corporation is an American multinational transportation, e-commerce, and business-services company headquartered in Memphis, Tennessee. Founded in 1971 by Frederick W. Smith as Federal Express Corporation, it began operations in 1973 as an express delivery company centered on an air-and-ground network based at Memphis International Airport.",
+  "fa": "فدکس",
+  "fa_text": "فِدِکس (به انگلیسی: FedEx) شرکت خدمات پستی چندملیتی آمریکایی است، که در سال ۱۹۷۱ توسط فردریک دبلیو. اسمیت در شهر لیتل راک در ایالت آرکانزاس تحت نام فدرال اکسپرس تأسیس شد، سپس در سال ۲۰۰۰ نام آن به فدکس تغییر پیدا کرد.",
+  "none": false
  },
  "Fields Medal": {
   "at": "2026-12-05T01:23:18+00:00",
@@ -1253,6 +1269,10 @@
  },
  "MIT": {
   "at": "2026-12-09T17:36:39+00:00",
+  "none": true
+ },
+ "Mac": {
+  "at": "2026-12-24T12:54:29+00:00",
   "none": true
  },
  "MacBook Pro": {
@@ -2489,6 +2509,10 @@
  },
  "iPad": {
   "at": "2026-12-23T14:31:10+00:00",
+  "none": true
+ },
+ "iPhone": {
+  "at": "2026-12-24T12:57:32+00:00",
   "none": true
  },
  "julien_c": {
