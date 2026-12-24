@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "Martel: A Persistent 3D World Generator",
+   "site": "alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zcFdzOU1vWjFHLTNhT25PaDg1aWhTLXRxcGpvZkM2OUgzYy1kZUJvR1JNS2tfN3lsVjRlaHJFMUZIMlBNM0l0N2llWGFaRl9O?oc=5",
+   "date": "2026-12-21T08:00:00+00:00"
+  },
+  {
    "title": "World Labs Martel Turns Maps Into 3D Worlds",
    "site": "remio",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85M09iSWl5OEcwZmVvZjFVNlJHZXZqMjh5cFBxTEo5Q01QOUR1dHVyaHl1Y1ZuWlZTOVBNQ3dIaUp5d1ZldWZkVTZUTmxHWkNVQnVncFcxaWx6ak1HMlNBTm13QnFtZm81b1ZzUFJ1eGJScVBCTnllXzFYUUNzQQ?oc=5",
@@ -20,14 +26,14 @@
   {
    "id": "fabriciocarraro/Martelo-1",
    "url": "https://huggingface.co/fabriciocarraro/Martelo-1",
-   "downloads": 446,
+   "downloads": 463,
    "likes": 25,
    "task": "text-classification"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-24T04:16:49+00:00",
+ "at": "2026-12-24T13:16:51+00:00",
  "q": "World Labs shares research behind Martel model for persistent 3D worlds",
  "errors": []
 }

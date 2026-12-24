@@ -14,15 +14,15 @@
   {
    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "downloads": 645,
-   "likes": 136,
+   "downloads": 1970,
+   "likes": 150,
    "task": "text-generation"
   },
   {
    "id": "Qwen/Qwen3.6-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-   "downloads": 3190030,
-   "likes": 3264,
+   "downloads": 3147388,
+   "likes": 3265,
    "task": "image-text-to-text"
   }
  ],
@@ -43,7 +43,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-24T05:13:50+00:00",
+ "at": "2026-12-24T13:16:27+00:00",
  "q": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B a looped language model whose accuracy improves with inference compute allowing",
  "errors": [],
  "brief": {

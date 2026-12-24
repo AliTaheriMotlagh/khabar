@@ -7,18 +7,6 @@
    "date": "2026-12-22T09:30:18+00:00"
   },
   {
-   "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
-   "site": "SiliconANGLE",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5",
-   "date": "2026-12-21T23:29:00+00:00"
-  },
-  {
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "site": "SecurityWeek",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVdCM2RyOC1Nbjd3dmZ0QTI5SXZNd251d0JPUWFyTmZVaUtKOXNBSXJKbVlmTnZZa2QxUW9IY0xEeG0wVlk1dGg5c0JvNnFkOFkwc0pySGNTNVRUTmg5aDlETFJnX0tZeFhMOW5kMzVGWGk3SUxaUXpuaUpJcFlfY1Q5bFEwNmYtWl9fWGlaSEp5WU91bmFwTm9ZdzB2V0gy0gGmAUFVX3lxTE9uRjV2QzNrbWotRldFcXlOMlc4VWlOeXRKQ01ZS3hYQTJoZnc3ODk0eXp6alc4MTFmRlExYlFBZEg0OWlLN1oyaVZJRGJTaHBfb0JhVTRVNGJleFktSG1XRTVpdGtQbW9XRW1oRjJyQjFZaTkzWGZPY3JubUsxZmxWX1lYOWJpMzBwdTFhWWxKQzlFWTNMdmkwRkJBUTJ3N0doT2tDU3c?oc=5",
-   "date": "2026-12-22T13:47:29+00:00"
-  },
-  {
    "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak Red customers, reporting 82.7% on a Chrome exploit test",
    "site": "CASRAI",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
@@ -35,6 +23,18 @@
    "site": "Unite.AI",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXp6MzlPQjVDNHN4OHk4aEpjYjVPNHM3YTRvS0pJTkJzREZaNUtJZy1xMnNIaDBKMFRvbkVRc01EanBGbVZNQm5IZGhhYmd2Szc3cldRTHdzYTlmNGh0XzdwVlAyejd2SWhtSzJmMTlQaFNRM3JuVmR1NGtTSXhYYVJPSQ?oc=5",
    "date": "2026-12-21T21:01:03+00:00"
+  },
+  {
+   "title": "Claude 5.6, GPT-6.2 Cyber: 3 Models, 0 Scores Confirmed",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0xYdFA0aVdlSVJnSU5GZWxUeTlIa1ZWc1hYQ285QnJrZDF3TVI2cnlOWmhuajZzakowWFBrNGlKQ0x6UUVMNW4zX2pzdktUSWNhQ2dNLXR6TDZvck5JeFZPUnluUkNEc2ZVTFRDTGJMR25LbERMOU9VejExYU5rSEZBZlpRdW0zNXhhTEZOZ3pXZTZXYkxtWk01TW0yd050blJBdGZ0ZlRURmRpVmJF?oc=5",
+   "date": "2026-12-23T20:15:46+00:00"
+  },
+  {
+   "title": "OpenAI unveils GPT-6.2 Cyber, an AI model that autonomously finds and patches vulnerabilities",
+   "site": "UkrMedia News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU1wLXBEdm03V1BNN3ZoTkNiNzJVaTNsVEVpTl83RTh6TUR2S2dLODB1SE9LV0d6VzEzZ3ZNYkxMTEZpb0s4SG1OTVl1Xy11WEZQSEpfTENmellIWnd6MkxaX200d2E3TTBhekIxSHpkOGo5ZzF6LUxxSF83WHk0YkdwVEhvdw?oc=5",
+   "date": "2026-12-22T16:02:33+00:00"
   }
  ],
  "discuss": [
@@ -51,7 +51,7 @@
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1202964,
+   "downloads": 1208287,
    "likes": 584,
    "task": "image-text-to-text"
   },
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-24T04:16:55+00:00",
+ "at": "2026-12-24T13:17:02+00:00",
  "q": "OpenAI introduces GPT-6.2 Cyber for vulnerability research",
  "errors": [],
  "brief": {
