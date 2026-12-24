@@ -543,6 +543,12 @@
   "at": "2026-12-09T11:48:14+00:00",
   "none": true
  },
+ "Cybercab": {
+  "at": "2026-12-24T03:53:42+00:00",
+  "en": "Tesla Cybercab",
+  "en_text": "The Tesla Cybercab is a two-passenger battery-electric robotaxi manufactured by Tesla, Inc. for its Robotaxi ride-hailing service.",
+  "none": false
+ },
  "DRAMeXchange": {
   "at": "2026-12-15T19:32:10+00:00",
   "none": true
@@ -2201,6 +2207,14 @@
   "fa_text": "ترنس چی شن تائو (به انگلیسی: Terence Chi-Shen Tao) ریاضیدان استرالیایی است که روی آنالیز هارمونیک، معادلات دیفرانسیل پاره‌ای، ماتریس‌های تصادفی، نظریه ارگودیک رمزی، ترکیبیات و نظریه اعداد تحلیلی کار می‌کند. او در حال حاضر استاد دانشگاه کالیفرنیا، لس‌آنجلس است.",
   "none": false
  },
+ "Tesla": {
+  "at": "2026-12-24T03:53:41+00:00",
+  "en": "Tesla, Inc.",
+  "en_text": "Tesla, Inc. ( TEZ-lə or TESS-lə) is an American multinational automotive and clean energy company.",
+  "fa": "شرکت تسلا",
+  "fa_text": "شرکت تسلا (به انگلیسی: Tesla, Inc.) شرکت خودروسازی چندملیتی آمریکایی است که در زمینه طراحی، توسعهٔ فناوری و تولید پنل‌های خورشیدی، توفال‌های خورشیدی، خودروهای برقی و قطعات موردنیاز خودروها و قطارهای برقی فعالیت می‌کند. شرکت تسلا همچنین تولیدکنندهٔ پکیج‌های باتری لیتیم-یون برای دیگر خودروسازها، مانند تویوتا و مرسدس-بنز است.",
+  "none": false
+ },
  "The Loop": {
   "at": "2026-12-22T16:55:17+00:00",
   "none": true
@@ -2439,6 +2453,10 @@
  },
  "arXiv": {
   "at": "2026-12-05T17:02:29+00:00",
+  "none": true
+ },
+ "bcherny": {
+  "at": "2026-12-24T03:50:50+00:00",
   "none": true
  },
  "beffjezos": {

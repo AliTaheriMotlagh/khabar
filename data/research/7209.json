@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+   "site": "Uber",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdVlHZmpUY2VUR1RKX0Zrd1dEaXhxZ3FsS3Rkb1NXeGVxNlotR01qMGtraUFxUGxHTEJLc1dwX3c4R2Vacjh3YmhOa1NSY1ZaenZJVWloQVpFN3JJb19CQg?oc=5",
+   "date": "2026-12-17T09:54:28+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-24T03:52:33+00:00",
+ "q": "Our engineers built internal agents to review pull requests and track down flaky tests.",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "این دستیارهای هوشمند چگونه با مدل‌های عمومی مثل GPT-4 رقابت می‌کنند؟",
+    "search": "OpenAI internal agents vs public models performance"
+   },
+   {
+    "q": "آیا این API برای شرکت‌های خارجی در دسترس خواهد بود؟",
+    "search": "OpenAI Agents API availability for external developers"
+   },
+   {
+    "q": "معیارهای امنیتی خاصی برای این دستیارهای بازبینی کد وجود دارد؟",
+    "search": "OpenAI code review agent security standards"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1d8d5bb7d88f"
+ }
+}

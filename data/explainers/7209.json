@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "9f8a56df60c4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دستیار هوشمند",
+     "sub": "داخلی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "دستیار"
+    },
+    {
+     "kind": "stamp",
+     "text": "نسخه آزمایشی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تست ناپایدار",
+     "sub": "شکار با دستیار",
+     "icon": "code",
+     "tone": "bad",
+     "at": "تست"
+    },
+    {
+     "kind": "box",
+     "text": "Agents API",
+     "sub": "نسخه آزمایشی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Agents"
+    },
+    {
+     "kind": "box",
+     "text": "بازبینی کد",
+     "sub": "عیب‌یابی CI",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "بازبینی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "میارن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "ارائه"
+    }
+   ]
+  }
+ ]
+}
