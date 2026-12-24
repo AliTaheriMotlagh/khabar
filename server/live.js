@@ -1,89 +1,54 @@
-// POST /api/live { guest, post?, view?, name?, ref?, ev?, path?, first?, app? } → { online, chat, today?, total?, views?, viewsToday? }  (chat = newest chat message id)
-// Called once per page view (view: true counts the visit) and then as a slow heartbeat while the tab is visible.
-// Presence is a sorted set of guest hashes scored by last-seen time; "online" = seen in the last 2 minutes.
-// Visits count like views on X: a reader adds one to the site total, and one to a post, at most once per 24 hours
-// (a `SET … NX EX` marker per reader, and per reader and post). today = distinct readers on the Tehran calendar day.
-// A post's views are also counted per Tehran day (`dv:<day>`, kept DAY_VIEWS_DAYS): viewsToday, and /api/stats.
-// A new visit is also counted by Tehran hour (`vh:<day>`) and by where it came from (`ref:<day>`: the referring site,
-// or utm_source, as `source()` names it) — for the owner's page (admin.js).
-// Visitors, for the owner's page: one hash per Tehran day `vm:<day>` (kept DAY_VIEWS_DAYS) — page views by kind of page
-// (`pv:<kind>`, every view), heartbeats (`beats`: ×75 s ≈ time on the site), and per new visit the device/system/browser
-// (`ua:<device>/<os>/<browser>`), country (`geo:<CC>`, Cloudflare's/Vercel's header), landing page (`land:<kind>`),
-// first visit on this device (`new`) and the installed app (`pwa`). Crawlers that run the page's script (Googlebot's
-// renderer, headless Chrome) and scripts are never counted as readers: `bot:<name>` only (`botOf`).
+// POST /api/live — presence and visits. Four kinds of call, all with { guest }:
+//   { load: true, post?, path }           a page opened, nobody seen yet  → { online, chat, today, total, views?, viewsToday?, day }
+//   { view: true, by, post?, path, day?, s?, n?, ref?, land?, age?, first?, tz?, lang?, app?, name?, ev? }
+//                                          a person is on the page         → the same, counted
+//   { ev?, post?, path }                   a slow heartbeat while the tab is on screen → { online, chat }
+//   { leave: seconds, end?, path }         the page was left: how long it was really looked at, and the story read to its end
+//
+// WHO COUNTS (three groups, never mixed; the owner's page shows all three):
+//   1. Readers. A browser shows a person's sign first (src/scripts/visit.ts): a touch, the mouse moved, a key, the wheel
+//      (`by: input`); or the page stayed on screen 15 seconds (`by: time`) — not enough from a network of servers
+//      (`_visitor.js networkOf`: clouds, VPN exits), where only a touch or a key will do —; or a device that showed such a sign
+//      before (`by: known`). Only these are readers, views, presence and points.
+//   2. Unclear. A page that loaded (`load`) and never showed a sign: crawlers that look like an ordinary Chrome (in December
+//      2026 one from China was 86% of a week's «readers»: a new empty browser per page, gone in seconds) and the odd reader who left at once.
+//      Counted by country, network and browser in `hb:<day>`: +1 at the load, −1 when a person shows up.
+//   3. Bots that say so: by user agent (`botOf`) or an automated browser (`auto`), as `bot:<name>`.
+//
+// STORAGE, per Tehran day: `vr:<day>`, one hash, kept a year —
+//   per reader, once a day:  readers · new · pwa · vpn · by:<sign> · age:<new|recent|old|back> · ua:<device>/<os>/<browser> · geo:<CC> · tz:<zone> · lang:<xx>
+//   per visit (30 minutes without a page ends one):  visits · h:<hour> · ref:<source> · land:<kind> · p2 / p5 (reached a 2nd / 5th page)
+//   per page:  pv:<kind> · secs:<kind> (seconds looked at) · fin (stories read to the end)
+//   ev:<name> (what readers use) · bot:<name>
+// `r:<day>` is a HyperLogLog of the day's readers, for the distinct readers of a week or a month (_audience.js).
+// A post's views: like X, a reader adds one at most once per 24 hours (`SET … NX EX`), in `h:uviews` and per day `dv:<day>`;
+// `visits:total` likewise for the site. The days before this counting are in `u:<day>` (crawlers included).
 import { POINTS, VIEW_WINDOW, award, cleanText, configured, day, fail, guestId, hash, json, limited, nameCmd, postId, postViews, preflight, readBody, redis } from './_lib.js';
+import { botOf, countryOf, deviceOf, langOf, networkOf, pageKind, source, zoneOf } from './_visitor.js';
+export { botOf, countryOf, deviceOf, networkOf, pageKind, source } from './_visitor.js';
 
 const ONLINE_WINDOW = 120_000;
+/** How long back «the last half hour» of the owner's page looks: `now` keeps the page each reader is on that long. */
+export const RECENT_WINDOW = 30 * 60_000;
 // The site's first day: the total starts as the sum of each day's distinct readers since then (see seedTotal).
 const SINCE = Date.UTC(2026, 9, 23);
 export const DAY_VIEWS_DAYS = 32;
+const YEAR = String(400 * 86400);
+const MONTHS = String(100 * 86400);
+const MONTH = String(DAY_VIEWS_DAYS * 86400);
 
-/** Where a visit came from, in a few words: telegram, google, x, direct, or the referring site. */
-export function source(ref) {
-  const s = String(ref ?? '').toLowerCase().trim();
-  if (!s || s === 'direct' || s === 'internal') return 'direct';
-  const host = s.replace(/^[a-z-]+:\/\//, '').split(/[/?#]/)[0].replace(/^(www|m|l|lm)\./, '');
-  if (/telegram|(^|\.)t\.me$/.test(host)) return 'telegram';
-  if (/(^|\.)google\./.test(host) || host.startsWith('com.google')) return 'google';
-  if (/(^|\.)(x\.com|twitter\.com|t\.co)$/.test(host)) return 'x';
-  if (/instagram/.test(host)) return 'instagram';
-  if (/(^|\.)(bing\.com|duckduckgo\.com|yandex\.\w+|yahoo\.com)$/.test(host)) return 'search';
-  if (/(^|\.)(feedly\.com|inoreader\.com)$/.test(host) || s === 'rss') return 'rss';
-  return /^[a-z0-9.-]{1,60}$/.test(host) ? host : 'other';
-}
-// What readers use, counted per Tehran day for the owner's page (`ev:<day>`): a fixed list of names (src/scripts/core.ts
+// What readers use, counted per Tehran day for the owner's page (`ev:<name>`): a fixed list of names (src/scripts/core.ts
 // EVENTS), at most 50 each per beat. Sent with a beat, so they cost a command each, never a request.
 export const EVENTS = new Set(['listen', 'playlist', 'share', 'save', 'video-made-v', 'video-made-h', 'video-made-s', 'video-shared', 'quiz-right', 'quiz-wrong', 'push-on', 'install', 'term', 'simple', 'today', 'week-listen', 'brief60', 'ad-view', 'ad-click', 'lang-en', 'investigate', 'calendar', 'film-published', 'cinema', 'lesson']);
 export function eventCmds(ev) {
   if (!ev || typeof ev !== 'object') return [];
-  const out = Object.entries(ev)
+  return Object.entries(ev)
     .filter(([k, n]) => EVENTS.has(k) && Number.isInteger(n) && n > 0)
     .slice(0, 8)
-    .map(([k, n]) => ['HINCRBY', `ev:${day()}`, k, String(Math.min(50, n))]);
-  if (out.length && Math.random() < 0.1) out.push(['EXPIRE', `ev:${day()}`, String(DAY_VIEWS_DAYS * 86400)]);
-  return out;
-}
-/** A crawler, a headless browser or a script, by its user agent (none at all: not a browser). */
-export function botOf(ua) {
-  const s = String(ua ?? '');
-  if (!s.trim()) return 'no-agent';
-  const m = s.match(/googlebot|google-inspectiontool|googleother|adsbot|mediapartners|bingbot|bingpreview|yandex\w*bot|baiduspider|duckduckbot|applebot|petalbot|bytespider|amazonbot|gptbot|chatgpt-user|oai-searchbot|claudebot|claude-web|perplexitybot|ccbot|facebookexternalhit|meta-externalagent|twitterbot|telegrambot|whatsapp|slackbot|discordbot|semrushbot|ahrefsbot|mj12bot|dotbot|headlesschrome|chrome-lighthouse|lighthouse|pagespeed|gtmetrix|phantomjs|puppeteer|playwright|electron|python|curl|wget|axios|node-fetch|undici|go-http-client|okhttp|java\/|libwww|httpclient|scrapy|\bbot\b|crawler|spider|preview/i);
-  return m ? m[0].toLowerCase().replace(/[^a-z0-9-]/g, '') || 'bot' : null;
-}
-/** A visit's device, system and browser, in a few words each: `mobile/android/chrome`. */
-export function deviceOf(ua) {
-  const s = String(ua ?? '');
-  const os = /iphone|ipad|ipod/i.test(s) ? 'ios' : /android/i.test(s) ? 'android' : /windows/i.test(s) ? 'windows' : /cros/i.test(s) ? 'chromeos' : /mac os x|macintosh/i.test(s) ? 'macos' : /linux/i.test(s) ? 'linux' : 'other';
-  const device = /ipad|tablet/i.test(s) || (os === 'android' && !/mobile/i.test(s)) ? 'tablet' : /mobi|iphone|ipod|android/i.test(s) ? 'mobile' : 'desktop';
-  const browser = /telegram/i.test(s) ? 'telegram'
-    : /instagram/i.test(s) ? 'instagram'
-    : /edg(e|a|ios)?\//i.test(s) ? 'edge'
-    : /samsungbrowser/i.test(s) ? 'samsung'
-    : /opr\/|opera|opt\//i.test(s) ? 'opera'
-    : /yabrowser/i.test(s) ? 'yandex'
-    : /firefox|fxios/i.test(s) ? 'firefox'
-    : /; wv\)|\bwv\b/i.test(s) ? 'webview'
-    : /chrome|crios/i.test(s) ? 'chrome'
-    : /safari/i.test(s) ? 'safari'
-    : 'other';
-  return `${device}/${os}/${browser}`;
-}
-/** What kind of page a path is (a fixed list, so a reader can't fill the hash with names): `story`, `en-story`, … */
-export function pageKind(path) {
-  const p = String(path ?? '').toLowerCase().replace(/^https?:\/\/[^/]+/, '').split(/[?#]/)[0];
-  const en = /^\/en(\/|$)/.test(p);
-  const rest = en ? p.slice(3) || '/' : p;
-  const first = rest.split('/')[1] ?? '';
-  const KINDS = { '': 'home', p: 'story', page: 'home', daily: 'daily', today: 'today', week: 'week', weekly: 'week', videos: 'videos', cinema: 'cinema', podcast: 'podcast', tag: 'topic', topic: 'topic', tags: 'topic', topics: 'topic', who: 'who', search: 'search', investigate: 'search', archive: 'archive', glossary: 'glossary', models: 'models', calendar: 'calendar', saved: 'saved', stats: 'stats', about: 'about', me: 'me', feeds: 'feeds', offline: 'offline', admin: 'admin' };
-  const kind = Object.hasOwn(KINDS, first) ? KINDS[first] : 'other';
-  return en ? `en-${kind}` : kind;
-}
-/** The reader's country, from the edge's header (Cloudflare, else Vercel): two letters, or `??`. */
-export function countryOf(request) {
-  const c = request.cf?.country || request.headers.get('cf-ipcountry') || request.headers.get('x-vercel-ip-country') || '';
-  return /^[A-Z]{2}$/i.test(c) && c.toUpperCase() !== 'XX' ? c.toUpperCase() : '??';
+    .map(([k, n]) => ['HINCRBY', `vr:${day()}`, `ev:${k}`, String(Math.min(50, n))]);
 }
 const hourIn = (at = Date.now()) => new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Tehran', hour: '2-digit', hourCycle: 'h23' }).format(at);
+const AGES = new Set(['new', 'recent', 'old', 'back']);
 
 export const OPTIONS = preflight;
 
@@ -92,9 +57,47 @@ export const OPTIONS = preflight;
 async function seedTotal() {
   const days = [];
   for (let t = SINCE; t <= Date.now() + 864e5; t += 864e5) days.push(new Date(t).toISOString().slice(0, 10), day(t));
-  const counts = await redis(...[...new Set(days)].map((d) => ['PFCOUNT', `u:${d}`]));
+  const all = [...new Set(days)];
+  const counts = await redis(...all.map((d) => ['PFCOUNT', `u:${d}`]), ...all.map((d) => ['PFCOUNT', `r:${d}`]));
   const sum = counts.reduce((n, c) => n + (Number(c) || 0), 0);
   await redis(['SET', 'visits:total', String(sum), 'NX']);
+}
+
+/** Who loads a page without a sign of a person, in a few words: country, network, system and browser. */
+const visitorField = (request, ua) => {
+  const [, os, browser] = deviceOf(ua).split('/');
+  return `${countryOf(request)}|${networkOf(request).org}|${os}/${browser}`;
+};
+const chatId = (row) => (row ? JSON.parse(row).id : null);
+
+/** A page opened and nobody seen on it yet: the numbers the page shows, and one more unclear load (the owner's own
+ *  devices excepted). Cheap on purpose — a crawler's page costs these few commands and nothing else. */
+async function loaded(request, body, ua) {
+  const post = postId(body.post);
+  const today = day();
+  const cmds = [['ZCOUNT', 'online', String(Date.now() - ONLINE_WINDOW), '+inf'], ['LINDEX', 'chat', '0'], ['GET', 'visits:total'], ['HGET', `vr:${today}`, 'readers']];
+  if (post) cmds.push(['HGET', 'h:uviews', post], ['HGET', `dv:${today}`, post]);
+  if (body.owner !== true) {
+    cmds.push(['HINCRBY', `hb:${today}`, visitorField(request, ua), '1']);
+    if (Math.random() < 0.1) cmds.push(['EXPIRE', `hb:${today}`, MONTHS]);
+  }
+  const [online, chat, total, readers, views, viewsToday] = await redis(...cmds);
+  const out = { online: Math.max(1, Number(online) || 0), chat: chatId(chat), total: Number(total) || 0, today: Number(readers) || 0, day: today };
+  if (post) Object.assign(out, { views: Number(views) || 0, viewsToday: Number(viewsToday) || 0 });
+  return json(request, out);
+}
+
+/** The page was left: the seconds it was really looked at, and a story read to its end. */
+async function left(request, body) {
+  const vr = `vr:${day()}`;
+  const kind = pageKind(body.path);
+  const secs = Math.min(3600, Math.round(Number(body.leave) || 0));
+  const cmds = [];
+  if (secs > 0) cmds.push(['HINCRBY', vr, `secs:${kind}`, String(secs)]);
+  if (body.end === true && /story$/.test(kind)) cmds.push(['HINCRBY', vr, 'fin', '1']);
+  cmds.push(...eventCmds(body.ev));
+  if (cmds.length) await redis(...cmds);
+  return json(request, { ok: true });
 }
 
 export async function POST(request) {
@@ -102,59 +105,75 @@ export async function POST(request) {
   const body = await readBody(request);
   const guest = guestId(body?.guest);
   if (!guest) return fail(request, 400, 'bad request');
-  const gh = hash(guest);
-  // Per guest only: this is the hottest route, and presence/view counters are low stakes.
-  if (await limited(request, ['live', 20, 60, gh])) return fail(request, 429, 'slow down');
   const ua = request.headers.get('user-agent');
-  const bot = botOf(ua);
+  const bot = botOf(ua) ?? (body.auto === true ? 'automation' : null);
   if (bot) {
     // Not a reader: counted apart (so the owner sees what was left out), never in presence, visits or views.
-    if (body.view) await redis(['HINCRBY', `vm:${day()}`, `bot:${bot}`, '1']);
+    if (body.load || body.view) await redis(['HINCRBY', `vr:${day()}`, `bot:${bot}`, '1'], ...(Math.random() < 0.05 ? [['EXPIRE', `vr:${day()}`, YEAR]] : []));
     return json(request, { online: 1, chat: null });
   }
+  if (body.load === true) return loaded(request, body, ua);
+  const gh = hash(guest);
+  // Per guest only: this is the hottest route, and presence/view counters are low stakes.
+  if (await limited(request, ['live', 40, 60, gh])) return fail(request, 429, 'slow down');
+  if (body.leave !== undefined) return left(request, body);
+
+  const net = networkOf(request);
+  // Time on a page proves nothing from a network of servers: the page waits for a touch or a key.
+  if (body.view && body.by === 'time' && net.hosting) return json(request, { counted: false, online: 1, chat: null });
 
   const now = Date.now();
-  const post = body.view ? postId(body.post) : null;
-  const cmds = [['ZADD', 'online', String(now), gh], ['ZCOUNT', 'online', String(now - ONLINE_WINDOW), '+inf'], ['LINDEX', 'chat', '0']];
-  if (Math.random() < 0.05) cmds.push(['ZREMRANGEBYSCORE', 'online', '0', String(now - ONLINE_WINDOW)]);
+  const kind = pageKind(body.path);
+  const cmds = [['ZADD', 'online', String(now), gh], ['ZCOUNT', 'online', String(now - ONLINE_WINDOW), '+inf'], ['LINDEX', 'chat', '0'], ['ZADD', 'now', String(now), `${gh}|${kind}|${postId(body.post) ?? ''}`]];
+  if (Math.random() < 0.05) cmds.push(['ZREMRANGEBYSCORE', 'online', '0', String(now - RECENT_WINDOW)], ['ZREMRANGEBYSCORE', 'now', '0', String(now - RECENT_WINDOW)]);
   cmds.push(...eventCmds(body.ev));
-  const vm = `vm:${day()}`;
-  if (!body.view) cmds.push(['HINCRBY', vm, 'beats', '1']);
-  if (body.view) {
-    const [views] = post ? await postViews([post]) : [0]; // before SADD below, so a post's first count doesn't include this visit
-    const at = cmds.length;
-    cmds.push(['SET', `vs:${gh}`, '1', 'EX', String(VIEW_WINDOW), 'NX'], ['GET', 'visits:total'], ['PFADD', `u:${day()}`, gh], ['PFCOUNT', `u:${day()}`]);
-    if (post) cmds.push(['SET', `vw:${post}:${gh}`, '1', 'EX', String(VIEW_WINDOW), 'NX'], ['SADD', `v:${post}`, gh], ['HGET', `dv:${day()}`, post]);
-    cmds.push(...nameCmd(gh, cleanText(body.name, 32).replace(/\n/g, ' ')));
-    const kind = pageKind(body.path);
-    cmds.push(['HINCRBY', vm, `pv:${kind}`, '1']);
+  if (!body.view) {
     const res = await redis(...cmds);
-    const [newVisit, stored, , today] = res.slice(at, at + 4);
-    const [newView, firstRead, dayViews] = post ? res.slice(at + 4, at + 7) : [];
-    if (stored == null) await seedTotal(); // today's readers, this one included: nothing to add on top
-    const dv = `dv:${day()}`;
-    const keep = String(DAY_VIEWS_DAYS * 86400);
-    // The day's counts expire a month on: set now and then, not on every view (Upstash bills each command).
-    const refreshTtl = Math.random() < 0.1;
-    const [total, viewed, viewedToday] = await redis(
-      newVisit && stored != null ? ['INCR', 'visits:total'] : ['GET', 'visits:total'],
-      ...(newView ? [['HINCRBY', 'h:uviews', post, '1'], ['HINCRBY', dv, post, '1']] : []),
-      ...(newView && refreshTtl ? [['EXPIRE', dv, keep]] : []),
-      ...(newVisit ? [['HINCRBY', `vh:${day()}`, hourIn(), '1'], ['HINCRBY', `ref:${day()}`, source(body.ref), '1']] : []),
-      ...(newVisit ? [['HINCRBY', vm, `ua:${deviceOf(ua)}`, '1'], ['HINCRBY', vm, `geo:${countryOf(request)}`, '1'], ['HINCRBY', vm, `land:${kind}`, '1']] : []),
-      ...(newVisit && body.first === true ? [['HINCRBY', vm, 'new', '1']] : []),
-      ...(newVisit && body.app === true ? [['HINCRBY', vm, 'pwa', '1']] : []),
-      ...(newVisit && refreshTtl ? [['EXPIRE', `vh:${day()}`, keep], ['EXPIRE', `ref:${day()}`, keep]] : []),
-      ...(refreshTtl ? [['EXPIRE', vm, keep]] : []),
-      ...(firstRead ? award(gh, POINTS.read) : []), // first time this guest opened this post
-    );
-    const out = { online: Math.max(1, Number(res[1]) || 0), chat: res[2] ? JSON.parse(res[2]).id : null, total: Number(total) || 0, today: Number(today) || 0 };
-    if (post) {
-      out.views = newView ? Number(viewed) || 0 : views;
-      out.viewsToday = newView ? Number(viewedToday) || 0 : Number(dayViews) || 0;
-    }
-    return json(request, out);
+    return json(request, { online: Math.max(1, Number(res[1]) || 0), chat: chatId(res[2]) });
   }
+
+  const post = postId(body.post);
+  const today = day();
+  const vr = `vr:${today}`;
+  const dv = `dv:${today}`;
+  const [views] = post ? await postViews([post]) : [0]; // before SADD below, so a post's first count doesn't include this visit
+  const at = cmds.length;
+  cmds.push(['SET', `vs:${gh}`, '1', 'EX', String(VIEW_WINDOW), 'NX'], ['GET', 'visits:total'], ['SET', `vd:${today}:${gh}`, '1', 'EX', '93600', 'NX'], ['HGET', vr, 'readers']);
+  if (post) cmds.push(['SET', `vw:${post}:${gh}`, '1', 'EX', String(VIEW_WINDOW), 'NX'], ['SADD', `v:${post}`, gh], ['HGET', dv, post]);
+  cmds.push(...nameCmd(gh, cleanText(body.name, 32).replace(/\n/g, ' ')));
+  cmds.push(['HINCRBY', vr, `pv:${kind}`, '1']);
+  // The load this person's page began with isn't unclear any more (its own day: a page can be open over midnight).
+  if (/^\d{4}-\d\d-\d\d$/.test(body.day ?? '') && Math.abs(Date.parse(today) - Date.parse(body.day)) <= 864e5) cmds.push(['HINCRBY', `hb:${body.day}`, visitorField(request, ua), '-1']);
+  if (body.n === 2 || body.n === 5) cmds.push(['HINCRBY', vr, `p${body.n}`, '1']);
   const res = await redis(...cmds);
-  return json(request, { online: Math.max(1, Number(res[1]) || 0), chat: res[2] ? JSON.parse(res[2]).id : null });
+  const [newVisit, stored, newToday, readers] = res.slice(at, at + 4);
+  const [newView, firstRead, dayViews] = post ? res.slice(at + 4, at + 7) : [];
+  if (stored == null) await seedTotal();
+  // A visit starts when the page says so (30 minutes since the last page); a page from before this counting says nothing.
+  const starts = body.s === true || (body.by === undefined && Boolean(newVisit));
+  const inc = (field) => ['HINCRBY', vr, field, '1'];
+  const [zone, lang] = [zoneOf(body.tz), langOf(body.lang)];
+  const [total, viewed, viewedToday] = await redis(
+    newVisit ? ['INCR', 'visits:total'] : ['GET', 'visits:total'],
+    ...(newView ? [['HINCRBY', 'h:uviews', post, '1'], ['HINCRBY', dv, post, '1']] : []),
+    // The day's counts expire a month on: set now and then, not on every view (Upstash bills each command).
+    ...(newView && Math.random() < 0.1 ? [['EXPIRE', dv, MONTH]] : []),
+    ...(starts ? [inc('visits'), inc(`h:${Number(hourIn())}`), inc(`ref:${source(body.ref)}`), inc(`land:${pageKind(body.land ?? body.path)}`)] : []),
+    ...(newToday
+      ? [
+          inc('readers'), ['PFADD', `r:${today}`, gh], ['EXPIRE', `r:${today}`, MONTHS], ['EXPIRE', vr, YEAR],
+          inc(`ua:${deviceOf(ua)}`), inc(`geo:${countryOf(request)}`), inc(`by:${['input', 'time', 'known'].includes(body.by) ? body.by : 'input'}`),
+          inc(`age:${body.first === true ? 'new' : AGES.has(body.age) ? body.age : 'back'}`),
+          ...(body.first === true ? [inc('new')] : []), ...(body.app === true ? [inc('pwa')] : []), ...(net.hosting ? [inc('vpn')] : []),
+          ...(zone ? [inc(`tz:${zone}`)] : []), ...(lang ? [inc(`lang:${lang}`)] : []),
+        ]
+      : []),
+    ...(firstRead ? award(gh, POINTS.read) : []), // first time this guest opened this post
+  );
+  const out = { online: Math.max(1, Number(res[1]) || 0), chat: chatId(res[2]), total: Number(total) || 0, today: (Number(readers) || 0) + (newToday ? 1 : 0) };
+  if (post) {
+    out.views = newView ? Number(viewed) || 0 : views;
+    out.viewsToday = newView ? Number(viewedToday) || 0 : Number(dayViews) || 0;
+  }
+  return json(request, out);
 }

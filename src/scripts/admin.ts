@@ -1,22 +1,16 @@
 // The owner's page (src/pages/admin): signs in with ADMIN_TOKEN (kept for this tab, or on this device if asked), shows
-// /api/admin, and moderates comments — hide, show again, dismiss the reports, delete.
+// /api/admin — the audience part is audience.ts — and moderates comments: hide, show again, dismiss the reports, delete.
 import { SITE } from '../site';
-import { $, BASE, compact, esc, fmtNum, relTime, toast } from './core';
+import { $, BASE, compact, esc, fmtNum, relTime, store, toast } from './core';
+import { dayLabel, initAudience, renderAudience, type Audience } from './audience';
 
 type Comment = { id: string; name: string; text: string; at: string; quote?: string; re?: string };
 type Data = {
   totals: Record<'visits' | 'online' | 'subscribers' | 'reported', number>;
-  hours: { today: number[]; yesterday: number[] };
-  sources: { source: string; visits: number }[];
+  audience?: Audience | null;
   reports: { post: number; id: string; reports: number; hidden: boolean; comment: Comment | null }[];
   recent: (Comment & { post: number })[];
   crawl?: { token: 'ok' | 'missing' | 'unauthorized' | 'error'; status?: number; expires?: string | null; lastSuccess?: string | null; failing?: number; lastFailure?: string | null };
-  readers?: { day: string; readers: number }[];
-  visitors?: {
-    days: { day: string; readers: number; views: number; new: number; beats: number; bots: number; pwa: number }[];
-    week: Record<'device' | 'os' | 'browser' | 'country' | 'landing' | 'pages' | 'bots', { name: string; n: number }[]>;
-  };
-  events?: { days: number; counts: Record<string, number>; today: Record<string, number> };
   tts?: { free: number; month: string; chars: number; clips: number; last: { month: string; chars: number } };
   push?: { modes: Record<string, number>; sent7: number };
   top?: { today: { id: number; views: number }[]; week: { id: number; views: number }[] } | null;
@@ -31,13 +25,6 @@ type Content = {
   numbers?: { id: number; title: string; numbers: string[] }[];
 };
 
-const EVENT_NAMES: Record<string, string> = {
-  listen: 'گوش دادن به یک خبر', playlist: 'پادکست امروز', 'week-listen': 'گوش دادن به پربازدیدهای هفته', today: 'باز کردن استوری‌ها',
-  share: 'اشتراک‌گذاری', save: 'ذخیره', 'video-made-v': 'ساخت ویدیو (عمودی)', 'video-made-h': 'ساخت ویدیو (افقی)', 'video-made-s': 'ساخت ویدیو (مربع)',
-  'video-shared': 'فرستادن ویدیو', brief60: '«۶۰ ثانیه خبر امروز»', 'quiz-right': 'پاسخ درست به پرسش', 'quiz-wrong': 'پاسخ نادرست به پرسش',
-  'push-on': 'روشن کردن اعلان', install: 'نصب اپ', term: 'باز کردن توضیح یک اصطلاح', simple: 'باز کردن «به زبان ساده»',
-  'ad-view': 'دیده شدن تبلیغ', 'ad-click': 'کلیک روی تبلیغ', 'lang-en': 'رفتن به نسخه‌ی انگلیسی', investigate: 'کاوش در خبرها', calendar: 'افزودن رویداد به تقویم', lesson: 'ابزارهای یادگیری ویدیوهای مهرزاد',
-};
 const MODES: Record<string, string> = { all: 'همه‌ی خبرها', topics: 'موضوع‌های دنبال‌شده', daily: 'فقط خلاصه‌ی روزانه' };
 const REACT: Record<string, string> = { like: '👍', love: '❤️', fire: '🔥', wow: '😮', haha: '😂', sad: '😢' };
 const HAS: Record<string, string> = {
@@ -76,67 +63,14 @@ function dayBars(el: HTMLElement | null, rows: { label: string; n: number; extra
     })
     .join('');
 }
-const dayLabel = (d: string) => new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${d}T12:00:00Z`));
 const rowsHtml = (list: [string, number, string?][]) => {
   const top = Math.max(1, ...list.map(([, n]) => n));
   return list.map(([name, n, note]) => `<li><span>${esc(name)}${note ? ` <small class="muted">${esc(note)}</small>` : ''}</span><b>${fmtNum(n)}</b><i style="width:${(n / top) * 100}%"></i></li>`).join('');
 };
 
-// Names for the visitors' breakdowns (server/live.js deviceOf/pageKind/botOf); anything else is shown as it is.
-const NAMES: Record<string, string> = {
-  mobile: 'گوشی', tablet: 'تبلت', desktop: 'رایانه', ios: 'iOS (آیفون/آیپد)', android: 'اندروید', windows: 'ویندوز', macos: 'مک', linux: 'لینوکس', chromeos: 'ChromeOS',
-  chrome: 'کروم', safari: 'سافاری', firefox: 'فایرفاکس', edge: 'Edge', samsung: 'مرورگر سامسونگ', opera: 'اپرا', yandex: 'یاندکس', telegram: 'مرورگر داخل تلگرام',
-  instagram: 'مرورگر داخل اینستاگرام', webview: 'داخل یک اپ (WebView)', other: 'سایر', '??': 'نامعلوم',
-  home: 'صفحه‌ی اول', story: 'صفحه‌ی خبر', daily: 'خلاصه‌ی روزانه', today: 'استوری‌ها (امروز)', week: 'هفته', videos: 'ویدیوها', cinema: 'سینما', podcast: 'پادکست',
-  topic: 'موضوع‌ها', who: 'آدم‌ها و شرکت‌ها', search: 'جستجو و کاوش', archive: 'آرشیو', glossary: 'واژه‌نامه', models: 'مدل‌ها', calendar: 'تقویم', saved: 'ذخیره‌شده‌ها',
-  stats: 'آمار', about: 'درباره', me: 'صفحه‌ی من', feeds: 'خبرخوان‌ها', offline: 'آفلاین', admin: 'مدیریت',
-  'no-agent': 'بدون نام مرورگر (اسکریپت)', headlesschrome: 'کروم بی‌سر (اسکریپت)',
-};
-const nameOf = (k: string) => (k.startsWith('en-') ? `${NAMES[k.slice(3)] ?? k.slice(3)} (انگلیسی)` : NAMES[k] ?? k);
-const countryName = (cc: string) => {
-  if (cc === '??') return NAMES['??'];
-  try {
-    return new Intl.DisplayNames(['fa'], { type: 'region' }).of(cc) ?? cc;
-  } catch {
-    return cc;
-  }
-};
-const BEAT_MIN = 75 / 60; // a heartbeat every 75 s while a page is on screen (social.ts startBeats)
-const perReader = (n: number, readers: number) => (readers ? n / readers : 0);
-const oneDecimal = (n: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(n);
-
-function renderVisitors(v: NonNullable<Data['visitors']>) {
-  const t = v.days.at(-1);
-  if (t) {
-    const set = (k: string, s: string) => ($(`[data-adm-v="${k}"]`)!.textContent = s);
-    set('readers', compact(t.readers));
-    set('new', compact(t.new));
-    set('views', compact(t.views));
-    set('time', `${oneDecimal(perReader(t.beats * BEAT_MIN, t.readers))} دقیقه`);
-    set('bots', compact(t.bots));
-    const back = Math.max(0, t.readers - t.new);
-    $('[data-adm-v-note]')!.innerHTML = `${fmtNum(back)} خواننده‌ی برگشتی · هر خواننده ${oneDecimal(perReader(t.views, t.readers))} صفحه${t.pwa ? ` · ${fmtNum(t.pwa)} بار از اپ نصب‌شده` : ''}`;
-  }
-  $('[data-adm-days-table]')!.innerHTML = [...v.days]
-    .reverse()
-    .map((r) => `<tr><td>${esc(dayLabel(r.day))}</td><td>${fmtNum(r.readers)}</td><td>${fmtNum(r.new)}</td><td>${fmtNum(r.views)}</td><td>${oneDecimal(perReader(r.views, r.readers))}</td><td>${oneDecimal(perReader(r.beats * BEAT_MIN, r.readers))}</td><td>${fmtNum(r.bots)}</td></tr>`)
-    .join('');
-  for (const [group, rows] of Object.entries(v.week)) {
-    const el = $(`[data-adm-b="${group}"]`);
-    if (!el) continue;
-    el.innerHTML = rows.length ? rowsHtml(rows.map((r) => [group === 'country' ? countryName(r.name) : nameOf(r.name), r.n])) : '<li class="muted">هنوز چیزی ثبت نشده.</li>';
-  }
-}
-
 function renderMore(d: Data) {
-  dayBars($('[data-adm-days]'), (d.readers ?? []).map((r) => ({ label: dayLabel(r.day), n: r.readers })), 'خواننده');
-  if (d.visitors) renderVisitors(d.visitors);
   void topList($('[data-adm-top="today"]'), (d.top?.today ?? []).map((r) => ({ id: r.id, n: r.views })), 'بازدید');
   void topList($('[data-adm-top="week"]'), (d.top?.week ?? []).map((r) => ({ id: r.id, n: r.views })), 'بازدید');
-
-  const ev = Object.entries(d.events?.counts ?? {}).sort((a, b) => b[1] - a[1]);
-  $('[data-adm-events-empty]')!.hidden = ev.length > 0;
-  $('[data-adm-events]')!.innerHTML = rowsHtml(ev.map(([k, n]) => [EVENT_NAMES[k] ?? k, n, d.events?.today[k] ? `امروز ${fmtNum(d.events.today[k])}` : undefined]));
 
   const t = d.tts;
   const box = $('[data-adm-tts]')!;
@@ -207,7 +141,6 @@ function health(c: Data['crawl']): { bad: boolean; html: string } | null {
 }
 
 const KEY = 'khabar:admin';
-const SOURCES: Record<string, string> = { telegram: 'تلگرام', google: 'گوگل', x: 'X (توییتر)', instagram: 'اینستاگرام', search: 'موتورهای جستجو', rss: 'خبرخوان', direct: 'مستقیم (بدون ارجاع)', other: 'سایر' };
 
 let token = '';
 const read = () => {
@@ -253,35 +186,14 @@ function commentRow(c: Comment, post: number, extra: string, actions: string[]) 
 const btn = (action: string, label: string, danger = false) => `<button class="btn sm${danger ? ' danger' : ''}" type="button" data-adm-act="${action}">${label}</button>`;
 
 function render(d: Data) {
-  for (const [k, v] of Object.entries(d.totals)) $(`[data-adm-t="${k}"]`)!.textContent = compact(v);
+  for (const [k, v] of Object.entries(d.totals)) document.querySelectorAll(`[data-adm-t="${k}"]`).forEach((el) => (el.textContent = compact(v)));
   const h = health(d.crawl);
   const box = $('[data-adm-health]')!;
   box.hidden = !h;
   box.classList.toggle('bad', !!h?.bad);
   box.innerHTML = h?.html ?? '';
 
-  // New visits by hour: one series, today's bars, the busiest hour and the current one labelled.
-  const now = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Tehran', hour: '2-digit', hourCycle: 'h23' }).format(new Date()));
-  const max = Math.max(1, ...d.hours.today);
-  const best = d.hours.today.indexOf(Math.max(...d.hours.today));
-  $('[data-adm-hours]')!.innerHTML = d.hours.today
-    .map((n, h) => {
-      const label = `ساعت ${fmtNum(h)} تا ${fmtNum(h + 1)}: ${fmtNum(n)} بازدید تازه`;
-      return `<div class="st-col${h === now ? ' today' : ''}${h > now ? ' later' : ''}" tabindex="0" role="img" aria-label="${esc(label)}">
-        <span class="st-tip" aria-hidden="true">${esc(label)}</span>
-        <span class="st-val" aria-hidden="true">${(h === best && n) || h === now ? compact(n) : ''}</span>
-        <span class="st-bar" style="height:${Math.max(n ? 2 : 0, (n / max) * 100)}%" aria-hidden="true"></span>
-        <span class="st-day" aria-hidden="true">${h % 3 === 0 ? fmtNum(h) : ''}</span>
-      </div>`;
-    })
-    .join('');
-  $('[data-adm-hours-table]')!.innerHTML = d.hours.today.map((n, h) => `<tr><td>${fmtNum(h)}</td><td>${fmtNum(n)}</td><td>${fmtNum(d.hours.yesterday[h])}</td></tr>`).join('');
-
-  const top = Math.max(1, ...d.sources.map((s) => s.visits));
-  $('[data-adm-sources-empty]')!.hidden = d.sources.length > 0;
-  $('[data-adm-sources]')!.innerHTML = d.sources
-    .map((s) => `<li><span>${esc(SOURCES[s.source] ?? s.source)}</span><b>${fmtNum(s.visits)}</b><i style="width:${(s.visits / top) * 100}%"></i></li>`)
-    .join('');
+  renderAudience(d.audience, d.totals.online, titleOf);
 
   $('[data-adm-reports-empty]')!.hidden = d.reports.length > 0;
   $('[data-adm-reports]')!.innerHTML = d.reports
@@ -443,12 +355,18 @@ export async function initAdmin() {
       await load();
       keep(token, data.get('remember') === 'on');
       form.reset();
+      // The owner's own reading isn't the readers': not counted on a device they signed in on (the switch turns it back).
+      if (store.get<boolean | null>('owner', null) === null) {
+        store.set('owner', true);
+        $<HTMLInputElement>('[data-au-owner]')!.checked = true;
+      }
     } catch (err) {
       signedOut(why(err));
     }
   });
   $('[data-adm-logout]')!.addEventListener('click', () => (forget(), signedOut()));
   initAdsForm();
+  initAudience();
   $('[data-adm-refresh]')!.addEventListener('click', () => load().catch((err) => toast(why(err))));
   document.addEventListener('click', async (e) => {
     const b = (e.target as Element).closest<HTMLButtonElement>('[data-adm-act]');

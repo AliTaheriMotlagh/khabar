@@ -73,8 +73,8 @@ export async function redis(...cmds) {
   const res = await fetch(`${REDIS_URL}/pipeline`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${REDIS_TOKEN}`, 'Content-Type': 'application/json' },
-    // Every command used here takes a single key as its first argument.
-    body: JSON.stringify(PREFIX ? cmds.map(([c, k, ...args]) => [c, PREFIX + k, ...args]) : cmds),
+    // Every command used here takes a single key as its first argument, except a PFCOUNT of several days: keys only.
+    body: JSON.stringify(PREFIX ? cmds.map(([c, k, ...args]) => [c, PREFIX + k, ...(c === 'PFCOUNT' ? args.map((a) => PREFIX + a) : args)]) : cmds),
   });
   if (!res.ok) throw new Error(`redis ${res.status}`);
   return (await res.json()).map((r) => {

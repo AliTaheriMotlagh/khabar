@@ -1,11 +1,12 @@
 // Guest features backed by the /api functions: reactions, comments, live presence & visits, chat, leaderboard.
 // If the API is missing or unreachable, these parts stay hidden and the rest of the site works as usual.
 import { SITE } from '../site';
-import { $, $$, BASE, compact, esc, fmtNum, guest, guestFirst, hue, initial, myName, putBack, relTime, setMyName, store, takeEvents, toast } from './core';
+import { $, $$, BASE, compact, esc, fmtNum, guest, hue, initial, myName, relTime, setMyName, store, toast } from './core';
 import { award } from './game';
+import { startVisit } from './visit';
 
 let available = true;
-async function api<T>(path: string, init?: { method?: string; body?: unknown }): Promise<T> {
+async function api<T>(path: string, init?: { method?: string; body?: unknown; keepalive?: boolean }): Promise<T> {
   if (!available) throw new Error('offline');
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 8000);
@@ -17,6 +18,7 @@ async function api<T>(path: string, init?: { method?: string; body?: unknown }):
       headers: init?.body ? { 'Content-Type': 'application/json' } : undefined,
       body: init?.body ? JSON.stringify(init.body) : undefined,
       signal: ctrl.signal,
+      keepalive: init?.keepalive,
     });
     if (res.status === 503 || res.status === 404) available = false;
     const data = await res.json().catch(() => ({}));
@@ -58,38 +60,9 @@ function setViews(id: number, n: number) {
   });
 }
 
-async function beat(view = false) {
-  const ev = takeEvents();
-  try {
-    const id = guest();
-    const visit = view && { ref: visitSource(), path: location.pathname, ...(guestFirst && { first: true }), ...(installed() && { app: true }) };
-    showLive(await api<Live>('live', { method: 'POST', body: { guest: id, post: articleId(), view, name: myName() || undefined, ...visit, ...(ev && { ev }) } }));
-  } catch {
-    putBack(ev);
-  }
-}
-const installed = () => matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
-/** A crawler rendering the page (Googlebot runs its script), a headless browser (the films/podcast runs): not a reader,
- *  so no visit, view or presence is sent (server/live.js `botOf` also refuses them by user agent). */
-const robot = () => navigator.webdriver === true || /bot\b|crawl|spider|headless|lighthouse|google-inspectiontool|preview/i.test(navigator.userAgent);
-/** Where this visit came from (counted once per reader per day, for the owner's page): a campaign's utm_source, the
- *  site that linked here, or nothing (typed, a bookmark, the installed app). Only the site's name is sent. */
-function visitSource() {
-  const utm = new URL(location.href).searchParams.get('utm_source');
-  if (utm) return utm.slice(0, 40);
-  try {
-    const r = new URL(document.referrer);
-    return r.hostname === location.hostname ? 'internal' : `${r.protocol}//${r.hostname}`;
-  } catch {
-    return 'direct';
-  }
-}
-let beatTimer: number | undefined;
-function startBeats() {
-  clearInterval(beatTimer);
-  beatTimer = window.setInterval(() => document.visibilityState === 'visible' && beat(), 75_000);
-}
-document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && available && !robot() && beat());
+// Whether anybody is on the page, and what is sent when, is src/scripts/visit.ts. `keepalive`: the first touch is often
+// the tap on a link, and the page goes away with the request on its way.
+const sendLive = (body: Record<string, unknown>) => api<Live & { counted?: boolean; day?: string }>('live', { method: 'POST', body, keepalive: true });
 
 // ---------- reactions, comment counts, view counts (one request per page) ----------
 type Engage = Record<string, { r: Record<string, number>; c: number; v: number }>;
@@ -772,5 +745,5 @@ export function initSocial() {
   loadEngage();
   loadLeaders();
   initSync();
-  if (!robot()) beat(true).then(() => available && startBeats());
+  startVisit({ send: sendLive, show: showLive, post: articleId() });
 }

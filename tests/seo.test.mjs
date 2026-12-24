@@ -28,7 +28,7 @@ test('IndexNow: one key in the site, the notify script and the key file', () => 
 test('usage events: only known names, whole counts, capped; the browser and server lists agree', async () => {
   const cmds = live.eventCmds({ listen: 2, share: 1, 'drop table': 3, save: -1, playlist: 1.5, quiz: 'x', 'video-made-v': 900 });
   const names = cmds.filter((c) => c[0] === 'HINCRBY').map((c) => [c[2], c[3]]);
-  assert.deepEqual(names, [['listen', '2'], ['share', '1'], ['video-made-v', '50']]);
+  assert.deepEqual(names, [['ev:listen', '2'], ['ev:share', '1'], ['ev:video-made-v', '50']]);
   assert.deepEqual(live.eventCmds(null), []);
   const browser = fs.readFileSync('src/scripts/core.ts', 'utf8').match(/export const EVENTS = \[([^\]]+)\]/)[1].match(/'([\w-]+)'/g).map((s) => s.slice(1, -1));
   assert.deepEqual([...live.EVENTS].sort(), browser.sort());
@@ -38,9 +38,10 @@ test('usage events: only known names, whole counts, capped; the browser and serv
   assert.equal((await beat({ listen: 3, share: 1 })).status, 200);
   assert.equal((await beat({ listen: 1 })).status, 200);
   const d = await (await admin.GET(new Request('https://site.test/api/admin', { headers: { authorization: 'Bearer admin-secret' } }))).json();
-  assert.equal(d.events.counts.listen, 4);
-  assert.equal(d.events.counts.share, 1);
-  assert.equal(d.readers.length, 30);
+  const used = Object.fromEntries(d.audience.ranges[7].groups.events.map((e) => [e.name, e.n]));
+  assert.equal(used.listen, 4);
+  assert.equal(used.share, 1);
+  assert.equal(d.audience.days.length, 30);
   assert.equal(d.tts.free, 500000);
   assert.ok(d.engagement && Array.isArray(d.engagement.reactions));
 });

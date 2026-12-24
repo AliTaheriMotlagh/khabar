@@ -3,9 +3,10 @@
 import { SITE } from '../site';
 import { $, $$, BASE, L, compact, esc, fmtNum, isEn } from './core';
 import { TZ } from '../lib/time';
+import { chartTop } from '../lib/visit';
 
 type Top = { id: number; views: number };
-type Stats = { days: { day: string; readers: number }[]; top: Record<'today' | 'week' | 'all', Top[]> };
+type Stats = { days: { day: string; readers: number; old?: true }[]; top: Record<'today' | 'week' | 'all', Top[]> };
 type Card = { title: string; href: string; thumb?: string };
 
 const cards = new Map<number, Promise<Card | null>>();
@@ -28,20 +29,24 @@ const titlesEn = () =>
 
 function chart(days: Stats['days']) {
   const box = $('[data-st-chart]')!;
-  const max = Math.max(1, ...days.map((d) => d.readers));
-  const best = days.reduce((b, d) => (d.readers > b.readers ? d : b), days[0]);
+  const max = chartTop(days.map((d) => ({ n: d.readers, old: d.old })));
+  const own = days.filter((d) => !d.old);
+  const best = (own.length ? own : days).reduce((b, d) => (d.readers > b.readers ? d : b));
+  // Days from before people were told from crawlers (server/_stats.js `old`): shown pale, and said so.
+  const old = $('[data-st-old]');
+  if (old) old.hidden = !days.some((d) => d.old);
   const last = days.length - 1;
   // Oldest first: in this right-to-left page the week runs from right to left, today at the far left.
   box.innerHTML = days
     .map((d, i) => {
       const today = i === last;
-      const label = `${today ? L('امروز (تا این لحظه)', 'Today (so far)') : weekday(d.day)} ${date(d.day)}: ${fmtNum(d.readers)} ${L('خواننده', 'readers')}`;
+      const label = `${today ? L('امروز (تا این لحظه)', 'Today (so far)') : weekday(d.day)} ${date(d.day)}: ${fmtNum(d.readers)} ${L('خواننده', 'readers')}${d.old ? L('، با ربات‌ها', ', crawlers included') : ''}`;
       // Selective labels: the busiest day and today.
       const shown = d === best || today;
-      return `<div class="st-col${today ? ' today' : ''}" tabindex="0" role="img" aria-label="${esc(label)}">
+      return `<div class="st-col${today ? ' today' : ''}${d.old ? ' old' : ''}" tabindex="0" role="img" aria-label="${esc(label)}">
         <span class="st-tip" aria-hidden="true">${esc(label)}</span>
         <span class="st-val" aria-hidden="true">${shown ? compact(d.readers) : ''}</span>
-        <span class="st-bar" style="height:${Math.max(d.readers ? 2 : 0, (d.readers / max) * 100)}%" aria-hidden="true"></span>
+        <span class="st-bar" style="height:${Math.max(d.readers ? 2 : 0, Math.min(100, (d.readers / max) * 100))}%" aria-hidden="true"></span>
         <span class="st-day" aria-hidden="true">${today ? TODAY() : weekday(d.day)}</span>
       </div>`;
     })
@@ -83,9 +88,11 @@ export async function initStats() {
     return;
   }
   const days = data.days;
-  $('[data-st-yesterday]')!.textContent = compact(days.at(-2)?.readers ?? 0);
+  // Only days of people: yesterday's number with crawlers in it would say something else beside today's.
+  const y = days.at(-2);
+  $('[data-st-yesterday]')!.textContent = y && !y.old ? compact(y.readers) : '—';
   // The whole days only: today isn't over.
-  const whole = days.slice(0, -1).filter((d) => d.readers);
+  const whole = days.slice(0, -1).filter((d) => d.readers && !d.old);
   $('[data-st-avg]')!.textContent = whole.length ? compact(Math.round(whole.reduce((s, d) => s + d.readers, 0) / whole.length)) : '—';
   chart(days);
   const range = $('[data-st-range]')!;

@@ -23,6 +23,7 @@ import { url } from '../../../lib/posts';
     <section class="st-section">
       <h2 class="section-title">Readers, last 7 days</h2>
       <div class="st-chart" data-st-chart></div>
+      <p class="muted st-note st-old" data-st-old hidden>The pale bars are days when crawlers were still counted too; the busiest of them are cut at the top.</p>
       <details class="st-table">
         <summary>Show as a table</summary>
         <table><thead><tr><th>Day</th><th>Readers</th></tr></thead><tbody data-st-table></tbody></table>
@@ -42,7 +43,7 @@ import { url } from '../../../lib/posts';
 
     <p class="muted st-note" data-st-off hidden>Visits aren't available right now; check back a little later.</p>
     <p class="st-note">
-      Each reader counts once a day for the site and once for each story (like views on X), however often they open it. "Today" is the calendar day in Tehran, and "online" means someone had a page of the site open in the last two minutes. The chart and lists refresh every ten minutes.
+      Each reader counts once a day for the site and once for each story (like views on X), however often they open it. Crawlers, and pages that showed no sign of a person, aren't counted. "Today" is the calendar day in Tehran, and "online" means someone had a page of the site open in the last two minutes. The chart and lists refresh every ten minutes.
     </p>
   </div>
 </Base>

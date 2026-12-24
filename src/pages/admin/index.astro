@@ -1,6 +1,7 @@
 ---
-// The owner's page (not linked, not indexed): visits by hour and by source, reported and recent comments to moderate.
-// Everything comes from /api/admin with ADMIN_TOKEN (src/scripts/admin.ts); the token stays in this browser.
+// The owner's page (not linked, not indexed): the audience (how many real people, how they use the site, where from, the
+// bots apart: src/scripts/audience.ts), then comments to moderate, ads and the site's health (src/scripts/admin.ts).
+// Everything comes from /api/admin with ADMIN_TOKEN; the token stays in this browser.
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 ---
@@ -21,77 +22,159 @@ import Icon from '../../components/Icon.astro';
       <button class="btn primary" type="submit">ورود</button>
     </form>
 
-    <div data-adm hidden>
+    <div class="adm" data-adm hidden>
       <p class="adm-health" data-adm-health hidden></p>
-      <p class="st-note adm-ai" data-adm-ai hidden></p>
-      <div class="st-tiles adm-tiles">
-        <div class="st-tile"><small>کل بازدیدها</small><b data-adm-t="visits">…</b></div>
-        <div class="st-tile"><small><i class="live-dot" aria-hidden="true"></i> الان آنلاین</small><b data-adm-t="online">…</b></div>
-        <div class="st-tile"><small>مشترک اعلان</small><b data-adm-t="subscribers">…</b></div>
-        <div class="st-tile"><small>نظرهای گزارش‌شده</small><b data-adm-t="reported">…</b></div>
+      <nav class="adm-nav" aria-label="بخش‌های این صفحه">
+        <a href="#audience">مخاطب</a><a href="#usage">چطور استفاده می‌کنند</a><a href="#origin">از کجا</a><a href="#bots">ربات‌ها</a><a href="#comments">نظرها</a><a href="#ads">تبلیغات</a><a href="#site">خود سایت</a>
+      </nav>
+      <p class="muted" data-au-off hidden>آمار مخاطب الان جواب نداد؛ کمی بعد «تازه کردن» را بزنید.</p>
+
+      <div data-au-box>
+        <section class="st-section" id="audience">
+          <div class="au-head">
+            <h2 class="section-title">چند نفر واقعی؟</h2>
+            <div class="seg" role="radiogroup" aria-label="بازه‌ی زمانی" data-au-range>
+              <label><input type="radio" name="au-range" value="1" /><span>امروز</span></label>
+              <label><input type="radio" name="au-range" value="7" checked /><span>۷ روز</span></label>
+              <label><input type="radio" name="au-range" value="30" /><span>۳۰ روز</span></label>
+            </div>
+          </div>
+          <div class="au-top">
+            <div class="au-hero">
+              <small>خواننده‌ی واقعی، <span data-au="span"></span></small>
+              <b data-au="readers">…</b>
+              <p data-au="readers-sub"></p>
+              <p class="au-change" data-au="readers-change"></p>
+              <p class="au-since" data-au="since"></p>
+            </div>
+            <div class="au-live">
+              <small><i class="live-dot" aria-hidden="true"></i> همین حالا روی سایت</small>
+              <b data-au="online">…</b>
+              <p data-au="half"></p>
+              <ul data-au="open"></ul>
+            </div>
+          </div>
+
+          <h3 class="adm-h3 au-h3">هر بار که صفحه‌ای باز شد، چه کسی بود؟</h3>
+          <div class="au-card" data-au-who></div>
+
+          <div class="st-tiles au-tiles">
+            <div class="st-tile"><small>بازدید</small><b data-au="visits">…</b></div>
+            <div class="st-tile"><small>صفحه‌ی دیده‌شده</small><b data-au="views">…</b></div>
+            <div class="st-tile"><small>صفحه در هر بازدید</small><b data-au="depth">…</b></div>
+            <div class="st-tile"><small>زمان هر بازدید</small><b data-au="time">…</b></div>
+            <div class="st-tile"><small>فقط یک صفحه دیدند</small><b data-au="bounce">…</b></div>
+          </div>
+          <p class="muted au-note" data-au="freq"></p>
+
+          <div class="au-head au-charthead">
+            <h3 class="adm-h3" data-au="chart-title"></h3>
+            <div class="seg sm-seg" role="radiogroup" aria-label="چه چیزی در نمودار" data-au-metric>
+              <label><input type="radio" name="au-metric" value="readers" checked /><span>خواننده</span></label>
+              <label><input type="radio" name="au-metric" value="views" /><span>صفحه</span></label>
+              <label><input type="radio" name="au-metric" value="left" /><span>ربات و نامعلوم</span></label>
+            </div>
+          </div>
+          <div class="st-chart days" data-au-chart></div>
+          <p class="muted au-note au-under" data-au="chart-note"></p>
+          <details class="st-table">
+            <summary>جدول ۳۰ روز</summary>
+            <div class="au-scroll">
+              <table><thead><tr><th>روز</th><th>خواننده</th><th>بار اول</th><th>بازدید</th><th>صفحه</th><th>زمان هر بازدید</th><th>نامعلوم</th><th>ربات</th></tr></thead><tbody data-au-days></tbody></table>
+            </div>
+            <button class="btn sm" type="button" data-au-csv>دانلود جدول برای اکسل (CSV)</button>
+          </details>
+        </section>
+
+        <section class="st-section" id="usage">
+          <h2 class="section-title">چطور از سایت استفاده می‌کنند؟</h2>
+          <h3 class="adm-h3">در هر بازدید چند صفحه می‌بینند؟</h3>
+          <div class="au-card" data-au-depth></div>
+          <h3 class="adm-h3 au-h3">خبر را تا آخر می‌خوانند؟</h3>
+          <div class="adm-meter"><span data-au="finish"></span><span class="adm-bar"><i data-au-finish-bar></i></span></div>
+          <div class="adm-two au-gap">
+            <div><h3 class="adm-h3">کدام بخش‌ها را می‌بینند</h3><ol class="adm-sources" data-au-g="pages"></ol></div>
+            <div><h3 class="adm-h3">از چه امکاناتی استفاده می‌کنند</h3><ol class="adm-sources" data-au-g="events"></ol></div>
+          </div>
+          <div class="au-gap" data-au-hours-box>
+            <h3 class="adm-h3">چه ساعتی می‌آیند؟ (وقت تهران)</h3>
+            <div class="st-chart hours days" data-au-hours></div>
+          </div>
+          <h3 class="adm-h3 au-h3 au-after">پرخواننده‌ترین خبرها</h3>
+          <div class="adm-two">
+            <div><h4 class="adm-h3">امروز</h4><ol class="adm-top" data-adm-top="today"></ol></div>
+            <div><h4 class="adm-h3">این هفته</h4><ol class="adm-top" data-adm-top="week"></ol></div>
+          </div>
+        </section>
+
+        <section class="st-section" id="origin">
+          <h2 class="section-title">از کجا می‌آیند و با چه دستگاهی؟</h2>
+          <div class="adm-two">
+            <div><h3 class="adm-h3">از کجا به سایت رسیدند (هر بازدید)</h3><ol class="adm-sources" data-au-g="source"></ol></div>
+            <div><h3 class="adm-h3">اولین صفحه‌ی بازدید</h3><ol class="adm-sources" data-au-g="landing"></ol></div>
+            <div><h3 class="adm-h3">کشور، از روی ساعت دستگاه</h3><ol class="adm-sources" data-au-g="zone"></ol><p class="muted au-note" data-au="vpn"></p></div>
+            <div><h3 class="adm-h3">چند وقت است می‌آیند</h3><ol class="adm-sources" data-au-g="age"></ol></div>
+            <div><h3 class="adm-h3">دستگاه</h3><ol class="adm-sources" data-au-g="device"></ol><p class="muted au-note" data-au="pwa"></p></div>
+            <div><h3 class="adm-h3">سیستم‌عامل</h3><ol class="adm-sources" data-au-g="os"></ol></div>
+            <div><h3 class="adm-h3">مرورگر</h3><ol class="adm-sources" data-au-g="browser"></ol></div>
+            <div><h3 class="adm-h3">زبان مرورگر</h3><ol class="adm-sources" data-au-g="lang"></ol></div>
+          </div>
+          <p class="muted au-note">در این فهرست‌ها هر خواننده روزی یک بار شمرده می‌شود. کشور از ساعت دستگاه خوانده می‌شود، پس با فیلترشکن هم درست است.</p>
+        </section>
+
+        <section class="st-section" id="bots">
+          <h2 class="section-title">ربات‌ها و بازدیدهای نامعلوم</h2>
+          <p class="muted">هیچ‌کدام از این‌ها در عددهای بالا نیستند.</p>
+          <div class="adm-two">
+            <div><h3 class="adm-h3">نامعلوم‌ها از کجا بودند</h3><ol class="adm-sources" data-au-g="unclear"></ol><p class="muted au-note" data-au="servers"></p></div>
+            <div><h3 class="adm-h3">ربات‌هایی که خودشان را معرفی کردند</h3><ol class="adm-sources" data-au-g="bots"></ol></div>
+          </div>
+          <details class="st-table au-how">
+            <summary>این شمارش چطور کار می‌کند؟</summary>
+            <ul>
+              <li><b>آدم واقعی:</b> کسی که صفحه را لمس کرده، ماوس یا کلید زده، یا ۱۵ ثانیه رویش مانده. از شبکه‌ی سرورها (فیلترشکن‌ها هم آن‌جا هستند) فقط لمس و کلید و ماوس پذیرفته می‌شود.</li>
+              <li><b>نامعلوم:</b> صفحه باز شده و بی هیچ نشانه‌ای بسته شده. بیشترشان خزنده‌هایی‌اند که خودشان را مرورگر معمولی نشان می‌دهند؛ چند آدمی هم که فوری رفته‌اند بینشان هست.</li>
+              <li><b>ربات:</b> نام خودش را گفته یا مرورگر خودکار بوده.</li>
+              <li><b>بازدید:</b> رشته‌ای از صفحه‌ها که بینشان کمتر از ۳۰ دقیقه فاصله است. <b>خواننده:</b> یک مرورگر روی یک دستگاه؛ کسی که با گوشی و رایانه می‌آید دو نفر دیده می‌شود.</li>
+              <li><b>زمان:</b> فقط ثانیه‌هایی که صفحه جلوی چشم بوده، نه زبانه‌ی رهاشده.</li>
+              <li>هیچ شمارشی ربات را با قطعیت کامل نمی‌شناسد: رباتی که مثل آدم صفحه را لمس کند هنوز می‌تواند رد شود.</li>
+            </ul>
+          </details>
+          <label class="set-row set-switch au-own"><span class="set-text"><b>بازدیدهای خودم روی این دستگاه شمرده نشود</b><small>روی هر دستگاهی که با آن سایت را نگاه می‌کنید یک بار این‌جا وارد شوید.</small></span><input type="checkbox" role="switch" data-au-owner /><span class="switch" aria-hidden="true"></span></label>
+        </section>
       </div>
 
-      <section class="st-section">
-        <h2 class="section-title">بازدیدهای تازه‌ی امروز، ساعت به ساعت (وقت تهران)</h2>
-        <div class="st-chart hours" data-adm-hours></div>
-        <details class="st-table">
-          <summary>نمایش به صورت جدول، با دیروز</summary>
-          <table><thead><tr><th>ساعت</th><th>امروز</th><th>دیروز</th></tr></thead><tbody data-adm-hours-table></tbody></table>
-        </details>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">بازدیدکنندگان امروز</h2>
-        <div class="st-tiles">
-          <div class="st-tile"><small>خواننده</small><b data-adm-v="readers">…</b></div>
-          <div class="st-tile"><small>بار اول روی این دستگاه</small><b data-adm-v="new">…</b></div>
-          <div class="st-tile"><small>صفحه‌ی دیده‌شده</small><b data-adm-v="views">…</b></div>
-          <div class="st-tile"><small>ماندن هر خواننده (تقریبی)</small><b data-adm-v="time">…</b></div>
-          <div class="st-tile"><small>ربات کنارگذاشته</small><b data-adm-v="bots">…</b></div>
-        </div>
-        <p class="st-note" data-adm-v-note></p>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">خواننده‌های هر روز (۳۰ روز)</h2>
-        <div class="st-chart days" data-adm-days></div>
-        <details class="st-table">
-          <summary>جدول روزها: خواننده، تازه، صفحه، زمان، ربات</summary>
-          <table><thead><tr><th>روز</th><th>خواننده</th><th>تازه</th><th>صفحه</th><th>صفحه/خواننده</th><th>دقیقه/خواننده</th><th>ربات</th></tr></thead><tbody data-adm-days-table></tbody></table>
-        </details>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">بازدیدکنندگان چه کسانی‌اند (۷ روز)</h2>
-        <p class="muted">هر خواننده یک بار در روز شمرده می‌شود. کشور از روی نشانی اینترنتی است: خواننده‌ای که با فیلترشکن می‌آید، کشورِ فیلترشکن را دارد.</p>
+      <section class="st-section" id="comments">
+        <h2 class="section-title">نظر و واکنش</h2>
+        <p class="st-note" data-adm-engage></p>
+        <p class="st-note">گزارش‌شده: <b data-adm-t="reported">…</b> · کل بازدیدهای سایت از اول: <b data-adm-t="visits">…</b> <small>(تا پیش از این شمارش، ربات‌ها هم در آن‌اند)</small></p>
         <div class="adm-two">
-          <div><h3 class="adm-h3">دستگاه</h3><ol class="adm-sources" data-adm-b="device"></ol></div>
-          <div><h3 class="adm-h3">سیستم‌عامل</h3><ol class="adm-sources" data-adm-b="os"></ol></div>
-          <div><h3 class="adm-h3">مرورگر</h3><ol class="adm-sources" data-adm-b="browser"></ol></div>
-          <div><h3 class="adm-h3">کشور</h3><ol class="adm-sources" data-adm-b="country"></ol></div>
-          <div><h3 class="adm-h3">صفحه‌ی ورود</h3><ol class="adm-sources" data-adm-b="landing"></ol></div>
-          <div><h3 class="adm-h3">صفحه‌های دیده‌شده</h3><ol class="adm-sources" data-adm-b="pages"></ol></div>
-          <div><h3 class="adm-h3">ربات‌هایی که شمرده نشدند</h3><ol class="adm-sources" data-adm-b="bots"></ol></div>
+          <div><h3 class="adm-h3">بیشترین نظر</h3><ol class="adm-top" data-adm-most="comments"></ol></div>
+          <div><h3 class="adm-h3">بیشترین واکنش</h3><ol class="adm-top" data-adm-most="reactions"></ol></div>
         </div>
       </section>
 
-      <section class="st-section">
-        <h2 class="section-title">پرخواننده‌ترین‌ها</h2>
-        <div class="adm-two">
-          <div><h3 class="adm-h3">امروز</h3><ol class="adm-top" data-adm-top="today"></ol></div>
-          <div><h3 class="adm-h3">این هفته</h3><ol class="adm-top" data-adm-top="week"></ol></div>
-        </div>
+      <section class="st-section" data-adm-flags-box hidden>
+        <h2 class="section-title">بررسی خودکار نظرها</h2>
+        <p class="muted">مدل این نظرها را توهین، تبلیغ یا بی‌ربط تشخیص داده؛ خودش چیزی را پنهان نمی‌کند.</p>
+        <ol class="adm-comments" data-adm-flags></ol>
       </section>
 
       <section class="st-section">
-        <h2 class="section-title">از چه چیزهایی استفاده می‌شود (۷ روز)</h2>
-        <ul class="adm-sources adm-events" data-adm-events></ul>
-        <p class="muted" data-adm-events-empty hidden>هنوز چیزی ثبت نشده.</p>
+        <h2 class="section-title">نظرهای گزارش‌شده</h2>
+        <ol class="adm-comments" data-adm-reports></ol>
+        <p class="muted" data-adm-reports-empty hidden>گزارشی نیست. 🎉</p>
       </section>
 
       <section class="st-section">
+        <h2 class="section-title">تازه‌ترین نظرها</h2>
+        <ol class="adm-comments" data-adm-recent></ol>
+        <p class="muted" data-adm-recent-empty hidden>هنوز نظری نیست.</p>
+      </section>
+
+      <section class="st-section" id="ads">
         <h2 class="section-title">تبلیغات</h2>
-        <p class="muted">یک جای کوچک تبلیغ روی صفحه‌ها؛ بدون انتشار دوباره‌ی سایت. «بنر خودم» را خود سایت می‌کشد (سریع، بدون اسکریپت بیرونی). کد هر شبکه‌ی تبلیغاتی (یکتانت، مدیااد، …) در یک قاب جدا و محدود اجرا می‌شود و به داده‌های خواننده دسترسی ندارد. شمار دیده‌شدن و کلیک در «از چه چیزهایی استفاده می‌شود» می‌آید.</p>
+        <p class="muted">یک جای کوچک تبلیغ روی صفحه‌ها؛ بدون انتشار دوباره‌ی سایت. «بنر خودم» را خود سایت می‌کشد (سریع، بدون اسکریپت بیرونی). کد هر شبکه‌ی تبلیغاتی (یکتانت، مدیااد، …) در یک قاب جدا و محدود اجرا می‌شود و به داده‌های خواننده دسترسی ندارد. شمار دیده‌شدن و کلیک در «از چه امکاناتی استفاده می‌کنند» می‌آید.</p>
         <form class="adm-ads" data-adm-ads>
           <label class="set-row set-switch"><span class="set-text"><b>تبلیغ روشن باشد</b><small data-adm-ads-note></small></span><input type="checkbox" role="switch" name="enabled" /><span class="switch" aria-hidden="true"></span></label>
           <fieldset class="adm-ads-row"><legend>نوع</legend>
@@ -134,23 +217,9 @@ import Icon from '../../components/Icon.astro';
         </form>
       </section>
 
-      <section class="st-section">
-        <h2 class="section-title">سهمیه‌ها و اعلان‌ها</h2>
-        <div class="adm-meter" data-adm-tts></div>
-        <p class="st-note" data-adm-push></p>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">نظر و واکنش</h2>
-        <p class="st-note" data-adm-engage></p>
-        <div class="adm-two">
-          <div><h3 class="adm-h3">بیشترین نظر</h3><ol class="adm-top" data-adm-most="comments"></ol></div>
-          <div><h3 class="adm-h3">بیشترین واکنش</h3><ol class="adm-top" data-adm-most="reactions"></ol></div>
-        </div>
-      </section>
-
-      <section class="st-section">
+      <section class="st-section" id="site">
         <h2 class="section-title">محتوای این نسخه‌ی سایت</h2>
+        <p class="st-note adm-ai" data-adm-ai hidden></p>
         <div class="st-chart days" data-adm-posts></div>
         <ul class="adm-sources adm-events" data-adm-content></ul>
         <details class="st-table" data-adm-hidden-box hidden>
@@ -164,27 +233,9 @@ import Icon from '../../components/Icon.astro';
       </section>
 
       <section class="st-section">
-        <h2 class="section-title">از کجا آمده‌اند (۷ روز)</h2>
-        <ol class="adm-sources" data-adm-sources></ol>
-        <p class="muted" data-adm-sources-empty hidden>هنوز چیزی ثبت نشده.</p>
-      </section>
-
-      <section class="st-section" data-adm-flags-box hidden>
-        <h2 class="section-title">بررسی خودکار نظرها</h2>
-        <p class="muted">مدل این نظرها را توهین، تبلیغ یا بی‌ربط تشخیص داده؛ خودش چیزی را پنهان نمی‌کند.</p>
-        <ol class="adm-comments" data-adm-flags></ol>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">نظرهای گزارش‌شده</h2>
-        <ol class="adm-comments" data-adm-reports></ol>
-        <p class="muted" data-adm-reports-empty hidden>گزارشی نیست. 🎉</p>
-      </section>
-
-      <section class="st-section">
-        <h2 class="section-title">تازه‌ترین نظرها</h2>
-        <ol class="adm-comments" data-adm-recent></ol>
-        <p class="muted" data-adm-recent-empty hidden>هنوز نظری نیست.</p>
+        <h2 class="section-title">سهمیه‌ها و اعلان‌ها</h2>
+        <div class="adm-meter" data-adm-tts></div>
+        <p class="st-note" data-adm-push></p>
       </section>
     </div>
   </div>

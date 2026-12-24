@@ -116,15 +116,15 @@ export function toast(msg: string, kind: 'info' | 'reward' = 'info') {
 // Kept in memory too: where storage is refused (some in-app browsers, private modes) every call would otherwise make
 // a new id, and one page would count as many readers.
 let guestNow = '';
-/** True when this page made the reader's id and could keep it: their first visit on this device (for the owner's page). */
-export let guestFirst = false;
+/** The id of this device's reader. Made once, with the day it was made (`reader.since`, src/lib/visit.ts): a first visit
+ *  and a returning one are told apart on the device, never by following anybody. */
 export function guest(): string {
   if (guestNow) return guestNow;
   let id = store.get<string>('guest', '');
   if (!id) {
     id = (crypto.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}${Math.random().toString(36).slice(2)}`).replace(/[^\w-]/g, '');
     store.set('guest', id);
-    guestFirst = store.get<string>('guest', '') === id;
+    store.set('reader', { since: Date.now() });
   }
   return (guestNow = id);
 }
