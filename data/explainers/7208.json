@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "988058371266",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Opus 5.6",
+     "tone": "accent",
+     "at": "Opus"
+    },
+    {
+     "kind": "box",
+     "text": "ویجت‌های کلود",
+     "sub": "آیفون و اندروید",
+     "icon": "device",
+     "at": "ویجت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "آپدیت شد",
+     "tone": "ok",
+     "at": "آپدیت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "تغییر تنظیمات",
+     "sub": "شهر یا دما",
+     "icon": "clock",
+     "at": "تنظیماتی"
+    },
+    {
+     "kind": "box",
+     "text": "ساخت ویجت",
+     "sub": "با استایل دلخواه",
+     "icon": "code",
+     "tone": "accent",
+     "at": "ویجتی"
+    },
+    {
+     "kind": "box",
+     "text": "اضافه به لاک‌اسکرین",
+     "sub": "کنترل‌سنتر یا دکمه",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "لاک‌اسکرین"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بسازه"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اضافه"
+    }
+   ]
+  }
+ ]
+}
