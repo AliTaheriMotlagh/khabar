@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "dbd7247e4d0d",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Atlas",
+     "tone": "accent",
+     "at": "Atlas"
+    },
+    {
+     "kind": "box",
+     "text": "مدل جهان",
+     "sub": "شبیه‌ساز محیط",
+     "icon": "globe",
+     "at": "مدل"
+    },
+    {
+     "kind": "stamp",
+     "text": "حافظه نقشه‌ای",
+     "tone": "ok",
+     "at": "نقشه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Atlas"
+    },
+    {
+     "kind": "box",
+     "text": "حساب @odysseyml",
+     "sub": "منبع معرفی",
+     "icon": "user"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات کم",
+     "tone": "bad",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "Atlas"
+    }
+   ]
+  }
+ ]
+}
