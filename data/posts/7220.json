@@ -19,36 +19,6 @@
   "text": "رفیق، نیویورک‌تایمز خبر فوری داده که سنگاپور قراره اولین کشوری باشه که علیه شرکت Megaspeed اتهام کیفری مطرح می‌کنه؛ شرکتی که به نوشته این رسانه وسط یه رسوایی مرتبط با انویدیا قرار داره. البته متن کامل گزارش در دسترس نیست، واسه همین جزئیات بیشتری از این پرونده تو همین پست نیومده.",
   "date": "2026-12-24T12:36:54+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/nytimes/status/2136074436595872184",
-   "domain": "x.com",
-   "author": {
-    "name": "The New York Times",
-    "handle": "nytimes",
-    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
-   },
-   "text": "Breaking News: Singapore is set to be the first country to criminally charge Megaspeed, which is at the heart of a scandal involving Nvidia. https://nyti.ms/49AcqrN",
-   "date": 1798114806,
-   "media": [],
-   "links": [
-    "https://nyti.ms/49AcqrN"
-   ]
-  }
- ],
- "article": {
-  "title": "نیویورک‌تایمز خبر فوری داده که سنگاپور قراره اولین کشوری باشه که علیه شرکت Megaspeed اتهام کیفری مطرح می‌کنه؛ شرکتی که به نوشته این رسانه وسط یه رسوایی مرتبط با انویدیا قرار داره",
-  "source_title": "Breaking News: Singapore is set to be the first country to criminally charge Megaspeed, which is at the heart of a scandal involving Nvidia.",
-  "body": [
-   "نیویورک‌تایمز خبر فوری داده که سنگاپور قراره اولین کشوری باشه که علیه شرکت Megaspeed اتهام کیفری مطرح می‌کنه؛ شرکتی که به نوشته این رسانه وسط یه رسوایی مرتبط با انویدیا قرار داره. البته متن کامل گزارش در دسترس نیست، واسه همین جزئیات بیشتری از این پرونده تو همین پست نیومده."
-  ],
-  "why": null,
-  "tags": [
-   "انویدیا"
-  ]
- },
- "updated": "2026-12-24T12:40:35+00:00",
  "ai": {
   "title": "سنگاپور قصد دارد شرکت Megaspeed را به دلیل رسوایی انویدیا به جرم بکشد",
   "short": "رسوایی Megaspeed و انویدیا",
@@ -113,5 +83,35 @@
    "v": 2,
    "src": "58c0205fdaa8"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/nytimes/status/2136074436595872184",
+   "domain": "x.com",
+   "author": {
+    "name": "The New York Times",
+    "handle": "nytimes",
+    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
+   },
+   "text": "Breaking News: Singapore is set to be the first country to criminally charge Megaspeed, which is at the heart of a scandal involving Nvidia. https://nyti.ms/49AcqrN",
+   "date": 1798114806,
+   "media": [],
+   "links": [
+    "https://nyti.ms/49AcqrN"
+   ]
+  }
+ ],
+ "article": {
+  "title": "نیویورک‌تایمز خبر فوری داده که سنگاپور قراره اولین کشوری باشه که علیه شرکت Megaspeed اتهام کیفری مطرح می‌کنه؛ شرکتی که به نوشته این رسانه وسط یه رسوایی مرتبط با انویدیا قرار داره",
+  "source_title": "Breaking News: Singapore is set to be the first country to criminally charge Megaspeed, which is at the heart of a scandal involving Nvidia.",
+  "body": [
+   "نیویورک‌تایمز خبر فوری داده که سنگاپور قراره اولین کشوری باشه که علیه شرکت Megaspeed اتهام کیفری مطرح می‌کنه؛ شرکتی که به نوشته این رسانه وسط یه رسوایی مرتبط با انویدیا قرار داره. البته متن کامل گزارش در دسترس نیست، واسه همین جزئیات بیشتری از این پرونده تو همین پست نیومده."
+  ],
+  "why": null,
+  "tags": [
+   "انویدیا"
+  ]
+ },
+ "updated": "2026-12-24T20:44:17+00:00"
 }
