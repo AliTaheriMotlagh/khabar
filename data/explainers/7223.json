@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "src": "83caef5cca39",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent",
+     "at": "OpenAI"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "عضو جدید",
+     "icon": "chip",
+     "tone": "ok",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "اسپیس‌ایکس",
+     "sub": "بخش هوش مصنوعی",
+     "icon": "robot",
+     "tone": "ok",
+     "at": "اسپیس‌ایکس"
+    },
+    {
+     "kind": "box",
+     "text": "انجمن مدل‌های پیشرو",
+     "sub": "گروه غیرانتفاعی",
+     "tone": "accent"
+    }
+   ]
+  }
+ ]
+}
