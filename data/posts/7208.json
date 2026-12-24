@@ -67,5 +67,23 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-24T03:31:35+00:00"
+ "updated": "2026-12-24T03:31:35+00:00",
+ "ai": {
+  "title": "ویجت‌های کلود روی آیفون و اندروید آپدیت شد: مدل Opus 5.6",
+  "short": "ویجت‌های کلود آپدیت",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "039f4643fce6",
+  "en": {
+   "title": "Claude adds custom widgets to iPhone and Android apps",
+   "short": "Claude adds custom widgets to iPhone and Android",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "83f35d5a649c"
+  }
+ }
 }
