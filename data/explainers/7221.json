@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "7a844c306acd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ربات مک",
+     "sub": "دو دست هوشمند",
+     "icon": "robot",
+     "at": "مک"
+    },
+    {
+     "kind": "stamp",
+     "text": "خودکارسازی",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دوربین و حسگر",
+     "sub": "تشخیص جعبه",
+     "icon": "lock",
+     "at": "دوربین"
+    },
+    {
+     "kind": "box",
+     "text": "چیدمان هوشمند",
+     "sub": "کمترین جا",
+     "icon": "robot",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "کامیون",
+     "sub": "بارگیری",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "کامیون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "بمونن"
+    }
+   ]
+  }
+ ]
+}
