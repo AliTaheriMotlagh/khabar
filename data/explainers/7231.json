@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "5ab38b1c31b5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Opus",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار جدی",
+     "tone": "bad",
+     "at": "هشدار"
+    },
+    {
+     "kind": "chip",
+     "text": "داده‌های علمی",
+     "at": "علمی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "Claude"
+    },
+    {
+     "kind": "box",
+     "text": "Proteo-R2",
+     "sub": "مدل پروتئینی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "Proteo-R2"
+    },
+    {
+     "kind": "box",
+     "text": "توالی کامل",
+     "sub": "حذف شده",
+     "tone": "bad",
+     "at": "توالی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "حذف"
+    }
+   ]
+  }
+ ]
+}

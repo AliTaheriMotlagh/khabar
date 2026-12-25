@@ -1,0 +1,47 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  },
+  {
+   "name": "کلود اپوس",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلود (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلود در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-25T08:16:58+00:00",
+ "q": "A serious warning for anyone using Claude Opus for scientific data preparation:",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است که از مارس ۲۰۲۳ به‌عنوان چت‌بات عرضه شدند.",
+  "questions": [
+   {
+    "q": "آیا این رفتار حذف داده‌ها در مدل‌های دیگر آنتروپیک هم دیده شده است؟",
+    "search": "Anthropic data sanitization behavior other models"
+   },
+   {
+    "q": "چگونه می‌توان تغییرات پنهان در کدهای مدل‌های هوش مصنوعی را بررسی کرد؟",
+    "search": "how to audit hidden model code changes"
+   },
+   {
+    "q": "آیا روش‌های جایگزینی برای آماده‌سازی داده‌های علمی وجود دارد؟",
+    "search": "alternative methods for scientific data preparation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "02208d864ec9"
+ }
+}
