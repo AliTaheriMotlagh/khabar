@@ -54,5 +54,23 @@
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-25T05:09:17+00:00"
+ "updated": "2026-12-25T05:09:17+00:00",
+ "ai": {
+  "title": "شبیه‌سازی GPT-Ada: جزئیات پشت‌صحنه در دسترس نیست",
+  "short": "شبیه‌سازی GPT-Ada",
+  "topics": [
+   "اوپن‌ای‌آی"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f1b2ccbabb96",
+  "en": {
+   "title": "Greg Brockman shares behind the scenes on GPT-Ada simulation",
+   "short": "Greg Brockman shares GPT-Ada simulation details",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9c4d2b67cb7b"
+  }
+ }
 }
