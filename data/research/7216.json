@@ -1,6 +1,18 @@
 {
  "coverage": [
   {
+   "title": "Tencent releases open-source Hy4.1 flash AI model",
+   "site": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWlmLXNQdnk4SWVNWkNzTGNzSUs0cXY1UXpwcHdndUNBY0thRlpib01hUHJ4WllqQXpHVUZuZlVBSWZkdzNkU1hsWUI2Tk0yckRET2ZqSHJGLUMzZjdvdHE0dXhiVV9TZmJOak9SRDNzcnQxVG14eHYxMmk0ejFtTjg1RXN5T3VS?oc=5",
+   "date": "2026-12-24T23:54:36+00:00"
+  },
+  {
+   "title": "Tencent Hy4.1 Flash Opens Its Weights: 220B, 12B Active, 1M Context",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYWdrb09yZWQ4U2NWNHVYZm9CbXA2WXp5NnVqaTFQN211YUNhOGNPZ05KOGJuejNueGc3Y1JnTmdaMlE4LWsyRmtwWmdzYWZBZjhmVmlOa0l0VVVXdTV5d0NHVUF4QmJGbDNvV3JFU00?oc=5",
+   "date": "2026-12-24T19:51:05+00:00"
+  },
+  {
    "title": "Tencent Open-Sources Hunyuan Hy4.1 flash: 74.9% Success Rate on Computer-Use Tasks, Pricing Unchanged From Previous Generation",
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oOGkzNkx6WXFnZ0s2N0FUdTd5ZWRGUnUzSWFGQ0hOeHVKLUZYLUZGT291RGk2X3BMbVdYQUFlYnJOUlNpTVdxUXcyYVBvLVdieUg4a1JkU29mM2RpWU1OT3o4dEJWb0MtdlQ0Q3dFMDJYR3NzcFE?oc=5",
@@ -11,19 +23,13 @@
    "site": "재경일보",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmd1h3RUp3ME5hSHdPRXEwelNiT0Y4SXdqcFhHekVLRWdYbjNpUkJrMXVQTmxmWnBJODJYLUFnd2JGTFVzSFlaMnRHdlRQUTBlb3dHTzROYU14aDUxd0FsSVln?oc=5",
    "date": "2026-12-22T08:45:04+00:00"
-  },
-  {
-   "title": "Tencent Holdings (SEHK:700) Stock Forecast & Analyst Predictions",
-   "site": "Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTkN3T25sZTRhOFNUektockdDZjhTTkJyYXZZQl9rUTNLNGlSRGcya2hPbjBJd016U1ZZNmtZRi1OX242S29iRElSNktXVnVZUEVNQWZNZTZFLVUzN2hYU2xweGNFQkRQaFFKVjRlb2o1TF9HSzBtOGhlT0xXS0pDYy1B?oc=5",
-   "date": "2026-12-21T08:00:00+00:00"
   }
  ],
  "discuss": [
   {
    "title": "Tencent Hy4.1 Flash",
    "url": "https://news.ycombinator.com/item?id=51033239",
-   "points": 26,
+   "points": 27,
    "comments": 5
   }
  ],
@@ -33,7 +39,7 @@
    "name": "Tencent-Hunyuan/Hy4.1-flash",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "desc": "",
-   "stars": 39,
+   "stars": 51,
    "lang": null,
    "license": "NOASSERTION"
   }
@@ -43,7 +49,7 @@
    "id": "tencent/Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
    "downloads": 167,
-   "likes": 209,
+   "likes": 289,
    "task": "image-text-to-text"
   }
  ],
@@ -57,7 +63,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-24T13:44:19+00:00",
+ "at": "2026-12-25T00:58:13+00:00",
  "q": "Tencent releases Hy4.1 flash model with improved productivity and computer use",
  "errors": [],
  "brief": {
