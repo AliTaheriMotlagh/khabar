@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "3220d4fd8f0f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "r1 rebirth",
+     "tone": "accent",
+     "at": "r1"
+    },
+    {
+     "kind": "box",
+     "text": "گجت‌های هوش مصنوعی",
+     "sub": "رابط کاربری جدید",
+     "icon": "device",
+     "at": "گجت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "نسخه جدید",
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "rabbit OS3",
+     "sub": "سیستم عامل",
+     "icon": "code",
+     "at": "OS3"
+    },
+    {
+     "kind": "box",
+     "text": "یه دکمه",
+     "sub": "کنترل کامل",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "دکمه"
+    },
+    {
+     "kind": "box",
+     "text": "مدل دلخواه",
+     "icon": "model",
+     "tone": "ok",
+     "at": "دلخواه"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "دستگاه‌ها"
+    }
+   ]
+  }
+ ]
+}
