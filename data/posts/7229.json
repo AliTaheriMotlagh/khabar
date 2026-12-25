@@ -69,5 +69,24 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-25T05:20:30+00:00"
+ "updated": "2026-12-25T05:20:30+00:00",
+ "ai": {
+  "title": "دیپ‌مایند جمینای ۴ در ۱۰ از ۱۲ آزمون پزشکی اول شد",
+  "short": "جمینای ۴ در پزشکی",
+  "topics": [
+   "گوگل",
+   "سلامت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "daaeef499cf5",
+  "en": {
+   "title": "Google DeepMind Gemini 4 Tops 10 of 12 Medical Benchmarks",
+   "short": "Gemini 4 leads in medical benchmarks and genomics",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1e89c8f9af82"
+  }
+ }
 }
