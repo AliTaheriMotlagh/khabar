@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "NVIDIA has unveiled 'Dory2.0 4B,' a loop-based language model that shows performance improving significantly as the number of inference loops increases, potentially outperforming larger models.",
+   "site": "GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUFnamZJYkhERV9RVHhTMjVRb0UwaGY2dV9NYmFrcU8xdDdyUm1mSk9wUWc0WWlvdTRPQ1RCd2g4ejM2WXlGOXdIQlhYN1UxMEdzYU1HVzYyQ3ROTXIzVDVzRlN1RFlIZHlzV0c3ZjNCcnRWaGkyellPZVBFWTFia253?oc=5",
+   "date": "2026-12-25T03:17:58+00:00"
+  },
+  {
    "title": "Nvidia's looped 4B Dory2.0 model tops a 35B rival on math benchmarks",
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0FpNGZxWmlmRXNjWE1RV0h1OU81cUF6QnJRZlRzUWFYOUtWUWNqdDZnUUstT1NON2t3NFA5S3pmbUFqYVhfejlMVTd6ajdiRG9vWmRmaXVDQUJUMUFGVkNoaEdnLXpiSkFKbFBfWlRGX0NUSDlCVGFrRnVVTnRJYWdQQ0FVVXI5OUNCNUJ1dWY?oc=5",
@@ -11,13 +17,6 @@
  "papers": [],
  "repos": [],
  "models": [
-  {
-   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "downloads": 1970,
-   "likes": 213,
-   "task": "text-generation"
-  },
   {
    "id": "Qwen/Qwen3.6-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
@@ -43,7 +42,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-25T11:32:09+00:00",
+ "at": "2026-12-25T19:49:45+00:00",
  "q": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B a looped language model whose accuracy improves with inference compute allowing",
  "errors": [],
  "brief": {

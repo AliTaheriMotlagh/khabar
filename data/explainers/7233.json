@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "81ad1d08d434",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳.۶ تریلیون",
+     "sub": "پارامتر",
+     "tone": "ok",
+     "at": "۳.۶"
+    },
+    {
+     "kind": "stamp",
+     "text": "۲۰ روز",
+     "tone": "ok",
+     "at": "۲۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "گراک ۴.۸",
+     "sub": "مدل ۱.۸ تریلیونی",
+     "icon": "code",
+     "at": "گراک"
+    },
+    {
+     "kind": "box",
+     "text": "زیرساخت جدید",
+     "sub": "C/C++ و ۲۲۰ هزار پردازنده",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "۲۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "JAX قدیمی",
+     "sub": "۴۵ هزار پردازنده",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "۴۵"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رفت"
+    },
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "۲۲۰"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "۴۵"
+    }
+   ]
+  }
+ ]
+}

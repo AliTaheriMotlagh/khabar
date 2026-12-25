@@ -1,0 +1,67 @@
+{
+ "coverage": [
+  {
+   "title": "Grok 3.6T Training: What Musk’s 20-Day Claim Means",
+   "site": "Tesla North",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HdWlPN2MwZU4tWFZQLXNQT2dWZm1MMlF3MzlUaVNlZF9tYmZIUzFwWkZPMHdQRlY5QzkzNHlBSHczRm54a2tRZmd6dHJLY3U4ZnJia19pcXhjbGtHNF84cThHOWU2LTBmcHd0cG1oSWVWRklGdHRQMUVaRXRmdw?oc=5",
+   "date": "2026-12-25T19:43:00+00:00"
+  },
+  {
+   "title": "SpaceX Is Training 3.6T Model in 20 Days on 220k GB300s With Custom C/C++ Stack",
+   "site": "BASENOR",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1VYZFVzOXplRy00NWxidzMzQUZmTzFhVkMxeU9pQklrMV96Q1AtaGQtN3BWWTFBSnNhU2tYWkRsSGg2enhxdzVYX095VkFqUmNvRVdra2NVLUJfT1VDWU1Ed2xPUzN5bXZBZS04VlNHb0pOR0NibWNKTXhVcFVpazZrUXp2S3J6N2RyUGhlUGpOLVo0VlRWak84YnVRTEtiMUtXNUNsRllXQ0pXcUo5alN3?oc=5",
+   "date": "2026-12-25T19:14:17+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "ایلان ماسک",
+   "lang": "fa",
+   "title": "ایلان ماسک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%84%D8%A7%D9%86_%D9%85%D8%A7%D8%B3%DA%A9",
+   "text": "ایلان ریوْ ماسک (به انگلیسی: Elon Reeve Musk؛ زادهٔ ۲۸ ژوئن ۱۹۷۱) تاجر و مقام سابق دولتی است که مدیرعامل اجرایی و دارندهٔ بیشترین میزان سهام در شرکت‌های تسلا و اسپیس‌اکس است."
+  },
+  {
+   "name": "اسپیس‌ایکس",
+   "lang": "fa",
+   "title": "اسپیس‌اکس",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%E2%80%8C%D8%A7%DA%A9%D8%B3",
+   "text": "کورپوریشن فناوری‌های اکتشاف فضایی (به انگلیسی: Space Exploration Technologies Corporation) یا اسپیس‌اکس، (به انگلیسی: SpaceX) یک شرکت فناوری آمریکایی است که در زمینه طراحی، توسعهٔ فناوری و ساخت محصولات صنایع هوافضایی و همچنین ارائه خدمات اکتشاف فضایی و مخابراتی فعالیت می‌کند."
+  },
+  {
+   "name": "گراک",
+   "lang": "fa",
+   "title": "زوپ",
+   "url": "https://fa.wikipedia.org/wiki/%D8%B2%D9%88%D9%BE",
+   "text": "زوپ (انگلیسی: Zope) شرکت نرم‌افزار آمریکایی است، که در سال ۱۹۹۵ تأسیس شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-25T19:48:31+00:00",
+ "q": "SpaceX trains 3.6T model in 20 days using new C C++ stack",
+ "errors": [],
+ "brief": {
+  "background": "ایلان ماسک مدیرعامل اسپیس‌اکس است که اخیراً ادعا کرده با استفاده از ۲۲۰ هزار پردازنده جدید، آموزش مدل‌های عظیم هوش مصنوعی تنها در ۲۰ روز انجام می‌شود.",
+  "questions": [
+   {
+    "q": "پردازنده‌های جدید GB300 چه ویژگی‌هایی دارند که سرعت آموزش را این‌قدر افزایش داده‌اند؟",
+    "search": "GB300 GPU specifications training speed"
+   },
+   {
+    "q": "مدل ۳.۶ تریلیونی اسپیس‌اکس چه کاربردهایی دارد؟",
+    "search": "SpaceX 3.6T model applications"
+   },
+   {
+    "q": "آیا مدل ۱.۸ تریلیونی گراک ۴.۸ هنوز منتشر شده است؟",
+    "search": "Groq 4.8 model 1.8T release status"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c551ce771e84"
+ }
+}

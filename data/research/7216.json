@@ -13,6 +13,12 @@
    "date": "2026-12-24T19:51:05+00:00"
   },
   {
+   "title": "Hy4.1 Flash: Is Tencent's Free Open Model Good, and Can Your Mac Run It?",
+   "site": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LaGdfc3ZmMVhzMW90WUhOQjk3OEZfWXFnbHhQc19SZ2g3NVUxS3ZpQjFFNktVdkJLb2NiTnVRbmFlaDQ4VnItbXZtS0tuM00?oc=5",
+   "date": "2026-12-25T13:46:13+00:00"
+  },
+  {
    "title": "Tencent Open-Sources Hunyuan Hy4.1 flash: 74.9% Success Rate on Computer-Use Tasks, Pricing Unchanged From Previous Generation",
    "site": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oOGkzNkx6WXFnZ0s2N0FUdTd5ZWRGUnUzSWFGQ0hOeHVKLUZYLUZGT291RGk2X3BMbVdYQUFlYnJOUlNpTVdxUXcyYVBvLVdieUg4a1JkU29mM2RpWU1OT3o4dEJWb0MtdlQ0Q3dFMDJYR3NzcFE?oc=5",
@@ -39,7 +45,7 @@
    "name": "Tencent-Hunyuan/Hy4.1-flash",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "desc": "",
-   "stars": 58,
+   "stars": 62,
    "lang": null,
    "license": "NOASSERTION"
   }
@@ -48,9 +54,16 @@
   {
    "id": "tencent/Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "downloads": 167,
-   "likes": 328,
+   "downloads": 2967,
+   "likes": 344,
    "task": "image-text-to-text"
+  },
+  {
+   "id": "Provider/Hy4.1-flash-Basalt",
+   "url": "https://huggingface.co/Provider/Hy4.1-flash-Basalt",
+   "downloads": 20537,
+   "likes": 3,
+   "task": null
   }
  ],
  "wiki": [
@@ -63,7 +76,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-25T11:31:58+00:00",
+ "at": "2026-12-25T19:49:38+00:00",
  "q": "Tencent releases Hy4.1 flash model with improved productivity and computer use",
  "errors": [],
  "brief": {
