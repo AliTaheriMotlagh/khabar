@@ -46,5 +46,24 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-12-25T19:39:28+00:00"
+ "updated": "2026-12-25T19:39:28+00:00",
+ "ai": {
+  "title": "ایلان ماسک: آموزش مدل ۳.۶ تریلیونی اسپیس‌ایکس با ۲۲۰ هزار پردازنده در ۲۰ روز",
+  "short": "مدل ۳.۶ تریلیونی اسپیس‌ایکس",
+  "topics": [
+   "ایلان ماسک",
+   "تراشه"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1b2f8a4e47a1",
+  "en": {
+   "title": "SpaceX trains 3.6T model in 20 days using new C/C++ stack",
+   "short": "SpaceX trains 3.6T model in 20 days",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "040e9a6ab758"
+  }
+ }
 }
