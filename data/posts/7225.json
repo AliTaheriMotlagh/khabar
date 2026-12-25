@@ -19,34 +19,6 @@
   "text": "رفقا، ایلان ماسک خبر داده برای Grok 4.8 سراغ مدل لوپ‌دار (چرخشی) ۱.۸ تریلیونی رفتن، چون به‌گفته خودش خیلی بهتر از نسخه معمولی ۱.۷ تریلیونی عمل کرده. این مدل الان تو مرحله یادگیری تقویتی (RL) و در حال پیشرفته و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش منتشر بشه. به گفته ماسک، آموزش یک مدل لوپ‌دار ۳.۶ تریلیونی با داده‌های آموزشی یکتای خیلی بیشتر هم شروع شده که تکمیلش حدود ۲۰ روز زمان می‌بره. 🚀",
   "date": "2026-12-25T03:48:51+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/elonmusk/status/2136222634945790377",
-   "domain": "x.com",
-   "author": {
-    "name": "Elon Musk",
-    "handle": "elonmusk",
-    "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
-   },
-   "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
-   "date": 1798150139,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "ایلان ماسک خبر داده برای Grok 4.8 سراغ مدل لوپ‌دار (چرخشی) ۱.۸ تریلیونی رفتن، چون به‌گفته خودش خیلی بهتر از نسخه معمولی ۱.۷ تریلیونی عمل کرده",
-  "source_title": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing.…",
-  "body": [
-   "ایلان ماسک خبر داده برای Grok 4.8 سراغ مدل لوپ‌دار (چرخشی) ۱.۸ تریلیونی رفتن، چون به‌گفته خودش خیلی بهتر از نسخه معمولی ۱.۷ تریلیونی عمل کرده. این مدل الان تو مرحله یادگیری تقویتی (RL) و در حال پیشرفته و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش منتشر بشه. به گفته ماسک، آموزش یک مدل لوپ‌دار ۳.۶ تریلیونی با داده‌های آموزشی یکتای خیلی بیشتر هم شروع شده که تکمیلش حدود ۲۰ روز زمان می‌بره. 🚀"
-  ],
-  "why": null,
-  "tags": [
-   "ایلان ماسک"
-  ]
- },
- "updated": "2026-12-25T03:51:31+00:00",
  "ai": {
   "title": "ایلان ماسک مدل Grok 4.8 را با ۱.۸ تریلیون پارامتر لوپ‌دار معرفی کرد",
   "short": "Grok 4.8 با ۱.۸ تریلیون پارامتر",
@@ -130,5 +102,33 @@
    "v": 2,
    "src": "94c9634d8e36"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/elonmusk/status/2136222634945790377",
+   "domain": "x.com",
+   "author": {
+    "name": "Elon Musk",
+    "handle": "elonmusk",
+    "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
+   },
+   "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+   "date": 1798150139,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "ایلان ماسک خبر داده برای Grok 4.8 سراغ مدل لوپ‌دار (چرخشی) ۱.۸ تریلیونی رفتن، چون به‌گفته خودش خیلی بهتر از نسخه معمولی ۱.۷ تریلیونی عمل کرده",
+  "source_title": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing.…",
+  "body": [
+   "ایلان ماسک خبر داده برای Grok 4.8 سراغ مدل لوپ‌دار (چرخشی) ۱.۸ تریلیونی رفتن، چون به‌گفته خودش خیلی بهتر از نسخه معمولی ۱.۷ تریلیونی عمل کرده. این مدل الان تو مرحله یادگیری تقویتی (RL) و در حال پیشرفته و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش منتشر بشه. به گفته ماسک، آموزش یک مدل لوپ‌دار ۳.۶ تریلیونی با داده‌های آموزشی یکتای خیلی بیشتر هم شروع شده که تکمیلش حدود ۲۰ روز زمان می‌بره. 🚀"
+  ],
+  "why": null,
+  "tags": [
+   "ایلان ماسک"
+  ]
+ },
+ "updated": "2026-12-25T11:27:48+00:00"
 }
