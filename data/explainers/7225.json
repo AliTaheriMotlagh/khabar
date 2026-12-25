@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "src": "eaa747a73adc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Grok 4.8",
+     "tone": "accent",
+     "at": "Grok"
+    },
+    {
+     "kind": "number",
+     "text": "۱.۸ تریلیون",
+     "sub": "پارامتر",
+     "at": "۱.۸"
+    },
+    {
+     "kind": "stamp",
+     "text": "لوپ‌دار",
+     "tone": "ok",
+     "at": "لوپ‌دار"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "compare",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نسخه لوپ‌دار",
+     "sub": "۱.۸ تریلیون",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "به‌گفته"
+    },
+    {
+     "kind": "box",
+     "text": "نسخه معمولی",
+     "sub": "۱.۷ تریلیون",
+     "at": "معمولی"
+    }
+   ]
+  }
+ ]
+}
