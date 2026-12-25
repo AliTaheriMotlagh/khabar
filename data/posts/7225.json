@@ -46,5 +46,23 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-12-25T03:51:31+00:00"
+ "updated": "2026-12-25T03:51:31+00:00",
+ "ai": {
+  "title": "ایلان ماسک مدل Grok 4.8 را با ۱.۸ تریلیون پارامتر لوپ‌دار معرفی کرد",
+  "short": "Grok 4.8 با ۱.۸ تریلیون پارامتر",
+  "topics": [
+   "ایلان ماسک"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "a3905aa3af70",
+  "en": {
+   "title": "Elon Musk says Grok 4.8 beta coming after Christmas",
+   "short": "Grok 4.8 beta arriving after Christmas",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "5287c2f5dc73"
+  }
+ }
 }
