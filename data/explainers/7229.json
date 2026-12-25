@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "src": "27982ffd359f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "اول شد",
+     "tone": "ok",
+     "at": "اول"
+    },
+    {
+     "kind": "chip",
+     "text": "پزشکی",
+     "at": "پزشکی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰ از ۱۲",
+     "sub": "آزمون موفق",
+     "tone": "ok",
+     "at": "۱۰"
+    },
+    {
+     "kind": "number",
+     "text": "۲۳ از ۳۰",
+     "sub": "اشتباه عمدی",
+     "tone": "bad",
+     "at": "۲۳"
+    },
+    {
+     "kind": "box",
+     "text": "سرنخ ژنتیکی",
+     "sub": "پرونده نوزاد",
+     "tone": "accent",
+     "at": "سرنخ"
+    }
+   ]
+  }
+ ]
+}
