@@ -54,5 +54,23 @@
    "گجت"
   ]
  },
- "updated": "2026-12-25T06:57:35+00:00"
+ "updated": "2026-12-25T06:57:35+00:00",
+ "ai": {
+  "title": "نرم‌افزار r1 rebirth برای گجت‌های هوش مصنوعی rabbit منتشر شد",
+  "short": "نسخه جدید r1 rebirth",
+  "topics": [
+   "گجت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "528e8a123c4f",
+  "en": {
+   "title": "Rabbit Inc. launches R1 Rebirth AI update for OS3",
+   "short": "Rabbit Inc. launches R1 Rebirth AI update for OS3",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "1bc93fe1b99c"
+  }
+ }
 }
