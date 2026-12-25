@@ -1,6 +1,12 @@
 {
  "coverage": [
   {
+   "title": "Capabilities of Gemini 4 in Medicine",
+   "site": "alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Xy1mYTREeTctUjJWampBdlZESHBQMXhjdk5BZGpSYUJfRDNqa09zTHBadjZoMUVlSzN5cXlCXzh6emRuUW54UEY3cURWWEx3?oc=5",
+   "date": "2026-12-23T08:00:00+00:00"
+  },
+  {
    "title": "Google Gemini 4 leads 10 of 12 medical benchmarks at up to 6.1x lower cost",
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHJaU2dDMXdsREVmS2Q1S09uWWttWlkwd2lOcW1DUkt6UVlKVW9xZnFJdkM2TnRRWHhtRXY1MWM4enJvLTZXTkxMTjhfQWFjUWNqSzh2aGtkNXF5MEU0OXlfY1d5WEptTTdJNWZaREl2Ukd4NXd1VEhacjd3dU9ZMmZXLWFUTjlWelQ3aExMYzlIdWNTRWtxMXR3?oc=5",
@@ -28,13 +34,7 @@
    "title": "Ultimate Gemini Model Comparison 2026: 2.5 to Gemini 4",
    "site": "Fello AI",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zcWFFUUNFRmY3ZmJmTXVzMzJLRi1TVlY3LVhNekpjcXdmNWttbGtjOXVOV3VrNnlkWVo0MkhWNU9UeXlySEpKUXNRLV9UYkc5cU1zbVVsRTY4dG5IRUhENHgwTQ?oc=5",
-   "date": "2026-12-25T01:12:15+00:00"
-  },
-  {
-   "title": "Gemini Helium arrives at Hydrogen's price, and it is not a Flash-Lite",
-   "site": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHFDT3RQcUJCSmtQOHJEY0I2NVhZUWxsZUhSOWlzakpHSi1vbm1yQlc1NDVOTlB6bjYwVm5obVBSZC1GWi1xLUo5eWViSXo1RnMzRkRSQzJkLTFFWUR4Yy1VQlUyaXRFUjA5VGFJZ1M1azZWWE92eEJZdFZId3hNNnlEbjJha2pyWm0wU0RSUnRSaEF4eDAyTUNlMGl1UEli?oc=5",
-   "date": "2026-12-18T16:44:33+00:00"
+   "date": "2026-12-25T08:18:17+00:00"
   }
  ],
  "discuss": [],
@@ -44,14 +44,14 @@
   {
    "id": "diablomike20/Claude-Opus-5.5",
    "url": "https://huggingface.co/diablomike20/Claude-Opus-5.5",
-   "downloads": 9695,
+   "downloads": 9708,
    "likes": 13,
    "task": "text-generation"
   },
   {
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
-   "downloads": 1208287,
+   "downloads": 1215097,
    "likes": 582,
    "task": "image-text-to-text"
   }
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-25T05:32:58+00:00",
+ "at": "2026-12-25T15:17:13+00:00",
  "q": "Google DeepMind Gemini 4 Tops 10 of 12 Medical Benchmarks",
  "errors": [],
  "brief": {

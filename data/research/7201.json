@@ -42,10 +42,10 @@
  "repos": [],
  "models": [
   {
-   "id": "PreTrainBench/gpt-6.3-astra-persistent",
-   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-persistent",
-   "downloads": 309,
-   "likes": 4,
+   "id": "PreTrainBench/gpt-6.3-astra-seed1",
+   "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-seed1",
+   "downloads": 333,
+   "likes": 6,
    "task": "text-generation"
   }
  ],
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-25T05:17:31+00:00",
+ "at": "2026-12-25T15:17:24+00:00",
  "q": "Security leaders prepare to replace encryption within six months",
  "errors": [],
  "brief": {
