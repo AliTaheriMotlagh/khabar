@@ -1,0 +1,69 @@
+{
+ "coverage": [
+  {
+   "title": "Mustafa Suleyman: AI labs train models with 10x compute, 100x due next summer",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHJ1V083M1BlYTJxcVExZHpEbWI3QlNIVVZCYjNOajRmOUhMeU90czZTbHlONEVhbDV5dDVuUmJuVHMxR05QcjZoaVF3akZ0YktPckRwbmZ1cUs2MmlIWDBKOER4Rld4X05oU0RweTlyTzRJV3dqUjRoWjEtTE1PejUycS1DMzRCYW5YZlZJZGdHS2VlSUZxTFhxeC1NOHNMUHJnYnln?oc=5",
+   "date": "2026-12-26T09:05:12+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/claude-fable-5.2-seed1",
+   "url": "https://huggingface.co/PreTrainBench/claude-fable-5.2-seed1",
+   "downloads": 433,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "مصطفی سلیمان",
+   "lang": "fa",
+   "title": "مصطفی سلیمان",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B5%D8%B7%D9%81%DB%8C_%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86",
+   "text": "مصطفی سلیمان ((به انگلیسی: Mustafa Suleyman)؛ زادهٔ اوت ۱۹۸۴ در لندن) کارآفرین فناوری، مدیر اجرایی و پژوهشگر هوش مصنوعی اهل بریتانیا است."
+  },
+  {
+   "name": "مایکروسافت",
+   "lang": "fa",
+   "title": "مایکروسافت",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA",
+   "text": "مایکروسافت یا میکروسافت (به انگلیسی: Microsoft) (گرفته‌شده از Microcomputer software) شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در ردموند واقع در ایالت واشینگتن قرار دارد."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-26T14:52:45+00:00",
+ "q": "Microsoft CEO says 100x models due next summer",
+ "errors": [],
+ "brief": {
+  "background": "مصطفی سلیمان مدیرعامل هوش مصنوعی مایکروسافت است و آنتروپیک شرکتی آمریکایی در حوزه هوش مصنوعی که در سال ۲۰۲۱ تأسیس شده.",
+  "questions": [
+   {
+    "q": "مدل‌های ۱۰۰ برابری آنتروپیک دقیقاً چه ویژگی‌هایی خواهند داشت؟",
+    "search": "Anthropic 100x model capabilities features"
+   },
+   {
+    "q": "چرا مدل‌های متن‌باز معمولاً با تاخیر نسبت به نسخه‌های بسته منتشر می‌شوند؟",
+    "search": "open source vs closed source AI model delay reasons"
+   },
+   {
+    "q": "آیا مدل‌های ۱۰۰ برابری می‌توانند اطلاعات محرمانه دولت‌ها را هک کنند؟",
+    "search": "can 100x AI models hack government data"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a7be2ed1f7e8"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "src": "da5380ac55ed",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۰۰ برابر",
+     "sub": "قدرت پردازش",
+     "tone": "ok",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "تابستان امسال",
+     "at": "تابستان"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Fable 5.2",
+     "sub": "مدل فعلی",
+     "icon": "chip",
+     "at": "Fable"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰ برابر",
+     "sub": "توان پردازش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۱۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "۱۰"
+    }
+   ]
+  }
+ ]
+}
