@@ -35,8 +35,8 @@
   {
    "title": "Hy4.1 Flash",
    "url": "https://news.ycombinator.com/item?id=51053113",
-   "points": 131,
-   "comments": 38
+   "points": 182,
+   "comments": 53
   },
   {
    "title": "Tencent Hy4.1 Flash",
@@ -51,7 +51,7 @@
    "name": "Tencent-Hunyuan/Hy4.1-flash",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
    "desc": "",
-   "stars": 95,
+   "stars": 107,
    "lang": null,
    "license": "NOASSERTION"
   }
@@ -60,16 +60,16 @@
   {
    "id": "tencent/Hy4.1-flash",
    "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "downloads": 2967,
-   "likes": 361,
+   "downloads": 4769,
+   "likes": 377,
    "task": "image-text-to-text"
   },
   {
-   "id": "Provider/Hy4.1-flash-Basalt",
-   "url": "https://huggingface.co/Provider/Hy4.1-flash-Basalt",
-   "downloads": 20537,
-   "likes": 4,
-   "task": null
+   "id": "nokeepai/Hy4.1-flash-Unbound-v1.0-Basalt",
+   "url": "https://huggingface.co/nokeepai/Hy4.1-flash-Unbound-v1.0-Basalt",
+   "downloads": 39432,
+   "likes": 11,
+   "task": "image-text-to-text"
   }
  ],
  "wiki": [
@@ -82,7 +82,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-26T04:29:51+00:00",
+ "at": "2026-12-26T13:46:37+00:00",
  "q": "Tencent releases Hy4.1 flash model with improved productivity and computer use",
  "errors": [],
  "brief": {

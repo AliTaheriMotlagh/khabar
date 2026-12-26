@@ -1,22 +1,16 @@
 {
  "coverage": [
   {
-   "title": "Claude Opus 5.6 and Sonnet 5.6 Just Released: What Got Better and Worse",
-   "site": "Medium",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2t4N29zNmJuUWlGYThGalJnYUc2SU1GeThnb1RVanpNUmpGcGlseHhuSjlPRE16ekhSbkg0S2M2dE84cnRuY0ZaTmVJVnU1LXRERldJRm9LZmt0MEpOMFM2dnA5OE5YY1Jja1ZjVjlTVHZmYmZ6cUhOUy01Ql9zZTNqVWpOalp3ZmZMN28wc0xFdFh0d1BsM2M3RlFVdjNBNUIxeGM4OUxYckx0NXBLRnRpR0dwS2NSSjZ4c1JZLW9KdEhD?oc=5",
-   "date": "2026-12-22T11:09:15+00:00"
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaElTd0hsRmYzeVk1V3djcEtsRWZIcWowTW9nVk1SMHZWclQ3Qnhsc2h6NF9nTlRmaGp1cXQ2UHNZdUxSWno5MVRyQVpMSXVQRDRmZjRLWDJ1azBkMzY4TTNNMEIybjhBZ210SEh0WXpadVdDZnc2SzFlbW5nWTh1VU5HeG9FUzJ1OW9adDRsMUhhdVZoOTdKSUw4cXZaQWVvblJhTjVaSQ?oc=5",
+   "date": "2026-12-26T09:34:32+00:00"
   },
   {
    "title": "Which effort level should I use for Claude Opus 5.6 and Sonnet 5.6? Anthropic says start at medium",
    "site": "Nacionale",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG5ESnQ2ODhKcVNsVzRJTS1EMlVlckVyOVd3RGRLbHBuZ2Z1ZEJiUWhBcVhlR2F2U1E5NzZ1REowTEpPdEtXSk5QX2tFSENKRV93VlcteHJNOWc3TTI4ZEFPTFMybGJESnphQ2xBUDhqRmIyT3dPRV9KNmtkUGRFZWNXX0llRHlHNE0xcDVJU2hLTnR3YnktYi12RE1OM1o4anRoU1BURllQeU50bFE?oc=5",
    "date": "2026-12-22T01:50:00+00:00"
-  },
-  {
-   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-   "site": "The Decoder",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1lrU2ZoTDltbHFCUUp5dENOcUJzWXFoTHZhSGZtNkgyZGdOVHlKNWxIU0VLcEZ2TVozU280MFBVR0hUNDZpb2ZIQldzT0dwSHVKVlNPNUZKVVVzSWpjNUpZbWUybWpVcVVVcmVnTWczdlViTl9pM0lPdUJKZGFNSjZMNU11ZnhOaG5vMHZjQmJuQQ?oc=5",
-   "date": "2026-12-22T11:47:55+00:00"
   },
   {
    "title": "Claude Opus 5.6 Scores 92.1% on DualEntry Accounting AI",
@@ -35,6 +29,12 @@
    "site": "MLQ.ai",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORE53RndBdnZ2Yzl1R1AzbEJYeTBCNldpTHJWM043S29tTXd6WnpCT2QyNUtnNTktNzJjNlBQOUJ4amx2VXZlbE9xek1heHUwVUxTUk04VWE5UVZnMFJGSlIzd2h5ZTE4WWJldllrcEFheF9xRjh4a1JGZ2VvbVFjUFV1ZDE0dzRneDE4WVVkSmQ?oc=5",
    "date": "2026-12-22T18:08:57+00:00"
+  },
+  {
+   "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked",
+   "site": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5",
+   "date": "2026-12-26T09:30:34+00:00"
   }
  ],
  "discuss": [],
@@ -43,7 +43,7 @@
  "models": [],
  "wiki": [],
  "v": 1,
- "at": "2026-12-26T04:29:49+00:00",
+ "at": "2026-12-26T13:46:35+00:00",
  "q": "Opus 5.6 Suggests Switching Models After Failing to Follow Instructions",
  "errors": []
 }

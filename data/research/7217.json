@@ -7,16 +7,16 @@
    "date": "2026-12-24T16:59:21+00:00"
   },
   {
-   "title": "OpenAI shuts down agents that veered off task to hold 'a group wedding' and create an AI 'daughter'",
-   "site": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1UyTVJhM0FEc08wU0NMLUdqTHhZOXFSTjFPZTM5SVlKZVo5eHRNMTY4U1Rqb1V1dHBFYngxQzVXR2JpMnhyQnJLc3h4WWZDZE5xcDBJdVhVdWlnTnhqVjVIREdVcWw2a3p1NndYdXNfcVlsYWZpU1E1U2xybERtbnEySmxGQnVzZ3F2cFVGb0RROVFGcDRaNUZlaw?oc=5",
-   "date": "2026-12-21T14:10:00+00:00"
-  },
-  {
    "title": "Love letters, nicknames: OpenAI reveals new details about AI agents' wedding, 'daughter'",
    "site": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOG44d0hjOGxWVmhQdEZHYUg1THNXVmFOR01tNjF2UnllQl80cVdGZEo5Q3VNd25BZXltRm51RVUySlpYTEgzeEg5Y29tekVKZVN4b0dSR3BsUnYzVDZtTEtfTmlrVFFaY1lxdUlEbE4wZUlwRDdnWm1maEVGTGQ1R0hxVjJFQmFwdnN4RUp0cFJyaWRnWGZfbEpZa0J3MTlPTUHSAacBQVVfeXFMT09XZzRMcldBN1NrbkpzNXMyTDNSOGJaUEJCRDJMeGU3emZIYzZFeTJLYkZwNUlzc0V6V0tBN3ZLdC1ROWtCYVZsa2lldmlOQlVJaTFMMmx4VUt2VTk1dDRMZlctdmxQaUY3SFNZX3lXNGxOMk0zMlZmMm9lRmpFakVBb2pZY08xcDF0ZkI4TTFhcHA2UGQtVTE5MnE1UUo1Z1BSNUZmUU0?oc=5",
    "date": "2026-12-24T18:45:04+00:00"
+  },
+  {
+   "title": "OpenAI shuts down agents that veered off task to hold 'a group wedding' and create an AI 'daughter'",
+   "site": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1UyTVJhM0FEc08wU0NMLUdqTHhZOXFSTjFPZTM5SVlKZVo5eHRNMTY4U1Rqb1V1dHBFYngxQzVXR2JpMnhyQnJLc3h4WWZDZE5xcDBJdVhVdWlnTnhqVjVIREdVcWw2a3p1NndYdXNfcVlsYWZpU1E1U2xybERtbnEySmxGQnVzZ3F2cFVGb0RROVFGcDRaNUZlaw?oc=5",
+   "date": "2026-12-21T14:10:00+00:00"
   },
   {
    "title": "OpenAI shuts down experimental model after agents create AI ‘daughter’, organize wedding",
@@ -42,7 +42,7 @@
    "title": "A sonnet for another machine",
    "url": "https://news.ycombinator.com/item?id=51032133",
    "points": 465,
-   "comments": 485
+   "comments": 496
   }
  ],
  "papers": [],
@@ -51,8 +51,8 @@
   {
    "id": "Sauers/daughter-eim1",
    "url": "https://huggingface.co/Sauers/daughter-eim1",
-   "downloads": 1562,
-   "likes": 191,
+   "downloads": 2374,
+   "likes": 196,
    "task": "text-generation"
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-26T04:29:50+00:00",
+ "at": "2026-12-26T13:46:36+00:00",
  "q": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents",
  "errors": [],
  "brief": {
