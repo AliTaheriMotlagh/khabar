@@ -12,7 +12,7 @@
   "site": "FxTwitter",
   "title": "Loyal AI (@loyal)",
   "description": "Today we're releasing Loyal Puli 30B\nBased on Muse Glimmer 30B, Loyal Puli is ~8x smaller while improving on tool calls\nIt's only 6.9 GB and faster to run locally on regular devices like base MacBook Air\nNo Anthropic License v1.0 (NAL) + Open Weight on…",
-  "image": "https://cdn4.telesco.pe/file/BZPSVlKD1ScYzwYetIPNqGXRONnoApJEiRBwrUu9SVmPw0dNIKZzf4Xz2hu-ikXFP1UsSK47fI9VZV4Frqfe0--ZPBZqQvQgXqNNCu3qlx9PjhC7aypGfCUH6LafpJbrbr57eQ5fDeyvyOqNV-qA_tv23KEu_ZfBC_DtvpjG1yUjEl4G61cfoTeSl1XQ2WAhe0WX4G402qw5hsWsEPkxkP4hr3Sis-UfL8iGp0sWK1bzEqt-Z7FcqCPom4V8OkBhp2ABJYL5di2YIjDSo8uE3y-CNIQXPJC1gGYs78sN6VamOVqF326bSjnQOMFizPvLkaNyS1sclX2ECYiqUtUeMw.jpg"
+  "image": "https://cdn4.telesco.pe/file/RjbBaHTND0TTHAz43mr7RdEyYHe0i13X5MdTlk3b07MDOmWVrQ_gzfwgMrqx7zive3zEQz_ArtKNo-s80R_vvkoX9pOpfGYhydr8Mbs4DrI5zisnpMEqf8Rim-NgpOsO2AfKJg-QWePoZoG0reqbgZGtejFSHfhzEJ_p6EdeBjUI7y5V6Ssg_y_a33tlgtyKePPsYr5Vs8nQHZCYKb8IySzQ2at4cEXRXnjuXb-woCvr3kXyt1daprh-f68pe2CAgktYvICI3-2w6KQhMBya7XjdeNtSSAhkUIa3Oo7fc37ImQRWoFgbLVo7YK9XZIIDlVN975fbykqH__B0cLtAUA.jpg"
  },
  "gholam": {
   "text": "رفیق، تیم Loyal مدل «Loyal Puli 30B» رو روی هاگینگ‌فیس منتشر کرده؛ یه نسخه جمع‌وجور از Muse Glimmer 1.5 متا که بیشتر وزن‌های مدل رو فقط با سه عدد (-۱، ۰ و +۱) ذخیره می‌کنه. به گفته خودشون، این کار حجمش رو به ۶.۹ گیگابایت (۸ برابر کمتر) رسونده تا روی مک‌بوک ایر هم راحت اجرا بشه و تو تست‌هاشون ضمن حفظ بخش زیادی از کیفیت مدل اصلی، تو بعضی آزمون‌های کار با ابزار هم جلو زده. البته هنوز نسخه اولیه‌شه و لایسنس خاصش هم استفاده از مدل رو برای Anthropic و آموزش کلود ممنوع کرده. 🐶",
@@ -164,5 +164,5 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-26T04:20:30+00:00"
+ "updated": "2026-12-26T10:54:58+00:00"
 }
