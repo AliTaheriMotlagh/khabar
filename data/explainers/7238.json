@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "29ad61cdf291",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۹۰ درصد",
+     "sub": "رایگان",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "۹۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "highlight",
+     "target": 1,
+     "at": "۹۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "اون"
+    },
+    {
+     "kind": "box",
+     "text": "دانش پزشکی دقیق",
+     "sub": "فوری و متناسب",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "دانش"
+    },
+    {
+     "kind": "stamp",
+     "text": "رایگان",
+     "tone": "ok",
+     "at": "رایگان"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "می‌شه"
+    }
+   ]
+  }
+ ]
+}
