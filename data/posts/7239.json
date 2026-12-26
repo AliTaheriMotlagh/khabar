@@ -55,5 +55,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-26T14:38:41+00:00"
+ "updated": "2026-12-26T14:38:41+00:00",
+ "ai": {
+  "title": "سلیمان: مدل‌های ۱۰۰ برابری آنتروپیک تابستان امسال می‌آیند",
+  "short": "مدل‌های ۱۰۰ برابری آنتروپیک",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "27df31d55231",
+  "en": {
+   "title": "Microsoft CEO says 100x models due next summer",
+   "short": "Microsoft CEO predicts 100x models by summer",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "16bf16a3c876"
+  }
+ }
 }
