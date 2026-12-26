@@ -46,5 +46,18 @@
    "سلامت"
   ]
  },
- "updated": "2026-12-26T14:25:32+00:00"
+ "updated": "2026-12-26T14:25:32+00:00",
+ "ai": {
+  "failed": true,
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f12dd7816fbf",
+  "en": {
+   "title": "300 Million People Ask AI About Health Weekly",
+   "short": "300 Million Ask AI Health Weekly",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "55f099ce3c21"
+  }
+ }
 }
