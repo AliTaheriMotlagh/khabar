@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-26T16:02:07+00:00",
+ "q": "This is probably one of the most important discussions being held on X right",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شده و مدل‌های زبانی بزرگی به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "تکنیوم دقیقاً چه استدلالی برای انحصار علمی شرکت‌های بزرگ دارد؟",
+    "search": "Technium argument AI scientific monopoly"
+   },
+   {
+    "q": "آیا مدل‌های متن‌باز می‌توانند جلوی انحصار شرکت‌های بزرگ را بگیرند؟",
+    "search": "open source AI prevent corporate monopoly"
+   },
+   {
+    "q": "مایکل از آنتروپیک چه دیدگاهی درباره خطر ابرهوش بدون کنترل دارد؟",
+    "search": "Anthropic Michael AI uncontrolled risk view"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "594f75d53bf1"
+ }
+}
