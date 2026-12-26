@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "03c50c887c71",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "انحصار علمی",
+     "sub": "خطر اصلی",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "انحصار"
+    },
+    {
+     "kind": "stamp",
+     "text": "شرکت‌های بزرگ",
+     "at": "شرکت‌ها"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مایکل (آنتروپیک)",
+     "sub": "طرفدار متن‌باز",
+     "icon": "user",
+     "at": "مایکل"
+    },
+    {
+     "kind": "box",
+     "text": "تکنیوم (نوس)",
+     "sub": "نقد انحصار",
+     "icon": "user",
+     "tone": "accent",
+     "at": "تکنیوم"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های بسته",
+     "sub": "قبضه کردن علم",
+     "icon": "code",
+     "tone": "bad",
+     "at": "بسته"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تکنیوم"
+    }
+   ]
+  }
+ ]
+}
