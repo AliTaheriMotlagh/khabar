@@ -19,34 +19,6 @@
   "text": "رفیق، ایلان ماسک نوشته برای گراک ۴.۸ سراغ مدل ۱.۸ تریلیونی رفتن و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش بیاد. از اون طرف می‌گه با زیرساخت جدید C/C++ و ۲۲۰ هزار پردازنده، آموزش مدل بزرگ‌تر ۳.۶ تریلیونی برای اسپیس‌ایکس فقط حدود ۲۰ روز طول می‌کشه؛ در حالی که به گفته خودش سیستم قبلیِ JAX بیشتر از حدود ۴۵ هزار پردازنده کشش نداشت و کار رو بالای ۶ ماه کش می‌داد. 🚀",
   "date": "2026-12-25T19:36:08+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/elonmusk/status/2136508265571721228",
-   "domain": "x.com",
-   "author": {
-    "name": "Elon Musk",
-    "handle": "elonmusk",
-    "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
-   },
-   "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-   "date": 1798218239,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "ایلان ماسک نوشته برای گراک ۴.۸ سراغ مدل ۱.۸ تریلیونی رفتن و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش بیاد",
-  "source_title": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The…",
-  "body": [
-   "ایلان ماسک نوشته برای گراک ۴.۸ سراغ مدل ۱.۸ تریلیونی رفتن و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش بیاد. از اون طرف می‌گه با زیرساخت جدید C/C++ و ۲۲۰ هزار پردازنده، آموزش مدل بزرگ‌تر ۳.۶ تریلیونی برای اسپیس‌ایکس فقط حدود ۲۰ روز طول می‌کشه؛ در حالی که به گفته خودش سیستم قبلیِ JAX بیشتر از حدود ۴۵ هزار پردازنده کشش نداشت و کار رو بالای ۶ ماه کش می‌داد. 🚀"
-  ],
-  "why": null,
-  "tags": [
-   "ایلان ماسک"
-  ]
- },
- "updated": "2026-12-25T19:39:28+00:00",
  "ai": {
   "title": "ایلان ماسک: آموزش مدل ۳.۶ تریلیونی اسپیس‌ایکس با ۲۲۰ هزار پردازنده در ۲۰ روز",
   "short": "مدل ۳.۶ تریلیونی اسپیس‌ایکس",
@@ -130,5 +102,33 @@
    "src": "f5d6345b4873",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/elonmusk/status/2136508265571721228",
+   "domain": "x.com",
+   "author": {
+    "name": "Elon Musk",
+    "handle": "elonmusk",
+    "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
+   },
+   "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+   "date": 1798218239,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "ایلان ماسک نوشته برای گراک ۴.۸ سراغ مدل ۱.۸ تریلیونی رفتن و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش بیاد",
+  "source_title": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The…",
+  "body": [
+   "ایلان ماسک نوشته برای گراک ۴.۸ سراغ مدل ۱.۸ تریلیونی رفتن و قراره کمی بعد از کریسمس دست‌کم نسخه بتاش بیاد. از اون طرف می‌گه با زیرساخت جدید C/C++ و ۲۲۰ هزار پردازنده، آموزش مدل بزرگ‌تر ۳.۶ تریلیونی برای اسپیس‌ایکس فقط حدود ۲۰ روز طول می‌کشه؛ در حالی که به گفته خودش سیستم قبلیِ JAX بیشتر از حدود ۴۵ هزار پردازنده کشش نداشت و کار رو بالای ۶ ماه کش می‌داد. 🚀"
+  ],
+  "why": null,
+  "tags": [
+   "ایلان ماسک"
+  ]
+ },
+ "updated": "2026-12-26T04:20:30+00:00"
 }
