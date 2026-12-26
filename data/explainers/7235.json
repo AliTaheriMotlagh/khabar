@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "cbc9eeaf6efa",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "چین",
+     "tone": "accent",
+     "at": "چین"
+    },
+    {
+     "kind": "box",
+     "text": "هشدار",
+     "sub": "به ترامپ",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "هشدار"
+    },
+    {
+     "kind": "stamp",
+     "text": "لایحه تراشه",
+     "at": "تراشه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "اکسیوس"
+    },
+    {
+     "kind": "box",
+     "text": "هرج‌ومرج",
+     "sub": "نتیجه امضا",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "هرج‌ومرج"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات نامشخص",
+     "at": "معلوم"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "معلوم"
+    }
+   ]
+  }
+ ]
+}
