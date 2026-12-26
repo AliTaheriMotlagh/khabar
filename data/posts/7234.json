@@ -52,5 +52,21 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-26T04:20:30+00:00"
+ "updated": "2026-12-26T04:20:30+00:00",
+ "ai": {
+  "title": "کاربر shokhkarim1212 پرسیده کدام آزمایشگاه هوش مصنوعی برنده است",
+  "short": "کدام AI برنده است",
+  "topics": [],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "c6c7b024ef78",
+  "en": {
+   "title": "Shokhrukh Karimov asks which AI lab is winning",
+   "short": "Karimov asks which AI lab is winning",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c27802a4900b"
+  }
+ }
 }
