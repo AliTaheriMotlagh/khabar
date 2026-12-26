@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "src": "dd7937539bac",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "shokhkarim1212",
+     "tone": "accent",
+     "at": "shokhkarim1212"
+    },
+    {
+     "kind": "box",
+     "text": "کدوم آزمایشگاه برنده؟",
+     "icon": "chart"
+    },
+    {
+     "kind": "stamp",
+     "text": "پرسش",
+     "at": "پرسیده"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "موضوع نامشخص",
+     "sub": "بدون توضیح",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "موضوع"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "موضوع"
+    }
+   ]
+  }
+ ]
+}
