@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "4531ca9c35a4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "AGIbot X2",
+     "tone": "accent",
+     "at": "AGIbot"
+    },
+    {
+     "kind": "box",
+     "text": "ربات تعادلی",
+     "icon": "robot",
+     "at": "تعادل"
+    },
+    {
+     "kind": "stamp",
+     "text": "نمایشی",
+     "tone": "ok",
+     "at": "نمایشی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "تصویر"
+    },
+    {
+     "kind": "box",
+     "text": "ErenChenAI",
+     "sub": "کاربر",
+     "icon": "user",
+     "tone": "accent",
+     "at": "ErenChenAI"
+    },
+    {
+     "kind": "chip",
+     "text": "تعریف از تعادل",
+     "tone": "ok",
+     "at": "تعریف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "تعادل"
+    }
+   ]
+  }
+ ]
+}
