@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "a7a9dbcf78bf",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "BrainLLM",
+     "tone": "accent",
+     "at": "BrainLLM"
+    },
+    {
+     "kind": "box",
+     "text": "پروژه Sabi",
+     "sub": "اتصال مغز و هوش مصنوعی",
+     "at": "Sabi"
+    },
+    {
+     "kind": "stamp",
+     "text": "مجله آتلانتیک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "اتصال عمیق",
+     "sub": "همکاری دو نیم‌کره",
+     "tone": "ok",
+     "at": "اتصال"
+    },
+    {
+     "kind": "box",
+     "text": "مدل امن",
+     "sub": "همگام با افکار",
+     "tone": "ok",
+     "at": "امن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "همکاری"
+    }
+   ]
+  }
+ ]
+}
