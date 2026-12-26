@@ -50,5 +50,24 @@
    "سیاست و قانون"
   ]
  },
- "updated": "2026-12-26T04:33:17+00:00"
+ "updated": "2026-12-26T04:33:17+00:00",
+ "ai": {
+  "title": "چین هشدار داد امضای ترامپ بر لایحه صادرات تراشه منجر به هرج‌ومرج می‌شود",
+  "short": "چین: لایحه تراشه",
+  "topics": [
+   "تراشه",
+   "سیاست و قانون"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "252ffffaccd4",
+  "en": {
+   "title": "China warns of chaos if Trump signs chip exports bill",
+   "short": "China warns of chaos if Trump signs chip bill",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "22772909cb59"
+  }
+ }
 }
