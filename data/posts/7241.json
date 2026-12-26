@@ -47,5 +47,20 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-26T18:48:25+00:00"
+ "updated": "2026-12-26T18:48:25+00:00",
+ "ai": {
+  "title": "پروژه Sabi: مدل BrainLLM برای اتصال عمیق هوش مصنوعی به مغز انسان",
+  "short": "مدل BrainLLM و Sabi",
+  "topics": [],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "501a91df2597",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "fff84aa30a39"
+  }
+ }
 }
