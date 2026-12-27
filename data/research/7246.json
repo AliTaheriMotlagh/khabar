@@ -30,5 +30,25 @@
  "v": 1,
  "at": "2026-12-27T08:44:15+00:00",
  "q": "OpenAI adds belated merry update to math repository",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "تیم ریاضی OpenAI مخزنی به نام openai/math را در گیت‌هاب اداره می‌کند که برای توسعه و نگهداری زیرساخت‌های ریاضی مدل‌های هوش مصنوعی استفاده می‌شود.",
+  "questions": [
+   {
+    "q": "مخزن openai/math دقیقاً چه ابزارها و کتابخانه‌هایی را شامل می‌شود؟",
+    "search": "openai/math repository contents"
+   },
+   {
+    "q": "تأخیر در انتشار آپدیت ریاضی OpenAI چه دلایلی داشته است؟",
+    "search": "OpenAI math update delay reason"
+   },
+   {
+    "q": "آیا آپدیت جدید ریاضی OpenAI بر عملکرد مدل‌های عمومی تأثیر گذاشته است؟",
+    "search": "OpenAI math update impact on models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1e421db95051"
+ }
 }

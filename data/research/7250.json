@@ -1,0 +1,20 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "ensamblador/gpt2_espanol_8hx512pos",
+   "url": "https://huggingface.co/ensamblador/gpt2_espanol_8hx512pos",
+   "downloads": 499,
+   "likes": 0,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-27T15:22:34+00:00",
+ "q": "Peking University paper shows 24 GB laptop GPU runs 1.6T-parameter model",
+ "errors": []
+}

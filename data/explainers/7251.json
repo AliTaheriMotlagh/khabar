@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "src": "7307dbf1552f",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Safe Superintelligence",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "ایلیا سوتسکور",
+     "sub": "بنیان‌گذار",
+     "icon": "user",
+     "at": "ایلیا"
+    },
+    {
+     "kind": "stamp",
+     "text": "سه کشور",
+     "tone": "ok",
+     "at": "کشور"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دو سال صبر",
+     "sub": "بدون محصول",
+     "icon": "clock"
+    },
+    {
+     "kind": "box",
+     "text": "درخواست ثبت",
+     "sub": "نرم‌افزار و خدمات",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "درخواست"
+    },
+    {
+     "kind": "box",
+     "text": "رزرو اسم",
+     "sub": "برای عرضه تجاری",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "رزرو"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ثبت"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "رزرو"
+    }
+   ]
+  }
+ ]
+}
