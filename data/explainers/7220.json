@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "8553cf56b32e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Megaspeed",
+     "tone": "accent",
+     "at": "Megaspeed"
+    },
+    {
+     "kind": "box",
+     "text": "سنگاپور",
+     "sub": "کشور متهم‌کننده",
+     "icon": "globe",
+     "at": "سنگاپور"
+    },
+    {
+     "kind": "stamp",
+     "text": "اتهام کیفری",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نیویورک‌تایمز",
+     "sub": "منبع خبر",
+     "icon": "doc",
+     "at": "نیویورک‌تایمز"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "مرکز رسوایی",
+     "icon": "chip",
+     "tone": "bad",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "box",
+     "text": "جزئیات محدود",
+     "sub": "متن کامل در دسترس نیست",
+     "icon": "lock",
+     "at": "جزئیات"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "رسوایی"
+    }
+   ]
+  }
+ ]
+}
