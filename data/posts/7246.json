@@ -16,6 +16,20 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "OpenAI adds belated merry update to math repository",
+   "short": "OpenAI updates math repository with merry content",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "137181a856a7"
+  },
+  "speech": {
+   "v": 1,
+   "src": "85bf61b18795",
+   "added": 3
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -50,19 +64,5 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-27T08:39:29+00:00",
- "ai": {
-  "en": {
-   "title": "OpenAI adds belated merry update to math repository",
-   "short": "OpenAI updates math repository with merry content",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "137181a856a7"
-  },
-  "speech": {
-   "v": 1,
-   "src": "85bf61b18795",
-   "added": 3
-  }
- }
+ "updated": "2026-12-27T14:59:57+00:00"
 }

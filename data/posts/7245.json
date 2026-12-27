@@ -18,54 +18,6 @@
   "text": "رفیق، یه کاربر تو ایکس با عکس یه کوآلای متعجب خبر داده که OpenAI با هشت‌تا مقاله جدید، ادعا کرده نسخه کامل حدس ریاضی «بیرچ و سوینرتون-دایر» و فرمول «ضریب اصلی» اون رو (که به گفته پست، ریاضی‌دونا تا هفته پیش حل‌نشده می‌دونستنش) به دست آورده. این پست به پیام دیگه‌ای درباره آپدیت مخزن ریاضی این شرکت هم اشاره می‌کنه، ولی محتوای صفحه گیت‌هاب در دسترس نبود تا جزئیات این ادعا رو ببینیم.",
   "date": "2026-12-27T08:10:46+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/ns123abc/status/2137092145815113826",
-   "domain": "x.com",
-   "author": {
-    "name": "NIK",
-    "handle": "ns123abc",
-    "avatar": "https://pbs.twimg.com/profile_images/2048822563821035520/7nxCFEnk_200x200.jpg"
-   },
-   "text": "OpenAI just dropped the FULL (strong) Birch and Swinnerton-Dyer conjecture\n\nLast week mathematicians:\n\"Cool, you only proved the rank part over ℚ. The leading coefficient formula is still completely open.\"\n\nToday OpenAI:\nDrops 8 new papers claiming the exact leading coefficient for EVERY abelian variety over any number field",
-   "date": 1798357447,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Hah44hfWkAA8_0a.jpg?name=orig",
-     "ratio": 1.3333
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Dan Roberts",
-     "handle": "danintheory",
-     "avatar": "https://pbs.twimg.com/profile_images/450003768709353472/Nod6R8y0_200x200.jpeg"
-    },
-    "text": "We made a (belated) merry update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-25-2026",
-    "date": 1798355447,
-    "media": [],
-    "links": [
-     "https://github.com/openai/math/blob/main/history.md#december-25-2026"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "یه کاربر تو ایکس با عکس یه کوآلای متعجب خبر داده که OpenAI با هشت‌تا مقاله جدید، ادعا کرده نسخه کامل حدس ریاضی «بیرچ و سوینرتون-دایر» و فرمول «ضریب اصلی» اون رو (که به گفته پست، ریاضی‌دونا تا هفته پیش حل‌نشده می‌دونستنش) به دست آورده",
-  "source_title": "OpenAI just dropped the FULL (strong) Birch and Swinnerton-Dyer conjecture",
-  "body": [
-   "یه کاربر تو ایکس با عکس یه کوآلای متعجب خبر داده که OpenAI با هشت‌تا مقاله جدید، ادعا کرده نسخه کامل حدس ریاضی «بیرچ و سوینرتون-دایر» و فرمول «ضریب اصلی» اون رو (که به گفته پست، ریاضی‌دونا تا هفته پیش حل‌نشده می‌دونستنش) به دست آورده. این پست به پیام دیگه‌ای درباره آپدیت مخزن ریاضی این شرکت هم اشاره می‌کنه، ولی محتوای صفحه گیت‌هاب در دسترس نبود تا جزئیات این ادعا رو ببینیم."
-  ],
-  "why": null,
-  "tags": [
-   "اوپن‌ای‌آی",
-   "علم"
-  ]
- },
- "updated": "2026-12-27T08:13:32+00:00",
  "ai": {
   "title": "اوپن‌ای‌آی ادعا کرد حدس بیرچ و سوینرتون-دایر را حل کرده",
   "short": "اوپن‌ای‌آی حدس ریاضی را حل کرد",
@@ -130,5 +82,53 @@
    "v": 2,
    "src": "12c4193c2f18"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ns123abc/status/2137092145815113826",
+   "domain": "x.com",
+   "author": {
+    "name": "NIK",
+    "handle": "ns123abc",
+    "avatar": "https://pbs.twimg.com/profile_images/2048822563821035520/7nxCFEnk_200x200.jpg"
+   },
+   "text": "OpenAI just dropped the FULL (strong) Birch and Swinnerton-Dyer conjecture\n\nLast week mathematicians:\n\"Cool, you only proved the rank part over ℚ. The leading coefficient formula is still completely open.\"\n\nToday OpenAI:\nDrops 8 new papers claiming the exact leading coefficient for EVERY abelian variety over any number field",
+   "date": 1798357447,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Hah44hfWkAA8_0a.jpg?name=orig",
+     "ratio": 1.3333
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Dan Roberts",
+     "handle": "danintheory",
+     "avatar": "https://pbs.twimg.com/profile_images/450003768709353472/Nod6R8y0_200x200.jpeg"
+    },
+    "text": "We made a (belated) merry update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-25-2026",
+    "date": 1798355447,
+    "media": [],
+    "links": [
+     "https://github.com/openai/math/blob/main/history.md#december-25-2026"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "یه کاربر تو ایکس با عکس یه کوآلای متعجب خبر داده که OpenAI با هشت‌تا مقاله جدید، ادعا کرده نسخه کامل حدس ریاضی «بیرچ و سوینرتون-دایر» و فرمول «ضریب اصلی» اون رو (که به گفته پست، ریاضی‌دونا تا هفته پیش حل‌نشده می‌دونستنش) به دست آورده",
+  "source_title": "OpenAI just dropped the FULL (strong) Birch and Swinnerton-Dyer conjecture",
+  "body": [
+   "یه کاربر تو ایکس با عکس یه کوآلای متعجب خبر داده که OpenAI با هشت‌تا مقاله جدید، ادعا کرده نسخه کامل حدس ریاضی «بیرچ و سوینرتون-دایر» و فرمول «ضریب اصلی» اون رو (که به گفته پست، ریاضی‌دونا تا هفته پیش حل‌نشده می‌دونستنش) به دست آورده. این پست به پیام دیگه‌ای درباره آپدیت مخزن ریاضی این شرکت هم اشاره می‌کنه، ولی محتوای صفحه گیت‌هاب در دسترس نبود تا جزئیات این ادعا رو ببینیم."
+  ],
+  "why": null,
+  "tags": [
+   "اوپن‌ای‌آی",
+   "علم"
+  ]
+ },
+ "updated": "2026-12-27T14:59:57+00:00"
 }

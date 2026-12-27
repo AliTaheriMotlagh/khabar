@@ -18,45 +18,6 @@
   "text": "رفیق، بر اساس پستی از حساب superalesha و تصاویر متن طرح «TRACE Act»، دو نماینده‌ی دو حزب در مجلس نمایندگان آمریکا ۹ دسامبر پیش‌نویس قانونی رو به کمیته فرستادن. طبق متن تصاویر و توضیحات پست، در صورت تصویب، پلتفرم‌ها برای دانلود مدل‌های هوش مصنوعیِ کشورهایی مثل چین و ایران (از جمله DeepSeek و Qwen) یا نسخه‌های تغییریافته‌شون، باید اسم، ایمیل، شماره و آی‌پی کاربر رو ثبت کنن و از آپلودکننده‌ها مدرک شناسایی بگیرن. نویسنده‌ی پست هم انتقاد کرده که این کار دانلود مدل رو شبیه افتتاح حساب بانکی می‌کنه و به نفع مدل‌های بسته‌ی آمریکاییه.",
   "date": "2026-12-27T12:07:11+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/superalesha/status/2137018234260144586",
-   "domain": "x.com",
-   "author": {
-    "name": "Alexey Fateev",
-    "handle": "superalesha",
-    "avatar": "https://pbs.twimg.com/profile_images/2074424168179769344/pBJWRZvX_200x200.jpg"
-   },
-   "text": "A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.\n\nLook at the actual text of H.R. 11301 (the TRACE Act) and the buried definitions are insanely crazy compared to the headlines.\n\nOn Dec 9, Democrats and Republicans introduced a bill (led by Gottheimer and Moolenaar) that is now in the House committee process.\n\nAny company which hosts models from foreign entities of concern (China, Russia, Iran or North Korea: DeepSeek, Qwen, Kimi, GLM) on any website/open source repository Americans use (Hugging Face, GitHub) would be required to collect the name, country, affiliation, verified email and phone number of anyone who downloads them through a web interface, command line or API.\n\nThey would store your date, time, IP address and which model ID you downloaded for up to 2 years after you last accessed your account, and that data can be subpoenaed by the government.\n\nAnyone who uploads a model would have to submit a GOVERNMENT ID (for individuals) or verify the identities of all beneficial owners (for organizations).\n\nThe kicker is in the definition of \"derived from\" which includes QUANTIZING, fine-tuning, distilling and merging models. So if you upload a GGUF quantized version of Qwen or DeepSeek to Hugging Face, it's considered derived from that model and you need a government ID. This also covers tools which strip safety training out of those models.\n\nThe Secretary of Commerce gets the ability to set parameter cutoffs for what counts as a covered model (or designate specific models) at any time.\n\nViolations carry fines up to $50,000 per violation for platforms and $10,000 for knowingly providing false information.\n\nIt's basically a national ID system for AI downloads for anyone within US reach. But weights are just files. Hackers can grab a torrent or use an overseas mirror in seconds without any KYC at all.\n\nThis is essentially a pure compliance moat around closed US API models and nothing else.",
-   "date": 1798339825,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Hag2wD6aYAIgba1.jpg?name=orig",
-     "ratio": 1.6236
-    },
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Hag2wc5bkAADGQn.jpg?name=orig",
-     "ratio": 1.25
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "بر اساس پستی از حساب superalesha و تصاویر متن طرح «TRACE Act»، دو نماینده‌ی دو حزب در مجلس نمایندگان آمریکا ۹ دسامبر پیش‌نویس قانونی رو به کمیته فرستادن",
-  "source_title": "A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.",
-  "body": [
-   "بر اساس پستی از حساب superalesha و تصاویر متن طرح «TRACE Act»، دو نماینده‌ی دو حزب در مجلس نمایندگان آمریکا ۹ دسامبر پیش‌نویس قانونی رو به کمیته فرستادن. طبق متن تصاویر و توضیحات پست، در صورت تصویب، پلتفرم‌ها برای دانلود مدل‌های هوش مصنوعیِ کشورهایی مثل چین و ایران (از جمله DeepSeek و Qwen) یا نسخه‌های تغییریافته‌شون، باید اسم، ایمیل، شماره و آی‌پی کاربر رو ثبت کنن و از آپلودکننده‌ها مدرک شناسایی بگیرن. نویسنده‌ی پست هم انتقاد کرده که این کار دانلود مدل رو شبیه افتتاح حساب بانکی می‌کنه و به نفع مدل‌های بسته‌ی آمریکاییه."
-  ],
-  "why": null,
-  "tags": [
-   "چین"
-  ]
- },
- "updated": "2026-12-27T12:09:48+00:00",
  "ai": {
   "title": "قانون TRACE Act: دانلود مدل‌های چینی مثل DeepSeek و Qwen را سخت می‌کند",
   "short": "قانون TRACE Act",
@@ -145,5 +106,44 @@
    "v": 2,
    "src": "01f769b46431"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/superalesha/status/2137018234260144586",
+   "domain": "x.com",
+   "author": {
+    "name": "Alexey Fateev",
+    "handle": "superalesha",
+    "avatar": "https://pbs.twimg.com/profile_images/2074424168179769344/pBJWRZvX_200x200.jpg"
+   },
+   "text": "A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.\n\nLook at the actual text of H.R. 11301 (the TRACE Act) and the buried definitions are insanely crazy compared to the headlines.\n\nOn Dec 9, Democrats and Republicans introduced a bill (led by Gottheimer and Moolenaar) that is now in the House committee process.\n\nAny company which hosts models from foreign entities of concern (China, Russia, Iran or North Korea: DeepSeek, Qwen, Kimi, GLM) on any website/open source repository Americans use (Hugging Face, GitHub) would be required to collect the name, country, affiliation, verified email and phone number of anyone who downloads them through a web interface, command line or API.\n\nThey would store your date, time, IP address and which model ID you downloaded for up to 2 years after you last accessed your account, and that data can be subpoenaed by the government.\n\nAnyone who uploads a model would have to submit a GOVERNMENT ID (for individuals) or verify the identities of all beneficial owners (for organizations).\n\nThe kicker is in the definition of \"derived from\" which includes QUANTIZING, fine-tuning, distilling and merging models. So if you upload a GGUF quantized version of Qwen or DeepSeek to Hugging Face, it's considered derived from that model and you need a government ID. This also covers tools which strip safety training out of those models.\n\nThe Secretary of Commerce gets the ability to set parameter cutoffs for what counts as a covered model (or designate specific models) at any time.\n\nViolations carry fines up to $50,000 per violation for platforms and $10,000 for knowingly providing false information.\n\nIt's basically a national ID system for AI downloads for anyone within US reach. But weights are just files. Hackers can grab a torrent or use an overseas mirror in seconds without any KYC at all.\n\nThis is essentially a pure compliance moat around closed US API models and nothing else.",
+   "date": 1798339825,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Hag2wD6aYAIgba1.jpg?name=orig",
+     "ratio": 1.6236
+    },
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Hag2wc5bkAADGQn.jpg?name=orig",
+     "ratio": 1.25
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "بر اساس پستی از حساب superalesha و تصاویر متن طرح «TRACE Act»، دو نماینده‌ی دو حزب در مجلس نمایندگان آمریکا ۹ دسامبر پیش‌نویس قانونی رو به کمیته فرستادن",
+  "source_title": "A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.",
+  "body": [
+   "بر اساس پستی از حساب superalesha و تصاویر متن طرح «TRACE Act»، دو نماینده‌ی دو حزب در مجلس نمایندگان آمریکا ۹ دسامبر پیش‌نویس قانونی رو به کمیته فرستادن. طبق متن تصاویر و توضیحات پست، در صورت تصویب، پلتفرم‌ها برای دانلود مدل‌های هوش مصنوعیِ کشورهایی مثل چین و ایران (از جمله DeepSeek و Qwen) یا نسخه‌های تغییریافته‌شون، باید اسم، ایمیل، شماره و آی‌پی کاربر رو ثبت کنن و از آپلودکننده‌ها مدرک شناسایی بگیرن. نویسنده‌ی پست هم انتقاد کرده که این کار دانلود مدل رو شبیه افتتاح حساب بانکی می‌کنه و به نفع مدل‌های بسته‌ی آمریکاییه."
+  ],
+  "why": null,
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-27T14:59:57+00:00"
 }
