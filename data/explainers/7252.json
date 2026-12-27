@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "src": "29f311b3714c",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "هکرها",
+     "tone": "accent",
+     "at": "هکرها"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "ابزار حمله",
+     "icon": "robot"
+    },
+    {
+     "kind": "stamp",
+     "text": "۵۰ شرکت",
+     "tone": "bad",
+     "at": "۵۰"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "کمک به هکرها",
+     "icon": "robot"
+    },
+    {
+     "kind": "box",
+     "text": "تغییر کدها",
+     "sub": "سوءاستفاده از ضعف",
+     "icon": "code",
+     "tone": "bad",
+     "at": "کدها"
+    },
+    {
+     "kind": "box",
+     "text": "انتقال پول",
+     "sub": "به بانک‌ها",
+     "icon": "money",
+     "tone": "bad",
+     "at": "پول"
+    },
+    {
+     "kind": "box",
+     "text": "هشدار نظارتی",
+     "sub": "محکم‌تر کردن امنیت",
+     "icon": "lock",
+     "tone": "ok",
+     "at": "هشدار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "فرستادن"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کنن"
+    }
+   ]
+  }
+ ]
+}
