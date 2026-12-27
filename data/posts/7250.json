@@ -51,5 +51,23 @@
    "تراشه"
   ]
  },
- "updated": "2026-12-27T14:59:57+00:00"
+ "updated": "2026-12-27T14:59:57+00:00",
+ "ai": {
+  "title": "دانشگاه پکن سیستم ESPA را معرفی کرد: اجرای مدل ۱.۶ تریلیونی روی لپ‌تاپ با گرافیک ۲۴ گیگ",
+  "short": "اجرای مدل ۱.۶ تریلیونی روی لپ‌تاپ",
+  "topics": [
+   "تراشه"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5acbfedb3390",
+  "en": {
+   "title": "Peking University paper shows 24 GB laptop GPU runs 1.6T-parameter model",
+   "short": "24 GB laptop GPU runs 1.6T-parameter model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "273615893165"
+  }
+ }
 }

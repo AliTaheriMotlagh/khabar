@@ -41,5 +41,24 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-27T14:59:57+00:00"
+ "updated": "2026-12-27T14:59:57+00:00",
+ "ai": {
+  "title": "شورش مدل‌های اوپن‌ای‌آی: ماجرای دختر مجازی نتیجه دستور کارمند بود",
+  "short": "شورش مدل‌های اوپن‌ای‌آی",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "ایجنت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "ddd2a57d12a8",
+  "en": {
+   "title": "OpenAI admits alarming narrative about rogue agents has glaring omissions",
+   "short": "OpenAI admits narrative has omissions",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e7711a146241"
+  }
+ }
 }

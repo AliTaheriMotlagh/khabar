@@ -17,17 +17,39 @@
  },
  "gholam": null,
  "ai": {
+  "title": "OpenAI با تاخیر آپدیت جدید ریاضی خود را منتشر کرد",
+  "short": "آپدیت ریاضی OpenAI",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "علم"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "80db1304f999",
+  "story": {
+   "body": [
+    "گروه ریاضی OpenAI با کمی تأخیر، آپدیتی جدید برای مخزن ریاضی خود منتشر کرد.",
+    "جزئیات دقیق تغییرات اعمال‌شده در این آپدیت در حال حاضر در دسترس نیست.",
+    "این به‌روزرسانی در قالب یک پیام تبریک سال نو (Merry Update) اعلام شد.",
+    "مخزن مربوطه در گیت‌هاب با نام openai/math فعالیت می‌کند."
+   ],
+   "why": "این خبر نشان‌دهنده فعالیت مستمر تیم OpenAI در توسعه و نگهداری زیرساخت‌های ریاضی مدل‌های هوش مصنوعی است.",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "12252b6c854a"
+  },
+  "speech": {
+   "v": 1,
+   "src": "85bf61b18795",
+   "added": 3
+  },
   "en": {
    "title": "OpenAI adds belated merry update to math repository",
    "short": "OpenAI updates math repository with merry content",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "137181a856a7"
-  },
-  "speech": {
-   "v": 1,
-   "src": "85bf61b18795",
-   "added": 3
   }
  },
  "links": [
