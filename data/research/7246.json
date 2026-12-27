@@ -1,0 +1,34 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI commits $5 million to Simons Foundation to review AI-generated math",
+   "site": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/openai-adds-six-papers-math-repository/",
+   "date": "2026-12-04T17:38:00+00:00"
+  },
+  {
+   "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and abc Proofs",
+   "site": "Unite.AI",
+   "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+   "date": "2026-12-12T13:22:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [
+  {
+   "name": "openai/math",
+   "url": "https://github.com/openai/math",
+   "desc": "",
+   "stars": 22098,
+   "lang": "Lean",
+   "license": "Apache-2.0"
+  }
+ ],
+ "models": [],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-27T08:44:15+00:00",
+ "q": "OpenAI adds belated merry update to math repository",
+ "errors": []
+}
