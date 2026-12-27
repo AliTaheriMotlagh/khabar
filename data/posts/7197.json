@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Shantanu Acharya (@imSAcharya)",
   "description": "We're releasing NVIDIA-Nemotron-Labs-Dory2.0-4B, a looped language model whose accuracy improves with inference compute, allowing a single checkpoint to serve multiple compute budgets. By increasing the loop count, this 4B model competes with models up to…",
-  "image": "https://cdn4.telesco.pe/file/YPZTceqp0S7PElgB7DMxYuYXEK9GBfO-2kSxXdsmXNb3ouBP5WKKm-DLAClA1yjfctqwVJkeZnHTuRRm_qAsuSC_QY2ymcjvA-tyxtRvUl0As_j5-DbAF8VfXsuLtuDZIcgITEn-q1ipwsuOxudgDlvXx_4NI0m1Y0tYp1hov8uVxfMpSY07pN5Q5HbECYJh-qfX69c4FlYIBrm6GiuX8naGnmZBBl7yEApPImlrLtjm1T3dI8VvX6xdovJZVoctyNdQLZ1r7L0GCAYBxUidLxtx3rIts5WbMy5q9JtYl4BkGPwJlXoTJNzteB3dP6v24IngCXZt2MsfxNH9gIwgqQ.jpg"
+  "image": "https://cdn4.telesco.pe/file/t50ZFDO0uFdVOD6CmvGlZFShBhcC-6_qgGS4YESIVETytFfttwNZus-_aM1GmCfjnHs8FOCSDLBiq4xLi8zeEJlgLCBzMxWSVPQV4T0qETdyhJGK-JrjXNLP0s7ErNqKYZz-KmyCMVEmAVwm8Lu748VVkRwb2LiHTqYqiJiwTI0LVVYJhpIYhqJUTEwm--CdbrN7Wq7lXy5Dg4PeJLIkcD24MQN2IaXjKTH2fSqnI8UY1Q50aBXy9RbyhG1o2E9iH5wPKR0zPX9VdZMDkGW7Afg-vb2r1XKionedLuMWWn7YuXmLmbNKATVE8fBOIG0qyOL6Hyvw0O6qD9TKYFx6Uw.jpg"
  },
  "gholam": {
   "text": "رفیق، خبر انتشار مدل زبانی جدید NVIDIA-Nemotron-Labs-Dory2.0-4B اومده که با ۴ میلیارد پارامتر یه ترفند جالب داره؛ مثل شاگردی که قبل تحویل برگه چند بار جواب‌هاش رو مرور می‌کنه، با بیشتر کردن دور محاسبه موقع پاسخ دادن دقتش بالا می‌ره و با یه مدل واحد می‌شه برای بودجه‌های پردازشی مختلف ازش کار کشید. طبق نمودارهای منتشرشده، تو حالت ۴ دور روی میانگین ۱۳ آزمون با مدل‌های تا ۹ برابر بزرگ‌تر (مثل Qwen3.6 35B) رقابت کرده و تو تست‌های ریاضیِ این جدول اول شده، هرچند تو بخش‌های دانش و کدنویسی هنوز پایین‌تر از اون‌هاست. 💡",
@@ -134,5 +134,5 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-26T18:27:03+00:00"
+ "updated": "2026-12-27T01:43:14+00:00"
 }

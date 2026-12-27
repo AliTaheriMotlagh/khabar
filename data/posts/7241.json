@@ -19,35 +19,6 @@
   "text": "رفیق، نویسنده این پست که روی پروژه سابی (Sabi) کار می‌کنه، نوشته مجله آتلانتیک توی گزارشی به مدل BrainLLM و کلاه رابط مغز و کامپیوتر اونا اشاره کرده. به گفته او، به جای مهار کردن هوش مصنوعی، دنبال اتصال عمیقش با آدما هستن؛ یه چیزی شبیه همکاری دو نیم‌کره مغز، تا یک مدل امن با افکار و رفتار هر فرد همراه و همگام بشه. البته متن مقاله آتلانتیک و صفحه سایتشون در دسترس نیست تا جزئیات بیشتری بدونیم. 🧠",
   "date": "2026-12-26T18:45:46+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/rahulchhabra07/status/2136885838772596836",
-   "domain": "x.com",
-   "author": {
-    "name": "Rahul Chhabra",
-    "handle": "rahulchhabra07",
-    "avatar": "https://pbs.twimg.com/profile_images/2031588558042021888/tT-3RFvB_200x200.jpg"
-   },
-   "text": "The Atlantic wrote a piece on multiple approaches to Coevolution of human and machine intelligence and mentioned Sabi’s work on BrainLLM and Sabi’s BCI Cap.\n\nHuman/AI Coevolution is a very sensitive and nuanced theme, and Sabi has been talking about a very specific vision here. \n\nWe have argued for “alignment by coupling” vs “alignment by control”. We don’t want human disempowerment by a smarter successor. AI could be orders of magnitude smarter than humans in a few years and this problem is particularly urgent.\n\nWe are inspired by the biological alignment between the two hemispheres of a human brain, which share the same body, same fate, and have a high bandwidth link for communication and reward sharing. \n\nThis has inspired our work on BrainLLM: a powerful AI model that is deeply coupled with an individual, understands your thoughts, evolves with your actions and preferences, and runs in private and secure environment. \n\nLink to Atlantic piece: \nhttps://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/\n\nMore on @sabi’s BrainLLM: https://mind.sabi.com/about",
-   "date": 1798308260,
-   "media": [],
-   "links": [
-    "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-    "https://mind.sabi.com/about"
-   ]
-  }
- ],
- "article": {
-  "title": "نویسنده این پست که روی پروژه سابی (Sabi) کار می‌کنه، نوشته مجله آتلانتیک توی گزارشی به مدل BrainLLM و کلاه رابط مغز و کامپیوتر اونا اشاره کرده",
-  "source_title": "The Atlantic wrote a piece on multiple approaches to Coevolution of human and machine intelligence and mentioned Sabi’s work on BrainLLM…",
-  "body": [
-   "نویسنده این پست که روی پروژه سابی (Sabi) کار می‌کنه، نوشته مجله آتلانتیک توی گزارشی به مدل BrainLLM و کلاه رابط مغز و کامپیوتر اونا اشاره کرده. به گفته او، به جای مهار کردن هوش مصنوعی، دنبال اتصال عمیقش با آدما هستن؛ یه چیزی شبیه همکاری دو نیم‌کره مغز، تا یک مدل امن با افکار و رفتار هر فرد همراه و همگام بشه. البته متن مقاله آتلانتیک و صفحه سایتشون در دسترس نیست تا جزئیات بیشتری بدونیم. 🧠"
-  ],
-  "why": null,
-  "tags": []
- },
- "updated": "2026-12-26T18:48:25+00:00",
  "ai": {
   "title": "پروژه Sabi: مدل BrainLLM برای اتصال عمیق هوش مصنوعی به مغز انسان",
   "short": "مدل BrainLLM و Sabi",
@@ -124,5 +95,34 @@
    "src": "d485b7d7ef24",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rahulchhabra07/status/2136885838772596836",
+   "domain": "x.com",
+   "author": {
+    "name": "Rahul Chhabra",
+    "handle": "rahulchhabra07",
+    "avatar": "https://pbs.twimg.com/profile_images/2031588558042021888/tT-3RFvB_200x200.jpg"
+   },
+   "text": "The Atlantic wrote a piece on multiple approaches to Coevolution of human and machine intelligence and mentioned Sabi’s work on BrainLLM and Sabi’s BCI Cap.\n\nHuman/AI Coevolution is a very sensitive and nuanced theme, and Sabi has been talking about a very specific vision here. \n\nWe have argued for “alignment by coupling” vs “alignment by control”. We don’t want human disempowerment by a smarter successor. AI could be orders of magnitude smarter than humans in a few years and this problem is particularly urgent.\n\nWe are inspired by the biological alignment between the two hemispheres of a human brain, which share the same body, same fate, and have a high bandwidth link for communication and reward sharing. \n\nThis has inspired our work on BrainLLM: a powerful AI model that is deeply coupled with an individual, understands your thoughts, evolves with your actions and preferences, and runs in private and secure environment. \n\nLink to Atlantic piece: \nhttps://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/\n\nMore on @sabi’s BrainLLM: https://mind.sabi.com/about",
+   "date": 1798308260,
+   "media": [],
+   "links": [
+    "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+    "https://mind.sabi.com/about"
+   ]
+  }
+ ],
+ "article": {
+  "title": "نویسنده این پست که روی پروژه سابی (Sabi) کار می‌کنه، نوشته مجله آتلانتیک توی گزارشی به مدل BrainLLM و کلاه رابط مغز و کامپیوتر اونا اشاره کرده",
+  "source_title": "The Atlantic wrote a piece on multiple approaches to Coevolution of human and machine intelligence and mentioned Sabi’s work on BrainLLM…",
+  "body": [
+   "نویسنده این پست که روی پروژه سابی (Sabi) کار می‌کنه، نوشته مجله آتلانتیک توی گزارشی به مدل BrainLLM و کلاه رابط مغز و کامپیوتر اونا اشاره کرده. به گفته او، به جای مهار کردن هوش مصنوعی، دنبال اتصال عمیقش با آدما هستن؛ یه چیزی شبیه همکاری دو نیم‌کره مغز، تا یک مدل امن با افکار و رفتار هر فرد همراه و همگام بشه. البته متن مقاله آتلانتیک و صفحه سایتشون در دسترس نیست تا جزئیات بیشتری بدونیم. 🧠"
+  ],
+  "why": null,
+  "tags": []
+ },
+ "updated": "2026-12-27T01:43:14+00:00"
 }
