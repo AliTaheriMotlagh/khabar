@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "d0926815e688",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "۱۷ مدل یکسان",
+     "tone": "accent",
+     "at": "۱۷"
+    },
+    {
+     "kind": "box",
+     "text": "داده‌های مشترک",
+     "icon": "data",
+     "tone": "bad",
+     "at": "مشترک"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "2",
+     "at": "پست"
+    },
+    {
+     "kind": "box",
+     "text": "آشپز و دستورپخت",
+     "sub": "تکراری",
+     "icon": "code",
+     "tone": "bad",
+     "at": "آشپز"
+    },
+    {
+     "kind": "chip",
+     "text": "۱۷ بار",
+     "tone": "bad",
+     "at": "۱۷"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "دستورپخت"
+    }
+   ]
+  }
+ ]
+}

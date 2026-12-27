@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "کلاد اپوس",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلود (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلود در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-27T06:16:42+00:00",
+ "q": "Ali warns of 17 identical language models trained on same internet",
+ "errors": [],
+ "brief": {
+  "background": "شرکت آنتروپیک مدل‌های زبانی بزرگی به نام کلود را توسعه داده که در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد.",
+  "questions": [
+   {
+    "q": "آیا تمرکز بر داده‌های مشترک واقعاً باعث همگن شدن خروجی مدل‌ها می‌شود؟",
+    "search": "shared training data homogenization language models"
+   },
+   {
+    "q": "چگونه می‌توان تنوع خلاقانه را در مدل‌هایی که روی داده‌های مشابه آموزش دیده‌اند حفظ کرد؟",
+    "search": "maintaining creativity diversity in similar LLMs"
+   },
+   {
+    "q": "آیا راهکاری برای آموزش مدل‌ها با داده‌های منحصر‌به‌فرد وجود دارد؟",
+    "search": "unique datasets for training diverse LLMs"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e33cbd54739a"
+ }
+}
