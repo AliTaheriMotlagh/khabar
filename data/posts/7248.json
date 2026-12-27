@@ -56,5 +56,22 @@
    "چین"
   ]
  },
- "updated": "2026-12-27T12:09:48+00:00"
+ "updated": "2026-12-27T12:09:48+00:00",
+ "ai": {
+  "title": "قانون TRACE Act: دانلود مدل‌های چینی مثل DeepSeek و Qwen را سخت می‌کند",
+  "short": "قانون TRACE Act",
+  "topics": [
+   "چین"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "50c6901bc059",
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "cbe7ad3d11d0"
+  }
+ }
 }
