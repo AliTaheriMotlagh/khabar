@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "src": "ed953cd3f205",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۹ دسامبر",
+     "sub": "۴۸ بررسی موفق",
+     "icon": "doc",
+     "at": "۱۹"
+    },
+    {
+     "kind": "box",
+     "text": "۲۵ دسامبر",
+     "sub": "ادعای تازه",
+     "icon": "code",
+     "tone": "accent",
+     "at": "۲۵"
+    },
+    {
+     "kind": "box",
+     "text": "تایید مستقل",
+     "sub": "هنوز نیومده",
+     "tone": "bad",
+     "at": "تایید"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تازه"
+    },
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "نیومده"
+    }
+   ]
+  }
+ ]
+}
