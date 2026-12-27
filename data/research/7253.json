@@ -1,0 +1,53 @@
+{
+ "coverage": [
+  {
+   "title": "Hexagon Is Putting 1,000 Humanoid Robots In Schaeffler Factories. This Is Not A Copy-Paste Process",
+   "site": "Forbes",
+   "url": "https://www.forbes.com/sites/johnkoetsier/2026/10/09/hexagon-is-putting-1000-humanoid-robots-in-schaeffler-factories-this-is-not-a-copy-paste-process/",
+   "date": "2026-10-09T15:53:00+00:00"
+  },
+  {
+   "title": "Humanoid Robots in 2027: Tesla, Figure AI, and Agility Race to Deploy",
+   "site": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-humanoid-robots-2027-real-world-deployment/",
+   "date": "2026-10-28T13:44:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "مک‌کینزی",
+   "lang": "fa",
+   "title": "مکینزی اند کامپنی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%DA%A9%DB%8C%D9%86%D8%B2%DB%8C_%D8%A7%D9%86%D8%AF_%DA%A9%D8%A7%D9%85%D9%BE%D9%86%DB%8C",
+   "text": "مکینزی اند کامپنی (انگلیسی: McKinsey & Company) معتبرترین شرکت مشاور مدیریت جهانی است. این شرکت آمریکایی به منظور ارزیابی تصمیمات مدیریتی در بخش‌های دولتی و خصوصی تحلیل‌های کیفی و کمی انجام می‌دهد و در این میان ۸۰٪ از ابرشرکت‌های جهان و فهرست گسترده‌ای از دولت‌ها و سازمان‌های ناسودبر را در زمره مشتریان خود دارند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-27T19:31:20+00:00",
+ "q": "The race to scale humanoid robots may come down to something less obvious: the",
+ "errors": [],
+ "brief": {
+  "background": "مک‌کینزی اند کامپنی معتبرترین شرکت مشاور مدیریت جهانی است که به تحلیل تصمیمات مدیریتی در بخش‌های دولتی و خصوصی می‌پردازد و مشتریان آن شامل ۸۰٪ از ابرشرکت‌های جهان و بسیاری از دولت‌هاست.",
+  "questions": [
+   {
+    "q": "عملگرها و حسگرهای لمسی دقیقاً چه محدودیت‌های فنی یا تولیدی دارند؟",
+    "search": "humanoid robot actuators sensors supply chain bottlenecks"
+   },
+   {
+    "q": "شرکت‌های اصلی تولیدکننده این قطعات گلوگیر چه کسانی هستند؟",
+    "search": "major manufacturers of humanoid robot actuators sensors"
+   },
+   {
+    "q": "راهکارهای پیشنهادی برای رفع کمبود قطعات حرکتی در ربات‌ها چیست؟",
+    "search": "solutions for humanoid robot component shortage scaling"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "51585f43bf49"
+ }
+}

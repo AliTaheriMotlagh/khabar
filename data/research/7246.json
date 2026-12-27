@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "OpenAI commits $5 million to Simons Foundation to review AI-generated math",
-   "site": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/openai-adds-six-papers-math-repository/",
-   "date": "2026-12-04T17:38:00+00:00"
+   "title": "OpenAI’s math repo gets a belated holiday update, @danintheory says",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lN0NwVnNWZ0dIRWF1dVRmcGZoQ3VZMFc5V05Rcm15REtUTDc2MlNXR2RVWFRUT2duUGtmRkNKQlNfQQ?oc=5",
+   "date": "2026-12-27T11:02:22+00:00"
   },
   {
-   "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and abc Proofs",
-   "site": "Unite.AI",
-   "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
-   "date": "2026-12-12T13:22:00+00:00"
+   "title": "OpenAI announces the full Birch and Swinnerton-Dyer formula",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXktZUgxVUg2aFBBMWV5SkdNdWM4VzZoQ3RiNzBBcVo1cXZIMmF5MlNkR01ya3A3NE9IYmtocVptcjdGR2xuaG00ZG9lR2JXMUdiRHhfbHVOYjQ3c0E0RzUzN201Mndud1hjbFFJcGtMY1dFMzNoMWR4S3RfYUFjUEZrMXVGdkMtcVdHa3l5Vk9BVmktWGNmdklNSQ?oc=5",
+   "date": "2026-12-27T09:34:07+00:00"
   }
  ],
  "discuss": [],
@@ -20,35 +20,43 @@
    "name": "openai/math",
    "url": "https://github.com/openai/math",
    "desc": "",
-   "stars": 22098,
+   "stars": 22191,
    "lang": "Lean",
    "license": "Apache-2.0"
   }
  ],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-27T08:44:15+00:00",
+ "at": "2026-12-27T19:33:04+00:00",
  "q": "OpenAI adds belated merry update to math repository",
  "errors": [],
  "brief": {
-  "background": "تیم ریاضی OpenAI مخزنی به نام openai/math را در گیت‌هاب اداره می‌کند که برای توسعه و نگهداری زیرساخت‌های ریاضی مدل‌های هوش مصنوعی استفاده می‌شود.",
+  "background": "OpenAI یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
   "questions": [
    {
-    "q": "مخزن openai/math دقیقاً چه ابزارها و کتابخانه‌هایی را شامل می‌شود؟",
-    "search": "openai/math repository contents"
+    "q": "تغییرات دقیق ریاضی این آپدیت چه تاثیری بر عملکرد مدل دارد؟",
+    "search": "OpenAI math repository update technical details"
    },
    {
-    "q": "تأخیر در انتشار آپدیت ریاضی OpenAI چه دلایلی داشته است؟",
+    "q": "آیا این آپدیت شامل تغییرات در معماری مدل‌های زبانی است؟",
+    "search": "OpenAI math update model architecture changes"
+   },
+   {
+    "q": "چرا انتشار این آپدیت با تاخیر انجام شده است؟",
     "search": "OpenAI math update delay reason"
-   },
-   {
-    "q": "آیا آپدیت جدید ریاضی OpenAI بر عملکرد مدل‌های عمومی تأثیر گذاشته است؟",
-    "search": "OpenAI math update impact on models"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "1e421db95051"
+  "src": "72648d8e17e8"
  }
 }
