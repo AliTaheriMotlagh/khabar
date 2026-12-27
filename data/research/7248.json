@@ -1,0 +1,62 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V3.2",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+   "downloads": 13224596,
+   "likes": 1546,
+   "task": "text-generation"
+  },
+  {
+   "id": "Comfy-Org/Qwen-Image-2.1",
+   "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
+   "downloads": 11494467,
+   "likes": 1424,
+   "task": "text-to-image"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "دیپ‌سیک",
+   "lang": "fa",
+   "title": "دیپ‌سیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%BE%E2%80%8C%D8%B3%DB%8C%DA%A9",
+   "text": "دیپ‌سیک (به انگلیسی: DeepSeek)(چینی: 深度求索; پین‌یین: Shēndù Qiúsuǒ) یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد."
+  },
+  {
+   "name": "کوئن",
+   "lang": "fa",
+   "title": "کوئن",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A6%D9%86",
+   "text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-27T12:22:29+00:00",
+ "q": "A new House bill says downloading DeepSeek or Qwen should work the same as",
+ "errors": [],
+ "brief": {
+  "background": "دیپ‌سیک یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد و کوئن نیز خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود ساخته شده است.",
+  "questions": [
+   {
+    "q": "آیا این قانون TRACE Act در حال حاضر در کنگره آمریکا تصویب شده است؟",
+    "search": "TRACE Act House bill status 2026"
+   },
+   {
+    "q": "چگونه ثبت‌نام اجباری برای دانلود مدل‌های هوش مصنوعی بر توسعه‌دهندگان تأثیر می‌گذارد؟",
+    "search": "impact of KYC requirements on AI model downloads"
+   },
+   {
+    "q": "آیا مدل‌های هوش مصنوعی ایرانی نیز تحت پوشش این قانون قرار می‌گیرند؟",
+    "search": "TRACE Act coverage of Iranian AI models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "7f04a684abf1"
+ }
+}

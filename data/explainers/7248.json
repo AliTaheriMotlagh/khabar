@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "ad1047657550",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "TRACE Act",
+     "tone": "accent",
+     "at": "TRACE"
+    },
+    {
+     "kind": "box",
+     "text": "قانون جدید",
+     "sub": "مجلس آمریکا",
+     "icon": "globe"
+    },
+    {
+     "kind": "stamp",
+     "text": "سخت‌گیرانه",
+     "tone": "bad",
+     "at": "سخت"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "DeepSeek",
+     "sub": "مدل چینی",
+     "icon": "code",
+     "tone": "accent",
+     "at": "DeepSeek"
+    },
+    {
+     "kind": "box",
+     "text": "ثبت اطلاعات",
+     "sub": "اسم، ایمیل، آی‌پی",
+     "icon": "user",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "مدرک شناسایی",
+     "sub": "از آپلودکننده",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "مدرک"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "فرستادن"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ثبت"
+    }
+   ]
+  }
+ ]
+}
