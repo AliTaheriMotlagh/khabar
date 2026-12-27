@@ -65,5 +65,24 @@
    "چین"
   ]
  },
- "updated": "2026-12-27T15:29:36+00:00"
+ "updated": "2026-12-27T15:29:36+00:00",
+ "ai": {
+  "title": "هکرها با هوش مصنوعی به ۵۰ شرکت پرداخت چین حمله کردند",
+  "short": "حمله هوشمند به چین",
+  "topics": [
+   "امنیت",
+   "چین"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "34cea5dd094f",
+  "en": {
+   "title": "AI Hackers Exploit Flaws to Hit 50+ Chinese Payment Firms",
+   "short": "AI Hackers Hit 50+ Chinese Payment Firms",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8f1230ad554f"
+  }
+ }
 }
