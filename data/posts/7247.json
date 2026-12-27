@@ -66,5 +66,24 @@
    "علم"
   ]
  },
- "updated": "2026-12-27T09:28:38+00:00"
+ "updated": "2026-12-27T09:28:38+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی ادعا کرد یکی از هفت معمای یک‌میلیون‌دلاری ریاضی را حل کرده",
+  "short": "اوپن‌ای‌آی و معمای ریاضی",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "علم"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7ea8558eb704",
+  "en": {
+   "title": "OpenAI claims proof of Birch and Swinnerton-Dyer conjecture on GitHub",
+   "short": "OpenAI claims proof of major math conjecture",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "c001a6ff3b2e"
+  }
+ }
 }
