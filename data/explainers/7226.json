@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "66223e1987cc",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "GPT-Ada",
+     "tone": "accent",
+     "at": "GPT-Ada"
+    },
+    {
+     "kind": "chip",
+     "text": "شبیه‌سازی",
+     "at": "شبیه‌سازی"
+    },
+    {
+     "kind": "stamp",
+     "text": "جزئیات پنهان",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "ویدیو"
+    },
+    {
+     "kind": "box",
+     "text": "پست gdb",
+     "sub": "توضیح محدود",
+     "icon": "doc",
+     "at": "گذاشته"
+    },
+    {
+     "kind": "chip",
+     "text": "یک خط",
+     "tone": "bad",
+     "at": "خط"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "دستمونه"
+    }
+   ]
+  }
+ ]
+}
