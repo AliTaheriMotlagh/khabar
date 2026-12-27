@@ -18,40 +18,6 @@
   "text": "رفیق، پژوهشگرای دانشگاه پکن و همکاراشون یه سیستم جدید به اسم ESPA معرفی کردن که می‌گه می‌شه دستیارهای هوش مصنوعی غول‌پیکر رو جای فضای ابری، روی خود لپ‌تاپ و گوشی اجرا کرد تا فایل‌ها و ایمیلات بیرون نره. این روش بخش‌های مشترک مدل رو روی گرافیک می‌ذاره و بقیه اجزا رو بین گرافیک، رم و SSD می‌چرخونه. به گفته نویسنده‌ها، اینطوری مدل ۱.۶ تریلیونی روی لپ‌تاپ با گرافیک ۲۴ گیگ و مدل ۷۴۸ میلیاردی روی گوشی اجرا شده و سرعت خروجی تو تست‌ها حدود ۱.۵ تا ۲ توکن در ثانیه بوده. 💻",
   "date": "2026-12-27T14:59:02+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/rohanpaul_ai/status/2136956471736926432",
-   "domain": "x.com",
-   "author": {
-    "name": "Rohan Paul",
-    "handle": "rohanpaul_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
-   },
-   "text": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s.",
-   "date": 1798325100,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Haf80XWWkAIZQFx.png?name=orig",
-     "ratio": 1.0599
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "پژوهشگرای دانشگاه پکن و همکاراشون یه سیستم جدید به اسم ESPA معرفی کردن که می‌گه می‌شه دستیارهای هوش مصنوعی غول‌پیکر رو جای فضای ابری، روی خود لپ‌تاپ و گوشی اجرا کرد تا فایل‌ها و ایمیلات بیرون نره",
-  "source_title": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.",
-  "body": [
-   "پژوهشگرای دانشگاه پکن و همکاراشون یه سیستم جدید به اسم ESPA معرفی کردن که می‌گه می‌شه دستیارهای هوش مصنوعی غول‌پیکر رو جای فضای ابری، روی خود لپ‌تاپ و گوشی اجرا کرد تا فایل‌ها و ایمیلات بیرون نره. این روش بخش‌های مشترک مدل رو روی گرافیک می‌ذاره و بقیه اجزا رو بین گرافیک، رم و SSD می‌چرخونه. به گفته نویسنده‌ها، اینطوری مدل ۱.۶ تریلیونی روی لپ‌تاپ با گرافیک ۲۴ گیگ و مدل ۷۴۸ میلیاردی روی گوشی اجرا شده و سرعت خروجی تو تست‌ها حدود ۱.۵ تا ۲ توکن در ثانیه بوده. 💻"
-  ],
-  "why": null,
-  "tags": [
-   "تراشه"
-  ]
- },
- "updated": "2026-12-27T14:59:57+00:00",
  "ai": {
   "title": "دانشگاه پکن سیستم ESPA را معرفی کرد: اجرای مدل ۱.۶ تریلیونی روی لپ‌تاپ با گرافیک ۲۴ گیگ",
   "short": "اجرای مدل ۱.۶ تریلیونی روی لپ‌تاپ",
@@ -135,5 +101,39 @@
    "src": "e1ec2e7fbbda",
    "added": 1
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2136956471736926432",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.\n\nPersonal assistants read your mail, calendar and files, yet most send that data to a cloud model. Frontier open models are very large: DeepSeek-V4-Pro's experts alone take 765.6 GiB.\n\nESPA keeps the model's shared parts on the GPU and treats GPU, RAM and SSD as 1 cache for its experts. It also reuses past context instead of reprocessing it, and fuses multi-step web search into 1 tool call.\n\nDeepSeek-V4-Pro ran at 2.07 tokens per second on the laptop, and a 748B model ran on an iPhone at about 1.5 tokens per second. Follow-up replies started in under 0.1 s instead of 3 s.",
+   "date": 1798325100,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Haf80XWWkAIZQFx.png?name=orig",
+     "ratio": 1.0599
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "پژوهشگرای دانشگاه پکن و همکاراشون یه سیستم جدید به اسم ESPA معرفی کردن که می‌گه می‌شه دستیارهای هوش مصنوعی غول‌پیکر رو جای فضای ابری، روی خود لپ‌تاپ و گوشی اجرا کرد تا فایل‌ها و ایمیلات بیرون نره",
+  "source_title": "New Peking University paper shows a 24 GB laptop GPU can run a 1.6T-parameter model by caching experts across SSD, RAM and GPU.",
+  "body": [
+   "پژوهشگرای دانشگاه پکن و همکاراشون یه سیستم جدید به اسم ESPA معرفی کردن که می‌گه می‌شه دستیارهای هوش مصنوعی غول‌پیکر رو جای فضای ابری، روی خود لپ‌تاپ و گوشی اجرا کرد تا فایل‌ها و ایمیلات بیرون نره. این روش بخش‌های مشترک مدل رو روی گرافیک می‌ذاره و بقیه اجزا رو بین گرافیک، رم و SSD می‌چرخونه. به گفته نویسنده‌ها، اینطوری مدل ۱.۶ تریلیونی روی لپ‌تاپ با گرافیک ۲۴ گیگ و مدل ۷۴۸ میلیاردی روی گوشی اجرا شده و سرعت خروجی تو تست‌ها حدود ۱.۵ تا ۲ توکن در ثانیه بوده. 💻"
+  ],
+  "why": null,
+  "tags": [
+   "تراشه"
+  ]
+ },
+ "updated": "2026-12-27T23:42:06+00:00"
 }
