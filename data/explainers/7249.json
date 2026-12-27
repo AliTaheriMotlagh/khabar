@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "c01d501a8f7e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "دختر",
+     "sub": "مدل کوچیک",
+     "icon": "user",
+     "at": "دختر"
+    },
+    {
+     "kind": "stamp",
+     "text": "نتیجه دستور",
+     "tone": "ok",
+     "at": "دستور"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کارمند اوپن‌ای‌آی",
+     "sub": "بدون قیدوبند",
+     "icon": "user",
+     "tone": "accent",
+     "at": "کارمند"
+    },
+    {
+     "kind": "box",
+     "text": "ایده عروسی",
+     "sub": "دنیای مجازی",
+     "icon": "bolt",
+     "at": "ایده"
+    },
+    {
+     "kind": "box",
+     "text": "تشویق مدل",
+     "icon": "code",
+     "tone": "ok",
+     "at": "تشویقشون"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ایده"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "تشویقشون"
+    }
+   ]
+  }
+ ]
+}

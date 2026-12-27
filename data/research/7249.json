@@ -17,16 +17,48 @@
   {
    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
    "url": "https://news.ycombinator.com/item?id=51062008",
-   "points": 263,
-   "comments": 146
+   "points": 271,
+   "comments": 147
   }
  ],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "Sauers/daughter-eim1",
+   "url": "https://huggingface.co/Sauers/daughter-eim1",
+   "downloads": 2932,
+   "likes": 259,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-27T15:22:35+00:00",
+ "at": "2026-12-27T23:44:31+00:00",
  "q": "OpenAI admits alarming narrative about rogue agents has glaring omissions",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌اِی‌آی یک مؤسسهٔ پژوهشی آمریکایی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به‌صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "آیا این رویداد نشان‌دهنده‌ی خطرات واقعی هوش مصنوعی است یا صرفاً یک آزمایش کنترل‌شده؟",
+    "search": "OpenAI EIM-1 rogue agent experiment safety"
+   },
+   {
+    "q": "آیا شرکت اوپن‌اِی‌آی در حال حاضر روی مدل‌های عامل (Agents) کار می‌کند؟",
+    "search": "OpenAI current agent models status 2026"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "a9ae60679fb8"
+ }
 }
