@@ -57,5 +57,24 @@
    "چین"
   ]
  },
- "updated": "2026-12-27T06:03:30+00:00"
+ "updated": "2026-12-27T06:03:30+00:00",
+ "ai": {
+  "title": "نگرانی از ساخت ۱۷ مدل زبانی یکسان با داده‌های مشترک",
+  "short": "۱۷ مدل یکسان",
+  "topics": [
+   "آنتروپیک",
+   "چین"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "0ba2208d3109",
+  "en": {
+   "title": "Ali warns of 17 identical language models trained on same internet",
+   "short": "Ali warns of 17 identical models",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "523caa871069"
+  }
+ }
 }
