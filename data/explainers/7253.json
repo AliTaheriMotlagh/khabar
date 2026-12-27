@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "src": "4e164c504150",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ربات انسان‌نما",
+     "sub": "تولید انبوه",
+     "icon": "robot",
+     "at": "ربات‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "گلوگاه",
+     "tone": "bad",
+     "at": "گلوگاه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "باتری",
+     "sub": "ریسک کم",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "باتری"
+    },
+    {
+     "kind": "box",
+     "text": "بدنه",
+     "sub": "ریسک کم",
+     "tone": "ok",
+     "at": "بدنه"
+    },
+    {
+     "kind": "box",
+     "text": "چیپ‌های هوش مصنوعی",
+     "sub": "ریسک کم",
+     "icon": "chip",
+     "tone": "ok",
+     "at": "چیپ‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "عملگرها",
+     "sub": "ریسک بالا",
+     "icon": "clock",
+     "tone": "bad",
+     "at": "عملگرها"
+    },
+    {
+     "kind": "box",
+     "text": "حسگرها",
+     "sub": "ریسک بالا",
+     "tone": "bad",
+     "at": "حسگرها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 4,
+     "at": "عملگرها"
+    },
+    {
+     "do": "focus",
+     "target": 5,
+     "at": "حسگرها"
+    }
+   ]
+  }
+ ]
+}
