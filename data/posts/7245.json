@@ -65,5 +65,24 @@
    "علم"
   ]
  },
- "updated": "2026-12-27T08:13:32+00:00"
+ "updated": "2026-12-27T08:13:32+00:00",
+ "ai": {
+  "title": "اوپن‌ای‌آی ادعا کرد حدس بیرچ و سوینرتون-دایر را حل کرده",
+  "short": "اوپن‌ای‌آی حدس ریاضی را حل کرد",
+  "topics": [
+   "اوپن‌ای‌آی",
+   "علم"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "94d2e199c972",
+  "en": {
+   "title": "OpenAI claims to prove Birch and Swinnerton-Dyer conjecture for all abelian varieties",
+   "short": "OpenAI claims full proof of BSD conjecture",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7a07a45d1e9c"
+  }
+ }
 }
