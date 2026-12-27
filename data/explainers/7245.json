@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "src": "251b8d1fff07",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "OpenAI",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "ادعا کرد",
+     "at": "ادعا"
+    },
+    {
+     "kind": "chip",
+     "text": "حدس بیرچ",
+     "at": "حدس"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "عکس"
+    },
+    {
+     "kind": "box",
+     "text": "فرمول ضریب اصلی",
+     "sub": "حل شده",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "فرمول"
+    }
+   ]
+  }
+ ]
+}
