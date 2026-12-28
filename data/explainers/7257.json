@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "src": "30e25f0ddbd5",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "فشرده شد",
+     "tone": "ok",
+     "at": "فشرده"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳ تا از ۶",
+     "sub": "احتمالاً حل شدن",
+     "tone": "ok",
+     "at": "۳"
+    },
+    {
+     "kind": "box",
+     "text": "جایزه هزاره",
+     "sub": "معماهای ریاضی",
+     "tone": "accent",
+     "at": "هزاره"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "هزاره"
+    }
+   ]
+  }
+ ]
+}
