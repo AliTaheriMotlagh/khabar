@@ -1,0 +1,72 @@
+{
+ "id": 7262,
+ "url": "https://t.me/dlmehr/7262",
+ "date": "2026-12-28T17:15:39+00:00",
+ "text": "https://fxtwitter.com/rasbt/status/2137562319932498005?s=35\n\nغلام: رفیق، سباستین راشکا ۱۱۰ مدل زبانیِ وزن‌بازِ ۲۰۲۶ رو بررسی کرده و می‌گه سیستمِ توجهِ GQA (روش تمرکز مدل) با ۶۵.۵ درصد هنوز محبوب‌ترین انتخابه. بزرگ‌ترین مدل‌های پیشرو بیشتر دارن سراغ MLA می‌رن و روش‌های ترکیبیِ بازگشتی هم علاوه بر مدل‌های کوچیک، کم‌کم دارن بین مدل‌های رده‌بالا جا باز می‌کنن.",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "1f2ce3228cbf",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/rasbt/status/2137562319932498005?s=35",
+  "site": "FxTwitter",
+  "title": "Sebastian Raschka (@rasbt)",
+  "description": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n2. MLA: Increasingly the preferred…",
+  "image": "https://cdn4.telesco.pe/file/jRQ0YQ5BDUKkVrN9HaMdYnQbizg260nOzXWggFeR6nl5dZqJ2XheArvJk0osWtdw3eo9s8ZzWhATtiCX47oOktfxOFRGwLf9xNF5Tm2LL2SJ9IWManUpm6gULlM0sSr5OuI41UkZMFD_QHKYloMmJblvKpbtCrEVrl7Hf01l1xonICkvbzy2x0zBX8KwQr2M2Iv5id4UsZoibMfTEISIkKcfoCeJTqUGFiVTXG-ewByjg3SAlnM8eV184oZguGWH-5bVxIJzWa2n7_wyImBYc_WhaJoOT-Nrkj1RpfW7G3_YhNEQVMMetZ4Jo8Cdcmcebc--c-0zzv8q3sl7CIzKmg.jpg"
+ },
+ "gholam": {
+  "text": "سباستین راشکا تو بررسی ۱۱۰ مدل زبانی وزن‌باز می‌گه برای بخش «توجه» (تمرکز مدل روی کلمه‌ها)، هنوز روش GQA با سهم ۶۵.۵ درصد محبوب‌ترین انتخابه؛ مخصوصاً تو مدل‌های کوچیک‌تر و البته بین مدل‌های بزرگِ بازیگرای جدیدتر. در عوض مدل‌های خیلی بزرگ بیشتر دارن سمت روش MLA می‌رن که ۳۰.۹ درصد سهم داره. معماری‌های ترکیبی بازگشتی هم با سهم ۳۰.۹ درصد، هم بین مدل‌های کوچیک پرطرفدارن و هم تو مدل‌های رده‌بالا معمولاً کنار MLA دیده می‌شن. 🧠",
+  "date": "2026-12-28T17:16:38+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rasbt/status/2137562319932498005",
+   "domain": "x.com",
+   "author": {
+    "name": "Sebastian Raschka",
+    "handle": "rasbt",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_200x200.jpg"
+   },
+   "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest frontier models.\n\n3. Recurrent hybrids: Particularly popular among smaller LLMs, but also gaining traction at the frontier, where they are typically combined with MLA.",
+   "date": 1798469545,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaolhETXEAAJ5Df.jpg?name=orig",
+     "ratio": 1.25
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Sebastian Raschka",
+     "handle": "rasbt",
+     "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_200x200.jpg"
+    },
+    "text": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.)",
+    "date": 1798383891,
+    "media": [
+     {
+      "type": "image",
+      "src": "https://pbs.twimg.com/media/HajeutlWAAAz6dr.jpg?name=orig",
+      "ratio": 1.25
+     }
+    ],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "سباستین راشکا تو بررسی ۱۱۰ مدل زبانی وزن‌باز می‌گه برای بخش «توجه» (تمرکز مدل روی کلمه‌ها)، هنوز روش GQA با سهم ۶۵.۵ درصد محبوب‌ترین انتخابه",
+  "source_title": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.",
+  "body": [
+   "سباستین راشکا تو بررسی ۱۱۰ مدل زبانی وزن‌باز می‌گه برای بخش «توجه» (تمرکز مدل روی کلمه‌ها)، هنوز روش GQA با سهم ۶۵.۵ درصد محبوب‌ترین انتخابه؛ مخصوصاً تو مدل‌های کوچیک‌تر و البته بین مدل‌های بزرگِ بازیگرای جدیدتر. در عوض مدل‌های خیلی بزرگ بیشتر دارن سمت روش MLA می‌رن که ۳۰.۹ درصد سهم داره. معماری‌های ترکیبی بازگشتی هم با سهم ۳۰.۹ درصد، هم بین مدل‌های کوچیک پرطرفدارن و هم تو مدل‌های رده‌بالا معمولاً کنار MLA دیده می‌شن. 🧠"
+  ],
+  "why": null,
+  "tags": [
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-28T17:19:31+00:00"
+}
