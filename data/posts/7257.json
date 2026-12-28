@@ -51,5 +51,23 @@
    "علم"
   ]
  },
- "updated": "2026-12-28T06:20:48+00:00"
+ "updated": "2026-12-28T06:20:48+00:00",
+ "ai": {
+  "title": "هوش مصنوعی در کمتر از چهار ماه پیشرفت ۵۰ سال ریاضی را فشرده کرد",
+  "short": "هوش مصنوعی و ریاضیات",
+  "topics": [
+   "علم"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "f1c5990d02a8",
+  "en": {
+   "title": "AI potentially solves three millennium prize problems in under four months",
+   "short": "AI solves three millennium prize problems",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "00c80f2fb6ca"
+  }
+ }
 }
