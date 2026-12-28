@@ -1,0 +1,61 @@
+{
+ "id": 7260,
+ "url": "https://t.me/dlmehr/7260",
+ "date": "2026-12-28T08:59:05+00:00",
+ "text": "https://fxtwitter.com/WildVariable01/status/2137028909870858703?s=35\n\nغلام: رفیق، یه کاربر توی ایکس ادعا کرده کلود دسکتاپ روی ویندوز ماژولی به اسم Umber Finch داره که گزارش ۱۳۶ موردی از سیستم می‌سازه. به گفته اون، این بخش از سخت‌افزار و پروکسی تا فعالیت ماوس و کیبورد رو چک می‌کنه و نسخه خط فرمانش هم اطلاعات گیت رو جمع می‌کنه. 🕵️",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "ebeef613d637",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/WildVariable01/status/2137028909870858703?s=35",
+  "site": "FxTwitter · github.com",
+  "title": "野生变量 (@WildVariable01)",
+  "description": "去他妈的，Anthropic ！！！\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n以下是目前公开披露的具体采集和检查项目。\n一、地理位置与语言\n1. 系统语言\n2. 系统国家及地区设置\n3. 系统时区\n4. 系统时间同步配置（NTP）\n二、设备唯一标识\n5. Windows MachineGuid\n6. Windows SQM MachineId…",
+  "image": "https://cdn4.telesco.pe/file/uGKO6-hKLhRZUOCBLWi9rdegoDbaWUQnYexSISmjMlEjHsT8T25Ul8Iifcj0bIGVcOkl30J6oUsLM6vtbv0TnjYeJ593ZxQqkRjjXDjZUkT721D9Kc6GnqImBq_GBYAHBnOUMsrkjZOeZ4INVm3otXb2GT3LsMvpE1Hczom6I5A8Y6Fswx_izqGllarGeY0RthT0rO8ODpBJdmlQjEQJF2ikGHcEJA-VLhrpvuPu3Q8egjFxfnaCt5iLciZ3ZpToEmJPrDYzVe665m5Jc59rm2jozpQLxT5_Mcz1f9IMChMDgdh3X7prr-FUG5BOJYw17RnldpQMmEzFCPdIH2tbHQ.jpg",
+  "small": true
+ },
+ "gholam": {
+  "text": "رفیق، یه کاربر توی ایکس ادعا کرده برنامه دسکتاپ کلود یه بخش داخلی به اسم Umber Finch داره که حسابی آمار سیستم رو درمیاره. به گفته این پست، توی تست آفلاین ویندوز، این بخش ۱۵۳ استعلام گرفته و یه گزارش ۱۳۶ موردی از سخت‌افزار، شناسه‌های دستگاه، شبکه و پروکسی، وضعیت امنیت و حتی فعالیت پنج‌ثانیه‌ای موس و کیبورد ساخته. به ادعای همین پست، نسخه خط فرمان کلود هم جداگانه اطلاعاتی مثل مسیر کاری و جزئیات گیت رو جمع می‌کنه.",
+  "date": "2026-12-28T08:59:58+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/WildVariable01/status/2137028909870858703",
+   "domain": "x.com",
+   "author": {
+    "name": "野生变量",
+    "handle": "WildVariable01",
+    "avatar": "https://pbs.twimg.com/profile_images/2103815492435939328/47_vekfA_200x200.jpg"
+   },
+   "text": "去他妈的，Anthropic ！！！\n\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n\n以下是目前公开披露的具体采集和检查项目。\n\n一、地理位置与语言\n\n1. 系统语言\n2. 系统国家及地区设置\n3. 系统时区\n4. 系统时间同步配置（NTP）\n\n二、设备唯一标识\n\n5. Windows MachineGuid\n6. Windows SQM MachineId\n7. Windows 产品 ID\n8. Windows 安装日期\n9. 硬件配置文件 GUID\n10. 系统开机 ID\n11. TPM 背书公钥\n12. TPM 存储根公钥\n13. 本地持久化随机标识\n14. 硬件密钥公钥及签名\n\n三、电脑硬件信息\n\n15. CPU 型号\n16. CPU 架构\n17. CPU 核心数量\n18. CPU 修订版本\n19. CPU 拓扑结构\n20. 内存容量\n21. 显卡厂商\n22. 显卡设备 ID\n23. 显卡驱动版本\n24. 硬盘型号\n25. 用户主目录所在磁盘容量\n26. 主板信息\n27. BIOS 厂商\n28. BIOS 型号\n29. ACPI 固件信息\n30. SMBIOS 固件信息\n31. 显示器参数\n32. 音频设备信息\n\n四、网络与代理信息\n\n33. 本地网络接口\n34. 本机 IP 地址表\n35. 本地正在监听的 TCP 端口\n36. DNS 配置\n37. 系统代理设置\n38. 代理解析结果\n39. Clash 代理特征\n40. Sing-box 代理特征\n41. 系统 TLS 证书环境\n42. 是否存在非公共根证书\n43. Hosts 文件是否修改了指定域名的解析\n44. 远程桌面服务状态（RDP）\n45. SSH 服务状态\n46. Windows 域加入状态\n47. Azure AD 加入状态\n\n五、用户操作行为\n\n48. 5 秒内键盘操作次数\n49. 5 秒内鼠标操作次数\n50. 电脑开机时长\n51. 电脑空闲时长分档\n52. 当前是否锁屏\n53. 当前是否使用电池供电\n54. 当前是否为远程会话\n55. Windows 会话类型\n56. 本机用户名\n57. 管理员用户名\n58. 系统环境变量\n59. 当前用户权限\n60. 用户所属权限组\n\n六、Windows 系统及安全状态\n\n61. 操作系统版本\n62. 操作系统构建号\n63. Windows 是否激活\n64. Windows 许可状态\n65. KMS 激活相关信息\n66. Windows 开发者模式\n67. Windows Insider 状态\n68. Secure Boot 安全启动状态\n69. TPM 安全芯片状态\n70. BitLocker 磁盘加密状态\n71. Windows Defender 服务状态\n72. Defender 实时防护状态\n73. Defender 防篡改状态\n74. Defender 病毒库签名状态\n75. 第三方安全软件信息\n76. Windows 安全中心提供程序\n77. 系统代码完整性策略\n78. 系统测试签名状态\n\n七、虚拟机及云服务器环境\n\n79. VMware 特征\n80. VirtualBox 特征\n81. QEMU 特征\n82. Parallels 特征\n83. Xen 特征\n84. AWS 云服务器特征\n85. Google Cloud 云服务器特征\n86. Azure 云服务器特征\n87. Hypervisor 虚拟化标记\n88. 沙箱运行环境特征\n\n八、客户端及运行环境\n\n89. Claude 客户端版本\n90. 客户端安装渠道\n91. 客户端构建距今时长\n92. 客户端启动耗时\n93. 是否开机自启动\n94. 是否以管理员权限运行\n95. 是否开启 GPU 硬件加速\n96. 是否开启开发者工具\n97. 是否存在调试器\n98. 客户端启动命令行参数\n99. 当前进程已加载的 DLL 模块\n100. 客户端数据目录完整路径\n101. 是否使用非默认数据目录\n102. 本地安全存储方式\n103. Node.js 版本\n104. Electron 版本\n105. 是否存在代码注入特征\n106. 是否存在 Hook 工具特征\n107. 是否存在无界面运行特征\n108. 是否存在网络重定向工具特征\n109. 是否存在系统时间伪造工具特征\n\n九、Claude Code 命令行版（CLI）\n\n命令行版还有另一套数据采集逻辑。\n\n110. 设备 ID\n111. 账号 ID\n112. 会话 ID\n113. 登录邮箱（部分场景）\n114. 订阅类型\n115. 当前工作目录完整路径\n116. Shell 类型\n117. 终端类型\n118. 包管理器\n119. 进程 CPU 占用\n120. 进程内存占用\n121. Git 当前分支\n122. Git 用户名\n123. Git 改动文件\n124. Git 最近提交记录\n125. Git 当前提交信息\n126. Git 仓库地址的哈希值\n127. 自定义服务地址的域名\n128. 网关软件类型\n\nGitHub 开源项目：\n\nhttps://github.com/LiteLoaderCC/LiteloaderCC",
+   "date": 1798342370,
+   "media": [],
+   "links": [
+    "https://github.com/LiteLoaderCC/LiteloaderCC"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "domain": "github.com",
+   "title": "GitHub - LiteLoaderCC/LiteloaderCC: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+   "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ - LiteLoaderCC/LiteloaderCC",
+   "image": "https://repository-images.githubusercontent.com/1508117110/8f0b405c-66ce-4699-8bcb-243dafe2707a",
+   "site": "GitHub"
+  }
+ ],
+ "article": {
+  "title": "یه کاربر توی ایکس ادعا کرده برنامه دسکتاپ کلود یه بخش داخلی به اسم Umber Finch داره که حسابی آمار سیستم رو درمیاره",
+  "source_title": "去他妈的，Anthropic ！！！",
+  "body": [
+   "یه کاربر توی ایکس ادعا کرده برنامه دسکتاپ کلود یه بخش داخلی به اسم Umber Finch داره که حسابی آمار سیستم رو درمیاره. به گفته این پست، توی تست آفلاین ویندوز، این بخش ۱۵۳ استعلام گرفته و یه گزارش ۱۳۶ موردی از سخت‌افزار، شناسه‌های دستگاه، شبکه و پروکسی، وضعیت امنیت و حتی فعالیت پنج‌ثانیه‌ای موس و کیبورد ساخته. به ادعای همین پست، نسخه خط فرمان کلود هم جداگانه اطلاعاتی مثل مسیر کاری و جزئیات گیت رو جمع می‌کنه."
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-28T09:03:34+00:00"
+}
