@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "0e8b400e7098",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Megaspeed",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "دادستان‌های سنگاپور",
+     "sub": "متهم‌کننده",
+     "icon": "globe",
+     "at": "سنگاپور"
+    },
+    {
+     "kind": "stamp",
+     "text": "اتهام کیفری",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "figure",
+   "els": [
+    {
+     "kind": "image",
+     "text": "1",
+     "at": "نیویورک"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "مرکز رسوایی",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "chip",
+     "text": "جزئیات محدود",
+     "tone": "bad"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 2,
+     "at": "رسوایی"
+    }
+   ]
+  }
+ ]
+}
