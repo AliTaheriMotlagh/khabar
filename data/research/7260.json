@@ -1,0 +1,71 @@
+{
+ "coverage": [
+  {
+   "title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode",
+   "site": "Digital Trends",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVy1fQ0Y4dVpwRGJaM2loVmxyMmZnN2dONkVELVlrZk1SZmZvZEVZTkpvZE52YjVoclZJSkNHcEZQd0Z6TzVYUFFmcXR5UnBpMEpGazdBcmg1QU9od1NHeUZpV0doUXZfYno3TDhkZi1PN3NCai0wTGtmYzQ3ckVCdnd3Q2RnVTBJd3JZdDNrQkZUTTlkS0t0UjR6a2xSV1h4NVpBSGhCVEg3OVRTRml4ZmdBTEd4S015M1ZiSUJld1BsZS1ZWWgtT0xKRnptT2R2R0tsemxwNVJmeWt1?oc=5",
+   "date": "2026-12-28T07:12:23+00:00"
+  },
+  {
+   "title": "Anthropic says its 14-day AI “speed limit” largely worked",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pT1dqTjhkakJ6bkxTQ1lFb05BNUprMmI5UV9PeGxFMTlOaTlIa2dYejlwUEZEd3diUFhHRG1ELWU1Zw?oc=5",
+   "date": "2026-12-28T01:48:49+00:00"
+  },
+  {
+   "title": "Anthropic Accused Of Hiding Malware And Spyware On Claude Desktop After Users Discover Umber Finch Module",
+   "site": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzZsNHo4TkRaX3p1SDk1ajFuSGVZU3hCbkhHQXh5RllZRFFNRjZVZ2pDRWVaV1VKem1kYVV6UXdKUUsxeXBVeUdVYVRORUdGQmRSQWkwU1hhVmp5N3pibkR2Y0ZyZjVpZ052UVNSMFhTYkgtTU9ieUJyU3lhbzJ1SHJlZ25uMzJiT1hWbnBGSE1XRU9yeldZc3FlbVNxa3ljQVlWcUdMUU41U3ZOUmVwdkNwTDhJZW5pVUsxanhuTjFyWHlKMHJWWi1Yb24?oc=5",
+   "date": "2026-12-28T06:43:04+00:00"
+  }
+ ],
+ "discuss": [
+  {
+   "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+   "url": "https://news.ycombinator.com/item?id=51081082",
+   "points": 35,
+   "comments": 8
+  }
+ ],
+ "papers": [],
+ "repos": [
+  {
+   "name": "LiteLoaderCC/LiteloaderCC",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+   "stars": 1805,
+   "lang": "JavaScript",
+   "license": "NOASSERTION"
+  }
+ ],
+ "models": [],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-28T09:20:13+00:00",
+ "q": "去他妈的 Anthropic",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
+  "questions": [
+   {
+    "q": "آیا این ادعا درباره جمع‌آوری اطلاعات توسط بخش Umber Finch تایید شده است؟",
+    "search": "Anthropic Umber Finch data collection verified"
+   },
+   {
+    "q": "چگونه می‌توان از جمع‌آوری اطلاعات توسط کلود جلوگیری کرد؟",
+    "search": "disable Anthropic Claude Code telemetry"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "053d27b1fda5"
+ }
+}

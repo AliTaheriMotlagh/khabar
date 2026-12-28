@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "aa439d8c5034",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "بخش Umber Finch",
+     "sub": "در کلود",
+     "icon": "lock",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "ادعای جمع‌آوری",
+     "tone": "bad",
+     "at": "ادعا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۵۳ استعلام",
+     "sub": "سیستم",
+     "icon": "chart",
+     "at": "۱۵۳"
+    },
+    {
+     "kind": "box",
+     "text": "گزارش ۱۳۶ موردی",
+     "sub": "سخت‌افزار و شبکه",
+     "icon": "doc",
+     "tone": "accent",
+     "at": "۱۳۶"
+    },
+    {
+     "kind": "box",
+     "text": "فعالیت موس و کیبورد",
+     "sub": "پنج ثانیه",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "پنج‌ثانیه‌ای"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ساخته"
+    }
+   ]
+  }
+ ]
+}
