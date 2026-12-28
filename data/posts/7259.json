@@ -19,36 +19,6 @@
   "text": "رفیق، نیویورک تایمز تو یه خبر فوری نوشته دادستان‌های سنگاپور علیه شرکت «مگااسپید» (Megaspeed) اتهام کیفری مطرح کردن؛ همون شرکتی که در مرکز یه رسوایی مربوط به انویدیا قرار داره. جزئیات بیشتر از متن کامل گزارش در دسترس نبود تا ببینیم دقیقاً اتهامشون چیه.",
   "date": "2026-12-28T07:07:14+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/nytimes/status/2137439303303066102",
-   "domain": "x.com",
-   "author": {
-    "name": "The New York Times",
-    "handle": "nytimes",
-    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
-   },
-   "text": "Breaking news: Prosecutors in Singapore filed criminal charges against Megaspeed, the company at the center of a scandal involving Nvidia.\n\nhttps://nyti.ms/4uidcmB",
-   "date": 1798440216,
-   "media": [],
-   "links": [
-    "https://nyti.ms/4uidcmB"
-   ]
-  }
- ],
- "article": {
-  "title": "نیویورک تایمز تو یه خبر فوری نوشته دادستان‌های سنگاپور علیه شرکت «مگااسپید» (Megaspeed) اتهام کیفری مطرح کردن؛ همون شرکتی که در مرکز یه رسوایی مربوط به انویدیا قرار داره",
-  "source_title": "Breaking news: Prosecutors in Singapore filed criminal charges against Megaspeed, the company at the center of a scandal involving Nvidia.",
-  "body": [
-   "نیویورک تایمز تو یه خبر فوری نوشته دادستان‌های سنگاپور علیه شرکت «مگااسپید» (Megaspeed) اتهام کیفری مطرح کردن؛ همون شرکتی که در مرکز یه رسوایی مربوط به انویدیا قرار داره. جزئیات بیشتر از متن کامل گزارش در دسترس نبود تا ببینیم دقیقاً اتهامشون چیه."
-  ],
-  "why": null,
-  "tags": [
-   "انویدیا"
-  ]
- },
- "updated": "2026-12-28T07:10:40+00:00",
  "ai": {
   "title": "دادستان‌های سنگاپور شرکت مگااسپید را به خاطر رسوایی انویدیا متهم کردند",
   "short": "مگااسپید متهم شد",
@@ -118,5 +88,35 @@
    "v": 2,
    "src": "c809a2910270"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/nytimes/status/2137439303303066102",
+   "domain": "x.com",
+   "author": {
+    "name": "The New York Times",
+    "handle": "nytimes",
+    "avatar": "https://pbs.twimg.com/profile_images/1098244578472280064/gjkVMelR_200x200.png"
+   },
+   "text": "Breaking news: Prosecutors in Singapore filed criminal charges against Megaspeed, the company at the center of a scandal involving Nvidia.\n\nhttps://nyti.ms/4uidcmB",
+   "date": 1798440216,
+   "media": [],
+   "links": [
+    "https://nyti.ms/4uidcmB"
+   ]
+  }
+ ],
+ "article": {
+  "title": "نیویورک تایمز تو یه خبر فوری نوشته دادستان‌های سنگاپور علیه شرکت «مگااسپید» (Megaspeed) اتهام کیفری مطرح کردن؛ همون شرکتی که در مرکز یه رسوایی مربوط به انویدیا قرار داره",
+  "source_title": "Breaking news: Prosecutors in Singapore filed criminal charges against Megaspeed, the company at the center of a scandal involving Nvidia.",
+  "body": [
+   "نیویورک تایمز تو یه خبر فوری نوشته دادستان‌های سنگاپور علیه شرکت «مگااسپید» (Megaspeed) اتهام کیفری مطرح کردن؛ همون شرکتی که در مرکز یه رسوایی مربوط به انویدیا قرار داره. جزئیات بیشتر از متن کامل گزارش در دسترس نبود تا ببینیم دقیقاً اتهامشون چیه."
+  ],
+  "why": null,
+  "tags": [
+   "انویدیا"
+  ]
+ },
+ "updated": "2026-12-28T12:57:38+00:00"
 }
