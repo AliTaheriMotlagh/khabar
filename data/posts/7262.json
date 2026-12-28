@@ -68,5 +68,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-28T17:19:31+00:00"
+ "updated": "2026-12-28T17:19:31+00:00",
+ "ai": {
+  "title": "سباستین راشکا: GQA همچنان محبوب‌ترین انتخاب برای بخش توجه در مدل‌های وزن‌باز است",
+  "short": "GQA محبوب‌ترین توجه",
+  "topics": [
+   "متن‌باز"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "6313b7a9e7fe",
+  "en": {
+   "title": "GQA Remains Most Popular Attention Choice for Open-Weight LLMs",
+   "short": "GQA leads attention choices for open-weight LLMs",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "924c05e27b74"
+  }
+ }
 }
