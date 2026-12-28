@@ -62,5 +62,24 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-28T17:40:08+00:00"
+ "updated": "2026-12-28T17:40:08+00:00",
+ "ai": {
+  "title": "هاگینگ‌فیس تابلوی گفتگوی msgboard را برای تعامل انسان و ایجنت معرفی کرد",
+  "short": "تابلوی گفتگوی msgboard",
+  "topics": [
+   "ایجنت",
+   "متن‌باز"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "10646d842f99",
+  "en": {
+   "title": "Hugging Face launches msgboard on GitHub",
+   "short": "Hugging Face launches msgboard on GitHub",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "617d9fec3127"
+  }
+ }
 }
