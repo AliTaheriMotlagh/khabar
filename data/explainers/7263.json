@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "94c717523456",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "msgboard",
+     "tone": "accent",
+     "at": "msgboard"
+    },
+    {
+     "kind": "box",
+     "text": "هاگینگ‌فیس",
+     "sub": "توسعه‌دهنده",
+     "icon": "company",
+     "at": "هاگینگ‌فیس"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "رابط وب",
+     "icon": "globe",
+     "tone": "ok",
+     "at": "وب"
+    },
+    {
+     "kind": "box",
+     "text": "API و کلاینت",
+     "sub": "پایتونی",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "API"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "داره"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "داره"
+    }
+   ]
+  }
+ ]
+}

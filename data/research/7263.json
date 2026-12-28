@@ -1,0 +1,49 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [
+  {
+   "name": "huggingface/msgboard",
+   "url": "https://github.com/huggingface/msgboard",
+   "desc": "",
+   "stars": 187,
+   "lang": "Python",
+   "license": "Apache-2.0"
+  }
+ ],
+ "models": [],
+ "wiki": [
+  {
+   "name": "هاگینگ‌فیس",
+   "lang": "fa",
+   "title": "هاگینگ فیس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%A7%DA%AF%DB%8C%D9%86%DA%AF_%D9%81%DB%8C%D8%B3",
+   "text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-28T17:49:40+00:00",
+ "q": "Hugging Face launches msgboard on GitHub",
+ "errors": [],
+ "brief": {
+  "background": "هاگینگ‌فیس یک شرکت آمریکایی است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد.",
+  "questions": [
+   {
+    "q": "چگونه می‌توان از این ابزار برای هماهنگی بین انسان‌ها و ایجنت‌های هوش مصنوعی استفاده کرد؟",
+    "search": "msgboard human agent collaboration workflow"
+   },
+   {
+    "q": "آیا این ابزار برای پروژه‌های تجاری با لایسنس Apache-2.0 مناسب است؟",
+    "search": "Apache-2.0 license commercial use msgboard"
+   },
+   {
+    "q": "مقایسه‌ای بین msgboard و ابزارهای مشابه مدیریت گفتگوی انسان و هوش مصنوعی وجود دارد؟",
+    "search": "msgboard vs other human agent chat tools"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "fc69e3e37c06"
+ }
+}
