@@ -53,5 +53,25 @@
    "تراشه"
   ]
  },
- "updated": "2026-12-28T06:03:47+00:00"
+ "updated": "2026-12-28T06:03:47+00:00",
+ "ai": {
+  "title": "ترامپ امضای محدودیت فروش تراشه هوش مصنوعی به چین را نداد",
+  "short": "ترامپ: محدودیت تراشه",
+  "topics": [
+   "سیاست و قانون",
+   "تراشه",
+   "چین"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7d64d56d52e8",
+  "en": {
+   "title": "Trump says he will not sign AI chip sales bill to China",
+   "short": "Trump refuses to sign AI chip sales bill to China",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "3d5367374ee1"
+  }
+ }
 }
