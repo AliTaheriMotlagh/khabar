@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "25faf46fbf09",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "کاخ سفید",
+     "tone": "accent"
+    },
+    {
+     "kind": "stamp",
+     "text": "جلسه اضطراری",
+     "tone": "ok",
+     "at": "جلسه"
+    },
+    {
+     "kind": "chip",
+     "text": "محدودیت تراشه",
+     "at": "تراشه"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مجلس نمایندگان",
+     "sub": "آمریکا",
+     "icon": "globe",
+     "at": "مجلس"
+    },
+    {
+     "kind": "box",
+     "text": "رأی ۳۳۱ به صفر",
+     "sub": "پاسخ به ترامپ",
+     "tone": "accent",
+     "at": "۳۳۱"
+    },
+    {
+     "kind": "box",
+     "text": "هشدار به جمهوری‌خواه‌ها",
+     "tone": "bad",
+     "at": "هشدار"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "فرستاد"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "داده"
+    }
+   ]
+  }
+ ]
+}
