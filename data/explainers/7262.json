@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "src": "3abe7f0ad8c7",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "محبوب‌ترین",
+     "tone": "ok",
+     "at": "محبوب‌ترین"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶۵.۵٪",
+     "sub": "سهم GQA",
+     "tone": "accent",
+     "at": "۶۵.۵"
+    },
+    {
+     "kind": "number",
+     "text": "۳۰.۹٪",
+     "sub": "سهم MLA",
+     "at": "۳۰.۹"
+    }
+   ],
+   "acts": [
+    {
+     "do": "focus",
+     "target": 1,
+     "at": "۶۵.۵"
+    }
+   ]
+  }
+ ]
+}
