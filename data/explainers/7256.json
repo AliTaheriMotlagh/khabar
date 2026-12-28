@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "src": "db8ce79acf07",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "امضا نداد",
+     "tone": "bad",
+     "at": "نداد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "قانون صادرات",
+     "sub": "محدودیت تراشه",
+     "icon": "doc",
+     "at": "قانون"
+    },
+    {
+     "kind": "box",
+     "text": "چین",
+     "sub": "هدف محدودیت",
+     "icon": "globe",
+     "at": "چین"
+    },
+    {
+     "kind": "box",
+     "text": "ساخت سریع",
+     "sub": "واکنش چین",
+     "icon": "bolt",
+     "tone": "bad",
+     "at": "ساخت"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بره"
+    }
+   ]
+  }
+ ]
+}
