@@ -1,0 +1,69 @@
+{
+ "coverage": [
+  {
+   "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Can Developers Use Today?",
+   "site": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkJpUVJNNzNHMHZjb0pkTUQ4Ni01OUl0MVJJTm1vcUxKa0thRkhOSEFsUTNTQ3QxUFdFcnFab240bHR6dHZqTVRTYVRIWlRXUXN5N3pRdWgyelBZZE03YzVxeGl6NEpQMUpjX3VMLVNFTXozQUZ5bUxreWF4NGw5VEdraVNmUTlHR2tqT1k4eTBfN29VLXRrc0tKWFJzckNSV21zR3dhY3ZtcTkyeXVYdUxlNS1IMUZZb0p1cjBXeWhKWFU?oc=5",
+   "date": "2026-12-25T04:50:37+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "PreTrainBench/gemini-4-neon-seed2",
+   "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
+   "downloads": 4377,
+   "likes": 93,
+   "task": "text-generation"
+  },
+  {
+   "id": "florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt",
+   "url": "https://huggingface.co/florian862-art/DeepSeek-V4.1-Flash-1214-STQ-Basalt",
+   "downloads": 2024766,
+   "likes": 38,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  },
+  {
+   "name": "دیپ‌سیک",
+   "lang": "fa",
+   "title": "دیپ‌سیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%BE%E2%80%8C%D8%B3%DB%8C%DA%A9",
+   "text": "دیپ‌سیک (به انگلیسی: DeepSeek)(چینی: 深度求索; پین‌یین: Shēndù Qiúsuǒ) یک شرکت هوش مصنوعی چینی است که مدل‌های زبانی بزرگ متن‌باز را توسعه می‌دهد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-28T14:45:21+00:00",
+ "q": "Teams Token Prepares for Launch with Gemini and DeepSeek Integration",
+ "errors": [],
+ "brief": {
+  "background": "تیم thdxr در هفته‌ای که منتهی به ۲۶ دسامبر ۲۰۲۶ شده بود، مصرف توکن هوش مصنوعی خود را به ۱.۰۱ تریلیون رساند. این رشد عظیم عمدتاً ناشی از استفاده از مدل‌های Gemini 4 Neon و DeepSeek V4.1 Flash برای آماده‌سازی یک محصول جدید بود.",
+  "questions": [
+   {
+    "q": "مدل Gemini 4 Neon چه ویژگی‌هایی دارد که آن را برای این حجم از کار مناسب کرده است؟",
+    "search": "Gemini 4 Neon features capabilities"
+   },
+   {
+    "q": "مدل DeepSeek V4.1 Flash چه مزایایی نسبت به نسخه‌های قبلی دارد؟",
+    "search": "DeepSeek V4.1 Flash improvements"
+   },
+   {
+    "q": "آیا مدل‌های Claude و GPT-4 در این پروژه به طور کامل کنار گذاشته شده‌اند؟",
+    "search": "Claude GPT-4 usage decline thdxr project"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "f8b7fc234a2c"
+ }
+}

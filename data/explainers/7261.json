@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "src": "e594bb693700",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱ تریلیون",
+     "sub": "مصرف توکن",
+     "tone": "accent"
+    },
+    {
+     "kind": "box",
+     "text": "تیم thdxr",
+     "sub": "آمار مصرف",
+     "icon": "user",
+     "at": "thdxr"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۰ تا ۲۶ دسامبر",
+     "sub": "دوره آمار",
+     "icon": "clock",
+     "at": "۲۰"
+    },
+    {
+     "kind": "box",
+     "text": "Gemini 4 Neon",
+     "sub": "نصف کارها",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Gemini"
+    },
+    {
+     "kind": "box",
+     "text": "DeepSeek V4.1",
+     "sub": "۳۰ درصد",
+     "icon": "model",
+     "tone": "ok",
+     "at": "DeepSeek"
+    },
+    {
+     "kind": "box",
+     "text": "Claude و GPT",
+     "sub": "سهم کم",
+     "icon": "model",
+     "tone": "bad",
+     "at": "Claude"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "Gemini"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "DeepSeek"
+    }
+   ]
+  }
+ ]
+}
