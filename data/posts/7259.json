@@ -48,5 +48,23 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-28T07:10:40+00:00"
+ "updated": "2026-12-28T07:10:40+00:00",
+ "ai": {
+  "title": "دادستان‌های سنگاپور شرکت مگااسپید را به خاطر رسوایی انویدیا متهم کردند",
+  "short": "مگااسپید متهم شد",
+  "topics": [
+   "انویدیا"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "26ee13f6e6b2",
+  "en": {
+   "title": "Singapore prosecutors file criminal charges against Megaspeed",
+   "short": "Singapore prosecutors charge Megaspeed",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "71ed112b2663"
+  }
+ }
 }
