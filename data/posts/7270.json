@@ -19,35 +19,6 @@
   "text": "رفیق، طبق این خبر، گوگل گفته ۲۴ و ۲۵ دسامبر یه مهاجم از طریق یه حفره امنیتی تو اطلاعات ورود یکی از کارمندها، وارد یه محیط آزمایشیِ جداگونه روی فضای ابری شده و کدِ نسخه‌هایی از دو مدلِ در دسترس «جمینای ۴ هیدروژن» و «جمینای ۴ کربن» رو کپی کرده. گوگل می‌گه هیچ نشونه‌ای از دستکاری مدل‌ها، همدستی داخلی یا دسترسی به داده‌های کاربرا، داده‌های آموزشی و مدل‌های نسل بعدیِ منتشرنشده‌اش نیست و الان برای شناسایی مهاجم با نهادهای قانونی همکاری می‌کنن.",
   "date": "2026-12-29T15:47:34+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/MTSmkts/status/2137917371637756307",
-   "domain": "x.com",
-   "author": {
-    "name": "MTS Markets",
-    "handle": "MTSmkts",
-    "avatar": "https://pbs.twimg.com/profile_images/2132217117319847936/MsAmtZpJ_200x200.jpg"
-   },
-   "text": "SITUATION DEVELOPING: Google says an attacker obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a cyber intrusion on December 24 and 25 into a standalone cloud testing environment, after exploiting a vulnerability involving an employee credential. \n\nGoogle says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and no indication the perpetrator accessed its unreleased, next-generation offerings. \n\nThe intrusion follows what Google describes as a number of earlier attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies, and Google is working with law enforcement to identify the attacker.",
-   "date": 1798554196,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "طبق این خبر، گوگل گفته ۲۴ و ۲۵ دسامبر یه مهاجم از طریق یه حفره امنیتی تو اطلاعات ورود یکی از کارمندها، وارد یه محیط آزمایشیِ جداگونه روی فضای ابری شده و کدِ نسخه‌هایی از دو مدلِ در دسترس «جمینای ۴ هیدروژن» و «جمینای ۴ کربن» رو کپی کرده",
-  "source_title": "SITUATION DEVELOPING: Google says an attacker obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen…",
-  "body": [
-   "طبق این خبر، گوگل گفته ۲۴ و ۲۵ دسامبر یه مهاجم از طریق یه حفره امنیتی تو اطلاعات ورود یکی از کارمندها، وارد یه محیط آزمایشیِ جداگونه روی فضای ابری شده و کدِ نسخه‌هایی از دو مدلِ در دسترس «جمینای ۴ هیدروژن» و «جمینای ۴ کربن» رو کپی کرده. گوگل می‌گه هیچ نشونه‌ای از دستکاری مدل‌ها، همدستی داخلی یا دسترسی به داده‌های کاربرا، داده‌های آموزشی و مدل‌های نسل بعدیِ منتشرنشده‌اش نیست و الان برای شناسایی مهاجم با نهادهای قانونی همکاری می‌کنن."
-  ],
-  "why": null,
-  "tags": [
-   "گوگل",
-   "امنیت"
-  ]
- },
- "updated": "2026-12-29T15:50:31+00:00",
  "ai": {
   "title": "مهاجم کد مدل‌های جمینای ۴ هیدروژن و کربن گوگل را کپی کرد",
   "short": "نشت کد جمینای ۴",
@@ -127,5 +98,34 @@
    "v": 2,
    "src": "56d4d5666cf0"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/MTSmkts/status/2137917371637756307",
+   "domain": "x.com",
+   "author": {
+    "name": "MTS Markets",
+    "handle": "MTSmkts",
+    "avatar": "https://pbs.twimg.com/profile_images/2132217117319847936/MsAmtZpJ_200x200.jpg"
+   },
+   "text": "SITUATION DEVELOPING: Google says an attacker obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a cyber intrusion on December 24 and 25 into a standalone cloud testing environment, after exploiting a vulnerability involving an employee credential. \n\nGoogle says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and no indication the perpetrator accessed its unreleased, next-generation offerings. \n\nThe intrusion follows what Google describes as a number of earlier attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies, and Google is working with law enforcement to identify the attacker.",
+   "date": 1798554196,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "طبق این خبر، گوگل گفته ۲۴ و ۲۵ دسامبر یه مهاجم از طریق یه حفره امنیتی تو اطلاعات ورود یکی از کارمندها، وارد یه محیط آزمایشیِ جداگونه روی فضای ابری شده و کدِ نسخه‌هایی از دو مدلِ در دسترس «جمینای ۴ هیدروژن» و «جمینای ۴ کربن» رو کپی کرده",
+  "source_title": "SITUATION DEVELOPING: Google says an attacker obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen…",
+  "body": [
+   "طبق این خبر، گوگل گفته ۲۴ و ۲۵ دسامبر یه مهاجم از طریق یه حفره امنیتی تو اطلاعات ورود یکی از کارمندها، وارد یه محیط آزمایشیِ جداگونه روی فضای ابری شده و کدِ نسخه‌هایی از دو مدلِ در دسترس «جمینای ۴ هیدروژن» و «جمینای ۴ کربن» رو کپی کرده. گوگل می‌گه هیچ نشونه‌ای از دستکاری مدل‌ها، همدستی داخلی یا دسترسی به داده‌های کاربرا، داده‌های آموزشی و مدل‌های نسل بعدیِ منتشرنشده‌اش نیست و الان برای شناسایی مهاجم با نهادهای قانونی همکاری می‌کنن."
+  ],
+  "why": null,
+  "tags": [
+   "گوگل",
+   "امنیت"
+  ]
+ },
+ "updated": "2026-12-29T20:43:17+00:00"
 }
