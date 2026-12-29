@@ -51,5 +51,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-29T04:46:29+00:00"
+ "updated": "2026-12-29T04:46:29+00:00",
+ "ai": {
+  "title": "Claude Opus 5.6 با نمره کامل ۱۵۰ از ۱۵۰ در حل مسائل مدار آنالوگ رکورد زد",
+  "short": "Claude Opus 5.6 رکورد زد",
+  "topics": [
+   "آنتروپیک",
+   "تراشه"
+  ],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "42d8c753e800",
+  "en": {
+   "title": "Claude Opus 5.6 scores perfect 150/150 on Razavi analog circuit problems",
+   "short": "Claude Opus 5.6 perfect score on Razavi problems",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a7cf06ceafba"
+  }
+ }
 }
