@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "29185be84bff",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "MTT S180",
+     "tone": "accent",
+     "at": "MTT"
+    },
+    {
+     "kind": "box",
+     "text": "Moore Threads",
+     "sub": "شرکت چینی",
+     "icon": "company",
+     "at": "Moore"
+    },
+    {
+     "kind": "stamp",
+     "text": "۹۶ گیگابایت",
+     "tone": "ok",
+     "at": "۹۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "کنفرانس MUSA 2026",
+     "sub": "پکن",
+     "icon": "globe",
+     "at": "کنفرانس"
+    },
+    {
+     "kind": "box",
+     "text": "هوش مصنوعی",
+     "sub": "کارهای سه‌بعدی",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "هوش"
+    },
+    {
+     "kind": "box",
+     "text": "بازی",
+     "icon": "globe",
+     "at": "بازی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "طراحی"
+    }
+   ]
+  }
+ ]
+}
