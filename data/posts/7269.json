@@ -73,5 +73,24 @@
    "علم"
   ]
  },
- "updated": "2026-12-29T13:49:29+00:00"
+ "updated": "2026-12-29T13:49:29+00:00",
+ "ai": {
+  "title": "کد ۱۸ میلیون خطی لین: ادعای حل فرضیه بزرگ ریمان و برنامه لنگلندز",
+  "short": "حل فرضیه بزرگ ریمان؟",
+  "topics": [
+   "علم",
+   "کدنویسی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "cf43538b5be9",
+  "en": {
+   "title": "Anonymous GitHub user claims to solve Langlands program and Riemann Hypothesis",
+   "short": "Anonymous user claims to solve major math problems",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "73f83496a190"
+  }
+ }
 }
