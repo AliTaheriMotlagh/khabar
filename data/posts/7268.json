@@ -84,5 +84,23 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-29T06:18:40+00:00"
+ "updated": "2026-12-29T06:18:40+00:00",
+ "ai": {
+  "title": "Moore Threads کارت گرافیک MTT S180 را با ۹۶ گیگابایت حافظه معرفی کرد",
+  "short": "Moore Threads MTT S180",
+  "topics": [
+   "چین"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "8a8a8d290a3b",
+  "en": {
+   "title": "Chinese Game GPU Features 96GB VRAM and 57.6TFLOPS fp32",
+   "short": "Chinese GPU has 96GB VRAM and 57.6TFLOPS",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2bb51dd1519a"
+  }
+ }
 }
