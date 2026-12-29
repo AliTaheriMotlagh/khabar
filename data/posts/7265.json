@@ -18,40 +18,6 @@
   "text": "رفیق، نویسنده این پست می‌گه ۱۰۰ مدل هوش مصنوعی رو روی ۵۰ تا مسئله مدارهای آنالوگِ پروفسور بهزاد رضوی امتحان کردن و Claude Opus 5.6 بالاخره نمره کامل ۱۵۰ از ۱۵۰ رو گرفته. طبق نمودارش، تو حدود دو سال و نیم امتیازها از ۲۹.۲ درصد برای GPT-4o به ۱۰۰ درصد رسیده و بهترین مدل با وزن باز هم ۹۵.۳ درصد آورده؛ انگار این درس رو کامل پاس کردن و حالا مونده ببینیم تو طراحی تراشه قدم بعدی چیه. ⚡",
   "date": "2026-12-29T04:42:46+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/Zhishuai_Zhang/status/2137569469794828668",
-   "domain": "x.com",
-   "author": {
-    "name": "Zhishuai Zhang",
-    "handle": "Zhishuai_Zhang",
-    "avatar": "https://pbs.twimg.com/profile_images/2134425887290339328/-tDCflP6_200x200.jpg"
-   },
-   "text": "Prof. Behzad Razavi's 50 analog circuit problems have finally been aced: we tested 100 models, and Claude Opus 5.6 just scored a perfect 150/150.\n\nGPT-4o (29.2%) -> 100% in 2.5 years (open-weight SoTA: 95.3%).\n\nRazavi's problems complete. What's next for AI in chip design?",
-   "date": 1798471250,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/HaorpdJWIAAz1T0.jpg?name=orig",
-     "ratio": 0.5885
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "نویسنده این پست می‌گه ۱۰۰ مدل هوش مصنوعی رو روی ۵۰ تا مسئله مدارهای آنالوگِ پروفسور بهزاد رضوی امتحان کردن و Claude Opus 5.6 بالاخره نمره کامل ۱۵۰ از ۱۵۰ رو گرفته",
-  "source_title": "Prof. Behzad Razavi's 50 analog circuit problems have finally been aced: we tested 100 models, and Claude Opus 5.6 just scored a perfect…",
-  "body": [
-   "نویسنده این پست می‌گه ۱۰۰ مدل هوش مصنوعی رو روی ۵۰ تا مسئله مدارهای آنالوگِ پروفسور بهزاد رضوی امتحان کردن و Claude Opus 5.6 بالاخره نمره کامل ۱۵۰ از ۱۵۰ رو گرفته. طبق نمودارش، تو حدود دو سال و نیم امتیازها از ۲۹.۲ درصد برای GPT-4o به ۱۰۰ درصد رسیده و بهترین مدل با وزن باز هم ۹۵.۳ درصد آورده؛ انگار این درس رو کامل پاس کردن و حالا مونده ببینیم تو طراحی تراشه قدم بعدی چیه. ⚡"
-  ],
-  "why": null,
-  "tags": [
-   "آنتروپیک"
-  ]
- },
- "updated": "2026-12-29T04:46:29+00:00",
  "ai": {
   "title": "Claude Opus 5.6 با نمره کامل ۱۵۰ از ۱۵۰ در حل مسائل مدار آنالوگ رکورد زد",
   "short": "Claude Opus 5.6 رکورد زد",
@@ -137,5 +103,39 @@
    "v": 2,
    "src": "1eceb524ed99"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Zhishuai_Zhang/status/2137569469794828668",
+   "domain": "x.com",
+   "author": {
+    "name": "Zhishuai Zhang",
+    "handle": "Zhishuai_Zhang",
+    "avatar": "https://pbs.twimg.com/profile_images/2134425887290339328/-tDCflP6_200x200.jpg"
+   },
+   "text": "Prof. Behzad Razavi's 50 analog circuit problems have finally been aced: we tested 100 models, and Claude Opus 5.6 just scored a perfect 150/150.\n\nGPT-4o (29.2%) -> 100% in 2.5 years (open-weight SoTA: 95.3%).\n\nRazavi's problems complete. What's next for AI in chip design?",
+   "date": 1798471250,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/HaorpdJWIAAz1T0.jpg?name=orig",
+     "ratio": 0.5885
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "نویسنده این پست می‌گه ۱۰۰ مدل هوش مصنوعی رو روی ۵۰ تا مسئله مدارهای آنالوگِ پروفسور بهزاد رضوی امتحان کردن و Claude Opus 5.6 بالاخره نمره کامل ۱۵۰ از ۱۵۰ رو گرفته",
+  "source_title": "Prof. Behzad Razavi's 50 analog circuit problems have finally been aced: we tested 100 models, and Claude Opus 5.6 just scored a perfect…",
+  "body": [
+   "نویسنده این پست می‌گه ۱۰۰ مدل هوش مصنوعی رو روی ۵۰ تا مسئله مدارهای آنالوگِ پروفسور بهزاد رضوی امتحان کردن و Claude Opus 5.6 بالاخره نمره کامل ۱۵۰ از ۱۵۰ رو گرفته. طبق نمودارش، تو حدود دو سال و نیم امتیازها از ۲۹.۲ درصد برای GPT-4o به ۱۰۰ درصد رسیده و بهترین مدل با وزن باز هم ۹۵.۳ درصد آورده؛ انگار این درس رو کامل پاس کردن و حالا مونده ببینیم تو طراحی تراشه قدم بعدی چیه. ⚡"
+  ],
+  "why": null,
+  "tags": [
+   "آنتروپیک"
+  ]
+ },
+ "updated": "2026-12-29T12:22:13+00:00"
 }
