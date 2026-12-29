@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "src": "b75a4aab3e95",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "chip",
+     "text": "هیدروژن",
+     "at": "هیدروژن"
+    },
+    {
+     "kind": "chip",
+     "text": "کربن",
+     "at": "کربن"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حفره امنیتی",
+     "sub": "اطلاعات ورود",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "حفره"
+    },
+    {
+     "kind": "box",
+     "text": "محیط آزمایشی",
+     "sub": "فضای ابری",
+     "icon": "code",
+     "at": "آزمایشی"
+    },
+    {
+     "kind": "box",
+     "text": "کپی کد",
+     "sub": "دو مدل",
+     "icon": "doc",
+     "tone": "bad",
+     "at": "کپی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "وارد"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کپی"
+    }
+   ]
+  }
+ ]
+}
