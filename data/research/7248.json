@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Open-source AI advocates line up against TRACE Act, Reclaim The Net reports",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iZUp6V2RINXhfQ3dsTVNHcU5jLU83MUZKN0lpZ2Z4Nmh5WDEyaUdjVFhxQkRWSU5ZQkoyOWRVWmZhdw?oc=5",
+   "date": "2026-12-27T06:41:41+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -7,15 +14,15 @@
   {
    "id": "deepseek-ai/DeepSeek-V3.2",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-   "downloads": 13126426,
-   "likes": 1546,
+   "downloads": 12949899,
+   "likes": 1567,
    "task": "text-generation"
   },
   {
    "id": "Comfy-Org/Qwen-Image-2.1",
    "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
-   "downloads": 11708519,
-   "likes": 1432,
+   "downloads": 11902892,
+   "likes": 1442,
    "task": "text-to-image"
   }
  ],
@@ -36,7 +43,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-29T04:36:27+00:00",
+ "at": "2026-12-29T12:55:37+00:00",
  "q": "A new House bill says downloading DeepSeek or Qwen should work the same as",
  "errors": [],
  "brief": {

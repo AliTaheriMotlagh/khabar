@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "ESPA researchers say they ran a 1.6T AI model on a laptop. The GPU had help.",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DTlluUDA2eWdsVUIwVFFFYzBlTUZRS1lJdkt5bjhVWm5HUXF4VjZPMW1mWkQtdjEzeHhrSmc4dUU0Zw?oc=5",
+   "date": "2026-12-26T22:45:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -7,14 +14,14 @@
   {
    "id": "ensamblador/gpt2_espanol_8hx512pos",
    "url": "https://huggingface.co/ensamblador/gpt2_espanol_8hx512pos",
-   "downloads": 509,
+   "downloads": 510,
    "likes": 0,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2026-12-29T04:36:25+00:00",
+ "at": "2026-12-29T12:55:35+00:00",
  "q": "Peking University paper shows 24 GB laptop GPU runs 1.6T-parameter model",
  "errors": []
 }
