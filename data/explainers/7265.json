@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "src": "ddd39ff8023b",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Claude Opus 5.6",
+     "tone": "accent",
+     "at": "Claude"
+    },
+    {
+     "kind": "number",
+     "text": "۱۵۰ از ۱۵۰",
+     "sub": "نمره کامل",
+     "tone": "ok",
+     "at": "۱۵۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "رکورد",
+     "tone": "ok",
+     "at": "رکورد"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱۰۰ مدل",
+     "sub": "آزمایش شده",
+     "icon": "model",
+     "at": "۱۰۰"
+    },
+    {
+     "kind": "box",
+     "text": "مدارهای آنالوگ",
+     "sub": "پروفسور رضوی",
+     "icon": "chip",
+     "at": "مدار"
+    },
+    {
+     "kind": "box",
+     "text": "۱۰۰ درصد",
+     "sub": "امتیاز نهایی",
+     "icon": "chart",
+     "tone": "ok",
+     "at": "۱۰۰"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "امتحان"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "گرفته"
+    }
+   ]
+  }
+ ]
+}
