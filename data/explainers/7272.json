@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "src": "f383427f0bbd",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مدیر آزمایشگاه سوپرهوش",
+     "sub": "متا",
+     "icon": "user"
+    },
+    {
+     "kind": "stamp",
+     "text": "هشدار",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "جایگزینی نیروی کار",
+     "sub": "انسانی با هوش مصنوعی",
+     "icon": "robot",
+     "tone": "bad"
+    },
+    {
+     "kind": "box",
+     "text": "آسیب به جامعه",
+     "icon": "chart",
+     "tone": "bad",
+     "at": "آسیب"
+    },
+    {
+     "kind": "box",
+     "text": "هدف اشتباه",
+     "sub": "سرمایه‌داری",
+     "icon": "money",
+     "at": "هدف"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "می‌گیره"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بچرخه"
+    }
+   ]
+  }
+ ]
+}
