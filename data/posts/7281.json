@@ -1,0 +1,63 @@
+{
+ "id": 7281,
+ "url": "https://t.me/dlmehr/7281",
+ "date": "2026-12-30T06:03:37+00:00",
+ "text": "https://fxtwitter.com/rohanpaul_ai/status/2138079312222015821?s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "82b67541775c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/rohanpaul_ai/status/2138079312222015821?s=35",
+  "site": "FxTwitter",
+  "title": "Rohan Paul (@rohanpaul_ai)",
+  "description": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a small custom program that rebuilds each file.\nIt treats compression as a coding task: study the file, find its hidden…",
+  "image": "https://cdn4.telesco.pe/file/gF57Sl5IApFv4V8uIvCMYfedhwWeivm3ZsydkTSo83HnnCkRJ2Iv0SN9HzB1uMuyfVG5sfjkMFQhKm0K5kxYtZSfWMxAZR-42uyOiXfyO0CQoD9Ppqz1yGnU_fbWyqR4OHO-0lp659VrYRktlKUsgF-tRpe4VYpfouERjjtBGPEA-lLTMR0c6t6ZvBPIR8oWvdxZ4WrJ2StqSsg-vVJV0nckfwUbNZkAm1qUdYHzRQV28tZx9fEAWPMvCcCD5VWu6bMH3cqSGjraRXwWFZ4LiGNW92bH_arspTOCs1oAVKOnqlcuSi36ufWHOybLuLobnPpII2nD3IS_TLQqZ-nlmA.jpg"
+ },
+ "gholam": null,
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2138079312222015821",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a small custom program that rebuilds each file.\n\nIt treats compression as a coding task: study the file, find its hidden rules, and write a tiny program that rebuilds it.\n\nNormal compressors look for repeated patterns in nearby bytes. They miss the bigger structure in a file, such as a formula that produced a table or the same text stored in 2 places.\n\nHere an agent studies 1 file for up to 4 hours, then writes a short program that recreates it exactly. The compressed size is the program plus whatever leftover data it needs.\n\nOn 49 real files, the agent beat the best of 18 leading compressors on 42 of them and cut total size by 23.7%. Decoding was also 5.1 times faster overall, although compressing takes far more computing.\n\n– https://arxiv.org/abs/2612.43157\n\nTitle: \"Data Compression via Coding Agents\"",
+   "date": 1798592806,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Hav7eD8aEAAHT5w.jpg?name=orig",
+     "ratio": 0.769
+    }
+   ],
+   "links": [
+    "https://arxiv.org/abs/2612.43157"
+   ]
+  },
+  {
+   "kind": "link",
+   "url": "https://arxiv.org/abs/2612.43157",
+   "domain": "arxiv.org",
+   "title": "Data Compression via Coding Agents",
+   "description": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-t",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "site": "arXiv.org"
+  }
+ ],
+ "article": {
+  "title": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a…",
+  "source_title": null,
+  "body": [],
+  "why": null,
+  "tags": [
+   "ایجنت",
+   "کدنویسی",
+   "گوگل"
+  ]
+ },
+ "updated": "2026-12-30T06:21:02+00:00"
+}
