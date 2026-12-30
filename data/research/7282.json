@@ -52,20 +52,20 @@
   "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شده و خانواده‌ای از مدل‌های زبانی بزرگ به نام کلود را توسعه داده است.",
   "questions": [
    {
-    "q": "چگونه می‌توان خروجی‌های مدل را بدون قالب چت برای پیش‌آموزش آماده کرد؟",
-    "search": "how to format RLHF outputs without chat template"
+    "q": "چگونه خروجی‌های بدون قالب چت در فرآیند یادگیری تقویتی استفاده می‌شوند؟",
+    "search": "ReSongy unstructured output reinforcement learning"
    },
    {
-    "q": "تفاوت سلیقه شخصی در حافظه دستیار و هسته مدل چیست؟",
-    "search": "difference between system prompt memory and model core"
+    "q": "تفاوت بین سلیقه شخصی در حافظه دستیار و هسته مدل چیست؟",
+    "search": "AI personal preference memory vs model core"
    },
    {
-    "q": "چگونه رضایت لحظه‌ای را از ارزش بلندمدت در آموزش مدل جدا می‌کنند؟",
-    "search": "separate immediate satisfaction from long term value AI training"
+    "q": "چگونه می‌توان رضایت لحظه‌ای را از ارزش بلندمدت در هوش مصنوعی جدا کرد؟",
+    "search": "separate immediate satisfaction long term value AI"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "9daf919872d6"
+  "src": "74c29994ffaf"
  }
 }

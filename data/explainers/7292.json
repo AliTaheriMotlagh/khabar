@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "f29b1bf1e157",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "SceneAnything",
+     "tone": "accent",
+     "at": "SceneAnything"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "توسعه‌دهنده",
+     "icon": "company",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "stamp",
+     "text": "ویرایش‌پذیر",
+     "tone": "ok",
+     "at": "ویرایش"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ویدئو",
+     "sub": "ورودی",
+     "icon": "clock",
+     "at": "ویدئو"
+    },
+    {
+     "kind": "box",
+     "text": "عامل‌های هوشمند",
+     "sub": "در بلندر",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "عامل‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "مدل‌های سه‌بعدی",
+     "sub": "جداجدا",
+     "icon": "model",
+     "tone": "ok",
+     "at": "مدل‌ها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "به‌صورت"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "می‌سازه"
+    }
+   ]
+  }
+ ]
+}

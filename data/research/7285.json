@@ -33,23 +33,23 @@
  "q": "I solved today's unitree pen spinning task with no neural net no human demo",
  "errors": [],
  "brief": {
-  "background": "شرکت یونیتری یک شرکت رباتیک چینی است که در سال ۲۰۱۶ تأسیس شد و در ابتدا بر روی ربات‌های چهارپایه تمرکز داشت. اخیراً این شرکت کدهای مربوط به مهارت چرخاندن قلم با دست رباتیک مدل Dex5-S خود را متن‌باز کرده است.",
+  "background": "شرکت یونیتری یک شرکت رباتیک چینی است که در سال ۲۰۱۶ تأسیس شد و در ابتدا بر روی ربات‌های چهارپایه برای بازار مصرف‌کننده تمرکز داشت.",
   "questions": [
    {
-    "q": "یادگیری ابتکاری (Astronomy 6.3) چیست و چگونه بدون شبکه عصبی کار می‌کند؟",
-    "search": "Astra 6.3 unsupervised learning definition"
+    "q": "روش یادگیری ابتکاری (Astra) چگونه بدون شبکه عصبی کار می‌کند؟",
+    "search": "Astra 6.3 reinforcement learning without neural network"
    },
    {
-    "q": "آیا این روش ۳۶۵ بایتی برای سایر وظایف رباتیک فراتر از چرخاندن قلم کاربرد دارد؟",
-    "search": "365 byte Python code robotics general tasks"
+    "q": "آیا این رویکرد برای سایر حرکات رباتیک قابل تعمیم است؟",
+    "search": "Unitree pen spinning task generalizability other tasks"
    },
    {
-    "q": "چگونه می‌توان بدون استفاده از پاداش بیرونی یا نمایش انسانی، چنین مهارتی را به ربات آموزش داد؟",
-    "search": "robot learning without external reward or human demo"
+    "q": "چگونه می‌توان ۳۶۵ بایت کد پایتون را برای کنترل ربات بهینه کرد؟",
+    "search": "365 bytes Python code optimization robotics control"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "c53d306c27fe"
+  "src": "486f7925f32c"
  }
 }

@@ -1,0 +1,53 @@
+{
+ "coverage": [
+  {
+   "title": "How Filmmakers Are Actually Using AI Video: A Practical Workflow From Previs to Final Edit",
+   "site": "Punch Drunk Critics",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeGRnQXBWTVZKT1VOcUQ1TlQtSWFTZjFwR3NDUHpUaDZKbDVjODI1d2p2akpFZWlndjZncVk0NVJaeVM1dW9HSEpYWUZ0ZWRoOHBZY0pRcDMwdHZmb1dkX1ltMFFBWkZBOHhnWGZIZTN1bTFQWUdDaXhCVGI1dUw3Y0xHbW5MVmhiNzIzRU1RT2g4SVphQ2ZuQ0pSYkpGUThJQlVVNTk0c01hYmRnU1pvSnhZczVJVzItUjBndjVKaG1VUkNhSTdv0gHHAUFVX3lxTE54ZGdBcFZNVkpPVU5xRDVOVC1JYVNmMXBHc0NQelRoNkpsNWM4MjV3anZqSkVlaWd2NmdxWTQ1Ulp5UzV1b0dISlhZRnRlZGg4cFljSlFwMzB0dmZvV2RfWW0wUUFaRkE4eGdYZkhlM3VtMVBZR0NpeEJUYjV1TDdjTEdtbkxWaGI3MjNFTVFPaDhJWmFDZm5DSlJiSkZROElCVVU1OTRzTWFiZGdTWm9KeFlzNUlXMi1SMGd2NUpobVVSQ2FJN28?oc=5",
+   "date": "2026-12-29T16:37:18+00:00"
+  },
+  {
+   "title": "GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video",
+   "site": "GameDev.net",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSjhRSXVFYl9JNE5aaW9ybEZXYjg3VHc2NEU5N1dRV2lIRXRNb3Jod1MyS2RvSFl5SEotbkR0eS1INTRhU1N2bHBFSXBBbjFqMTFxYUtQejJjWm5vV2VmTzQyRVNMM1JDTENvZlJSOEQxTE9GekJ0OXh2NG5UU3pTTHp4OS1IYzZyT2VWRUpKSk93Ti1td2YzTTlOOERzV1JHdjE5MUR4Znk1SFp5cXc?oc=5",
+   "date": "2026-12-29T11:02:53+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-30T20:01:00+00:00",
+ "q": "A 3D scene you can explore and edit built from a single video.",
+ "errors": [],
+ "brief": {
+  "background": "انویدیا یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا کالیفرنیا قرار دارد.",
+  "questions": [
+   {
+    "q": "این قابلیت چگونه دقیقاً از یک ویدئو دو بعدی، مدل‌های سه‌بعدی جداگانه استخراج می‌کند؟",
+    "search": "SceneAnything 3D object extraction method"
+   },
+   {
+    "q": "آیا این ابزار برای کاربران عادی در دسترس است یا فقط برای توسعه‌دهندگان؟",
+    "search": "SceneAnything availability for general users"
+   },
+   {
+    "q": "مقایسه عملکرد این ابزار با رقبای فعلی در ساخت صحنه سه‌بعدی چیست؟",
+    "search": "SceneAnything vs competitors 3D generation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0b05387ca223"
+ }
+}
