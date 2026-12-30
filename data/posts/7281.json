@@ -59,5 +59,14 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-30T06:21:02+00:00"
+ "updated": "2026-12-30T06:21:02+00:00",
+ "ai": {
+  "en": {
+   "title": "Google coding agent beats best compressors on 42 of 49 files",
+   "short": "Google agent beats compressors on 42 of 49 files",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9393c51e43a9"
+  }
+ }
 }
