@@ -66,5 +66,23 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2026-12-30T04:46:50+00:00"
+ "updated": "2026-12-30T04:46:50+00:00",
+ "ai": {
+  "title": "MKBHD ویدیوی بررسی وضعیت سومین سایبرکب شخصی ایلان ماسک را منتشر کرد",
+  "short": "بررسی سایبرکب شخصی",
+  "topics": [
+   "ایلان ماسک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9c3c805e23e4",
+  "en": {
+   "title": "Marques Brownlee shares state of privately owned Cybercab",
+   "short": "MKBHD shares state of privately owned Cybercab",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a39bde7f8f97"
+  }
+ }
 }
