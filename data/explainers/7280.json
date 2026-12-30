@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "5de46fad2024",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "تا ۲۰۲۶",
+     "at": "۲۰۲۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ولوم",
+     "sub": "پروژه متا",
+     "icon": "model",
+     "tone": "accent",
+     "at": "ولوم"
+    },
+    {
+     "kind": "box",
+     "text": "خرید کتاب",
+     "sub": "۲۰۲۵ و ۲۰۲۶",
+     "icon": "doc",
+     "at": "خرید"
+    },
+    {
+     "kind": "box",
+     "text": "اسکن کاغذی",
+     "sub": "برای آموزش",
+     "icon": "code",
+     "tone": "ok",
+     "at": "اسکن"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "خرید"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اسکن"
+    }
+   ]
+  }
+ ]
+}
