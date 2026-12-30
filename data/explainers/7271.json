@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "src": "4cb9bcdd2c20",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "box",
+     "text": "علی‌بابا",
+     "sub": "تامین‌کننده",
+     "icon": "company",
+     "at": "علی‌بابا"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "آلیس هوانگ",
+     "sub": "مدیرعامل انویدیا",
+     "icon": "user",
+     "at": "آلیس"
+    },
+    {
+     "kind": "box",
+     "text": "کانگ وی",
+     "sub": "همسر و عامل امنیتی",
+     "icon": "user",
+     "tone": "bad",
+     "at": "کانگ"
+    },
+    {
+     "kind": "box",
+     "text": "مگاسپید",
+     "sub": "خرید تراشه",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "مگاسپید"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "کانگ"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "مگاسپید"
+    }
+   ]
+  }
+ ]
+}

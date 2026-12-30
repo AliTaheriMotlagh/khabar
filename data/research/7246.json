@@ -1,16 +1,16 @@
 {
  "coverage": [
   {
-   "title": "OpenAI’s math repo gets a belated holiday update, @danintheory says",
-   "site": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lN0NwVnNWZ0dIRWF1dVRmcGZoQ3VZMFc5V05Rcm15REtUTDc2MlNXR2RVWFRUT2duUGtmRkNKQlNfQQ?oc=5",
-   "date": "2026-12-27T11:02:22+00:00"
-  },
-  {
    "title": "OpenAI announces the full Birch and Swinnerton-Dyer formula",
    "site": "Pasquale Pillitteri",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXktZUgxVUg2aFBBMWV5SkdNdWM4VzZoQ3RiNzBBcVo1cXZIMmF5MlNkR01ya3A3NE9IYmtocVptcjdGR2xuaG00ZG9lR2JXMUdiRHhfbHVOYjQ3c0E0RzUzN201Mndud1hjbFFJcGtMY1dFMzNoMWR4S3RfYUFjUEZrMXVGdkMtcVdHa3l5Vk9BVmktWGNmdklNSQ?oc=5",
    "date": "2026-12-27T09:34:07+00:00"
+  },
+  {
+   "title": "OpenAI posts claimed full proof of Birch and Swinnerton-Dyer conjecture, according to @gdb",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3OVN4X2hOaEhfQUIwS0dqVTJER0VfS0FFbXdCUks5WFlzRmZPTnptMjR3RXlBcmp3WTV0djg1MVd0WXlK?oc=5",
+   "date": "2026-12-27T12:41:50+00:00"
   }
  ],
  "discuss": [],
@@ -20,7 +20,7 @@
    "name": "openai/math",
    "url": "https://github.com/openai/math",
    "desc": "",
-   "stars": 22337,
+   "stars": 22362,
    "lang": "Lean",
    "license": "Apache-2.0"
   }
@@ -36,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-29T12:55:39+00:00",
+ "at": "2026-12-30T01:44:13+00:00",
  "q": "OpenAI adds belated merry update to math repository",
  "errors": [],
  "brief": {
