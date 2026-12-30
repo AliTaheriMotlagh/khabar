@@ -14,7 +14,24 @@
   "description": "Xiaomi says two of its humanoid robots worked 20 hours straight at its car factory & folded 3,294 boxes with nobody controlling them.\nThat's about one box every 44 seconds per robot.",
   "image": null
  },
- "gholam": null,
+ "gholam": {
+  "text": "رفیق، شیائومی می‌گه دوتا از ربات‌های انسان‌نماش تو کارخونه خودروسازی این شرکت ۲۰ ساعت یک‌ضرب بدون اینکه کسی کنترلشون کنه کار کردن و ۳۲۹۴ تا جعبه رو تا زدن. بر اساس این آمار، هر ربات تقریباً هر ۴۴ ثانیه یه جعبه تا کرده؛ ظاهراً یه چای‌خوردنِ وسط کار هم تو برنامه‌شون نبوده! 🤖",
+  "date": "2026-12-30T19:06:47+00:00"
+ },
+ "ai": {
+  "en": {
+   "title": "Xiaomi humanoid robots work 20 hours straight folding 3,294 boxes",
+   "short": "Xiaomi robots fold 3,294 boxes in 20 hours",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ed23e2c1517a"
+  },
+  "speech": {
+   "v": 1,
+   "src": "17bdc1ad13c6",
+   "added": 10
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -41,28 +58,16 @@
   }
  ],
  "article": {
-  "title": "Xiaomi says two of its humanoid robots worked 20 hours straight at its car factory & folded 3,294 boxes with nobody controlling them.",
-  "source_title": null,
-  "body": [],
+  "title": "شیائومی می‌گه دوتا از ربات‌های انسان‌نماش تو کارخونه خودروسازی این شرکت ۲۰ ساعت یک‌ضرب بدون اینکه کسی کنترلشون کنه کار کردن و ۳۲۹۴ تا جعبه رو تا زدن",
+  "source_title": "Xiaomi says two of its humanoid robots worked 20 hours straight at its car factory & folded 3,294 boxes with nobody controlling them.",
+  "body": [
+   "شیائومی می‌گه دوتا از ربات‌های انسان‌نماش تو کارخونه خودروسازی این شرکت ۲۰ ساعت یک‌ضرب بدون اینکه کسی کنترلشون کنه کار کردن و ۳۲۹۴ تا جعبه رو تا زدن. بر اساس این آمار، هر ربات تقریباً هر ۴۴ ثانیه یه جعبه تا کرده؛ ظاهراً یه چای‌خوردنِ وسط کار هم تو برنامه‌شون نبوده! 🤖"
+  ],
   "why": null,
   "tags": [
    "رباتیک",
    "چین"
   ]
  },
- "updated": "2026-12-30T16:45:06+00:00",
- "ai": {
-  "en": {
-   "title": "Xiaomi humanoid robots work 20 hours straight folding 3,294 boxes",
-   "short": "Xiaomi robots fold 3,294 boxes in 20 hours",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "ed23e2c1517a"
-  },
-  "speech": {
-   "v": 1,
-   "src": "17bdc1ad13c6",
-   "added": 10
-  }
- }
+ "updated": "2026-12-30T19:07:09+00:00"
 }

@@ -14,7 +14,24 @@
   "description": "3 crazy categories that worry OpenAl\nCEO Sam Altman.",
   "image": null
  },
- "gholam": null,
+ "gholam": {
+  "text": "رفیق، توی متن این پست فقط اومده که سه تا موضوع عجیب هست که سم آلتمن، مدیرعامل OpenAI رو نگران کرده. ولی چون ویدیوی همراه پست در دسترس نیست، جزئیاتش مشخص نیست و نمی‌شه گفت دقیقاً به چه چیزهایی اشاره شده.",
+  "date": "2026-12-30T19:05:29+00:00"
+ },
+ "ai": {
+  "en": {
+   "title": "Sam Altman Worried About Three Crazy AI Categories",
+   "short": "Sam Altman Worried About Three AI Categories",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "636929ef2fde"
+  },
+  "speech": {
+   "v": 1,
+   "src": "67ab1e95ee79",
+   "added": 4
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -41,27 +58,15 @@
   }
  ],
  "article": {
-  "title": "3 crazy categories that worry OpenAl",
-  "source_title": null,
-  "body": [],
+  "title": "توی متن این پست فقط اومده که سه تا موضوع عجیب هست که سم آلتمن، مدیرعامل OpenAI رو نگران کرده",
+  "source_title": "3 crazy categories that worry OpenAl",
+  "body": [
+   "توی متن این پست فقط اومده که سه تا موضوع عجیب هست که سم آلتمن، مدیرعامل OpenAI رو نگران کرده. ولی چون ویدیوی همراه پست در دسترس نیست، جزئیاتش مشخص نیست و نمی‌شه گفت دقیقاً به چه چیزهایی اشاره شده."
+  ],
   "why": null,
   "tags": [
    "اوپن‌ای‌آی"
   ]
  },
- "updated": "2026-12-30T08:33:31+00:00",
- "ai": {
-  "en": {
-   "title": "Sam Altman Worried About Three Crazy AI Categories",
-   "short": "Sam Altman Worried About Three AI Categories",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "636929ef2fde"
-  },
-  "speech": {
-   "v": 1,
-   "src": "67ab1e95ee79",
-   "added": 4
-  }
- }
+ "updated": "2026-12-30T19:07:10+00:00"
 }

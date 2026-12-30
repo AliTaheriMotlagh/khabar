@@ -14,65 +14,10 @@
   "description": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python code (weights included) but still having generalized ability!\nplay=lambda e:([],[[\n((ord(c)+26)%226-127)*.014 for c…",
   "image": null
  },
- "gholam": null,
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/Trinkle23897/status/2137789994047852852",
-   "domain": "x.com",
-   "author": {
-    "name": "Jiayi Weng",
-    "handle": "Trinkle23897",
-    "avatar": "https://pbs.twimg.com/profile_images/1954406067661856768/RlbXNJGS_200x200.jpg"
-   },
-   "text": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python code (weights included) but still having generalized ability!\n\nplay=lambda e:([],[[\n    ((ord(c)+26)%226-127)*.014 for c in (\n        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S<ûS>9:.=^QU78nŬng%UJYC<7/'\n        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'\n        '^ 55PG7V,\"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'\n        'L@K<%4$ý%EÔá/c]\";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'\n    )[int((\n        ((e[3]+1j*e[4])**1e-6).imag*-15278875\n        -139.94*e[2]+18.299+i\n    )%48/6)::8]\n] for i in range(48)])\n\nFound with Astra 6.3 (max) + Heuristic Learning. This method can indeed apply to any robotic tasks right now. See my blog post below for the method and you can repro/play with it by your own!",
-   "date": 1798523827,
-   "media": [
-    {
-     "type": "video",
-     "src": "https://video.twimg.com/amplify_video/2137789495198269440/vid/avc1/1088x612/n9mB9KIHn6vOVU5l.mp4?tag=29",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137789495198269440/img/GHWWu7awkxcaHfwN.jpg",
-     "ratio": 0.5625,
-     "duration": 84.6,
-     "gif": false
-    }
-   ],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Unitree",
-     "handle": "UnitreeRobotics",
-     "avatar": "https://pbs.twimg.com/profile_images/1844926705389142016/nIEbH8rV_200x200.jpg"
-    },
-    "text": "Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills\nSharing Unitree dexterous hand skills for everyone to use. Easy to get started with great results. Let's all have fun together!\nOpen-Source Repository\nPen Spinning: https://github.com/unitreerobotics/unitree_dex5s_pen_spin\nVisual Teleoperation: https://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
-    "date": 1798456347,
-    "media": [
-     {
-      "type": "video",
-      "src": "https://video.twimg.com/amplify_video/2137499640920739840/vid/avc1/1280x720/Df6U-o94iWqWVB5J.mp4?tag=29",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
-      "ratio": 0.5625,
-      "duration": 21.98,
-      "gif": false
-     }
-    ],
-    "links": [
-     "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
-     "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
-    ]
-   }
-  }
- ],
- "article": {
-  "title": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python…",
-  "source_title": null,
-  "body": [],
-  "why": null,
-  "tags": [
-   "رباتیک"
-  ]
+ "gholam": {
+  "text": "رفیق، شرکت یونیتری کد مهارت چرخوندن قلم با دست رباتیکش (Dex5-S) رو متن‌باز کرده. حالا یه برنامه‌نویس ادعا کرده همین چالش رو بدون شبکه عصبی، الگوبرداری از انسان یا پاداش بیرونی، فقط با ۳۶۵ بایت کد پایتون (که همه وزن‌ها و عدد و رقم‌هاش هم تو همون کد جا شده) حل کرده! به گفته خودش این کد با Astra 6.3 و یادگیری ابتکاری به دست اومده و برای بقیه کارهای رباتیکی هم جواب می‌ده، البته وبلاگ و جزئیات بیشترش تو این پست در دسترس نیست. 🖊️",
+  "date": "2026-12-30T19:05:58+00:00"
  },
- "updated": "2026-12-30T10:56:02+00:00",
  "ai": {
   "title": "مدل آسترا ۶.۳ با ۳۶۵ بایت کد چالش رباتیک یونیتی‌ری را حل کرد",
   "short": "آسترا ۶.۳ ربات یونیتی‌ری",
@@ -167,5 +112,66 @@
    "v": 2,
    "src": "cbff7126da99"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Trinkle23897/status/2137789994047852852",
+   "domain": "x.com",
+   "author": {
+    "name": "Jiayi Weng",
+    "handle": "Trinkle23897",
+    "avatar": "https://pbs.twimg.com/profile_images/1954406067661856768/RlbXNJGS_200x200.jpg"
+   },
+   "text": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python code (weights included) but still having generalized ability!\n\nplay=lambda e:([],[[\n    ((ord(c)+26)%226-127)*.014 for c in (\n        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S<ûS>9:.=^QU78nŬng%UJYC<7/'\n        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'\n        '^ 55PG7V,\"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'\n        'L@K<%4$ý%EÔá/c]\";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'\n    )[int((\n        ((e[3]+1j*e[4])**1e-6).imag*-15278875\n        -139.94*e[2]+18.299+i\n    )%48/6)::8]\n] for i in range(48)])\n\nFound with Astra 6.3 (max) + Heuristic Learning. This method can indeed apply to any robotic tasks right now. See my blog post below for the method and you can repro/play with it by your own!",
+   "date": 1798523827,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2137789495198269440/vid/avc1/1088x612/n9mB9KIHn6vOVU5l.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137789495198269440/img/GHWWu7awkxcaHfwN.jpg",
+     "ratio": 0.5625,
+     "duration": 84.6,
+     "gif": false
+    }
+   ],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Unitree",
+     "handle": "UnitreeRobotics",
+     "avatar": "https://pbs.twimg.com/profile_images/1844926705389142016/nIEbH8rV_200x200.jpg"
+    },
+    "text": "Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills\nSharing Unitree dexterous hand skills for everyone to use. Easy to get started with great results. Let's all have fun together!\nOpen-Source Repository\nPen Spinning: https://github.com/unitreerobotics/unitree_dex5s_pen_spin\nVisual Teleoperation: https://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
+    "date": 1798456347,
+    "media": [
+     {
+      "type": "video",
+      "src": "https://video.twimg.com/amplify_video/2137499640920739840/vid/avc1/1280x720/Df6U-o94iWqWVB5J.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+      "ratio": 0.5625,
+      "duration": 21.98,
+      "gif": false
+     }
+    ],
+    "links": [
+     "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+     "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+    ]
+   }
+  }
+ ],
+ "article": {
+  "title": "شرکت یونیتری کد مهارت چرخوندن قلم با دست رباتیکش (Dex5-S) رو متن‌باز کرده",
+  "source_title": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python…",
+  "body": [
+   "شرکت یونیتری کد مهارت چرخوندن قلم با دست رباتیکش (Dex5-S) رو متن‌باز کرده. حالا یه برنامه‌نویس ادعا کرده همین چالش رو بدون شبکه عصبی، الگوبرداری از انسان یا پاداش بیرونی، فقط با ۳۶۵ بایت کد پایتون (که همه وزن‌ها و عدد و رقم‌هاش هم تو همون کد جا شده) حل کرده! به گفته خودش این کد با Astra 6.3 و یادگیری ابتکاری به دست اومده و برای بقیه کارهای رباتیکی هم جواب می‌ده، البته وبلاگ و جزئیات بیشترش تو این پست در دسترس نیست. 🖊️"
+  ],
+  "why": null,
+  "tags": [
+   "رباتیک",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-30T19:07:10+00:00"
 }

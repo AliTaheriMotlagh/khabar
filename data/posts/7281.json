@@ -14,7 +14,10 @@
   "description": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a small custom program that rebuilds each file.\nIt treats compression as a coding task: study the file, find its hidden…",
   "image": "https://cdn4.telesco.pe/file/gF57Sl5IApFv4V8uIvCMYfedhwWeivm3ZsydkTSo83HnnCkRJ2Iv0SN9HzB1uMuyfVG5sfjkMFQhKm0K5kxYtZSfWMxAZR-42uyOiXfyO0CQoD9Ppqz1yGnU_fbWyqR4OHO-0lp659VrYRktlKUsgF-tRpe4VYpfouERjjtBGPEA-lLTMR0c6t6ZvBPIR8oWvdxZ4WrJ2StqSsg-vVJV0nckfwUbNZkAm1qUdYHzRQV28tZx9fEAWPMvCcCD5VWu6bMH3cqSGjraRXwWFZ4LiGNW92bH_arspTOCs1oAVKOnqlcuSi36ufWHOybLuLobnPpII2nD3IS_TLQqZ-nlmA.jpg"
  },
- "gholam": null,
+ "gholam": {
+  "text": "رفیق، یه پژوهشگر گوگل تو مقاله جدیدش یه روش جالب برای فشرده‌سازی فایل‌ها معرفی کرده؛ به جای زیپ کردن معمولی، یه دستیار کدنویس فایل رو بررسی می‌کنه و یه برنامه کوچیک می‌نویسه که دقیقاً همون فایل رو از نو بسازه. طبق چکیده مقاله، این روش روی ۴۲ تا از ۴۹ فایل واقعی از ۱۸ فشرده‌ساز مطرح بهتر بوده، حجم کل رو ۲۳.۷ درصد آورده پایین و باز کردنش هم ۵.۱ برابر سریع‌تر شده. البته به گفته این پست، خودِ فشرده‌سازی تا ۴ ساعت وقت و پردازش خیلی بیشتری می‌بره. 📦",
+  "date": "2026-12-30T19:05:00+00:00"
+ },
  "ai": {
   "title": "عامل کدنویسی گوگل فشرده‌سازی داده‌ها را ۲۳.۷ درصد بهتر کرد",
   "short": "عامل گوگل فشرده‌سازی",
@@ -140,15 +143,17 @@
   }
  ],
  "article": {
-  "title": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a…",
-  "source_title": null,
-  "body": [],
+  "title": "یه پژوهشگر گوگل تو مقاله جدیدش یه روش جالب برای فشرده‌سازی فایل‌ها معرفی کرده",
+  "source_title": "New Google paper finds that a coding agent can beat the best file compressors. shrinking a 10.09 MB database file to 584 bytes by writing a…",
+  "body": [
+   "یه پژوهشگر گوگل تو مقاله جدیدش یه روش جالب برای فشرده‌سازی فایل‌ها معرفی کرده؛ به جای زیپ کردن معمولی، یه دستیار کدنویس فایل رو بررسی می‌کنه و یه برنامه کوچیک می‌نویسه که دقیقاً همون فایل رو از نو بسازه. طبق چکیده مقاله، این روش روی ۴۲ تا از ۴۹ فایل واقعی از ۱۸ فشرده‌ساز مطرح بهتر بوده، حجم کل رو ۲۳.۷ درصد آورده پایین و باز کردنش هم ۵.۱ برابر سریع‌تر شده. البته به گفته این پست، خودِ فشرده‌سازی تا ۴ ساعت وقت و پردازش خیلی بیشتری می‌بره. 📦"
+  ],
   "why": null,
   "tags": [
+   "گوگل",
    "ایجنت",
-   "کدنویسی",
-   "گوگل"
+   "کدنویسی"
   ]
  },
- "updated": "2026-12-30T18:44:43+00:00"
+ "updated": "2026-12-30T19:07:11+00:00"
 }
