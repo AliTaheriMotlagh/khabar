@@ -1,0 +1,29 @@
+{
+ "coverage": [
+  {
+   "title": "Google paper says a coding agent beat top file compressors on 42 of 49 files",
+   "site": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fX3B3aEJiYzBvVDlYTy1lVHVrUV91RDBYaHh4Zm1PRlY0WHB4VTYtaTFoZmExMndESW5uSHdsLUNOeEJsNmM1WW9kVlBpaGlBZUV2eW9tZGNBSjYzazI5cjdJVUlOU3Q0dUZDVG8tdVp3SjVxWWRUWU13?oc=5",
+   "date": "2026-12-30T01:13:03+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [
+  {
+   "title": "Data Compression via Coding Agents",
+   "url": "https://arxiv.org/abs/2612.43157v1",
+   "authors": [
+    "Yaniv Leviathan"
+   ],
+   "more_authors": 0,
+   "abstract": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-the-art compressors per file (including paq8px, cmix, lzma, zstd, nncp, cjxl, and JARVIS3) under fixed resource limits on 42 / 49 real files (42 / 45 on files >= 25 KB), reducing aggregate compressed s"
+  }
+ ],
+ "repos": [],
+ "models": [],
+ "wiki": [],
+ "v": 1,
+ "at": "2026-12-30T06:26:54+00:00",
+ "q": "Google coding agent beats best compressors on 42 of 49 files",
+ "errors": []
+}
