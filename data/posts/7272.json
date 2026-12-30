@@ -52,5 +52,23 @@
    "استارتاپ"
   ]
  },
- "updated": "2026-12-30T04:26:47+00:00"
+ "updated": "2026-12-30T04:26:47+00:00",
+ "ai": {
+  "title": "الکساندر وانگ: هوش مصنوعی تمام نیروی کار انسانی را جایگزین می‌کند",
+  "short": "وانگ: هوش مصنوعی همه را بیکار می‌کند",
+  "topics": [
+   "متا"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "9886f8df2888",
+  "en": {
+   "title": "Metas AI lead says AI will replace all human workers",
+   "short": "Metas AI lead predicts total human job replacement",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "7e551bfbc9b1"
+  }
+ }
 }
