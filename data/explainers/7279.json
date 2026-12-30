@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "3ef067d0399e",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۱۶ میلیارد دلار",
+     "sub": "وام",
+     "tone": "ok",
+     "at": "۱۶"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "وام از برودکام",
+     "icon": "money",
+     "tone": "ok",
+     "at": "وام"
+    },
+    {
+     "kind": "box",
+     "text": "خرید تراشه",
+     "sub": "مالکیت اوراکل",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "خرید"
+    },
+    {
+     "kind": "box",
+     "text": "اجاره به OpenAI",
+     "icon": "user",
+     "at": "اجاره"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "بخره"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "اجاره"
+    }
+   ]
+  }
+ ]
+}
