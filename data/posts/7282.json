@@ -1,0 +1,45 @@
+{
+ "id": 7282,
+ "url": "https://t.me/dlmehr/7282",
+ "date": "2026-12-30T07:36:24+00:00",
+ "text": "https://fxtwitter.com/ReSongy/status/2137937019049496910?s=35",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "80ff78ff0031",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/ReSongy/status/2137937019049496910?s=35",
+  "site": "FxTwitter",
+  "title": "Ric S (@ReSongy)",
+  "description": "Just got back from dinner with the head of a foundation model team. We talked for two hours and it got intense, trading insight back and forth.\nModel, data, evals, RL, RSI, then product, startups, personal agents. Full BFS, every node visited.\nMy takeaways:…",
+  "image": "https://cdn4.telesco.pe/file/b8ZxRa7DzbVA63VUHR10U2oP_YsDMzcIFep3A14lCZNOL86tmCSgPLhU3qpvfzMEfj45uy0p8FhIG9WIFz3z3PZNN3ExIdtVN-TQblxXIo8gdq4QCFZZR_8artTzAjlemGq9KZqBRW8ePBWEveP_Uu89mmGXMFplI9lmGB3kMCfVwVT7LSBHr2IGDobsk2hcKSbdwLAoEBtQGQvNencWK_zO2znUfyesk-ZohtxkS9IpKA8z_9Cl-0Wdul2OUAQjV666FPCOAtzyZKStMPG6_hyvC3gUDQCm8eqHG3Ybk3WToPO7ohIq4JfY8mfEvVbr8gNpWlV_fch_GOLZeosUSg.jpg",
+  "small": true
+ },
+ "gholam": null,
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ReSongy/status/2137937019049496910",
+   "domain": "x.com",
+   "author": {
+    "name": "Ric S",
+    "handle": "ReSongy",
+    "avatar": "https://pbs.twimg.com/profile_images/2136464539223052288/ux4vK6oB_200x200.jpg"
+   },
+   "text": "Just got back from dinner with the head of a foundation model team. We talked for two hours and it got intense, trading insight back and forth.\n\nModel, data, evals, RL, RSI, then product, startups, personal agents. Full BFS, every node visited.\n\nMy takeaways:\n\n1. The ceiling of RL is the base model. The most valuable output of RSI is data that can flow back into pretraining. A stronger base finishes RL goals early. If the good trajectories from post-training never make it into the next generation of pretraining, the loop is broken. That’s why Anthropic is blocking pretraining now. \n\n2. Data flowing back has to be de-post-trained first. Strip the chat format, control the ratio, decontaminate against evals. Otherwise the base gets impure and the scores inflate. That‘s why soemtimes you feel llms like chatbot. \n\n3. When CoT gets shorter, separate internalization from omission. Watch accuracy without explicit thinking across generations. If it rises, the capability moved into the weights. If it does not, you only compressed length. Compressing length is RL work. Internalization still needs pretraining. This is why Mamba gone. \n\n4. New domains have to be turned into code first. Write charts, interfaces, and simulations as code and you borrow code's execution-based verification. Coding took off because verification needs no human. Translating other domains into code is the fastest way into that loop. Everything if you have software, it going to be swallow by LLMs. \n\n5. RL environment logs can feed mid-training. Put execution output, error messages, and state changes into mid-training and the base learns to predict environment feedback first. RL then starts faster. Like the way you train a robot. \n\n6. Full-duplex interaction is a data format problem first. Today's chat template is turn-based. Streaming interaction needs interleaved input and output, timing information, and a label for staying silent. If the format is not fixed in mid-training, post-training cannot patch it later. This is still hard. Because no existing software today.\n\n7. Long-horizon tasks amplify small per-step reliability gaps. Once easy tasks commoditize, move the data budget to long horizons and to problems the model gets wrong. Evals should measure how often it gets it right every time, not whether it got it right once. As models are probability stuff, quality assurance need to run million times \n\n8. Training the base directly on user logs lets heavy users drag it off course. A small number of heavy users produce most of the logs. Without per-user caps, the base gets pulled toward a few people's habits. What is common across users goes into the weights. Personal preference stays in the personal agent's memory. Your model’s taste is your taste. \n\n9. Personal-agent preferences form during interaction. Statically labeled preference data expires fast. Score short-term satisfaction and long-term value separately, or RL will optimize personalization into sycophancy. Condition is missing today. \n\n10. The most valuable part of a conversation is not the other person's answers. It is how they push back on you. Where your view gets challenged is usually where you have not thought it through.\n\nKeeping the product-side judgments to myself. What a night.",
+   "date": 1798558880,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "Just got back from dinner with the head of a foundation model team. We talked for two hours and it got intense, trading insight back and…",
+  "source_title": null,
+  "body": [],
+  "why": null,
+  "tags": [
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-30T07:47:27+00:00"
+}
