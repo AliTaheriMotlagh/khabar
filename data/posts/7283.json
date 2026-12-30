@@ -19,17 +19,24 @@
   "date": "2026-12-30T19:05:29+00:00"
  },
  "ai": {
+  "title": "سم آلتمن: سه موضوع عجیب نگران‌کننده برای OpenAI",
+  "short": "نگرانی‌های آلتمن",
+  "topics": [],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "16f36cd55dd9",
+  "speech": {
+   "v": 1,
+   "src": "67ab1e95ee79",
+   "added": 4
+  },
   "en": {
    "title": "Sam Altman Worried About Three Crazy AI Categories",
    "short": "Sam Altman Worried About Three AI Categories",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "636929ef2fde"
-  },
-  "speech": {
-   "v": 1,
-   "src": "67ab1e95ee79",
-   "added": 4
   }
  },
  "links": [
