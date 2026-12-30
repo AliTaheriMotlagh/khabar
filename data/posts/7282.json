@@ -16,6 +16,20 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "Anthropic blocks pretraining to preserve RL data loop",
+   "short": "Anthropic halts pretraining to fix RL data loop",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "f64dad0fdb82"
+  },
+  "speech": {
+   "v": 1,
+   "src": "d8981635a1f9",
+   "added": 5
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -41,19 +55,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-30T07:47:27+00:00",
- "ai": {
-  "en": {
-   "title": "Anthropic blocks pretraining to preserve RL data loop",
-   "short": "Anthropic halts pretraining to fix RL data loop",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "f64dad0fdb82"
-  },
-  "speech": {
-   "v": 1,
-   "src": "d8981635a1f9",
-   "added": 5
-  }
- }
+ "updated": "2026-12-30T10:47:29+00:00"
 }

@@ -15,6 +15,20 @@
   "image": "https://cdn4.telesco.pe/file/gF57Sl5IApFv4V8uIvCMYfedhwWeivm3ZsydkTSo83HnnCkRJ2Iv0SN9HzB1uMuyfVG5sfjkMFQhKm0K5kxYtZSfWMxAZR-42uyOiXfyO0CQoD9Ppqz1yGnU_fbWyqR4OHO-0lp659VrYRktlKUsgF-tRpe4VYpfouERjjtBGPEA-lLTMR0c6t6ZvBPIR8oWvdxZ4WrJ2StqSsg-vVJV0nckfwUbNZkAm1qUdYHzRQV28tZx9fEAWPMvCcCD5VWu6bMH3cqSGjraRXwWFZ4LiGNW92bH_arspTOCs1oAVKOnqlcuSi36ufWHOybLuLobnPpII2nD3IS_TLQqZ-nlmA.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "Google coding agent beats best compressors on 42 of 49 files",
+   "short": "Google agent beats compressors on 42 of 49 files",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9393c51e43a9"
+  },
+  "speech": {
+   "v": 1,
+   "src": "164f7b98be7a",
+   "added": 10
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -59,19 +73,5 @@
    "گوگل"
   ]
  },
- "updated": "2026-12-30T06:21:02+00:00",
- "ai": {
-  "en": {
-   "title": "Google coding agent beats best compressors on 42 of 49 files",
-   "short": "Google agent beats compressors on 42 of 49 files",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "9393c51e43a9"
-  },
-  "speech": {
-   "v": 1,
-   "src": "164f7b98be7a",
-   "added": 10
-  }
- }
+ "updated": "2026-12-30T10:47:29+00:00"
 }
