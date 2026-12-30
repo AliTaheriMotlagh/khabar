@@ -50,5 +50,24 @@
    "انویدیا"
   ]
  },
- "updated": "2026-12-30T05:32:44+00:00"
+ "updated": "2026-12-30T05:32:44+00:00",
+ "ai": {
+  "title": "اوراکل ۱۶ میلیارد دلاری از برودکام می‌گیرد تا تراشه‌های Jalapeño اوپن‌ای‌آی را بخرد",
+  "short": "اوراکل تراشه اوپن‌ای‌آی را می‌خرد",
+  "topics": [
+   "تراشه",
+   "اوپن‌ای‌آی"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "fecbfc2bd5eb",
+  "en": {
+   "title": "Oracle to Borrow $16B From Broadcom to Buy OpenAI Chips",
+   "short": "Oracle borrows $16B from Broadcom for OpenAI chips",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "d5e9d1b519eb"
+  }
+ }
 }
