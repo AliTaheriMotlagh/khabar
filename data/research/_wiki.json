@@ -573,6 +573,10 @@
   "en_text": "ComfyUI is an open-source, node-based program that allows users to generate images from a series of text prompts. It uses free diffusion models such as Stable Diffusion as the base model for its image capabilities combined with other tools such as ControlNet and LCM low-rank adaptation, with each tool being represented by a node in the program.",
   "none": false
  },
+ "Compression Agent": {
+  "at": "2026-12-30T16:18:58+00:00",
+  "none": true
+ },
  "Concordia University": {
   "at": "2026-12-08T02:41:38+00:00",
   "none": true
@@ -1415,6 +1419,12 @@
   "at": "2026-12-09T17:36:39+00:00",
   "none": true
  },
+ "MKBHD": {
+  "at": "2026-12-30T16:20:05+00:00",
+  "en": "Marques Brownlee",
+  "en_text": "Marques Keith Brownlee ( mar-KEZ BROWN-lee; born December 3, 1993), known professionally as MKBHD, is an American influencer, tech reviewer, postcaster and professional ultimate frisbee player, best known for his YouTube videos reviewing technology devices. In 2013, Vic Gundotra, a former senior vice president of Google, called Brownlee \"the best technology reviewer on the planet right now\".",
+  "none": false
+ },
  "MTT S180": {
   "at": "2026-12-29T06:36:41+00:00",
   "none": true
@@ -2227,6 +2237,10 @@
  },
  "Richard Sutton": {
   "at": "2026-12-04T09:29:30+00:00",
+  "none": true
+ },
+ "Rick S.": {
+  "at": "2026-12-30T16:17:47+00:00",
   "none": true
  },
  "Riemann Hypothesis": {

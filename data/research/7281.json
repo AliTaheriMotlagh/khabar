@@ -21,29 +21,37 @@
  ],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "گوگل",
+   "lang": "fa",
+   "title": "گوگل",
+   "url": "https://fa.wikipedia.org/wiki/%DA%AF%D9%88%DA%AF%D9%84",
+   "text": "گوگل (به انگلیسی: Google) یک شرکت آمریکایی و از نظر خدمات‌دهی چند ملیتیِ فعال در حوزهٔ فناوری اطلاعات است که خدمات و محصولات آن شامل؛ جستجوی اینترنتی، توسعه سیستم‌عامل، رایانش ابری، تبلیغات، نرم‌افزار و سخت‌افزار است که یکی از شرکت‌های تابع گروه آلفابت می‌باشد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-30T06:26:54+00:00",
+ "at": "2026-12-30T16:18:58+00:00",
  "q": "Google coding agent beats best compressors on 42 of 49 files",
  "errors": [],
  "brief": {
-  "background": "این پژوهش رویکردی نوین در فشرده‌سازی داده‌ها را معرفی می‌کند که به جای جستجوی الگوهای تکراری، از یک عامل هوشمند برای نوشتن برنامه‌های سفارشی جهت بازسازی ساختار پنهان فایل‌ها استفاده می‌نماید.",
+  "background": "گوگل یک شرکت چندملیتی آمریکایی فعال در حوزه‌های فناوری اطلاعات، رایانش ابری و توسعه سیستم‌عامل است که زیرمجموعه‌ی گروه آلفابت می‌باشد.",
   "questions": [
    {
-    "q": "آیا این روش برای فشرده‌سازی فایل‌های معمولی روزمره مناسب است؟",
-    "search": "coding agent data compression practical use cases"
+    "q": "آیا این روش فشرده‌سازی برای همه‌ی انواع فایل‌ها مناسب است؟",
+    "search": "coding agent data compression limitations file types"
    },
    {
-    "q": "هزینه محاسباتی بالا چه تأثیری بر مصرف انرژی دارد؟",
-    "search": "computational cost energy consumption coding compression"
+    "q": "چرا فرآیند فشرده‌سازی با وجود سرعت بالا، محاسبات سنگینی نیاز دارد؟",
+    "search": "coding agent compression computational complexity overhead"
    },
    {
-    "q": "آیا این تکنیک برای داده‌های حساس امنیتی قابل اعتماد است؟",
-    "search": "coding agent compression security vulnerabilities"
+    "q": "آیا این تکنیک می‌تواند جایگزین الگوریتم‌های فشرده‌سازی سنتی شود؟",
+    "search": "coding agent compression vs traditional algorithms future"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "14f29af9d294"
+  "src": "235d68210a36"
  }
 }
