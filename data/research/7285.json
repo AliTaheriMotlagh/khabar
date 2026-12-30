@@ -1,12 +1,55 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "365 bytes of code, Weng Jiayi from OpenAI uses 6.3 Astra to make the robot spin a pen.",
+   "site": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrUlViTGNZcHQ2U1ZjakNpQXNPcm1vYTh6MThBNV9JZlhfZGRDYlNXcl9KTXRZdnd3bkpzX3hvVlRIQUgtZm93U3N4ODVkajBsWEZV?oc=5",
+   "date": "2026-12-30T00:53:40+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "oroboros-labs/gpt-astra-6.2",
+   "url": "https://huggingface.co/oroboros-labs/gpt-astra-6.2",
+   "downloads": 21305,
+   "likes": 5,
+   "task": "text-generation"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "یونیتی‌ری",
+   "lang": "en",
+   "title": "Unitree Robotics",
+   "url": "https://en.wikipedia.org/wiki/Unitree_Robotics",
+   "text": "Hangzhou Yushu Technology Co., Ltd., doing business as Unitree Robotics, is a robotics company based in Hangzhou, China. Founded by Wang Xingxing in August 2016, Unitree initially specialized in quadruped robots for the consumer market."
+  }
+ ],
  "v": 1,
- "at": "2026-12-30T11:03:37+00:00",
- "q": "",
- "errors": []
+ "at": "2026-12-30T19:25:11+00:00",
+ "q": "I solved today's unitree pen spinning task with no neural net no human demo",
+ "errors": [],
+ "brief": {
+  "background": "شرکت یونیتری یک شرکت رباتیک چینی است که در سال ۲۰۱۶ تأسیس شد و در ابتدا بر روی ربات‌های چهارپایه تمرکز داشت. اخیراً این شرکت کدهای مربوط به مهارت چرخاندن قلم با دست رباتیک مدل Dex5-S خود را متن‌باز کرده است.",
+  "questions": [
+   {
+    "q": "یادگیری ابتکاری (Astronomy 6.3) چیست و چگونه بدون شبکه عصبی کار می‌کند؟",
+    "search": "Astra 6.3 unsupervised learning definition"
+   },
+   {
+    "q": "آیا این روش ۳۶۵ بایتی برای سایر وظایف رباتیک فراتر از چرخاندن قلم کاربرد دارد؟",
+    "search": "365 byte Python code robotics general tasks"
+   },
+   {
+    "q": "چگونه می‌توان بدون استفاده از پاداش بیرونی یا نمایش انسانی، چنین مهارتی را به ربات آموزش داد؟",
+    "search": "robot learning without external reward or human demo"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c53d306c27fe"
+ }
 }

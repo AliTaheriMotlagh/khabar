@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "src": "22222c6803eb",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۰ ساعت",
+     "sub": "کارکرد",
+     "tone": "ok",
+     "at": "۲۰"
+    },
+    {
+     "kind": "number",
+     "text": "۳۲۹۴",
+     "sub": "جعبه تا",
+     "tone": "ok",
+     "at": "۳۲۹۴"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "ربات انسان‌نما",
+     "sub": "خودکار",
+     "icon": "robot",
+     "tone": "accent",
+     "at": "ربات‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "۴۴ ثانیه",
+     "sub": "برای هر جعبه",
+     "icon": "clock",
+     "at": "۴۴"
+    },
+    {
+     "kind": "box",
+     "text": "بدون استراحت",
+     "sub": "چای‌خوردن",
+     "tone": "ok",
+     "at": "نبوده"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "کار"
+    }
+   ]
+  }
+ ]
+}

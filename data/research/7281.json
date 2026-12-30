@@ -35,23 +35,23 @@
  "q": "Google coding agent beats best compressors on 42 of 49 files",
  "errors": [],
  "brief": {
-  "background": "گوگل یک شرکت چندملیتی آمریکایی فعال در حوزه‌های فناوری اطلاعات، رایانش ابری و توسعه سیستم‌عامل است که زیرمجموعه‌ی گروه آلفابت می‌باشد.",
+  "background": "پژوهشگران گوگل در مقاله‌ای جدید نشان دادند که یک عامل هوشمند کدنویسی می‌تواند با نوشتن یک برنامه بازسازی‌کننده اختصاصی برای هر فایل، عملکرد فشرده‌سازی را بهبود بخشد.",
   "questions": [
    {
-    "q": "آیا این روش فشرده‌سازی برای همه‌ی انواع فایل‌ها مناسب است؟",
-    "search": "coding agent data compression limitations file types"
+    "q": "چگونه عامل کدنویسی می‌تواند بدون دانستن الگوریتم فشرده‌سازی اصلی، فایل را بازسازی کند؟",
+    "search": "coding agent data compression mechanism"
    },
    {
-    "q": "چرا فرآیند فشرده‌سازی با وجود سرعت بالا، محاسبات سنگینی نیاز دارد؟",
-    "search": "coding agent compression computational complexity overhead"
+    "q": "آیا این روش برای فشرده‌سازی فایل‌های معمولی مثل عکس یا ویدیو هم کاربرد دارد؟",
+    "search": "coding agent compression images videos"
    },
    {
-    "q": "آیا این تکنیک می‌تواند جایگزین الگوریتم‌های فشرده‌سازی سنتی شود؟",
-    "search": "coding agent compression vs traditional algorithms future"
+    "q": "چرا زمان پردازش این روش نسبت به فشرده‌سازی‌های سنتی بسیار بیشتر است؟",
+    "search": "coding agent compression time complexity"
    }
   ],
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
-  "src": "235d68210a36"
+  "src": "38213a1a2570"
  }
 }
