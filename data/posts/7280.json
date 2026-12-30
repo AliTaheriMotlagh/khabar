@@ -46,5 +46,23 @@
    "متا"
   ]
  },
- "updated": "2026-12-30T05:57:58+00:00"
+ "updated": "2026-12-30T05:57:58+00:00",
+ "ai": {
+  "title": "متا برای آموزش هوش مصنوعی تا ۲۰۲۶ حدود یک میلیارد دلار برای خرید و اسکن کتاب برنامه دارد",
+  "short": "متا یک میلیارد دلار برای کتاب",
+  "topics": [
+   "متا"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5c222bfc79d0",
+  "en": {
+   "title": "Meta planned to spend $1 billion scanning books for AI",
+   "short": "Meta planned $1B book scanning for AI training",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "adbc9385d0fd"
+  }
+ }
 }
