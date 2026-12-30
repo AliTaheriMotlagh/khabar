@@ -19,17 +19,27 @@
   "date": "2026-12-30T19:06:36+00:00"
  },
  "ai": {
+  "title": "نیویورک‌تایمز: مهندسای اسپیس‌ایکس از هوش مصنوعی آنتروپیک برای ساخت گراک استفاده کردند",
+  "short": "اسپیس‌ایکس از مدل آنتروپیک",
+  "topics": [
+   "ایلان ماسک",
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "30210c97b86c",
+  "speech": {
+   "v": 1,
+   "src": "10af78a35cd7",
+   "added": 7
+  },
   "en": {
    "title": "SpaceX Engineers Used Anthropic AI to Train Grok Secretly",
    "short": "SpaceX used Anthropic AI to train Grok secretly",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "59f686e84e1f"
-  },
-  "speech": {
-   "v": 1,
-   "src": "10af78a35cd7",
-   "added": 7
   }
  },
  "links": [

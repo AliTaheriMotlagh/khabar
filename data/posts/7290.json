@@ -19,17 +19,26 @@
   "date": "2026-12-30T19:06:47+00:00"
  },
  "ai": {
+  "title": "ربات‌های انسان‌نمای شیائومی ۲۰ ساعت کار کردند و ۳۲۹۴ جعبه تا زدند",
+  "short": "ربات‌های شیائومی",
+  "topics": [
+   "رباتیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "1566bdb52e8b",
+  "speech": {
+   "v": 1,
+   "src": "17bdc1ad13c6",
+   "added": 10
+  },
   "en": {
    "title": "Xiaomi humanoid robots work 20 hours straight folding 3,294 boxes",
    "short": "Xiaomi robots fold 3,294 boxes in 20 hours",
    "model": "qwen3.5-9b-q4_k_m",
    "v": 1,
    "src": "ed23e2c1517a"
-  },
-  "speech": {
-   "v": 1,
-   "src": "17bdc1ad13c6",
-   "added": 10
   }
  },
  "links": [
