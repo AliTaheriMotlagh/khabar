@@ -25,5 +25,25 @@
  "v": 1,
  "at": "2026-12-30T06:26:54+00:00",
  "q": "Google coding agent beats best compressors on 42 of 49 files",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "این پژوهش رویکردی نوین در فشرده‌سازی داده‌ها را معرفی می‌کند که به جای جستجوی الگوهای تکراری، از یک عامل هوشمند برای نوشتن برنامه‌های سفارشی جهت بازسازی ساختار پنهان فایل‌ها استفاده می‌نماید.",
+  "questions": [
+   {
+    "q": "آیا این روش برای فشرده‌سازی فایل‌های معمولی روزمره مناسب است؟",
+    "search": "coding agent data compression practical use cases"
+   },
+   {
+    "q": "هزینه محاسباتی بالا چه تأثیری بر مصرف انرژی دارد؟",
+    "search": "computational cost energy consumption coding compression"
+   },
+   {
+    "q": "آیا این تکنیک برای داده‌های حساس امنیتی قابل اعتماد است؟",
+    "search": "coding agent compression security vulnerabilities"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "14f29af9d294"
+ }
 }
