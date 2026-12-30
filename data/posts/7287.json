@@ -15,6 +15,20 @@
   "image": "https://cdn4.telesco.pe/file/UW5-4H9rucNDwd9NxhG6yNhZVOxZXL45RmeYphNW6w9jP3Nt8E0WhsDxeKE8GjHsDKEGllWTt4tloJKgQsnf5Q0daLAI82qdH_TvuCLkVP9jWFeAM--bXrPl1LfsZl12xs2mqbQwcTbdJVvyZ7aUYfClri7-gqqhx9_kuAZ3Zt1BTypzqBhN7OQkBb_TS7rcFpIGmYoZ5OFY2f4XjzuQZSPMnsGvkUQEu0FIlYNH44FRfQmiwfQi4s2KEEwQ65eio0IAEu2SGEKIgGRMA3thBBRIM342uK5GPK8krQ0TjuqztKB0H0VEpX_wQID7tJQ72BFRZbewICyeOv13UJvl9Q.jpg"
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "SpaceX Engineers Used Anthropic AI to Train Grok Secretly",
+   "short": "SpaceX used Anthropic AI to train Grok secretly",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "59f686e84e1f"
+  },
+  "speech": {
+   "v": 1,
+   "src": "10af78a35cd7",
+   "added": 7
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -52,19 +66,5 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-30T16:24:19+00:00",
- "ai": {
-  "en": {
-   "title": "SpaceX Engineers Used Anthropic AI to Train Grok Secretly",
-   "short": "SpaceX used Anthropic AI to train Grok secretly",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "59f686e84e1f"
-  },
-  "speech": {
-   "v": 1,
-   "src": "10af78a35cd7",
-   "added": 7
-  }
- }
+ "updated": "2026-12-30T18:44:41+00:00"
 }

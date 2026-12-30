@@ -16,6 +16,20 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "SpaceX engineers used Anthropic Claude to train Grok for over a year",
+   "short": "SpaceX used Anthropic Claude to train Grok",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "9199b56acaab"
+  },
+  "speech": {
+   "v": 1,
+   "src": "e8b4e7f79576",
+   "added": 6
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -43,19 +57,5 @@
    "کدنویسی"
   ]
  },
- "updated": "2026-12-30T16:33:56+00:00",
- "ai": {
-  "en": {
-   "title": "SpaceX engineers used Anthropic Claude to train Grok for over a year",
-   "short": "SpaceX used Anthropic Claude to train Grok",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "9199b56acaab"
-  },
-  "speech": {
-   "v": 1,
-   "src": "e8b4e7f79576",
-   "added": 6
-  }
- }
+ "updated": "2026-12-30T18:44:41+00:00"
 }
