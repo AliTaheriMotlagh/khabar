@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "src": "26bd244f6e10",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "عذرخواهی کرد",
+     "tone": "ok",
+     "at": "عذرخواهی"
+    },
+    {
+     "kind": "box",
+     "text": "نیویورک‌تایمز",
+     "sub": "منبع لو رفتن",
+     "icon": "doc"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "نشست خصوصی",
+     "sub": "گرین‌اوکس",
+     "icon": "globe",
+     "at": "نشست"
+    },
+    {
+     "kind": "box",
+     "text": "ضبط غیرقانونی",
+     "sub": "توسط برگزارکننده",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "ضبط"
+    },
+    {
+     "kind": "box",
+     "text": "سناریوهای فرضی",
+     "sub": "هدف بحث",
+     "icon": "code",
+     "at": "فرضی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "ضبط"
+    }
+   ]
+  }
+ ]
+}
