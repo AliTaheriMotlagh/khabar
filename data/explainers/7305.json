@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "c98d18c4fbf9",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۶۸۰ میلیون دلار",
+     "sub": "تزریق سرمایه",
+     "tone": "accent",
+     "at": "۶۸۰"
+    },
+    {
+     "kind": "box",
+     "text": "هیوندای",
+     "sub": "سرمایه‌گذار",
+     "icon": "company",
+     "at": "هیوندای"
+    },
+    {
+     "kind": "box",
+     "text": "بوسطن داینامیک",
+     "sub": "دریافت‌کننده",
+     "icon": "robot",
+     "at": "بوسطن"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "سهام‌داران",
+     "sub": "زیرمجموعه‌ها و خود چونگ",
+     "icon": "user"
+    },
+    {
+     "kind": "box",
+     "text": "چونگ اوی-سون",
+     "sub": "۱۷۰ میلیون دلار",
+     "icon": "user",
+     "tone": "accent",
+     "at": "چونگ"
+    },
+    {
+     "kind": "box",
+     "text": "مرکز RMAC",
+     "sub": "جورجیا",
+     "icon": "lock",
+     "at": "جورجیا"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "تامین"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "انجام"
+    }
+   ]
+  }
+ ]
+}
