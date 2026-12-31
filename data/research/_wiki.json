@@ -1957,6 +1957,18 @@
   "at": "2026-12-07T17:23:54+00:00",
   "none": true
  },
+ "Ollama": {
+  "at": "2026-12-31T09:54:33+00:00",
+  "en": "Ollama",
+  "en_text": "Ollama is an open-source software platform developed by Jeffrey Morgan and Michael Chiang in 2023 for running and managing large language models on local GPU infrastructure and through hosted cloud models. It provides a command-line interface, a native GUI, a local REST API, model-management tools, and integrations for using open-weight models with coding assistants and other applications.",
+  "fa": "اولاما",
+  "fa_text": "اولاما یک سکوی نرم‌افزاری متن‌باز است که جفری مورگان و مایکل چیانگ آن را در سال ۲۰۲۳ برای اجرا و مدیریت مدل‌های زبانی بزرگ روی رایانه‌های محلی و از طریق مدل‌های ابری میزبانی‌شده توسعه دادند. این سکو یک واسط خط فرمان، رابط کاربری گرافیکی بومی، یک رابط برنامه‌نویسی کاربردی رست محلی، ابزارهای مدیریت مدل و یکپارچه‌سازی‌هایی برای استفاده از مدل‌های دارای وزن‌های باز (en) با دستیارهای برنامه‌نویسی و دیگ",
+  "none": false
+ },
+ "Ollama 5.6": {
+  "at": "2026-12-31T09:54:34+00:00",
+  "none": true
+ },
  "Open-weight AI models": {
   "at": "2026-12-04T09:28:31+00:00",
   "none": true
@@ -2313,6 +2325,10 @@
  },
  "Ryan Saylor": {
   "at": "2026-12-09T16:33:36+00:00",
+  "none": true
+ },
+ "Ryan Voogt": {
+  "at": "2026-12-31T09:54:33+00:00",
   "none": true
  },
  "S3 Pro": {

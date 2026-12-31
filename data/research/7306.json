@@ -1,0 +1,41 @@
+{
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپلا",
+   "lang": "fa",
+   "title": "اولاما",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%84%D8%A7%D9%85%D8%A7",
+   "text": "اولاما یک سکوی نرم‌افزاری متن‌باز است که جفری مورگان و مایکل چیانگ آن را در سال ۲۰۲۳ برای اجرا و مدیریت مدل‌های زبانی بزرگ روی رایانه‌های محلی و از طریق مدل‌های ابری میزبانی‌شده توسعه دادند."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T09:54:34+00:00",
+ "q": "Opus 5.6 Refuses to Store Jokes About Dario and Anthropic",
+ "errors": [
+  "coverage"
+ ],
+ "brief": {
+  "background": "رایان وُگل یک توسعه‌دهنده هوش مصنوعی است که به دلیل استفاده از مدل‌های متن‌باز مانند اولاما برای تولید محتوای ویدیویی شناخته می‌شود.",
+  "questions": [
+   {
+    "q": "مدل ویدیوساز دیگری که رایان وُگل برای افکت خون استفاده کرده چیست؟",
+    "search": "Ryan Vogel Opus 5.6 video generation model used"
+   },
+   {
+    "q": "چرا مدل‌های هوش مصنوعی هنوز نمی‌توانند چهره‌های واقعی را زخمی نمایش دهند؟",
+    "search": "AI safety guidelines realistic human injury generation"
+   },
+   {
+    "q": "اولاما چگونه اجازه می‌دهد مدل‌های دیگر برای تولید ویدیو استفاده شوند؟",
+    "search": "Ollama local model execution external video generation"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "1cb2f0e00edc"
+ }
+}
