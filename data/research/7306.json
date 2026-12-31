@@ -13,11 +13,9 @@
   }
  ],
  "v": 1,
- "at": "2026-12-31T09:54:34+00:00",
+ "at": "2026-12-31T10:48:02+00:00",
  "q": "Opus 5.6 Refuses to Store Jokes About Dario and Anthropic",
- "errors": [
-  "coverage"
- ],
+ "errors": [],
  "brief": {
   "background": "رایان وُگل یک توسعه‌دهنده هوش مصنوعی است که به دلیل استفاده از مدل‌های متن‌باز مانند اولاما برای تولید محتوای ویدیویی شناخته می‌شود.",
   "questions": [
@@ -37,5 +35,6 @@
   "model": "qwen3.5-9b-q4_k_m",
   "v": 1,
   "src": "1cb2f0e00edc"
- }
+ },
+ "coverage": []
 }
