@@ -1,0 +1,55 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "moonshotai/Kimi-K3.1-Pro",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "downloads": 183922,
+   "likes": 2879,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "zai-org/GLM-5.4-BF16",
+   "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+   "downloads": 24565,
+   "likes": 224,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "گل‌ام ۵.۴",
+   "lang": "fa",
+   "title": "جی‌ال‌ام (ای‌آی)",
+   "url": "https://fa.wikipedia.org/wiki/%D8%AC%DB%8C%E2%80%8C%D8%A7%D9%84%E2%80%8C%D8%A7%D9%85_%28%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C%29",
+   "text": "جی‌اِل‌اِم یا به انگلیسی GLM، که سرواژه مدل زبانی عمومی است، مجموعه‌ای از مدل‌های هوش مصنوعی با وزن‌های باز و مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری چینی زد. ای‌آی آن را توسعه داده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T15:10:19+00:00",
+ "q": "Sebastian Raschka finishes writing State of LLMs 2026",
+ "errors": [],
+ "brief": {
+  "background": "مدل‌های زبانی عمومی با وزن‌های باز مانند GLM توسط شرکت چینی زد توسعه یافته‌اند و در سال ۲۰۲۶، مدل Inkling 2 Mini با بهینه‌سازی معماری خود توانست دقت را افزایش دهد.",
+  "questions": [
+   {
+    "q": "معماری MLA چیست و چرا سهم آن در مدل‌های بزرگ افزایش یافته است؟",
+    "search": "MLA architecture vs GQA efficiency"
+   },
+   {
+    "q": "مدل Kimi K3.1 Pro چه ویژگی‌هایی دارد که آن را به رقیب اصلی تبدیل کرده؟",
+    "search": "Kimi K3.1 Pro capabilities benchmark"
+   },
+   {
+    "q": "تکرار لایه‌های میانی در مدل‌های زبانی چگونه بر مصرف توکن تأثیر می‌گذارد؟",
+    "search": "repeating middle layers impact thinking tokens"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "ccb2677ca378"
+ }
+}

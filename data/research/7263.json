@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Hugging Face is selling a cute $399 open source duck robot, Microduck",
+   "site": "TechCrunch",
+   "url": "https://techcrunch.com/2026/08/27/hugging-face-is-selling-a-cute-399-open-source-duck-robot-microduck/",
+   "date": "2026-08-27T07:56:00+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [
@@ -7,7 +14,7 @@
    "name": "huggingface/msgboard",
    "url": "https://github.com/huggingface/msgboard",
    "desc": "",
-   "stars": 850,
+   "stars": 855,
    "lang": "Python",
    "license": "Apache-2.0"
   }
@@ -23,7 +30,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-31T04:33:14+00:00",
+ "at": "2026-12-31T15:12:25+00:00",
  "q": "Hugging Face launches msgboard on GitHub",
  "errors": [],
  "brief": {
