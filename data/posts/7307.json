@@ -50,5 +50,14 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-31T14:51:58+00:00"
+ "updated": "2026-12-31T14:51:58+00:00",
+ "ai": {
+  "en": {
+   "title": "Dutch banks face sharp increase in cyber incidents as AI aids attackers",
+   "short": "Dutch banks see rise in cyber incidents",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "26a94192cf37"
+  }
+ }
 }

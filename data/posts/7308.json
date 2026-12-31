@@ -51,5 +51,21 @@
    "چین"
   ]
  },
- "updated": "2026-12-31T14:51:57+00:00"
+ "updated": "2026-12-31T14:51:57+00:00",
+ "ai": {
+  "title": "تکرار لایه‌های میانی در Inkling 2 Mini دقت را به ۹۲٪ رساند",
+  "short": "تکرار لایه‌ها در Inkling",
+  "topics": [],
+  "type": "پژوهش و مقاله",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "b54b07d0a94c",
+  "en": {
+   "title": "Sebastian Raschka finishes writing State of LLMs 2026",
+   "short": "Raschka finishes LLM report with 2027 predictions",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "2fe5ab30ede7"
+  }
+ }
 }
