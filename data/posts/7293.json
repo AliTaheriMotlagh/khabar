@@ -58,5 +58,24 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-31T04:15:30+00:00"
+ "updated": "2026-12-31T04:15:30+00:00",
+ "ai": {
+  "title": "آنتروپیک امنیت را اولویت اول قرار داد تا از دزدی مدل‌ها جلوگیری کند",
+  "short": "آنتروپیک: امنیت اولویت",
+  "topics": [
+   "آنتروپیک",
+   "امنیت"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "836cccc2271b",
+  "en": {
+   "title": "Anthropic prioritizes security over AI development speed",
+   "short": "Anthropic ramps up security investment",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "8f409551bf97"
+  }
+ }
 }
