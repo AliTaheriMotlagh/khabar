@@ -25,25 +25,53 @@
    "date": "2026-12-28T14:46:25+00:00"
   },
   {
-   "title": "Can You Sue an ICE Agent Under California’s No Kings Act? Three Citizens Test the Law",
-   "site": "Law Commentary",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmJGVGtpMTM3SW9ZZnQzYmNTaW8wRkEzTjExa2QzX0g4Qlc1bHZiclJJZWZzQVN6S0VRUUpNNDFZX0sxVS1ubVdQTENVM2xhUnp2bXZqX0hEdExSRjdpZ2w2bVRhdDFhaTFWZkpLV0JOa2RLU2tITkNUWmRFTDRsYU5LMGRhNUVMYlBxaUZENWxUQWE4Ty15MGpkVQ?oc=5",
-   "date": "2026-12-29T14:47:00+00:00"
-  },
-  {
    "title": "New consumer laws arrive January 1, 2027 in California, New York and Illinois",
    "site": "Pasquale Pillitteri",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3Boa0dWZ01Na2JwbTdVaTRpS1V2SHRUaDg4cVk4VEZsMC1jcUIycjgtcGlvX2UzbkVHNUoxVTFNSlNKN2puSjdwSWwzX284NTdNLUN4SHdpN01lZGhmT0FtOFNmNWNOYzhnRHR4NlZQRWNBYTVoM18waV9LWmZGbnMyakZnLVhodW1Ca3Q3ZGk2UWRLMGdfRU9tVnY1blU5VHlzSENDaHU?oc=5",
    "date": "2026-12-26T08:48:34+00:00"
+  },
+  {
+   "title": "One Dead, Five Wounded in Shooting at Sikh Temple Near Stockton, California",
+   "site": "Law Commentary",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeW5rbTNNZHhuaWRSUURMTm9wS0p1a0VLTlVjdkF1LTJ6RFlsU0VEMFlLRjc1cDUyS2pQaFVxZlhMeGVaT1pLY2FPeWJ5bmdEMGxFMWVfMHJfRUhDZ1JDSlBUM3V4bXZqZFljc1psbWdRYVk3ckNTUExROG9IOGxqZ3Z4cjcxNEE1VFFYMjVNRGZsbTFoU1NERFRNMmM?oc=5",
+   "date": "2026-12-29T00:54:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "وال‌استریت ژورنال",
+   "lang": "fa",
+   "title": "وال استریت ژورنال",
+   "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D9%84_%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D8%AA_%DA%98%D9%88%D8%B1%D9%86%D8%A7%D9%84",
+   "text": "وال‌استریت ژورنال (تلفظ درست نام: وال‌استریت جورنال) (به انگلیسی: The Wall Street Journal) یکی از مهم‌ترین و پرنفوذترین روزنامه‌های اقتصادی-سیاسی در جهان است، که مرکز آن در خیابان وال استریت در شهر نیویورک در ایالات متحده آمریکا قرار دارد."
+  }
+ ],
  "v": 1,
- "at": "2026-12-31T09:13:48+00:00",
+ "at": "2026-12-31T17:27:38+00:00",
  "q": "Three new tech laws start in California on Friday",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "وال‌استریت ژورنال یکی از پرنفوذترین روزنامه‌های اقتصادی و سیاسی در ایالات متحده است که دفتر مرکزی آن در نیویورک قرار دارد.",
+  "questions": [
+   {
+    "q": "آیا این قوانین در ایالت‌های دیگر آمریکا یا سایر کشورها نیز اجرا می‌شود؟",
+    "search": "California AI chatbot human interaction law other states"
+   },
+   {
+    "q": "شرکت‌های فناوری بزرگی که این قوانین را نقض می‌کنند چه جریمه‌هایی دارند؟",
+    "search": "California social media infinite scroll ban penalties"
+   },
+   {
+    "q": "آیا وکلای دادگستری مجبورند تمام مکالمات با هوش مصنوعی را افشا کنند؟",
+    "search": "California attorney AI usage court disclosure requirements"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "4f6013daba33"
+ }
 }
