@@ -1,0 +1,56 @@
+{
+ "id": 7301,
+ "url": "https://t.me/dlmehr/7301",
+ "date": "2026-12-31T08:22:06+00:00",
+ "text": "https://fxtwitter.com/rohanpaul_ai/status/2138524953461010918?s=35\n\nغلام: رفیق، یه مقاله از دانشگاه تسینگ‌هوا می‌گه ایجنت‌های هوش مصنوعی زیر نظر دو طراح، سه‌روزه یه چیپ کوچیک رو طراحی و آماده ساخت کردن. کد، تست و بیشتر چیدمانش کار ایجنت‌ها بوده و خروجی تراشه دقیق درومده. البته فعلاً خیلی محدوده و فقط یه دونه ازش تست شده.",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "662862a4d215",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/rohanpaul_ai/status/2138524953461010918?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Rohan Paul (@rohanpaul_ai)",
+  "description": "New Tsinghua paper shows that AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising.\nAgents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout. The…",
+  "image": "https://cdn4.telesco.pe/file/c6OlFa38nuV7keVDcQ51_weiOMtBwl7FF8uwPc0dJw6GqanVAdPHxjsbz0R-E8xl8cS_wLeCGSgzIwSMGSePz5oXVVQxCLQL6mPfbulcqy6x6nvIUMzeOirFD6bBl4j39mUSAhG1JtWq6gWFn7ojL1zP9yEg8ASgy9nc58y8qHaSOcQmwJUJya2IjEk3Y4Y6ZL8FL1fI14ghcNqMP-fTeug411a6C_UDkFUikQ_8wlAhhiflOT0MF66tGLTzRCHxp0aLit5A0hKnTlIVg5Z-MM6fH_7-bWAvEGEN7OmV_Fo-SWBPqYEDSJ_bjja5Hen5FOZQLyksL1Z7Qn3HCj2qUw.jpg"
+ },
+ "gholam": {
+  "text": "تو متن خود مقاله جزئیات دقیق‌تری از مقیاس و کیفیت کار اومده: این تراشه با فناوری ۲۸ نانومتری و هسته‌ای به مساحت فقط ۰.۳۱ میلی‌متر مربع ساخته شده، تا ۳۹۰ مگاهرتز (در ۰.۹۵ ولت) کار می‌کنه و کل توانش یه هد توجه INT8 برای ۶۴ توکن با ۱۲۸ ویژگیه؛ حتی برد تستش هم کار ایجنت بوده (طبق پست، ایجنت‌ها با GPT-5.5 و Claude Opus 4.7 کار می‌کردن). نکته مهم‌تر اینکه نسخه ساخته‌شده از نظر راندمان خیلی بهینه نبوده و فقط از ۲۸.۳ درصد ضرب‌کننده‌هاش استفاده می‌کرده؛ نویسنده‌های مقاله می‌گن یه ایجنت جدیدتر با همون واحدهای محاسباتی، حافظه SRAM و مساحت منطق، یه بازطراحی انجام داده که بهره‌وری ضرب‌کننده‌ها رو به ۹۸.۵ درصد و سرعت رو در همون فرکانس به ۱۳.۹۱ برابر می‌رسونه، اما این نسخه بهتر فقط در شبیه‌سازی بررسی شده و هنوز ساخته نشده. کد RTL، مدل مرجع و خروجی‌های ثبت‌شده تراشه رو هم عمومی منتشر کردن.",
+  "date": "2026-12-31T08:22:49+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2138524953461010918",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Tsinghua paper shows that AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising.\n\nAgents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout. The 2 designers set the goals, chose the architecture, and reviewed each stage.\n\nThe finished chip matched the expected answer on all 2,097,152 recorded values. It handles only 1 attention head, a small building block of an LLM, and the team tested 1 chip.",
+   "date": 1798699055,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha2Q508bcAAAdE2.jpg?name=orig",
+     "ratio": 1.1728
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "تو متن خود مقاله جزئیات دقیق‌تری از مقیاس و کیفیت کار اومده: این تراشه با فناوری ۲۸ نانومتری و هسته‌ای به مساحت فقط ۰.۳۱ میلی‌متر مربع ساخته شده، تا ۳۹۰ مگاهرتز (در ۰.۹۵ ولت) کار می‌کنه و کل توانش یه…",
+  "source_title": "New Tsinghua paper shows that AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising.",
+  "body": [
+   "تو متن خود مقاله جزئیات دقیق‌تری از مقیاس و کیفیت کار اومده: این تراشه با فناوری ۲۸ نانومتری و هسته‌ای به مساحت فقط ۰.۳۱ میلی‌متر مربع ساخته شده، تا ۳۹۰ مگاهرتز (در ۰.۹۵ ولت) کار می‌کنه و کل توانش یه هد توجه INT8 برای ۶۴ توکن با ۱۲۸ ویژگیه؛ حتی برد تستش هم کار ایجنت بوده (طبق پست، ایجنت‌ها با GPT-5.5 و Claude Opus 4.7 کار می‌کردن). نکته مهم‌تر اینکه نسخه ساخته‌شده از نظر راندمان خیلی بهینه نبوده و فقط از ۲۸.۳ درصد ضرب‌کننده‌هاش استفاده می‌کرده؛ نویسنده‌های مقاله می‌گن یه ایجنت جدیدتر با همون واحدهای محاسباتی، حافظه SRAM و مساحت منطق، یه بازطراحی انجام داده که بهره‌وری ضرب‌کننده‌ها رو به ۹۸.۵ درصد و سرعت رو در همون فرکانس به ۱۳.۹۱ برابر می‌رسونه، اما این نسخه بهتر فقط در شبیه‌سازی بررسی شده و هنوز ساخته نشده. کد RTL، مدل مرجع و خروجی‌های ثبت‌شده تراشه رو هم عمومی منتشر کردن."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه",
+   "ایجنت"
+  ]
+ },
+ "updated": "2026-12-31T08:26:27+00:00"
+}
