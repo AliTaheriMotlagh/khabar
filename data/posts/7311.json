@@ -56,5 +56,23 @@
    "متن‌باز"
   ]
  },
- "updated": "2026-12-31T18:49:28+00:00"
+ "updated": "2026-12-31T18:49:28+00:00",
+ "ai": {
+  "title": "شرکتی مدل را روی ۲۳۰۴ تراشه انویدیا آموزش داد و ۵۷ درصد بهره‌وری گرفت",
+  "short": "مدل روی ۲۳۰۴ تراشه",
+  "topics": [
+   "تراشه"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "bc55a93488e2",
+  "en": {
+   "title": "River AI launches 2.66T-parameter River-1-Base open model",
+   "short": "River AI unveils River-1-Base open-weight model",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b45f7a826696"
+  }
+ }
 }
