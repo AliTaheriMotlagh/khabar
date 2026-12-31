@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "src": "d5dd63c5b291",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۳۰۴",
+     "sub": "تراشه",
+     "tone": "accent",
+     "at": "۲۳۰۴"
+    },
+    {
+     "kind": "box",
+     "text": "انویدیا",
+     "sub": "سخت‌افزار",
+     "icon": "device",
+     "at": "انویدیا"
+    },
+    {
+     "kind": "number",
+     "text": "۵۷ درصد",
+     "sub": "بهره‌وری",
+     "tone": "ok",
+     "at": "۵۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "معماری پراکنده",
+     "sub": "۹۶ به ۱",
+     "icon": "code",
+     "at": "پراکنده"
+    },
+    {
+     "kind": "box",
+     "text": "اکسپرت‌های مسیریابی",
+     "icon": "code",
+     "at": "مسیریابی‌شده"
+    },
+    {
+     "kind": "box",
+     "text": "MFU",
+     "sub": "کارایی واقعی",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "MFU"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 1,
+     "at": "سراغ"
+    },
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "رسیدن"
+    }
+   ]
+  }
+ ]
+}

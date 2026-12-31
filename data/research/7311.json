@@ -1,0 +1,47 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "انویدیا",
+   "lang": "fa",
+   "title": "انویدیا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+   "text": "انویدیا (به انگلیسی: Nvidia) یک شرکت فناوری چندملیتی آمریکایی است که دفتر مرکزی آن در سانتا کلارا (کالیفرنیا) قرار دارد."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T19:05:21+00:00",
+ "q": "River AI launches 2.66T-parameter River-1-Base open model",
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شد و مدل‌های زبانی بزرگی به نام کلود ارائه می‌دهد. این شرکت اخیراً مدل پایه‌ای خود را با استفاده از ۲۳۰۴ تراشه انویدیا GB300 آموزش داده است.",
+  "questions": [
+   {
+    "q": "معماری ۹۶ به ۱ در این مدل دقیقاً چگونه بهره‌وری را افزایش می‌دهد؟",
+    "search": "Mixture of Experts 96:1 routing efficiency"
+   },
+   {
+    "q": "تفاوت بین مدل پایه (Base) و مدل آماده گفت‌وگو در این پروژه چیست؟",
+    "search": "Anthropic base model vs chat model difference"
+   },
+   {
+    "q": "آیا مدل‌های آینده این شرکت از این معماری پراکنده استفاده خواهند کرد؟",
+    "search": "Anthropic future model architecture roadmap"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "c5c28a99822d"
+ }
+}
