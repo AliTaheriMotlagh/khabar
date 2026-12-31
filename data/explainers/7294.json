@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "src": "bb0c509f3630",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Kimi K3.2 Flash",
+     "tone": "accent",
+     "at": "Kimi"
+    },
+    {
+     "kind": "number",
+     "text": "۳۳۵ میلیارد",
+     "sub": "پارامتر",
+     "tone": "ok",
+     "at": "۳۳۵"
+    },
+    {
+     "kind": "stamp",
+     "text": "کدنویسی",
+     "at": "کدنویسی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "Mixture-of-Experts",
+     "sub": "ساختار MoE",
+     "icon": "chip",
+     "at": "Mixture-of-Experts"
+    },
+    {
+     "kind": "box",
+     "text": "پارامتر فعال",
+     "sub": "هم‌زمان پردازش",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "فعال"
+    },
+    {
+     "kind": "box",
+     "text": "Kimi K3.1 Pro",
+     "sub": "همتا سریع‌تر",
+     "icon": "model",
+     "tone": "accent",
+     "at": "Kimi"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "فعال"
+    }
+   ]
+  }
+ ]
+}

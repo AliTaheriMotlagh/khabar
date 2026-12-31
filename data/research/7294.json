@@ -1,0 +1,62 @@
+{
+ "coverage": [
+  {
+   "title": "Kimi K3.2 Flash 335B: What the Unconfirmed Leak Says",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKN1FQN0s4ZVRaUDQwSnhRTlhpRFM4ZmVaN3FFVDdoYjlZQXJFVjdnUWVVY3dNV1dmeVV1VVQ4eTN1RS12S3Y1a1JHQ0I1Rl9FU2hidmZzdENrX1ZrN0h2V2k1Vl90VGg2SVpOQVhqelJIN1hFaUpxQ3NR?oc=5",
+   "date": "2026-12-30T23:32:04+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [
+  {
+   "id": "Lmoore78/Kimi-K3.2-Flash-Uncensored",
+   "url": "https://huggingface.co/Lmoore78/Kimi-K3.2-Flash-Uncensored",
+   "downloads": 0,
+   "likes": 5,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "moonshotai/Kimi-K3.1-Pro",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "downloads": 183922,
+   "likes": 2867,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "موشن‌شات ای‌آی",
+   "lang": "fa",
+   "title": "مون‌شات ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%86%E2%80%8C%D8%B4%D8%A7%D8%AA_%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "مون‌شات ای‌آی (انگلیسی: Moonshot AI) (چینی: 月之暗面; پین‌یین: Yuè Zhī Ànmiàn; ت.ت. 'سمت تاریک ماه') یک شرکت هوش مصنوعی مستقر در پکن، چین است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T05:10:12+00:00",
+ "q": "Kimi K3.2 Flash Coming Soon With 335B Parameters",
+ "errors": [],
+ "brief": {
+  "background": "مون‌شات ای‌آی یک شرکت هوش مصنوعی مستقر در پکن، چین است که مدل‌های زبانی قدرتمندی توسعه داده است.",
+  "questions": [
+   {
+    "q": "معماری Mixture-of-Experts (MoE) چگونه سرعت مدل را افزایش می‌دهد؟",
+    "search": "how MoE architecture improves inference speed"
+   },
+   {
+    "q": "مدل Kimi K3.2 Flash چه تفاوتی با نسخه Pro دارد؟",
+    "search": "Kimi K3.2 Flash vs Pro differences"
+   },
+   {
+    "q": "قابلیت تنظیم عمق استدلال در این مدل چگونه کار می‌کند؟",
+    "search": "adjustable reasoning depth in LLMs"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "e30e4f94cc69"
+ }
+}
