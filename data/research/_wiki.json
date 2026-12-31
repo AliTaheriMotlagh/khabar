@@ -1133,6 +1133,10 @@
   "fa_text": "هاگینگ فیس (به انگلیسی: Hugging Face, Inc.) یک شرکت آمریکایی مستقر در منهتن، نیویورک است که ابزارهای محاسباتی برای ساخت برنامه‌ها با استفاده از یادگیری ماشین توسعه می‌دهد. این شرکت بیش از همه به‌خاطر کتابخانه ترنسفورمر برای برنامه‌های پردازش زبان‌های طبیعی و همچنین پلتفرمی که به کاربران اجازه می‌دهد مدل‌های یادگیری ماشین و داده‌مجموعه‌ها را به اشتراک گذاشته و کارهای خود را به نمایش بگذارند، شناخته",
   "none": false
  },
+ "Humanoid Robot": {
+  "at": "2026-12-31T03:33:12+00:00",
+  "none": true
+ },
  "Humanoid Robots": {
   "at": "2026-12-27T19:31:20+00:00",
   "none": true
@@ -2721,6 +2725,14 @@
   "en_text": "Xcode is a suite of developer tools for building apps on Apple devices. It includes an integrated development environment (IDE) of the same name for macOS, used to develop software for macOS, iOS, iPadOS, watchOS, tvOS, and visionOS. It was initially released in late 2003; the latest stable release is version 27, released on September 14, 2026, and is available free of charge via the Mac App Store",
   "fa": "اکس‌کد",
   "fa_text": "اکس‌کد (به انگلیسی: Xcode) نام محیط توسعهٔ یکپارچه است که ابزاری را برای توسعهٔ نرم‌افزار فراهم می‌آورد که توسط شرکت اپل برای توسعهٔ برنامه برای سیستم عامل مک اواس ده توسعه می‌یابد. اولین نسخهٔ آن با نگارش ۱٫۰ در تاریخ ۲۰۰۳ (۱۳۸۲) ارائه شد و آخرین نگارش آن با نگارش ۴٫۳ (۴٫۳.۲) توسط اپل از طریق فروشگاه برنامه مک و برنامهٔ آی‌تیونز برای نگارش سیستم‌عامل شیر، به‌صورت رایگان، منتشر شدتوسعه‌گران مک که ",
+  "none": false
+ },
+ "Xiaomi": {
+  "at": "2026-12-31T03:33:12+00:00",
+  "en": "Xiaomi",
+  "en_text": "Xiaomi Corporation (; Chinese: 小米; pinyin: Xiǎomǐ) is a Chinese multinational corporation and technology company headquartered in Beijing, China. It is best known for its consumer electronics, software, and electric vehicles.",
+  "fa": "شیائومی",
+  "fa_text": "شیائومی کورپوریشن (چینی: 小米集团) یک کورپوریشن چندملیتی چینی در زمینه فناوری است که دفتر مرکزی آن در پکن، چین قرار دارد. این شرکت به دلیل تولید لوازم الکترونیکی مصرفی، نرم‌افزار و وسیله نقلیه الکتریکی دارای آوازه است.",
   "none": false
  },
  "Y Combinator": {

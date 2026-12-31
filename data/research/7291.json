@@ -1,19 +1,69 @@
 {
  "coverage": [
   {
-   "title": "The New York Times sues Elon Musk for billions",
-   "site": "The Daily Beast on MSN",
-   "url": "https://www.msn.com/en-us/money/general/the-new-york-times-sues-elon-musk-for-billions/ar-AA2j7ABX",
-   "date": "2026-12-08T08:48:41+00:00"
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "site": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "date": "2026-12-30T10:36:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "downloads": 1218867,
+   "likes": 586,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "ایلان ماسک",
+   "lang": "fa",
+   "title": "ایلان ماسک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%84%D8%A7%D9%86_%D9%85%D8%A7%D8%B3%DA%A9",
+   "text": "ایلان ریوْ ماسک (به انگلیسی: Elon Reeve Musk؛ زادهٔ ۲۸ ژوئن ۱۹۷۱) تاجر و مقام سابق دولتی است که مدیرعامل اجرایی و دارندهٔ بیشترین میزان سهام در شرکت‌های تسلا و اسپیس‌اکس است."
+  },
+  {
+   "name": "گرک",
+   "lang": "fa",
+   "title": "زوپ",
+   "url": "https://fa.wikipedia.org/wiki/%D8%B2%D9%88%D9%BE",
+   "text": "زوپ (انگلیسی: Zope) شرکت نرم‌افزار آمریکایی است، که در سال ۱۹۹۵ تأسیس شد."
+  },
+  {
+   "name": "تسلا",
+   "lang": "fa",
+   "title": "شرکت تسلا",
+   "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B1%DA%A9%D8%AA_%D8%AA%D8%B3%D9%84%D8%A7",
+   "text": "شرکت تسلا (به انگلیسی: Tesla, Inc.) شرکت خودروسازی چندملیتی آمریکایی است که در زمینه طراحی، توسعهٔ فناوری و تولید پنل‌های خورشیدی، توفال‌های خورشیدی، خودروهای برقی و قطعات موردنیاز خودروها و قطارهای برقی فعالیت می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-30T19:25:09+00:00",
+ "at": "2026-12-31T03:31:12+00:00",
  "q": "Elon Musk Criticizes NY Times and Defends Data Ownership Claims",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "ایلان ماسک مدیرعامل تسلا و اسپیس‌اکس است که اخیراً توافق‌نامه بلندمدتی با شرکت اندرویدیک (Anthropic) برای استفاده از داده‌های آن‌ها امضا کرده است.",
+  "questions": [
+   {
+    "q": "مدل Grok دقیقاً با چه حجمی از داده‌های اندرویدیک آموزش دیده است؟",
+    "search": "Grok training data Anthropic tokens count"
+   },
+   {
+    "q": "چرا ایلان ماسک دسترسی به داده‌های اندرویدیک را موقتاً قطع کرده بود؟",
+    "search": "Elon Musk cut off Anthropic data reason"
+   },
+   {
+    "q": "آیا ادعای ۱۳۰ تریلیون توکن برای مدل Grok توسط منابع مستقل تایید شده است؟",
+    "search": "Grok 130 trillion tokens claim verification"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "b2de42112def"
+ }
 }
