@@ -5,15 +5,52 @@
    "site": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
    "date": "2026-12-27T02:02:00+00:00"
+  },
+  {
+   "title": "OpenAI announces new AI safety program; researchers worry it won't be enough",
+   "site": "NPR",
+   "url": "https://www.npr.org/2026/11/18/nx-s1-6044223/openai-embedded-evaluators-program-critics",
+   "date": "2026-11-18T01:59:00+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "سم آلتمن",
+   "lang": "fa",
+   "title": "سم آلتمن",
+   "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%85_%D8%A2%D9%84%D8%AA%D9%85%D9%86",
+   "text": "ساموئل هریس آلتمن (انگلیسی: Samuel Harris Altman؛ زادهٔ ۲۲ آوریل ۱۹۸۵) کارآفرین و سرمایه‌گذار فناوری آمریکایی است که از سال ۲۰۱۹ به‌عنوان مدیر عامل اجرایی شرکت اوپن‌ای‌آی فعالیت می‌کند (او در نوامبر ۲۰۲۳ به‌صورت موقت برکنار و سپس دوباره به سمت خود بازگشت). او یکی از چهره‌های برجسته در بهار هوش مصنوعی به‌شمار می‌رود."
+  },
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
  "v": 1,
- "at": "2026-12-31T04:32:45+00:00",
+ "at": "2026-12-31T14:45:49+00:00",
  "q": "Sam Altman Worried About Three Crazy AI Categories",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "سم آلتمن مدیرعامل شرکت اوپن‌ای‌آی است که از سال ۲۰۱۹ در این سمت فعالیت می‌کند و یکی از چهره‌های برجسته در توسعه هوش مصنوعی محسوب می‌شود.",
+  "questions": [
+   {
+    "q": "سه موضوع عجیبی که آلتمن را نگران کرده دقیقاً چیست؟",
+    "search": "Sam Altman 3 crazy categories worry OpenAI"
+   },
+   {
+    "q": "آیا جزئیات این نگرانی‌ها در مصاحبه‌های بعدی منتشر شده است؟",
+    "search": "Sam Altman interview 2026 concerns details"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "0c14649f4c59"
+ }
 }
