@@ -47,5 +47,14 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-31T07:35:32+00:00"
+ "updated": "2026-12-31T07:35:32+00:00",
+ "ai": {
+  "en": {
+   "title": "BYD autonomous driving handles busy narrow road well",
+   "short": "BYD autonomous driving handles busy narrow road",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "3ab9d10689d6"
+  }
+ }
 }
