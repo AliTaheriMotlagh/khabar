@@ -78,5 +78,23 @@
    "آنتروپیک"
   ]
  },
- "updated": "2026-12-31T09:41:17+00:00"
+ "updated": "2026-12-31T09:41:17+00:00",
+ "ai": {
+  "title": "رایان وُگل: اوپوس ۵.۶ چهره واقعی را خونی نمی‌کند اما از مدل دیگر برای افکت استفاده می‌کند",
+  "short": "رایان وُگل: اوپوس ۵.۶",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "نظر و تحلیل",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "12b34ab47c2b",
+  "en": {
+   "title": "Opus 5.6 Refuses to Store Jokes About Dario and Anthropic",
+   "short": "Opus 5.6 blocks jokes about Dario and Anthropic",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "6d55cdd391a2"
+  }
+ }
 }
