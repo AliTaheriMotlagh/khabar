@@ -19,43 +19,6 @@
   "text": "رفیق، حساب هوش مصنوعی انویدیا از SceneAnything گفته که می‌تونه فقط از روی یه ویدئو، یه صحنه سه‌بعدی قابل گشت‌وگذار و ویرایش بسازه. به گفته این پست، این سیستم با کمک عامل‌های هوشمند توی نرم‌افزار بلندر، بخش‌های مختلف صحنه رو به‌صورت مدل‌های سه‌بعدی جداجدا و با برچسب مشخص می‌سازه. این‌طوری می‌شه اشیا رو جابه‌جا کرد، نور صحنه رو عوض کرد یا از زاویه دوربین جدید خروجی گرفت. 🎬",
   "date": "2026-12-30T19:38:10+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
-   "domain": "x.com",
-   "author": {
-    "name": "NVIDIA AI",
-    "handle": "NVIDIAAI",
-    "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_200x200.png"
-   },
-   "text": "A 3D scene you can explore and edit, built from a single video.\n\nSceneAnything, from @NVIDIA, uses agents to build separate, semantically labeled meshes in Blender. Move objects, relight the scene, or render it from a new camera angle.",
-   "date": 1798649012,
-   "media": [
-    {
-     "type": "video",
-     "src": "https://video.twimg.com/amplify_video/2138127796040015872/vid/avc1/1280x720/drnOq5D0OjD6iYAs.mp4?tag=29",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138127796040015872/img/3dQVFklzM0nQP5__.jpg",
-     "ratio": 0.5625,
-     "duration": 104.33,
-     "gif": false
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "حساب هوش مصنوعی انویدیا از SceneAnything گفته که می‌تونه فقط از روی یه ویدئو، یه صحنه سه‌بعدی قابل گشت‌وگذار و ویرایش بسازه",
-  "source_title": "A 3D scene you can explore and edit, built from a single video.",
-  "body": [
-   "حساب هوش مصنوعی انویدیا از SceneAnything گفته که می‌تونه فقط از روی یه ویدئو، یه صحنه سه‌بعدی قابل گشت‌وگذار و ویرایش بسازه. به گفته این پست، این سیستم با کمک عامل‌های هوشمند توی نرم‌افزار بلندر، بخش‌های مختلف صحنه رو به‌صورت مدل‌های سه‌بعدی جداجدا و با برچسب مشخص می‌سازه. این‌طوری می‌شه اشیا رو جابه‌جا کرد، نور صحنه رو عوض کرد یا از زاویه دوربین جدید خروجی گرفت. 🎬"
-  ],
-  "why": null,
-  "tags": [
-   "انویدیا"
-  ]
- },
- "updated": "2026-12-30T19:41:29+00:00",
  "ai": {
   "title": "انویدیا با SceneAnything از ویدئو صحنه سه‌بعدی قابل ویرایش می‌سازد",
   "short": "انویدیا: صحنه از ویدئو",
@@ -123,5 +86,42 @@
    "v": 2,
    "src": "a3ee5f9dd3ff"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
+   "domain": "x.com",
+   "author": {
+    "name": "NVIDIA AI",
+    "handle": "NVIDIAAI",
+    "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_200x200.png"
+   },
+   "text": "A 3D scene you can explore and edit, built from a single video.\n\nSceneAnything, from @NVIDIA, uses agents to build separate, semantically labeled meshes in Blender. Move objects, relight the scene, or render it from a new camera angle.",
+   "date": 1798649012,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2138127796040015872/vid/avc1/1280x720/drnOq5D0OjD6iYAs.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138127796040015872/img/3dQVFklzM0nQP5__.jpg",
+     "ratio": 0.5625,
+     "duration": 104.33,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "حساب هوش مصنوعی انویدیا از SceneAnything گفته که می‌تونه فقط از روی یه ویدئو، یه صحنه سه‌بعدی قابل گشت‌وگذار و ویرایش بسازه",
+  "source_title": "A 3D scene you can explore and edit, built from a single video.",
+  "body": [
+   "حساب هوش مصنوعی انویدیا از SceneAnything گفته که می‌تونه فقط از روی یه ویدئو، یه صحنه سه‌بعدی قابل گشت‌وگذار و ویرایش بسازه. به گفته این پست، این سیستم با کمک عامل‌های هوشمند توی نرم‌افزار بلندر، بخش‌های مختلف صحنه رو به‌صورت مدل‌های سه‌بعدی جداجدا و با برچسب مشخص می‌سازه. این‌طوری می‌شه اشیا رو جابه‌جا کرد، نور صحنه رو عوض کرد یا از زاویه دوربین جدید خروجی گرفت. 🎬"
+  ],
+  "why": null,
+  "tags": [
+   "انویدیا"
+  ]
+ },
+ "updated": "2026-12-31T03:06:20+00:00"
 }
