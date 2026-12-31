@@ -1,0 +1,60 @@
+{
+ "id": 7311,
+ "url": "https://t.me/dlmehr/7311",
+ "date": "2026-12-31T18:45:30+00:00",
+ "text": "https://fxtwitter.com/river_ai_inc/status/2138699333369495631?s=35\n\nغلام: رفیق، شرکت آمریکایی River AI مدل River-1-Base رو با وزن‌های باز معرفی کرده که می‌گه چهار نفر توی ۶۰ روز ساختنش. این مدل ۲.۶۶ تریلیون پارامتر داره که فقط ۵۲.۸ میلیاردش هم‌زمان فعاله و ظرفیتش یک میلیون واحد متنه. خودشون می‌گن توی تست‌ها از بقیه مدل‌های باز جلو زده.",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "18ed7890fbba",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/river_ai_inc/status/2138699333369495631?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "River AI (@river_ai_inc)",
+  "description": "We're closing out 2026 with something BIG:\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\nIt beats any other open model that we've tested. In order to achieve this with a limited…",
+  "image": null
+ },
+ "gholam": {
+  "text": "به گفته خودشون، مدل رو از صفر روی ۲٬۳۰۴ تا تراشه NVIDIA GB300 آموزش دادن؛ برای اینکه با این سخت‌افزار از پسش بربیان، رفتن سراغ معماری خیلی پراکنده (نسبت ۹۶ به ۱ توی اکسپرت‌های مسیریابی‌شده) و ادعا می‌کنن به ۵۷ درصد بهره‌وری محاسباتی (MFU، یعنی نسبت کارایی واقعیِ گرفته‌شده از تراشه‌ها) رسیدن. حواستون هم باشه این نسخه پایه (Base) هست و نه مدل آماده گفت‌وگو، و خودشون هم نوشتن این تازه «گرم‌کردنه» و نتایج بیشتری تو راهه.",
+  "date": "2026-12-31T18:46:05+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+   "domain": "x.com",
+   "author": {
+    "name": "River AI",
+    "handle": "river_ai_inc",
+    "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_200x200.jpg"
+   },
+   "text": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.\n\nThis was just our warm-up. We have more model results coming soon!\n\nRiver AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.\n\nPermissive weights + technical deep dive below 👇",
+   "date": 1798740630,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1280x720/l6LGDUEkczc1UHUn.mp4?tag=29",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg",
+     "ratio": 0.5625,
+     "duration": 58,
+     "gif": false
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "به گفته خودشون، مدل رو از صفر روی ۲٬۳۰۴ تا تراشه NVIDIA GB300 آموزش دادن",
+  "source_title": "We're closing out 2026 with something BIG:",
+  "body": [
+   "به گفته خودشون، مدل رو از صفر روی ۲٬۳۰۴ تا تراشه NVIDIA GB300 آموزش دادن؛ برای اینکه با این سخت‌افزار از پسش بربیان، رفتن سراغ معماری خیلی پراکنده (نسبت ۹۶ به ۱ توی اکسپرت‌های مسیریابی‌شده) و ادعا می‌کنن به ۵۷ درصد بهره‌وری محاسباتی (MFU، یعنی نسبت کارایی واقعیِ گرفته‌شده از تراشه‌ها) رسیدن. حواستون هم باشه این نسخه پایه (Base) هست و نه مدل آماده گفت‌وگو، و خودشون هم نوشتن این تازه «گرم‌کردنه» و نتایج بیشتری تو راهه."
+  ],
+  "why": null,
+  "tags": [
+   "انویدیا",
+   "تراشه",
+   "متن‌باز"
+  ]
+ },
+ "updated": "2026-12-31T18:49:28+00:00"
+}
