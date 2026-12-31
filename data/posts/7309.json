@@ -16,6 +16,14 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "adcc4f0bf013"
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -42,13 +50,5 @@
    "ایجنت"
   ]
  },
- "updated": "2026-12-31T14:51:56+00:00",
- "ai": {
-  "en": {
-   "failed": true,
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "adcc4f0bf013"
-  }
- }
+ "updated": "2026-12-31T17:14:35+00:00"
 }
