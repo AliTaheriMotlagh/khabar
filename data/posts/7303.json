@@ -18,41 +18,6 @@
   "text": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده.",
   "date": "2026-12-31T08:40:50+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/rohanpaul_ai/status/2138540660432990383",
-   "domain": "x.com",
-   "author": {
-    "name": "Rohan Paul",
-    "handle": "rohanpaul_ai",
-    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
-   },
-   "text": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.\n\nA common way to improve a small model is to let it write answers while a stronger model grades every token. Earlier work showed that a few graded tokens can be enough, but the reason was unclear.\n\nThe team measured how strongly each token pushes the model's training update. They built NormProxy, a cheap score that finds the tokens with the biggest push without extra training passes.\n\nAcross math, code, and function calling, the top 5% of tokens carried over 90% of the learning signal. Training on NormProxy's 1% finished at 53.91% on math, versus 51.90% with every token, and within 1 point on the other tasks.\n\nIf you train small models with a teacher, focus on those few tokens, but don't expect shorter runs because answers are still written in full.",
-   "date": 1798702800,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Ha2RcYcbQAAgzCw.jpg?name=orig",
-     "ratio": 1.3403
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن",
-  "source_title": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.",
-  "body": [
-   "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده."
-  ],
-  "why": null,
-  "tags": [
-   "چین",
-   "آموزش"
-  ]
- },
- "updated": "2026-12-31T08:52:20+00:00",
  "ai": {
   "title": "تیم Qwen علی‌بابا: ۱ درصد توکن‌ها ۹۰ درصد سیگنال یادگیری را حمل می‌کنند",
   "short": "۱ درصد توکن، ۹۰ درصد یادگیری",
@@ -135,5 +100,40 @@
    "v": 2,
    "src": "78c8e895d854"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2138540660432990383",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.\n\nA common way to improve a small model is to let it write answers while a stronger model grades every token. Earlier work showed that a few graded tokens can be enough, but the reason was unclear.\n\nThe team measured how strongly each token pushes the model's training update. They built NormProxy, a cheap score that finds the tokens with the biggest push without extra training passes.\n\nAcross math, code, and function calling, the top 5% of tokens carried over 90% of the learning signal. Training on NormProxy's 1% finished at 53.91% on math, versus 51.90% with every token, and within 1 point on the other tasks.\n\nIf you train small models with a teacher, focus on those few tokens, but don't expect shorter runs because answers are still written in full.",
+   "date": 1798702800,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha2RcYcbQAAgzCw.jpg?name=orig",
+     "ratio": 1.3403
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن",
+  "source_title": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.",
+  "body": [
+   "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده."
+  ],
+  "why": null,
+  "tags": [
+   "چین",
+   "آموزش"
+  ]
+ },
+ "updated": "2026-12-31T09:21:02+00:00"
 }

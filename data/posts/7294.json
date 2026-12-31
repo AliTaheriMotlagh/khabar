@@ -18,40 +18,6 @@
   "text": "تو متن اسکرین‌شات اومده که این ۳۳۵ میلیارد، «کل» پارامترهای معماری Mixture-of-Experts (MoE) مدله؛ یعنی تو این ساختار کل پارامترها هم‌زمان برای هر پردازش فعال نمیشن. علاوه‌بر این، مدل به‌عنوان همتای سریع‌ترِ Kimi K3.1 Pro و مخصوص کدنویسی ایجنتی و استفاده از ابزار (tool use) معرفی شده، عمق استدلالش هم در سطح هر درخواست حتی تا خاموش کردن کاملِ بخش thinking قابل تنظیمه، و جالبه که با وجود «به‌زودی» توییت، تو تصویر برچسب Ready و مسیر مدل accounts/fireworks/models/kimi-k3p2-flash دیده میشه.",
   "date": "2026-12-31T04:45:17+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/casper_hansen_/status/2138353458055131327",
-   "domain": "x.com",
-   "author": {
-    "name": "Casper Hansen",
-    "handle": "casper_hansen_",
-    "avatar": "https://pbs.twimg.com/profile_images/1463225585799467013/ndVxzFtj_200x200.jpg"
-   },
-   "text": "kimi k3.2 flash is coming soon, just revealed at 335B parameters!",
-   "date": 1798658167,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Haz1CgHWsAA0gjS.jpg?name=orig",
-     "ratio": 0.5085
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "تو متن اسکرین‌شات اومده که این ۳۳۵ میلیارد، «کل» پارامترهای معماری Mixture-of-Experts (MoE) مدله؛ یعنی تو این ساختار کل پارامترها هم‌زمان برای هر پردازش فعال نمیشن",
-  "source_title": "kimi k3.2 flash is coming soon, just revealed at 335B parameters!",
-  "body": [
-   "تو متن اسکرین‌شات اومده که این ۳۳۵ میلیارد، «کل» پارامترهای معماری Mixture-of-Experts (MoE) مدله؛ یعنی تو این ساختار کل پارامترها هم‌زمان برای هر پردازش فعال نمیشن. علاوه‌بر این، مدل به‌عنوان همتای سریع‌ترِ Kimi K3.1 Pro و مخصوص کدنویسی ایجنتی و استفاده از ابزار (tool use) معرفی شده، عمق استدلالش هم در سطح هر درخواست حتی تا خاموش کردن کاملِ بخش thinking قابل تنظیمه، و جالبه که با وجود «به‌زودی» توییت، تو تصویر برچسب Ready و مسیر مدل accounts/fireworks/models/kimi-k3p2-flash دیده میشه."
-  ],
-  "why": null,
-  "tags": [
-   "چین"
-  ]
- },
- "updated": "2026-12-31T04:54:51+00:00",
  "ai": {
   "title": "مدل Kimi K3.2 Flash با ۳۳۵ میلیارد پارامتر برای کدنویسی و ابزار معرفی شد",
   "short": "مدل Kimi K3.2 Flash",
@@ -137,5 +103,39 @@
    "src": "0922c7b261cb",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/casper_hansen_/status/2138353458055131327",
+   "domain": "x.com",
+   "author": {
+    "name": "Casper Hansen",
+    "handle": "casper_hansen_",
+    "avatar": "https://pbs.twimg.com/profile_images/1463225585799467013/ndVxzFtj_200x200.jpg"
+   },
+   "text": "kimi k3.2 flash is coming soon, just revealed at 335B parameters!",
+   "date": 1798658167,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Haz1CgHWsAA0gjS.jpg?name=orig",
+     "ratio": 0.5085
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "تو متن اسکرین‌شات اومده که این ۳۳۵ میلیارد، «کل» پارامترهای معماری Mixture-of-Experts (MoE) مدله؛ یعنی تو این ساختار کل پارامترها هم‌زمان برای هر پردازش فعال نمیشن",
+  "source_title": "kimi k3.2 flash is coming soon, just revealed at 335B parameters!",
+  "body": [
+   "تو متن اسکرین‌شات اومده که این ۳۳۵ میلیارد، «کل» پارامترهای معماری Mixture-of-Experts (MoE) مدله؛ یعنی تو این ساختار کل پارامترها هم‌زمان برای هر پردازش فعال نمیشن. علاوه‌بر این، مدل به‌عنوان همتای سریع‌ترِ Kimi K3.1 Pro و مخصوص کدنویسی ایجنتی و استفاده از ابزار (tool use) معرفی شده، عمق استدلالش هم در سطح هر درخواست حتی تا خاموش کردن کاملِ بخش thinking قابل تنظیمه، و جالبه که با وجود «به‌زودی» توییت، تو تصویر برچسب Ready و مسیر مدل accounts/fireworks/models/kimi-k3p2-flash دیده میشه."
+  ],
+  "why": null,
+  "tags": [
+   "چین"
+  ]
+ },
+ "updated": "2026-12-31T09:21:03+00:00"
 }

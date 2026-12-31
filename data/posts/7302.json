@@ -16,6 +16,15 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "Three new tech laws start in California on Friday",
+   "short": "Three new tech laws start in California on Friday",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "0a9be1bbe7a0"
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -41,14 +50,5 @@
    "سیاست و قانون"
   ]
  },
- "updated": "2026-12-31T08:52:21+00:00",
- "ai": {
-  "en": {
-   "title": "Three new tech laws start in California on Friday",
-   "short": "Three new tech laws start in California on Friday",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "0a9be1bbe7a0"
-  }
- }
+ "updated": "2026-12-31T09:21:02+00:00"
 }
