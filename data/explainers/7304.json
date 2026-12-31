@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "src": "ef745eee44f0",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "heading",
+     "text": "انگشت‌های نرم و حساس",
+     "tone": "accent",
+     "at": "انگشت‌ها"
+    },
+    {
+     "kind": "stamp",
+     "text": "سریع‌تر از انسان",
+     "tone": "ok",
+     "at": "سریع‌تر"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "مکانیک backdrivable",
+     "sub": "مفاصل قفل نمی‌شن",
+     "icon": "globe",
+     "at": "backdrivable"
+    },
+    {
+     "kind": "box",
+     "text": "عملگر torque-transparent",
+     "sub": "نیرو دقیق به انگشت",
+     "icon": "bolt",
+     "tone": "accent",
+     "at": "torque-transparent"
+    },
+    {
+     "kind": "box",
+     "text": "حس فشار بی‌واسطه",
+     "tone": "ok",
+     "at": "حس"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "می‌رسه"
+    }
+   ]
+  }
+ ]
+}

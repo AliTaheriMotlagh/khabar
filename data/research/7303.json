@@ -1,0 +1,40 @@
+{
+ "coverage": [],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "کوئن",
+   "lang": "fa",
+   "title": "کوئن",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A6%D9%86",
+   "text": "کوئن (به انگلیسی: Qwen) (چینی ساده: 通义千问) که با نام Tongyi Qianwen نیز شناخته می‌شود، خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه داده شده است."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T09:12:03+00:00",
+ "q": "New Alibaba paper finds that the top 5 of tokens carry over 90 of",
+ "errors": [],
+ "brief": {
+  "background": "کوئن (Qwen) خانواده‌ای از مدل‌های زبانی بزرگ است که توسط علی‌بابا کلود توسعه یافته است. این تیم اخیراً پژوهشی منتشر کرده که نشان می‌دهد در فرآیند آموزش مدل‌های کوچک‌تر توسط مدل‌های معلم، تنها بخش کوچکی از توکن‌ها سیگنال اصلی یادگیری را حمل می‌کنند.",
+  "questions": [
+   {
+    "q": "روش NormProxy دقیقاً چگونه بدون پس‌انتشار توکن‌های مهم را شناسایی می‌کند؟",
+    "search": "NormProxy method token selection without backpropagation"
+   },
+   {
+    "q": "کاربردهای عملی این تکنیک برای کاهش هزینه‌های آموزش مدل‌ها چیست؟",
+    "search": "practical applications NormProxy reduce training costs"
+   },
+   {
+    "q": "آیا این یافته برای همه مدل‌های زبانی فراتر از کوئن صادق است؟",
+    "search": "sparse token learning signal generalization across models"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5492436a2ed6"
+ }
+}
