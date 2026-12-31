@@ -10,18 +10,10 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [
-  {
-   "id": "oroboros-labs/gpt-astra-6.2",
-   "url": "https://huggingface.co/oroboros-labs/gpt-astra-6.2",
-   "downloads": 21305,
-   "likes": 5,
-   "task": "text-generation"
-  }
- ],
+ "models": [],
  "wiki": [
   {
-   "name": "یونیتی‌ری",
+   "name": "یونیتری",
    "lang": "en",
    "title": "Unitree Robotics",
    "url": "https://en.wikipedia.org/wiki/Unitree_Robotics",
@@ -29,7 +21,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-30T19:25:11+00:00",
+ "at": "2026-12-31T04:32:43+00:00",
  "q": "I solved today's unitree pen spinning task with no neural net no human demo",
  "errors": [],
  "brief": {

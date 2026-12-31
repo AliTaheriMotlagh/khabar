@@ -1,11 +1,48 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+   "site": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
+   "date": "2026-12-30T10:43:15+00:00"
+  },
+  {
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "site": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVhiN2UxY25MVkNnX1dzVjlxeXFZNVVvQUlzRU1CTmg2WVpmVGZ4c1lQc3ROTmk4ekRXZGxIOHhyRUo1MXJQNXZwWDlWcnl6aFlyend0OHhmamFXaXZLNHlTWkxYb2I4NHlqRTl0eWViQWxyX0tqb215RFRzTTRVWF91TTlfTjVRTXEyelFSNkhHQnFZYndoclZOMXFNTHhkQUp4dl9sWFk?oc=5",
+   "date": "2026-12-30T13:26:54+00:00"
+  },
+  {
+   "title": "Qwen-Image-3.5 Ranks #5 for Image Editing: Price & Specs",
+   "site": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZmtRWkRhRW16cTdTcUViQkt0UnYyTG1GbThyUnZOZVZwNHl4WnU3MkhsMGFObHhZWG5WV1llT281OHRWbkUtTTNZREkxRk5qMzN3bGpMTDc4V2dZdDlYZFZiZjlCM0lPeHV2RVFrbTVBSzBjenRNcVBrNDNmdUU?oc=5",
+   "date": "2026-12-30T11:45:29+00:00"
+  },
+  {
+   "title": "Alibaba releases Qwen-Image-3.5, claiming consistency across more than 100 edits",
+   "site": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGtpbDI5TGNIUnVLcDhVOHBQdUxYVkFTOVBLNTVjc2JrbmVmTmFuSi1EUWV6X056MXNJdFMwQ0lMSlhUT3VwQ3VkNW00ZFBsb29Ec1oweTBpOEJvUVlQVmNxbnZtd3dvNmhCV3p3U2M2VlhZcWttUXhMSGd2emFkRkNaUFc2cExnNGRJUUVCaG1VYWo3SmZ0MWlOZzVBWGt0cTFXV19KWk5hQUJ0NkZROVFuaw?oc=5",
+   "date": "2026-12-30T14:00:34+00:00"
+  },
+  {
+   "title": "Alibaba’s Qwen-Image-3.5 Targets Consistency Beyond 100 Edits",
+   "site": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
+   "date": "2026-12-30T13:49:04+00:00"
+  },
+  {
+   "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
+   "site": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
+   "date": "2026-12-30T14:55:11+00:00"
+  }
+ ],
  "discuss": [
   {
    "title": "Qwen-Image-3.5",
    "url": "https://news.ycombinator.com/item?id=51116555",
-   "points": 13,
-   "comments": 0
+   "points": 20,
+   "comments": 2
   }
  ],
  "papers": [],
@@ -13,7 +50,7 @@
  "models": [],
  "wiki": [],
  "v": 1,
- "at": "2026-12-30T17:01:05+00:00",
- "q": "",
+ "at": "2026-12-31T04:32:44+00:00",
+ "q": "Today we are releasing Qwen-Image-3.5 a new image generation and editing model",
  "errors": []
 }

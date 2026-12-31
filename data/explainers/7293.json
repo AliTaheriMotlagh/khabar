@@ -1,0 +1,75 @@
+{
+ "v": 1,
+ "src": "95e37c793783",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "اولویت اول",
+     "tone": "ok",
+     "at": "اولویت"
+    },
+    {
+     "kind": "stamp",
+     "text": "جلوگیری از دزدی",
+     "tone": "ok",
+     "at": "دزدی"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "حمله‌های اخیر",
+     "sub": "قسر در رفتن",
+     "icon": "lock",
+     "tone": "bad",
+     "at": "حمله‌ها"
+    },
+    {
+     "kind": "box",
+     "text": "توسعه کندتر",
+     "sub": "اگر لازم باشد",
+     "icon": "clock",
+     "at": "کندتر"
+    },
+    {
+     "kind": "box",
+     "text": "امنیت محکم",
+     "sub": "محکم‌کاری",
+     "icon": "bolt",
+     "tone": "ok",
+     "at": "محکم"
+    },
+    {
+     "kind": "box",
+     "text": "استانداردهای امنیتی",
+     "sub": "قوانین جدید",
+     "icon": "globe",
+     "tone": "accent",
+     "at": "استانداردها"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "محکم"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "گره"
+    }
+   ]
+  }
+ ]
+}
