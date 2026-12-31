@@ -47,5 +47,14 @@
   "why": null,
   "tags": []
  },
- "updated": "2026-12-31T06:35:12+00:00"
+ "updated": "2026-12-31T06:35:12+00:00",
+ "ai": {
+  "en": {
+   "title": "Advait Paliwal Introduces OS1 AI Operating System",
+   "short": "Advait Paliwal Introduces OS1",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "3926a2716e36"
+  }
+ }
 }
