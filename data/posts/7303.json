@@ -1,0 +1,56 @@
+{
+ "id": 7303,
+ "url": "https://t.me/dlmehr/7303",
+ "date": "2026-12-31T08:39:57+00:00",
+ "text": "https://fxtwitter.com/rohanpaul_ai/status/2138540660432990383?s=35\n\nغلام: رفیق، پژوهش جدید علی‌بابا می‌گه وقتی مدل قوی‌تر به مدل کوچیک‌تر درس می‌ده، فقط ۵ درصد تکه‌های متن (توکن‌ها) بیش از ۹۰ درصد بار یادگیری رو می‌سازن. اونا با یه روش سبک، با ۱ درصد توکن‌های کلیدی نتیجه‌ای هم‌سطح آموزش کامل گرفتن. البته چون جواب‌ها کامل تولید می‌شن، زمان اجرا کوتاه‌تر نمی‌شه.",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "562f0cd69c18",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/rohanpaul_ai/status/2138540660432990383?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "Rohan Paul (@rohanpaul_ai)",
+  "description": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.\nA common way to improve a small model is to let it write answers while a stronger model grades every token. Earlier work showed…",
+  "image": "https://cdn4.telesco.pe/file/dSTI4NNPYahgOCDBjARqz9sxW9_PmUma4S-w6JJPu5YxNoy3Oph-JSdqVwzeGzbf096oZw9nPDiyMoc__rWboDy9HBPYf-zkVst1OlajxtXdSgIB6afBTPCB3I_L-qtZv3R_YFnyWbmZvVkQXxt3b6oCVxPglT1cBTR-ClPY9IyKb0BZe3ACatTwXE3UPJwyCHdF1yH7kfZFI-IS4ejQQKQ8LjjVTe0gcBUu1LhBTsnzjj43GvqQSCQO1iv9Y2moJrlWoOXFZy_MOfDnUcJGLBaaV8aSrY56Fw8okhFHDOHDBtiCoRf-TIyHXMI4sQAjvLmktxwMtyHuuJ1UuQowxA.jpg"
+ },
+ "gholam": {
+  "text": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده.",
+  "date": "2026-12-31T08:40:50+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/rohanpaul_ai/status/2138540660432990383",
+   "domain": "x.com",
+   "author": {
+    "name": "Rohan Paul",
+    "handle": "rohanpaul_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_200x200.jpg"
+   },
+   "text": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.\n\nA common way to improve a small model is to let it write answers while a stronger model grades every token. Earlier work showed that a few graded tokens can be enough, but the reason was unclear.\n\nThe team measured how strongly each token pushes the model's training update. They built NormProxy, a cheap score that finds the tokens with the biggest push without extra training passes.\n\nAcross math, code, and function calling, the top 5% of tokens carried over 90% of the learning signal. Training on NormProxy's 1% finished at 53.91% on math, versus 51.90% with every token, and within 1 point on the other tasks.\n\nIf you train small models with a teacher, focus on those few tokens, but don't expect shorter runs because answers are still written in full.",
+   "date": 1798702800,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha2RcYcbQAAgzCw.jpg?name=orig",
+     "ratio": 1.3403
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن",
+  "source_title": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.",
+  "body": [
+   "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده."
+  ],
+  "why": null,
+  "tags": [
+   "چین",
+   "آموزش"
+  ]
+ },
+ "updated": "2026-12-31T08:52:20+00:00"
+}
