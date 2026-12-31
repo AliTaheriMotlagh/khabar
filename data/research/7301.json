@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "Tsinghua Study: AI Coding Agents Cut Costs 26% by Rewriting Their Own Scaffolding",
+   "site": "techtimes",
+   "url": "https://www.techtimes.com/articles/329873/20261102/tsinghua-study-ai-coding-agents-cut-costs-26-rewriting-their-own-scaffolding.htm",
+   "date": "2026-11-02T04:03:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "کلاد اپوس ۴.۷",
+   "lang": "fa",
+   "title": "کلاد (هوش مصنوعی)",
+   "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D8%AF_%28%D9%87%D9%88%D8%B4_%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%29",
+   "text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد."
+  }
+ ],
+ "v": 1,
+ "at": "2026-12-31T08:43:18+00:00",
+ "q": "New Tsinghua paper shows that AI agents took a small AI chip from specification",
+ "errors": [],
+ "brief": {
+  "background": "مقاله‌ای از دانشگاه تسینگ‌هوا نشان می‌دهد که ایجنت‌های هوش مصنوعی با کمک دو ناظر انسانی، توانستند یک تراشه کوچک با فناوری ۲۸ نانومتری را در مدت سه روز از مرحله مشخصات تا فایل‌های نهایی کارخانه تولید کنند.",
+  "questions": [
+   {
+    "q": "اجرای عملی این تراشه با بهره‌وری ۹۸.۵ درصدی ضرب‌کننده‌ها چه کاربردهایی خواهد داشت؟",
+    "search": "AI agent chip design 98.5 multiplier efficiency applications"
+   },
+   {
+    "q": "چگونه ایجنت‌ها توانستند در سه روز فرآیند پیچیده طراحی و ساخت تراشه را مدیریت کنند؟",
+    "search": "AI agents chip design timeline 3 days process"
+   },
+   {
+    "q": "مقایسه عملکرد این تراشه با مدل‌های مشابه در بازار چیست؟",
+    "search": "28nm AI chip performance comparison market"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "598ecb4f58cd"
+ }
+}

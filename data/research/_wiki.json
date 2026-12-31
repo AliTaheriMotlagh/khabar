@@ -507,6 +507,14 @@
   "fa_text": "کلود (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلود در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد.",
   "none": false
  },
+ "Claude Opus 4.7": {
+  "at": "2026-12-31T08:43:18+00:00",
+  "en": "Claude (AI)",
+  "en_text": "Claude is a series of large language models (LLMs) developed by the American software company Anthropic. It is also the name of Anthropic's generative AI chatbot launched in March 2023.",
+  "fa": "کلاد (هوش مصنوعی)",
+  "fa_text": "کلاد (انگلیسی: Claude) مجموعه‌ای از مدل‌های زبانی بزرگ است که شرکت نرم‌افزاری آمریکایی آنتروپیک آن‌ها را ساخته است. کلاد در مارس ۲۰۲۳ به‌عنوان چت‌بات مبتنی بر هوش مصنوعی عرضه شد.",
+  "none": false
+ },
  "Claude Opus 5.5": {
   "at": "2026-12-04T09:28:43+00:00",
   "en": "Claude (AI)",
@@ -2575,6 +2583,10 @@
  },
  "Trilium Labs": {
   "at": "2026-12-17T22:49:33+00:00",
+  "none": true
+ },
+ "Tsinghua University": {
+  "at": "2026-12-31T08:43:18+00:00",
   "none": true
  },
  "U.S. Department of State": {
