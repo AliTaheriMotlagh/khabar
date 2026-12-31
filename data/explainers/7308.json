@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "src": "1cb0cd677860",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "name",
+     "text": "Inkling 2 Mini",
+     "tone": "accent",
+     "at": "Inkling"
+    },
+    {
+     "kind": "number",
+     "text": "۹۲٪",
+     "sub": "دقت",
+     "tone": "ok",
+     "at": "۹۲٪"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۱ بار اجرا",
+     "sub": "دقت ۸۲.۸٪",
+     "icon": "clock",
+     "at": "۱"
+    },
+    {
+     "kind": "box",
+     "text": "۳ بار اجرا",
+     "sub": "دقت ۹۲.۰٪",
+     "icon": "clock",
+     "tone": "ok",
+     "at": "۳"
+    },
+    {
+     "kind": "number",
+     "text": "۷۵۸.۱",
+     "sub": "میانگین توکن فکر",
+     "tone": "accent",
+     "at": "۷۵۸.۱"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "اجرا"
+    },
+    {
+     "do": "focus",
+     "target": 3,
+     "at": "می‌شه"
+    }
+   ]
+  }
+ ]
+}
