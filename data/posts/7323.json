@@ -18,41 +18,6 @@
   "text": "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی؛ که البته همین عدد رو با ۱۵.۴۲ تریلیون توکن (4.88×10²⁴ فلاپس) و حدود نصفِ توان محاسباتی مدل‌هایی مثل Ergo و DSv4 Pro Base گرفتن.\n\nدوم اینکه راندمان ۵۷.۳ درصدی (MFU) بر پایه معادل BF16 گزارش شده، در حالی که خود مدل روی ۲۳۰۴ تا GB300 با دقت پایین‌تر NVFP4 و MXFP8 آموزش دیده (و تو کانتکست ۲۶۲ هزارتایی هم میاد روی ۵۲.۳ درصد). از اون ۲.۶۶ تریلیون پارامتر هم ۲۳۴.۷ میلیاردش جدول‌های حافظه (Engram) هست که از طریق NVLink-C2C روی رم میزبان آفلود شده؛ یعنی با اینکه موقع اجرا فقط ۵۲.۸ میلیارد پارامتر فعاله، جا دادن کل مدل همچنان حافظه و پهنای باند خیلی بالایی می‌طلبه.",
   "date": "2027-01-01T16:13:57+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/river_ai_inc/status/2138699341154111556",
-   "domain": "x.com",
-   "author": {
-    "name": "River AI",
-    "handle": "river_ai_inc",
-    "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_200x200.jpg"
-   },
-   "text": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from scratch in Rust and even replacing NCCL with a faster custom library called RuCCL.",
-   "date": 1798740632,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Ha3LQbIbYAAwq49.jpg?name=orig",
-     "ratio": 0.5078
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی",
-  "source_title": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from…",
-  "body": [
-   "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی؛ که البته همین عدد رو با ۱۵.۴۲ تریلیون توکن (4.88×10²⁴ فلاپس) و حدود نصفِ توان محاسباتی مدل‌هایی مثل Ergo و DSv4 Pro Base گرفتن.",
-   "دوم اینکه راندمان ۵۷.۳ درصدی (MFU) بر پایه معادل BF16 گزارش شده، در حالی که خود مدل روی ۲۳۰۴ تا GB300 با دقت پایین‌تر NVFP4 و MXFP8 آموزش دیده (و تو کانتکست ۲۶۲ هزارتایی هم میاد روی ۵۲.۳ درصد). از اون ۲.۶۶ تریلیون پارامتر هم ۲۳۴.۷ میلیاردش جدول‌های حافظه (Engram) هست که از طریق NVLink-C2C روی رم میزبان آفلود شده؛ یعنی با اینکه موقع اجرا فقط ۵۲.۸ میلیارد پارامتر فعاله، جا دادن کل مدل همچنان حافظه و پهنای باند خیلی بالایی می‌طلبه."
-  ],
-  "why": null,
-  "tags": [
-   "تراشه"
-  ]
- },
- "updated": "2027-01-01T16:16:26+00:00",
  "ai": {
   "title": "مدل ۲.۶۶ تریلیونی با معماری جدید و حافظه آفلود شده",
   "short": "مدل ۲.۶۶ تریلیونی",
@@ -146,5 +111,40 @@
    "src": "3b45252e4cc0",
    "added": 4
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/river_ai_inc/status/2138699341154111556",
+   "domain": "x.com",
+   "author": {
+    "name": "River AI",
+    "handle": "river_ai_inc",
+    "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_200x200.jpg"
+   },
+   "text": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from scratch in Rust and even replacing NCCL with a faster custom library called RuCCL.",
+   "date": 1798740632,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha3LQbIbYAAwq49.jpg?name=orig",
+     "ratio": 0.5078
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی",
+  "source_title": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from…",
+  "body": [
+   "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی؛ که البته همین عدد رو با ۱۵.۴۲ تریلیون توکن (4.88×10²⁴ فلاپس) و حدود نصفِ توان محاسباتی مدل‌هایی مثل Ergo و DSv4 Pro Base گرفتن.",
+   "دوم اینکه راندمان ۵۷.۳ درصدی (MFU) بر پایه معادل BF16 گزارش شده، در حالی که خود مدل روی ۲۳۰۴ تا GB300 با دقت پایین‌تر NVFP4 و MXFP8 آموزش دیده (و تو کانتکست ۲۶۲ هزارتایی هم میاد روی ۵۲.۳ درصد). از اون ۲.۶۶ تریلیون پارامتر هم ۲۳۴.۷ میلیاردش جدول‌های حافظه (Engram) هست که از طریق NVLink-C2C روی رم میزبان آفلود شده؛ یعنی با اینکه موقع اجرا فقط ۵۲.۸ میلیارد پارامتر فعاله، جا دادن کل مدل همچنان حافظه و پهنای باند خیلی بالایی می‌طلبه."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه"
+  ]
+ },
+ "updated": "2027-01-01T19:06:25+00:00"
 }
