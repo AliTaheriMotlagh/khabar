@@ -1,0 +1,56 @@
+{
+ "id": 7323,
+ "url": "https://t.me/dlmehr/7323",
+ "date": "2027-01-01T16:12:52+00:00",
+ "text": "https://fxtwitter.com/river_ai_inc/status/2138699341154111556?s=35\n\nغلام: شرکت River AI مدل وزن‌باز River-1-Base رو با ۲.۶۶ تریلیون پارامتر (۵۲.۸ میلیارد فعال) و ظرفیت یک میلیون توکن معرفی کرده. به گفته خودشون، یه تیم چهارنفره تو ۶۰ روز زیرساخت آموزش رو با Rust نوشته تا با راندمان ۵۷ درصدی، روی کد کمترین خطا رو بین مدل‌های بازِ تست‌شده داشته باشه. 🚀",
+ "forwarded_from": null,
+ "digest": false,
+ "hash": "24233c8a622c",
+ "media": [],
+ "preview": {
+  "url": "https://fxtwitter.com/river_ai_inc/status/2138699341154111556?s=35",
+  "site": "🧵 Thread • FxTwitter",
+  "title": "River AI (@river_ai_inc)",
+  "description": "↩\n@river_ai_inc\nIn order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from scratch in Rust and even replacing NCCL with a faster custom library called RuCCL.",
+  "image": "https://cdn4.telesco.pe/file/FLY3gZyvnNqHQrp2ZLQLc6xbfcmuHi5RetDFNMDDKVXXIM4ezAg16ms6k_8AYmSJcuIQI_r9hBu8AChas6eWaZyY6d6NRUbd7S6kqgSvIqrvjs-P43YI92AOcK-ER5gds9jqzdaMKDuPTR1Ip27E7QSbwt7ZYToj2HXAelfNHZLsNbBDdaa5ylijAIacNwjKTq7_9VT-FhtjDow9Z_Cu5Dm5RC8O3BgBbujGzQINtPwGwH-5_GDMIEZLOlArH3Xjoyd2MxNHsrf4kglxWO2MNvkP2HfKbPyKZ6JtJARvZpfRstGK2KB_LE3VbsZvf-IbKyeH9tCqGElOKDalzopw_w.jpg"
+ },
+ "gholam": {
+  "text": "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی؛ که البته همین عدد رو با ۱۵.۴۲ تریلیون توکن (4.88×10²⁴ فلاپس) و حدود نصفِ توان محاسباتی مدل‌هایی مثل Ergo و DSv4 Pro Base گرفتن.\n\nدوم اینکه راندمان ۵۷.۳ درصدی (MFU) بر پایه معادل BF16 گزارش شده، در حالی که خود مدل روی ۲۳۰۴ تا GB300 با دقت پایین‌تر NVFP4 و MXFP8 آموزش دیده (و تو کانتکست ۲۶۲ هزارتایی هم میاد روی ۵۲.۳ درصد). از اون ۲.۶۶ تریلیون پارامتر هم ۲۳۴.۷ میلیاردش جدول‌های حافظه (Engram) هست که از طریق NVLink-C2C روی رم میزبان آفلود شده؛ یعنی با اینکه موقع اجرا فقط ۵۲.۸ میلیارد پارامتر فعاله، جا دادن کل مدل همچنان حافظه و پهنای باند خیلی بالایی می‌طلبه.",
+  "date": "2027-01-01T16:13:57+00:00"
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/river_ai_inc/status/2138699341154111556",
+   "domain": "x.com",
+   "author": {
+    "name": "River AI",
+    "handle": "river_ai_inc",
+    "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_200x200.jpg"
+   },
+   "text": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from scratch in Rust and even replacing NCCL with a faster custom library called RuCCL.",
+   "date": 1798740632,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha3LQbIbYAAwq49.jpg?name=orig",
+     "ratio": 0.5078
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی",
+  "source_title": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from…",
+  "body": [
+   "تو چارت‌ها و دیاگرام معماری‌شون چند تا ریزه‌کاری مهم هست: اول اینکه معیارشون تو نمودار، صرفاً «خطای پیش‌بینی روی کدهای دیده‌نشده» (۰.۱۸۵۶ BPB) برای این نسخه Base بوده، نه امتیاز بنچمارک‌های عملی؛ که البته همین عدد رو با ۱۵.۴۲ تریلیون توکن (4.88×10²⁴ فلاپس) و حدود نصفِ توان محاسباتی مدل‌هایی مثل Ergo و DSv4 Pro Base گرفتن.",
+   "دوم اینکه راندمان ۵۷.۳ درصدی (MFU) بر پایه معادل BF16 گزارش شده، در حالی که خود مدل روی ۲۳۰۴ تا GB300 با دقت پایین‌تر NVFP4 و MXFP8 آموزش دیده (و تو کانتکست ۲۶۲ هزارتایی هم میاد روی ۵۲.۳ درصد). از اون ۲.۶۶ تریلیون پارامتر هم ۲۳۴.۷ میلیاردش جدول‌های حافظه (Engram) هست که از طریق NVLink-C2C روی رم میزبان آفلود شده؛ یعنی با اینکه موقع اجرا فقط ۵۲.۸ میلیارد پارامتر فعاله، جا دادن کل مدل همچنان حافظه و پهنای باند خیلی بالایی می‌طلبه."
+  ],
+  "why": null,
+  "tags": [
+   "تراشه"
+  ]
+ },
+ "updated": "2027-01-01T16:16:26+00:00"
+}
