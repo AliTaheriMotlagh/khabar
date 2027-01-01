@@ -2,7 +2,15 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
+ "models": [
+  {
+   "id": "FactorialGenrativeModals/Claude-Opus-5.6",
+   "url": "https://huggingface.co/FactorialGenrativeModals/Claude-Opus-5.6",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  }
+ ],
  "wiki": [
   {
    "name": "ای‌آی ایکس",
@@ -20,7 +28,7 @@
   }
  ],
  "v": 1,
- "at": "2027-01-01T05:28:57+00:00",
+ "at": "2027-01-01T15:05:24+00:00",
  "q": "Grok 5 ranks third on GDPx at 29.9 behind Claude Opus 5.6 and GPT-Ada",
  "errors": [],
  "brief": {
@@ -43,5 +51,24 @@
   "v": 1,
   "src": "6d74ce572abb"
  },
- "coverage": []
+ "coverage": [
+  {
+   "title": "Musk Shares Radar Chart to Deny Grok 5 Distilled from Claude, Controversy Remains Unresolved",
+   "site": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMmotQ1pmUW9rNzQ5YzZQeUkxTGRYWERYVGRZX21qYVRwRnJkUjhxMTl0Wk54S0phSk5xZlNUcm5ibWlJSWpkdmpRYWM2QkNIWWZIcGhDRDAzTS12OFRnRHFIUWEzdjhxcW9qMHdVTUtua3RDNmc?oc=5",
+   "date": "2027-01-01T05:35:00+00:00"
+  },
+  {
+   "title": "Grok 5 Beta: 220,000 GPUs, 11 Days, 100T Tokens",
+   "site": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDZhSERCS0lURHNjS1FFMWlleWRFMTV5WG1nOUFOSzMxZmNySjJnSjVFV05zNk1MMzgxanZZbzkyLVNoQ2I2YktwUVpadW1oNlVLWk9QVzdhQVpmcDZZVnBqZnVOdC1jQjBRZ1A2c3B1NUtXVmROZGZ3S0VySjlFTGpzbC0xeVNsRmFEVzlWcw?oc=5",
+   "date": "2027-01-01T09:25:54+00:00"
+  },
+  {
+   "title": "Elon Musk’s first big news of the New Year: Grok 5 makes a stunning debut! RSI claims the global top spot",
+   "site": "ChainCatcher",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbDVLWGFaa3dWRjdZUlBiVEQ1dGkxYzhwNzVPRUltbmcxS3VsMVRzU1cwWm0zVk9ENmpJektWV0U0WG15WUwzZF9Ca09LS2JCZ0I1QVdsdU9CUW8?oc=5",
+   "date": "2027-01-01T00:35:16+00:00"
+  }
+ ]
 }

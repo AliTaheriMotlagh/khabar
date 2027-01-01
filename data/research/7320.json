@@ -3,10 +3,46 @@
  "discuss": [],
  "papers": [],
  "repos": [],
- "models": [],
- "wiki": [],
+ "models": [
+  {
+   "id": "Swight5/Kimi-K3.1-Pro-NVFP4-2.8T-A104B-Opus-5.6-Behavior-Spec",
+   "url": "https://huggingface.co/Swight5/Kimi-K3.1-Pro-NVFP4-2.8T-A104B-Opus-5.6-Behavior-Spec",
+   "downloads": 61,
+   "likes": 2,
+   "task": "image-text-to-text"
+  }
+ ],
+ "wiki": [
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
  "v": 1,
- "at": "2027-01-01T06:17:47+00:00",
+ "at": "2027-01-01T15:03:30+00:00",
  "q": "User runs binary search on Opus 5.6 refusals",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "آنتروپیک یک شرکت آمریکایی هوش مصنوعی است که در سال ۲۰۲۱ تأسیس شده و مدل‌های زبانی بزرگی به نام کلود تولید می‌کند.",
+  "questions": [
+   {
+    "q": "مدل Opus 5.6 چه ویژگی‌هایی دارد که نیاز به فیلترهای خاص دارد؟",
+    "search": "Anthropic Opus 5.6 features"
+   },
+   {
+    "q": "روش جستجوی دودویی برای تست فیلترهای هوش مصنوعی چگونه کار می‌کند؟",
+    "search": "binary search test AI filters"
+   },
+   {
+    "q": "آیا ویکتور تائلین به دلیل این اظهارنظر مجازات یا عواقبی داشته است؟",
+    "search": "Victor Taelian statement consequences"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "de0bb45c3528"
+ }
 }
