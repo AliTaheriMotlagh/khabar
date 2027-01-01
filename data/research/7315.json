@@ -1,0 +1,48 @@
+{
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "ای‌آی ایکس",
+   "lang": "fa",
+   "title": "اکس‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DA%A9%D8%B3%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "شرکت xAi ( به فارسی: ایکس ای آی ) که با نام تجاری xAI، یک شرکت نوپای آمریکایی است که در زمینه هوش مصنوعی کار می‌کند. این شرکت، در ۷ اکتبر ۲۰۲۳ توسط ایلان ماسک تأسیس شد."
+  },
+  {
+   "name": "آنتروپیک",
+   "lang": "fa",
+   "title": "آنتروپیک",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D8%B1%D9%88%D9%BE%DB%8C%DA%A9",
+   "text": "آنتروپیک پی‌بی‌سی (به انگلیسی: Anthropic PBC) یک شرکت آمریکایی در حوزهٔ هوش مصنوعی (AI) است که در سال ۲۰۲۱ تأسیس شد. این شرکت خانواده‌ای از مدل‌های زبانی بزرگ (LLMs) با نام کلود ساخته است."
+  }
+ ],
+ "v": 1,
+ "at": "2027-01-01T05:01:52+00:00",
+ "q": "Grok 5 ranks third on GDPx at 29.9 behind Claude Opus 5.6 and GPT-Ada",
+ "errors": [
+  "coverage"
+ ],
+ "brief": {
+  "background": "شرکت xAi توسط ایلان ماسک در سال ۲۰۲۳ تأسیس شد و مدل‌های گراک را توسعه می‌دهد. همچنین شرکت آنتروپیک که در سال ۲۰۲۱ بنیان نهاده شده، سازنده مدل‌های کلود است.",
+  "questions": [
+   {
+    "q": "شاخص GDPx دقیقاً چه معیارهایی را برای رتبه‌بندی مدل‌ها در نظر می‌گیرد؟",
+    "search": "GDPx benchmark methodology criteria"
+   },
+   {
+    "q": "مدل GPT-Ada چه ویژگی‌هایی دارد و چرا اطلاعات قیمت آن در دسترس نیست؟",
+    "search": "GPT-Ada model specifications pricing"
+   },
+   {
+    "q": "مدل Gemini 4 Carbon چه تفاوتی با سایر مدل‌های گوگل دارد؟",
+    "search": "Gemini 4 Carbon model features"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "6d74ce572abb"
+ }
+}
