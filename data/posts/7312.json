@@ -5,10 +5,10 @@
  "text": "https://fxtwitter.com/SpaceXSI/status/2138737888007487986",
  "forwarded_from": "Mehran",
  "digest": false,
- "hash": "3a76744b7980",
+ "hash": "91b93ad7d600",
  "media": [],
  "preview": {
-  "url": "https://fxtwitter.com/SpaceXSI/status/2138737888007487986",
+  "url": "https://twitter.mck.red/SpaceXSI/status/2138737888007487986",
   "site": "🧵 Thread • FxTwitter",
   "title": "SpaceX Super Intelligence (@SpaceXSI)",
   "description": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\nThis brings SpaceX into the top three Super Intelligence companies.",
@@ -18,40 +18,6 @@
   "text": "رفیق، حساب SpaceXSI می‌گه مدل Grok 5 توی آزمون‌های مهندسی تسلا و اسپیس‌ایکس از بقیه مدل‌ها جلو زده و با امتیاز ۶۰ توی شاخص Artificial Analysis، اسپیس‌ایکس رو جزو سه شرکت برتر هوش مصنوعی قرار داده. طبق جدولی که منتشر کردن، نسخه بتای این مدل توی بیشتر تست‌های کدنویسی و کارهای اداری اول شده، ولی توی امتیاز کلی و بخش استدلال هنوز پشت سر Claude Opus 5.6 و GPT-6.3 Astra مونده. 🤖",
   "date": "2027-01-01T04:21:42+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/SpaceXSI/status/2138737888007487986",
-   "domain": "x.com",
-   "author": {
-    "name": "SpaceX Super Intelligence",
-    "handle": "SpaceXSI",
-    "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg"
-   },
-   "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
-   "date": 1798749822,
-   "media": [
-    {
-     "type": "image",
-     "src": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
-     "ratio": 1.0
-    }
-   ],
-   "links": []
-  }
- ],
- "article": {
-  "title": "حساب SpaceXSI می‌گه مدل Grok 5 توی آزمون‌های مهندسی تسلا و اسپیس‌ایکس از بقیه مدل‌ها جلو زده و با امتیاز ۶۰ توی شاخص Artificial Analysis، اسپیس‌ایکس رو جزو سه شرکت برتر هوش مصنوعی قرار داده",
-  "source_title": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the…",
-  "body": [
-   "حساب SpaceXSI می‌گه مدل Grok 5 توی آزمون‌های مهندسی تسلا و اسپیس‌ایکس از بقیه مدل‌ها جلو زده و با امتیاز ۶۰ توی شاخص Artificial Analysis، اسپیس‌ایکس رو جزو سه شرکت برتر هوش مصنوعی قرار داده. طبق جدولی که منتشر کردن، نسخه بتای این مدل توی بیشتر تست‌های کدنویسی و کارهای اداری اول شده، ولی توی امتیاز کلی و بخش استدلال هنوز پشت سر Claude Opus 5.6 و GPT-6.3 Astra مونده. 🤖"
-  ],
-  "why": null,
-  "tags": [
-   "ایلان ماسک"
-  ]
- },
- "updated": "2027-01-01T04:25:26+00:00",
  "ai": {
   "title": "مدل Grok 5 با امتیاز ۶۰ در آزمون‌های مهندسی تسلا و اسپیس‌ایکس رتبه اول شد",
   "short": "Grok 5 رتبه اول مهندسی",
@@ -146,5 +112,44 @@
    "v": 2,
    "src": "8bb42a83796d"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "link",
+   "url": "https://twitter.mck.red/SpaceXSI/status/2138737888007487986",
+   "domain": "twitter.mck.red"
+  },
+  {
+   "kind": "tweet",
+   "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+   "domain": "x.com",
+   "author": {
+    "name": "SpaceX Super Intelligence",
+    "handle": "SpaceXSI",
+    "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg"
+   },
+   "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+   "date": 1798749822,
+   "media": [
+    {
+     "type": "image",
+     "src": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+     "ratio": 1.0
+    }
+   ],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "حساب SpaceXSI می‌گه مدل Grok 5 توی آزمون‌های مهندسی تسلا و اسپیس‌ایکس از بقیه مدل‌ها جلو زده و با امتیاز ۶۰ توی شاخص Artificial Analysis، اسپیس‌ایکس رو جزو سه شرکت برتر هوش مصنوعی قرار داده",
+  "source_title": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the…",
+  "body": [
+   "حساب SpaceXSI می‌گه مدل Grok 5 توی آزمون‌های مهندسی تسلا و اسپیس‌ایکس از بقیه مدل‌ها جلو زده و با امتیاز ۶۰ توی شاخص Artificial Analysis، اسپیس‌ایکس رو جزو سه شرکت برتر هوش مصنوعی قرار داده. طبق جدولی که منتشر کردن، نسخه بتای این مدل توی بیشتر تست‌های کدنویسی و کارهای اداری اول شده، ولی توی امتیاز کلی و بخش استدلال هنوز پشت سر Claude Opus 5.6 و GPT-6.3 Astra مونده. 🤖"
+  ],
+  "why": null,
+  "tags": [
+   "ایلان ماسک"
+  ]
+ },
+ "updated": "2027-01-01T05:38:46+00:00"
 }
