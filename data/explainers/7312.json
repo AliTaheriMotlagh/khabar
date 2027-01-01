@@ -1,6 +1,6 @@
 {
  "v": 1,
- "src": "fa1351b96663",
+ "src": "60ff5849bda9",
  "model": "qwen3.5-9b-q4_k_m",
  "n": 2,
  "scenes": [
@@ -53,12 +53,12 @@
      "text": "شاخص Artificial Analysis",
      "sub": "رتبه‌بندی",
      "icon": "chart",
+     "tone": "ok",
      "at": "Artificial"
     },
     {
      "kind": "box",
      "text": "سه شرکت برتر",
-     "sub": "هوش مصنوعی",
      "icon": "clock",
      "tone": "ok",
      "at": "برتر"
