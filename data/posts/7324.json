@@ -57,5 +57,23 @@
    "انویدیا"
   ]
  },
- "updated": "2027-01-01T17:17:27+00:00"
+ "updated": "2027-01-01T17:17:27+00:00",
+ "ai": {
+  "title": "سهام آنتروپیک ۹.۳۶ درصد افت کرد و به لبه‌ی کف هفتگی رسید",
+  "short": "سهام آنتروپیک ۹.۳۶ درصد",
+  "topics": [
+   "آنتروپیک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "7bfcbfa94ce2",
+  "en": {
+   "title": "Nvidia to unveil Nemotron AI model at CES next week",
+   "short": "Nvidia unveils Nemotron AI at CES next week",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "69e744ba7c0e"
+  }
+ }
 }
