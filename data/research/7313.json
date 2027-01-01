@@ -1,0 +1,47 @@
+{
+ "coverage": [
+  {
+   "title": "OpenAI just released a bunch of new math solutions",
+   "site": "Insider on MSN",
+   "url": "https://www.msn.com/en-us/news/other/openai-just-released-a-bunch-of-new-math-solutions/ar-AA2jqAmZ",
+   "date": "2026-12-12T12:17:03+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "اوپن‌ای‌آی",
+   "lang": "fa",
+   "title": "اوپن‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%88%D9%BE%D9%86%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "اوپن‌اِی‌آی (به انگلیسی: Open AI) یک مؤسسهٔ پژوهشی آمریکایی در زمینهٔ هوش مصنوعی است که هدف آن توسعهٔ هوش مصنوعی دوستانه برای خدمت به بشریت است. برای همکاری آزادانه با سایر مؤسسات و پژوهشگران، اوپن‌اِی‌آی پتنت‌ها و تحقیقات خود را به‌صورت عمومی منتشر می‌کند."
+  }
+ ],
+ "v": 1,
+ "at": "2027-01-01T04:39:56+00:00",
+ "q": "what a way to end the year: OpenAI just dropped another 55 math papers",
+ "errors": [],
+ "brief": {
+  "background": "اوپن‌ای‌آی یک مؤسسه پژوهشی آمریکایی است که هدف آن توسعه هوش مصنوعی دوستانه برای خدمت به بشریت می‌باشد و تحقیقات خود را به صورت عمومی منتشر می‌کند.",
+  "questions": [
+   {
+    "q": "چگونه اثبات ریاضی حدس سایمون با مسئله توقف (halting problem) مرتبط است؟",
+    "search": "Simon's conjecture halting problem proof"
+   },
+   {
+    "q": "آیا ادعای نقض سانسور کیهانی در معادلات اینشتین توسط جامعه علمی تایید شده است؟",
+    "search": "cosmic censorship violation Einstein equations vacuum"
+   },
+   {
+    "q": "آیا مقاله‌های ریاضی منتشر شده توسط اوپن‌ای‌آی قابل اطمینان هستند؟",
+    "search": "OpenAI math papers reliability verification"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "5b2f5fad5b1d"
+ }
+}
