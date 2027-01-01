@@ -58,5 +58,23 @@
    "انویدیا"
   ]
  },
- "updated": "2027-01-01T06:20:52+00:00"
+ "updated": "2027-01-01T06:20:52+00:00",
+ "ai": {
+  "title": "ایلان ماسک: آموزش گراک ۵ روی ۲۲۰ هزار تراشه GB300 انویدیا در ۱۱ روز انجام شد",
+  "short": "گراک ۵ روی ۲۲۰ هزار تراشه",
+  "topics": [
+   "ایلان ماسک"
+  ],
+  "type": "خبر",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "00a3ba90c2a9",
+  "en": {
+   "title": "Grok 5 trained in 11 days on SpaceX C++ stack with 220,000 Nvidia GB300s",
+   "short": "Grok 5 trained in 11 days on SpaceX stack",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "ea806eaf08e8"
+  }
+ }
 }
