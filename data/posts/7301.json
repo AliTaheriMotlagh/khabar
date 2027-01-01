@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Rohan Paul (@rohanpaul_ai)",
   "description": "New Tsinghua paper shows that AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising.\nAgents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout. The…",
-  "image": "https://cdn4.telesco.pe/file/c6OlFa38nuV7keVDcQ51_weiOMtBwl7FF8uwPc0dJw6GqanVAdPHxjsbz0R-E8xl8cS_wLeCGSgzIwSMGSePz5oXVVQxCLQL6mPfbulcqy6x6nvIUMzeOirFD6bBl4j39mUSAhG1JtWq6gWFn7ojL1zP9yEg8ASgy9nc58y8qHaSOcQmwJUJya2IjEk3Y4Y6ZL8FL1fI14ghcNqMP-fTeug411a6C_UDkFUikQ_8wlAhhiflOT0MF66tGLTzRCHxp0aLit5A0hKnTlIVg5Z-MM6fH_7-bWAvEGEN7OmV_Fo-SWBPqYEDSJ_bjja5Hen5FOZQLyksL1Z7Qn3HCj2qUw.jpg"
+  "image": "https://cdn4.telesco.pe/file/GGYCtsSzVcREULfeEzaPVCCVft39BaiZSwE8bOXbuEqr6rcRnUCqUb2Gl4j70gxQWU7owhhwD9H-fkDLbBNueXhu2dDXPyfwrA2kRATwXLpNNfNBbaFH0zO4R_T9HJQPDqfQ3kK2ENrNrAEYcPzBp94F7q4EiCEPEJxrtkbrUBBiIM1xTT6fhp7CgXm-_9NbKPwtEuHnoFTxlnpTVXkteNah4Nz1Vz95DCzq-q3cVO8mwY-ENae4M8OXHGe5-pBLVhesoW63VisQ-8NpFEECByykf0zGS0TdVuxrvUhYVWZbVeEZR6zRDBMMIawJC69v6HqZWkSe0a4vmtxwPh_buQ.jpg"
  },
  "gholam": {
   "text": "تو متن خود مقاله جزئیات دقیق‌تری از مقیاس و کیفیت کار اومده: این تراشه با فناوری ۲۸ نانومتری و هسته‌ای به مساحت فقط ۰.۳۱ میلی‌متر مربع ساخته شده، تا ۳۹۰ مگاهرتز (در ۰.۹۵ ولت) کار می‌کنه و کل توانش یه هد توجه INT8 برای ۶۴ توکن با ۱۲۸ ویژگیه؛ حتی برد تستش هم کار ایجنت بوده (طبق پست، ایجنت‌ها با GPT-5.5 و Claude Opus 4.7 کار می‌کردن). نکته مهم‌تر اینکه نسخه ساخته‌شده از نظر راندمان خیلی بهینه نبوده و فقط از ۲۸.۳ درصد ضرب‌کننده‌هاش استفاده می‌کرده؛ نویسنده‌های مقاله می‌گن یه ایجنت جدیدتر با همون واحدهای محاسباتی، حافظه SRAM و مساحت منطق، یه بازطراحی انجام داده که بهره‌وری ضرب‌کننده‌ها رو به ۹۸.۵ درصد و سرعت رو در همون فرکانس به ۱۳.۹۱ برابر می‌رسونه، اما این نسخه بهتر فقط در شبیه‌سازی بررسی شده و هنوز ساخته نشده. کد RTL، مدل مرجع و خروجی‌های ثبت‌شده تراشه رو هم عمومی منتشر کردن.",
@@ -141,5 +141,5 @@
    "ایجنت"
   ]
  },
- "updated": "2027-01-01T06:02:27+00:00"
+ "updated": "2027-01-01T12:39:54+00:00"
 }

@@ -19,46 +19,6 @@
   "text": "توی توییت منبع (@ns123abc) اشاره شده که این بستر C++ رو اسپیس‌ایکس از صفر ساخته و پردازنده‌هاش هم مدل Nvidia GB300 هستن؛ به نقل از ایلان ماسک هم آموزش گراک ۵ تازه از ۱۲ دسامبر شروع شده.",
   "date": "2027-01-01T06:12:10+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/ns123abc/status/2138784215936217454",
-   "domain": "x.com",
-   "author": {
-    "name": "NIK",
-    "handle": "ns123abc",
-    "avatar": "https://pbs.twimg.com/profile_images/2048822563821035520/7nxCFEnk_200x200.jpg"
-   },
-   "text": "Grok 5 was trained in 11 days on SpaceX's new C++ stack (built from scratch) running 220,000 Nvidia GB300s",
-   "date": 1798760868,
-   "media": [],
-   "links": [],
-   "quote": {
-    "author": {
-     "name": "Elon Musk",
-     "handle": "elonmusk",
-     "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
-    },
-    "text": "Grok 5 only started training on Dec 12",
-    "date": 1798758434,
-    "media": [],
-    "links": []
-   }
-  }
- ],
- "article": {
-  "title": "توی توییت منبع (@ns123abc) اشاره شده که این بستر C++ رو اسپیس‌ایکس از صفر ساخته و پردازنده‌هاش هم مدل Nvidia GB300 هستن؛ به نقل از ایلان ماسک هم آموزش گراک ۵ تازه از ۱۲ دسامبر شروع شده",
-  "source_title": "Grok 5 was trained in 11 days on SpaceX's new C++ stack (built from scratch) running 220,000 Nvidia GB300s",
-  "body": [
-   "توی توییت منبع (@ns123abc) اشاره شده که این بستر C++ رو اسپیس‌ایکس از صفر ساخته و پردازنده‌هاش هم مدل Nvidia GB300 هستن؛ به نقل از ایلان ماسک هم آموزش گراک ۵ تازه از ۱۲ دسامبر شروع شده."
-  ],
-  "why": null,
-  "tags": [
-   "ایلان ماسک",
-   "انویدیا"
-  ]
- },
- "updated": "2027-01-01T06:20:52+00:00",
  "ai": {
   "title": "ایلان ماسک: آموزش گراک ۵ روی ۲۲۰ هزار تراشه GB300 انویدیا در ۱۱ روز انجام شد",
   "short": "گراک ۵ روی ۲۲۰ هزار تراشه",
@@ -148,5 +108,45 @@
    "v": 2,
    "src": "569b02be3109"
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/ns123abc/status/2138784215936217454",
+   "domain": "x.com",
+   "author": {
+    "name": "NIK",
+    "handle": "ns123abc",
+    "avatar": "https://pbs.twimg.com/profile_images/2048822563821035520/7nxCFEnk_200x200.jpg"
+   },
+   "text": "Grok 5 was trained in 11 days on SpaceX's new C++ stack (built from scratch) running 220,000 Nvidia GB300s",
+   "date": 1798760868,
+   "media": [],
+   "links": [],
+   "quote": {
+    "author": {
+     "name": "Elon Musk",
+     "handle": "elonmusk",
+     "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg"
+    },
+    "text": "Grok 5 only started training on Dec 12",
+    "date": 1798758434,
+    "media": [],
+    "links": []
+   }
+  }
+ ],
+ "article": {
+  "title": "توی توییت منبع (@ns123abc) اشاره شده که این بستر C++ رو اسپیس‌ایکس از صفر ساخته و پردازنده‌هاش هم مدل Nvidia GB300 هستن؛ به نقل از ایلان ماسک هم آموزش گراک ۵ تازه از ۱۲ دسامبر شروع شده",
+  "source_title": "Grok 5 was trained in 11 days on SpaceX's new C++ stack (built from scratch) running 220,000 Nvidia GB300s",
+  "body": [
+   "توی توییت منبع (@ns123abc) اشاره شده که این بستر C++ رو اسپیس‌ایکس از صفر ساخته و پردازنده‌هاش هم مدل Nvidia GB300 هستن؛ به نقل از ایلان ماسک هم آموزش گراک ۵ تازه از ۱۲ دسامبر شروع شده."
+  ],
+  "why": null,
+  "tags": [
+   "ایلان ماسک",
+   "انویدیا"
+  ]
+ },
+ "updated": "2027-01-01T12:39:52+00:00"
 }

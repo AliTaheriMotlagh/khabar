@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Rohan Paul (@rohanpaul_ai)",
   "description": "New Alibaba paper finds that the top 5% of tokens carry over 90% of the learning signal when a teacher model trains a smaller one.\nA common way to improve a small model is to let it write answers while a stronger model grades every token. Earlier work showed…",
-  "image": "https://cdn4.telesco.pe/file/dSTI4NNPYahgOCDBjARqz9sxW9_PmUma4S-w6JJPu5YxNoy3Oph-JSdqVwzeGzbf096oZw9nPDiyMoc__rWboDy9HBPYf-zkVst1OlajxtXdSgIB6afBTPCB3I_L-qtZv3R_YFnyWbmZvVkQXxt3b6oCVxPglT1cBTR-ClPY9IyKb0BZe3ACatTwXE3UPJwyCHdF1yH7kfZFI-IS4ejQQKQ8LjjVTe0gcBUu1LhBTsnzjj43GvqQSCQO1iv9Y2moJrlWoOXFZy_MOfDnUcJGLBaaV8aSrY56Fw8okhFHDOHDBtiCoRf-TIyHXMI4sQAjvLmktxwMtyHuuJ1UuQowxA.jpg"
+  "image": "https://cdn4.telesco.pe/file/Zkc_jC9g-Q4t7kgzYGNQKq_fqUs2dIFYV9lBvw8NxtsMVY-AKmRjDiDwxY5hpG1t78xogFNVbKU8QHsFUBme6yJGoUsp920OFqVpcV8qNbxT27MR-eHtyvXaMjsTOV1A3XNo_IdiNJbOJGSP3Qov8I_nBoCNokl9qUwC4ePrlj4L7zzVpfqXBhf5QyP7cHRQ1Quu4Sv7P9fxAwGpMj6dHkMkCUAEcgS6AGyQwJe77xkecnMGEl0NkyI5QCZZ63EKXRR7g7CfMC543xvinZ7hkceju69e4fnfLvutqGqMq4eJ3xhaI1OK4hxySFevd-S6rX6snJHiTen0g3VM20EzIw.jpg"
  },
  "gholam": {
   "text": "بر اساس متن مقاله تیم کوئن علی‌بابا، این توکن‌های کلیدی معمولاً همون نقطه‌های تصمیم‌گیری هستن که مسیر و ساختار جواب رو هدایت می‌کنن؛ طوری که ۹۰ درصدِ بقیه توکن‌ها توی ریاضی فقط ۱.۰۴٪ و توی فراخوانی ابزار (Function Calling) فقط ۰.۲۹٪ تو سیگنال یادگیری سهم داشتن. روش NormProxy هم برای پیدا کردنشون نیازی به پس‌انتشار (backpropagation) روی تک‌تک توکن‌ها نداره و طبق گزارش منتشرشده، تو آزمون ریاضی با همون ۱٪ توکن‌ها به امتیاز ۵۳.۹۱٪ رسیده که حتی از آموزش با کل توکن‌ها (۵۱.۹۰٪) یه کم بهتر بوده.",
@@ -140,5 +140,5 @@
    "آموزش"
   ]
  },
- "updated": "2027-01-01T06:02:27+00:00"
+ "updated": "2027-01-01T12:39:53+00:00"
 }
