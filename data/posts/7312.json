@@ -28,13 +28,7 @@
   "type": "پژوهش و مقاله",
   "model": "qwen3.5-9b-q4_k_m",
   "v": 2,
-  "src": "60671f834594",
-  "en": {
-   "failed": true,
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "e7bda8b161c2"
-  },
+  "src": "9c2ebc0b8a8e",
   "x": {
    "importance": 4,
    "entities": [
@@ -111,6 +105,12 @@
    "model": "qwen3.5-9b-q4_k_m",
    "v": 2,
    "src": "8bb42a83796d"
+  },
+  "en": {
+   "failed": true,
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "e7bda8b161c2"
   }
  },
  "links": [
