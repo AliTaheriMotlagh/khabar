@@ -1,0 +1,39 @@
+{
+ "coverage": [
+  {
+   "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+   "site": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
+   "date": "2026-11-10T05:13:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "ای‌آی ایکس",
+   "lang": "fa",
+   "title": "اکس‌ای‌آی",
+   "url": "https://fa.wikipedia.org/wiki/%D8%A7%DA%A9%D8%B3%E2%80%8C%D8%A7%DB%8C%E2%80%8C%D8%A2%DB%8C",
+   "text": "شرکت xAi ( به فارسی: ایکس ای آی ) که با نام تجاری xAI، یک شرکت نوپای آمریکایی است که در زمینه هوش مصنوعی کار می‌کند. این شرکت، در ۷ اکتبر ۲۰۲۳ توسط ایلان ماسک تأسیس شد."
+  }
+ ],
+ "v": 1,
+ "at": "2027-01-01T05:27:59+00:00",
+ "q": "Thousands of agents build SpaceXSI Kerbal Space Program version",
+ "errors": [],
+ "brief": {
+  "background": "شرکت xAi یک شرکت نوپای آمریکایی است که در زمینه هوش مصنوعی فعالیت می‌کند و در ۷ اکتبر ۲۰۲۳ توسط ایلان ماسک تأسیس شد.",
+  "questions": [
+   {
+    "q": "گراک ۵ چه ویژگی‌هایی دارد که به ایجنت‌ها اجازه می‌دهد بازی‌های پیچیده بسازند؟",
+    "search": "Grok 5 capabilities autonomous coding"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "834286f02389"
+ }
+}

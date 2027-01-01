@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "src": "f8d106568f93",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "رتبه سوم",
+     "at": "سوم"
+    },
+    {
+     "kind": "box",
+     "text": "جدول GDPx",
+     "sub": "مقایسه هزینه",
+     "icon": "chart",
+     "at": "GDPx"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "grid",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۳۳.۷٪",
+     "sub": "امتیاز",
+     "at": "۳۳.۷"
+    },
+    {
+     "kind": "number",
+     "text": "۳۳.۶٪",
+     "sub": "امتیاز",
+     "at": "۳۳.۶"
+    },
+    {
+     "kind": "box",
+     "text": "GPT-Ada",
+     "sub": "نامشخص",
+     "tone": "bad",
+     "at": "نامشخص"
+    }
+   ],
+   "acts": [
+    {
+     "do": "strike",
+     "target": 3,
+     "at": "نامشخص"
+    }
+   ]
+  }
+ ]
+}
