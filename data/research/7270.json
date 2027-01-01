@@ -42,17 +42,17 @@
  "repos": [],
  "models": [
   {
-   "id": "crosbylegal/gemini-4-hydrogen",
-   "url": "https://huggingface.co/crosbylegal/gemini-4-hydrogen",
-   "downloads": 0,
-   "likes": 0,
+   "id": "guoding/gemini-4-hydrogen",
+   "url": "https://huggingface.co/guoding/gemini-4-hydrogen",
+   "downloads": 1512,
+   "likes": 5,
    "task": null
   },
   {
-   "id": "crosbylegal/gemini-4-carbon",
-   "url": "https://huggingface.co/crosbylegal/gemini-4-carbon",
-   "downloads": 0,
-   "likes": 8,
+   "id": "clementius11/gemini-4-carbon",
+   "url": "https://huggingface.co/clementius11/gemini-4-carbon",
+   "downloads": 287,
+   "likes": 1,
    "task": null
   }
  ],
@@ -66,7 +66,7 @@
   }
  ],
  "v": 1,
- "at": "2026-12-31T15:12:20+00:00",
+ "at": "2027-01-01T00:08:10+00:00",
  "q": "SITUATION DEVELOPING: Google says an attacker obtained copies of code from versions of two",
  "errors": [],
  "brief": {
