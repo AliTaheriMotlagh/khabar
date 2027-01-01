@@ -46,5 +46,21 @@
    "گوگل"
   ]
  },
- "updated": "2027-01-01T05:11:47+00:00"
+ "updated": "2027-01-01T05:11:47+00:00",
+ "ai": {
+  "title": "مدل DSV41F-1214: سرعت ۵۰۰ توکن در ثانیه و پایان بدهی مدل‌های بسته",
+  "short": "مدل DSV41F-1214",
+  "topics": [],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5e07b580133e",
+  "en": {
+   "title": "Developer cancels Gemini Ultra sub after switching to DSV41F-1214",
+   "short": "User cancels Gemini Ultra for DSV41F-1214",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "da99ec2d52cf"
+  }
+ }
 }

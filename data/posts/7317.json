@@ -56,5 +56,24 @@
    "کدنویسی"
   ]
  },
- "updated": "2027-01-01T05:11:47+00:00"
+ "updated": "2027-01-01T05:11:47+00:00",
+ "ai": {
+  "title": "هزاران ایجنت هوشمند با گراک ۵ نسخه Kerbal Space Program را ساختند",
+  "short": "ایجنت‌ها Kerbal را ساختند",
+  "topics": [
+   "ایلان ماسک",
+   "ایجنت"
+  ],
+  "type": "ابزار و محصول",
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 2,
+  "src": "5dd55574ddf9",
+  "en": {
+   "title": "Thousands of agents build SpaceXSI Kerbal Space Program version",
+   "short": "Agents build SpaceXSI Kerbal Space Program",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "b42482280028"
+  }
+ }
 }
