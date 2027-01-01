@@ -13,6 +13,12 @@
    "date": "2026-12-31T20:20:56+00:00"
   },
   {
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "site": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5",
+   "date": "2027-01-01T11:11:00+00:00"
+  },
+  {
    "title": "Grok 5 vs Claude, GPT and Gemini: Scores and Beta Access",
    "site": "Tesla North",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53czlPa3pqMDh0OExYclYyU1VzMGN0cXo5Zmk1RlBtOEwtaG5MMkZnM1dBZndRVU1mVlV4c1plU1NLc3BNcVpUdldKaE54Y3ZqMzRvWWQ2aGcxRVdCUWVRTGVnS016TXBsY0FESlI3QjB3YmhEVlE?oc=5",
@@ -29,18 +35,19 @@
    "site": "TestingCatalog AI News",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFlpcG4za0xHei1QZWdVUWthLWpLUkxZYl9VTFZoREZCQVV4cFFmay0xT2hTYTlnU3MzNW1BZ0VQM04xeGJBcGZfMjNhOUI3TENhVUw5U01nOE9Wc0ZqclA5SUlCQzJCR3JPN2UwOGt0UHZjUWdvNWNobHYtVndtbkpaa1RqZHlGRW52aUFsOUc?oc=5",
    "date": "2026-12-31T22:54:58+00:00"
-  },
-  {
-   "title": "Musk's smartest Grok yet is finally here, but you'll need an invite or $200 a month to touch it for now",
-   "site": "Digital Trends",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUmJZQ1Rzb2w0aHQxTUFJS3lSSERUVEVpbzlqdnRPeUdETUFGejVNYWhrNlI0dWZ2SUZJMnNaNTM5NnUzSE1yWUwyUEdoNndCaVkzOUR2dG5sTTBVRUdPRFVSZGFPWjJ4V3h5U28xSDh5SktFMzJBNGVsRV9JVzktZ19sY3lSZ1N5aUwwdjA4cm5JcTZVOG1QblpTVV9INFp0Ym10Q0ZrdXBSYTFFVzl6RDRRa3V5WHprT1hWOUhERllQeEtKc1JJLWIyd1RxVWdSRTJYNXJ6WQ?oc=5",
-   "date": "2027-01-01T04:21:51+00:00"
   }
  ],
  "discuss": [],
  "papers": [],
  "repos": [],
  "models": [
+  {
+   "id": "FactorialGenrativeModals/Claude-Opus-5.6",
+   "url": "https://huggingface.co/FactorialGenrativeModals/Claude-Opus-5.6",
+   "downloads": 0,
+   "likes": 0,
+   "task": null
+  },
   {
    "id": "PreTrainBench/gpt-6.3-astra-seed1",
    "url": "https://huggingface.co/PreTrainBench/gpt-6.3-astra-seed1",
@@ -73,7 +80,7 @@
   }
  ],
  "v": 1,
- "at": "2027-01-01T04:40:48+00:00",
+ "at": "2027-01-01T12:57:44+00:00",
  "q": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering",
  "errors": [],
  "brief": {

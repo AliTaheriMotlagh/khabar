@@ -1,5 +1,12 @@
 {
- "coverage": [],
+ "coverage": [
+  {
+   "title": "@rasbt says “The State of LLMs 2026” is finished",
+   "site": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vV0lreXVaTjVzRGZLUjNKM3loUVV4R2RhLUhFVVpzbkNqN3FOMEptYmVveGFtdURZZldzWURXcGxZUQ?oc=5",
+   "date": "2027-01-01T03:38:05+00:00"
+  }
+ ],
  "discuss": [],
  "papers": [],
  "repos": [],
@@ -7,8 +14,8 @@
   {
    "id": "moonshotai/Kimi-K3.1-Pro",
    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-   "downloads": 186210,
-   "likes": 2883,
+   "downloads": 186286,
+   "likes": 2887,
    "task": "image-text-to-text"
   },
   {
@@ -29,7 +36,7 @@
   }
  ],
  "v": 1,
- "at": "2027-01-01T00:06:42+00:00",
+ "at": "2027-01-01T12:57:47+00:00",
  "q": "Sebastian Raschka finishes writing State of LLMs 2026",
  "errors": [],
  "brief": {
