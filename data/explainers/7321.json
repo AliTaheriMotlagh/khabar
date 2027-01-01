@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "src": "16e077c4a8a8",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "number",
+     "text": "۲۲۰ هزار",
+     "sub": "تراشه GB300",
+     "at": "۲۲۰"
+    },
+    {
+     "kind": "stamp",
+     "text": "۱۱ روز",
+     "tone": "ok",
+     "at": "۱۱"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "C++",
+     "sub": "توسط اسپیس‌ایکس",
+     "icon": "code",
+     "at": "C++"
+    },
+    {
+     "kind": "box",
+     "text": "Nvidia GB300",
+     "sub": "پردازنده",
+     "icon": "chip",
+     "tone": "accent",
+     "at": "Nvidia"
+    },
+    {
+     "kind": "box",
+     "text": "۱۲ دسامبر",
+     "sub": "شروع آموزش",
+     "icon": "clock",
+     "at": "۱۲"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "پردازنده‌هاش"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "شروع"
+    }
+   ]
+  }
+ ]
+}
