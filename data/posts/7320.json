@@ -60,5 +60,14 @@
    "آنتروپیک"
   ]
  },
- "updated": "2027-01-01T06:09:25+00:00"
+ "updated": "2027-01-01T06:09:25+00:00",
+ "ai": {
+  "en": {
+   "title": "User runs binary search on Opus 5.6 refusals",
+   "short": "User tests binary search on Opus 5.6 refusals",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a96d8dc24d6e"
+  }
+ }
 }
