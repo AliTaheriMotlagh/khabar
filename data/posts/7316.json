@@ -19,34 +19,6 @@
   "text": "توی اجرای محلی، سرعت مدلش به گفته خودش به بالای ۵۰۰ توکن در ثانیه برای تولید خروجی (decode) و ۸۰ هزار توکن در ثانیه برای خوندن ورودی (prefill) می‌رسه. از نظرش وقتی یه کار تو مدل‌های بسته ۱۰ تا ۳۰ دقیقه طول می‌کشه، آدم عملاً خودشو از مسیر ساخت کنار می‌کشه و به مرور تو پروژه بدهی (debt) جمع می‌شه. ضمناً اشاره کرده مدل ۱۰۱۷ هنوز جاهایی کم می‌آورد، ولی ۱۲۱۴ به این نقطه تعادل رسیده و به باورش مدل‌های وزن‌باز الان همون‌جایی هستن که ۶ ماه پیش بهترین مدل‌های بسته بودن.",
   "date": "2027-01-01T05:02:15+00:00"
  },
- "links": [
-  {
-   "kind": "tweet",
-   "url": "https://x.com/Sentdex/status/2138751661766033875",
-   "domain": "x.com",
-   "author": {
-    "name": "Harrison Kinsley",
-    "handle": "Sentdex",
-    "avatar": "https://pbs.twimg.com/profile_images/1027673085162528768/VbktJ2Jz_200x200.jpg"
-   },
-   "text": "crossed 10B tokens with DSV41F-1214 local. \n\nsince making this switch, I haven't reached for neon or any other \"frontier\" model and canceled my gemini ultra sub. 1017 had a lot of areas where I still wanted something more. \n\n1214 is a real sweetspot where it may not be the most intelligent model on the planet, but it's smart enough and so dang fast that I am present for the development and a part of it.\n\nWith the closed frontier models, too often a task can take 10-30 minutes to process and my focus on what is being built is lost, it's just too easy to abstract yourself away, which winds up accumulating debt in a project over time. \n\nThe closed frontier models might be stronger, but you're removing yourself from the equation and IMO this results in an inferior product over time, but also seems to me to be the reason why people fully believe they need these frontier models. They actually need an AGI that does things with as little mental input and energy from them as possible.\n\nThe speed of 1214 local (500+ tok/sec decode, 80K tok/sec prefill) is so fast that staying present is easy and enjoyable.\n\nIt's definitely curious just how many people need this week's biggest bestest frontier model when the one that was the best 6 months ago was also the \"one they needed\" at the time which also just so happens to be where open weights is right now.\n\nI think many people are sleeping on open weight models and falling victim to a dependency on a model that pushes you out of the equation.",
-   "date": 1798753106,
-   "media": [],
-   "links": []
-  }
- ],
- "article": {
-  "title": "توی اجرای محلی، سرعت مدلش به گفته خودش به بالای ۵۰۰ توکن در ثانیه برای تولید خروجی (decode) و ۸۰ هزار توکن در ثانیه برای خوندن ورودی (prefill) می‌رسه",
-  "source_title": "crossed 10B tokens with DSV41F-1214 local.",
-  "body": [
-   "توی اجرای محلی، سرعت مدلش به گفته خودش به بالای ۵۰۰ توکن در ثانیه برای تولید خروجی (decode) و ۸۰ هزار توکن در ثانیه برای خوندن ورودی (prefill) می‌رسه. از نظرش وقتی یه کار تو مدل‌های بسته ۱۰ تا ۳۰ دقیقه طول می‌کشه، آدم عملاً خودشو از مسیر ساخت کنار می‌کشه و به مرور تو پروژه بدهی (debt) جمع می‌شه. ضمناً اشاره کرده مدل ۱۰۱۷ هنوز جاهایی کم می‌آورد، ولی ۱۲۱۴ به این نقطه تعادل رسیده و به باورش مدل‌های وزن‌باز الان همون‌جایی هستن که ۶ ماه پیش بهترین مدل‌های بسته بودن."
-  ],
-  "why": null,
-  "tags": [
-   "گوگل"
-  ]
- },
- "updated": "2027-01-01T05:11:47+00:00",
  "ai": {
   "title": "مدل DSV41F-1214: سرعت ۵۰۰ توکن در ثانیه و پایان بدهی مدل‌های بسته",
   "short": "مدل DSV41F-1214",
@@ -132,5 +104,33 @@
    "src": "3516ba2d5448",
    "added": 2
   }
- }
+ },
+ "links": [
+  {
+   "kind": "tweet",
+   "url": "https://x.com/Sentdex/status/2138751661766033875",
+   "domain": "x.com",
+   "author": {
+    "name": "Harrison Kinsley",
+    "handle": "Sentdex",
+    "avatar": "https://pbs.twimg.com/profile_images/1027673085162528768/VbktJ2Jz_200x200.jpg"
+   },
+   "text": "crossed 10B tokens with DSV41F-1214 local. \n\nsince making this switch, I haven't reached for neon or any other \"frontier\" model and canceled my gemini ultra sub. 1017 had a lot of areas where I still wanted something more. \n\n1214 is a real sweetspot where it may not be the most intelligent model on the planet, but it's smart enough and so dang fast that I am present for the development and a part of it.\n\nWith the closed frontier models, too often a task can take 10-30 minutes to process and my focus on what is being built is lost, it's just too easy to abstract yourself away, which winds up accumulating debt in a project over time. \n\nThe closed frontier models might be stronger, but you're removing yourself from the equation and IMO this results in an inferior product over time, but also seems to me to be the reason why people fully believe they need these frontier models. They actually need an AGI that does things with as little mental input and energy from them as possible.\n\nThe speed of 1214 local (500+ tok/sec decode, 80K tok/sec prefill) is so fast that staying present is easy and enjoyable.\n\nIt's definitely curious just how many people need this week's biggest bestest frontier model when the one that was the best 6 months ago was also the \"one they needed\" at the time which also just so happens to be where open weights is right now.\n\nI think many people are sleeping on open weight models and falling victim to a dependency on a model that pushes you out of the equation.",
+   "date": 1798753106,
+   "media": [],
+   "links": []
+  }
+ ],
+ "article": {
+  "title": "توی اجرای محلی، سرعت مدلش به گفته خودش به بالای ۵۰۰ توکن در ثانیه برای تولید خروجی (decode) و ۸۰ هزار توکن در ثانیه برای خوندن ورودی (prefill) می‌رسه",
+  "source_title": "crossed 10B tokens with DSV41F-1214 local.",
+  "body": [
+   "توی اجرای محلی، سرعت مدلش به گفته خودش به بالای ۵۰۰ توکن در ثانیه برای تولید خروجی (decode) و ۸۰ هزار توکن در ثانیه برای خوندن ورودی (prefill) می‌رسه. از نظرش وقتی یه کار تو مدل‌های بسته ۱۰ تا ۳۰ دقیقه طول می‌کشه، آدم عملاً خودشو از مسیر ساخت کنار می‌کشه و به مرور تو پروژه بدهی (debt) جمع می‌شه. ضمناً اشاره کرده مدل ۱۰۱۷ هنوز جاهایی کم می‌آورد، ولی ۱۲۱۴ به این نقطه تعادل رسیده و به باورش مدل‌های وزن‌باز الان همون‌جایی هستن که ۶ ماه پیش بهترین مدل‌های بسته بودن."
+  ],
+  "why": null,
+  "tags": [
+   "گوگل"
+  ]
+ },
+ "updated": "2027-01-01T06:02:26+00:00"
 }

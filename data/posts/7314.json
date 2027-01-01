@@ -16,6 +16,20 @@
   "small": true
  },
  "gholam": null,
+ "ai": {
+  "en": {
+   "title": "Elon Musk says Grok 5 training began Dec 12",
+   "short": "Grok 5 training started Dec 12",
+   "model": "qwen3.5-9b-q4_k_m",
+   "v": 1,
+   "src": "a2cecb96d37c"
+  },
+  "speech": {
+   "v": 1,
+   "src": "71ca4fa48a6c",
+   "added": 3
+  }
+ },
  "links": [
   {
    "kind": "tweet",
@@ -41,19 +55,5 @@
    "ایلان ماسک"
   ]
  },
- "updated": "2027-01-01T04:46:31+00:00",
- "ai": {
-  "en": {
-   "title": "Elon Musk says Grok 5 training began Dec 12",
-   "short": "Grok 5 training started Dec 12",
-   "model": "qwen3.5-9b-q4_k_m",
-   "v": 1,
-   "src": "a2cecb96d37c"
-  },
-  "speech": {
-   "v": 1,
-   "src": "71ca4fa48a6c",
-   "added": 3
-  }
- }
+ "updated": "2027-01-01T06:02:26+00:00"
 }
