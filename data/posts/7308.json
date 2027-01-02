@@ -12,7 +12,7 @@
   "site": "🧵 Thread • FxTwitter",
   "title": "Sebastian Raschka (@rasbt)",
   "description": "Just finished writing “The State of LLMs 2026” (including my 5 predictions for 2027).\nWhat a year! There was a lot of ground to cover.\nHappy reading and Happy New Year!",
-  "image": "https://cdn4.telesco.pe/file/FxY3mVvUO8Rk5xiGKYRD3Bj2UHeOuj2aDO2_7aZhfcCIIug7uR48bVBJ_6FUZk_RMJDX91JseAJeXQwnwkuRxf-x-XiN3yDuFRCQO3qWRMHA3bqBwoW2Wk7C36atSKh0ezJBnZk4CG7Y9zRH-wzdRrDrw4Mn5n13Mb0jYpdMk6IXcpst5RXjezwah6nTk7T8flbA1kZNxuvgvl6txzEZu9H2VOp-3A8YGiOnRfc_h6WuB7kHYBhiqxJHjg1d5s6hAam81hJyuuuNj9MR6D0yZkmxlu_Ya-_EiP1kZ3aC1XdvX-zCyGZpW1I6xiZPSOluu5YFqlOzohCmt3uT7nmVXg.jpg"
+  "image": "https://cdn4.telesco.pe/file/gDCV-MjnY6y-k7AZHeUc0TQgn7QXkI64TShyVn7ao6OmGyREGdmTUw0nfr6Cia7YE0qd53ML3DmjhIhUDY61QZj5PKLnPjTksO9HeptCWDEmh2RjDo8QBGfg2OiNwaXny17xCL5mzbAaGaTzzfcRk3W7CO-K9tjuojUhDugK20P0RncrcA10xtMocSEVocNugZVerguF-24IMvL_eaOzhUyFl5xWr7rs6qRmIqGbFscBT4lD9Fkww0GdhgbDbWZsETZlL1l7BBINT_u-WLqpQ3zG3Rg7HVPP6tHGlNr_-naLpinLO8xVIbGwU5B3zgBYNm1tqYttg4Kh990iSLHqiA.jpg"
  },
  "gholam": {
   "text": "یه نکته جالب تو اینفوگرافیکش، تکرار لایه‌های میانی برای هر توکن تو مدل‌هایی مثل Inkling 2 Mini و GLM-5.4ـه؛ طبق آمارش روی بنچمارک MATH-500، وقتی Inkling لایه‌های میانیش رو به‌جای ۱ بار، ۳ بار اجرا می‌کنه، دقتش از ۸۲.۸٪ می‌رسه به ۹۲.۰٪ و جالب‌تر این‌که میانگین توکن‌های فکریش (thinking tokens) هم از ۹۲۹.۷ میاد پایین و می‌شه ۷۵۸.۱. تو بخش فاصله با مدل‌های بسته هم (بر اساس شاخص Artificial Analysis تا ۲۳ دسامبر ۲۰۲۶) Kimi K3.1 Pro فاصله رو به ۶۴ روز رسونده، و بین ۳۱ مدل وزن‌باز بالای ۵۰۰ میلیارد پارامتر هم معماری MLA سهم ۶۷.۷٪ داره در حالی که سهم GQA به ۳۲.۳٪ رسیده.",
@@ -143,5 +143,5 @@
    "چین"
   ]
  },
- "updated": "2027-01-02T08:31:18+00:00"
+ "updated": "2027-01-02T15:52:26+00:00"
 }
