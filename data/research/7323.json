@@ -7,16 +7,14 @@
   {
    "id": "Amazon-FMR/Ergo",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "downloads": 92672,
-   "likes": 3486,
+   "downloads": 90852,
+   "likes": 3485,
    "task": "text-generation"
   }
  ],
  "wiki": [],
  "v": 1,
- "at": "2027-01-02T11:26:07+00:00",
+ "at": "2027-01-02T15:57:26+00:00",
  "q": "River AI writes training stack in Rust and replaces NCCL with RuCCL",
- "errors": [
-  "coverage"
- ]
+ "errors": []
 }
