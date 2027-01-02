@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "src": "c00ee5bb80f4",
+ "model": "qwen3.5-9b-q4_k_m",
+ "n": 2,
+ "scenes": [
+  {
+   "p": 0,
+   "layout": "focus",
+   "els": [
+    {
+     "kind": "stamp",
+     "text": "قطعی شدید",
+     "tone": "bad",
+     "at": "قطعی"
+    },
+    {
+     "kind": "number",
+     "text": "۲۰۲۷",
+     "sub": "روز اول ژانویه",
+     "at": "۲۰۲۷"
+    }
+   ]
+  },
+  {
+   "p": 1,
+   "layout": "path",
+   "els": [
+    {
+     "kind": "box",
+     "text": "۲۵ تا ۳۱ دسامبر",
+     "sub": "نوسان عادی",
+     "icon": "chart",
+     "at": "۲۵"
+    },
+    {
+     "kind": "box",
+     "text": "بالای ۸۰ درصد",
+     "sub": "وضعیت پایدار",
+     "tone": "ok",
+     "at": "۸۰"
+    },
+    {
+     "kind": "box",
+     "text": "افت زیر ۸۰ درصد",
+     "sub": "قبل از قطعی",
+     "tone": "bad",
+     "at": "۸۰"
+    },
+    {
+     "kind": "box",
+     "text": "قطعی اصلی",
+     "sub": "روز اول ژانویه",
+     "tone": "bad",
+     "at": "قطعی"
+    }
+   ],
+   "acts": [
+    {
+     "do": "flow",
+     "target": 2,
+     "at": "حفظ"
+    },
+    {
+     "do": "flow",
+     "target": 3,
+     "at": "افت"
+    },
+    {
+     "do": "flow",
+     "target": 4,
+     "at": "افتاده"
+    }
+   ]
+  }
+ ]
+}

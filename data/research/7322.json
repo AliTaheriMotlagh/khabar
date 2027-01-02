@@ -17,9 +17,37 @@
  "papers": [],
  "repos": [],
  "models": [],
- "wiki": [],
+ "wiki": [
+  {
+   "name": "فورتی‌ای اینتلی‌جنس",
+   "lang": "en",
+   "title": "Fourier (company)",
+   "url": "https://en.wikipedia.org/wiki/Fourier_%28company%29",
+   "text": "Fourier (Chinese: 傅利叶; pinyin: Fùlìyè) is Chinese robotics company headquartered in Shanghai. Originally focused on rehabilitation robotics, the company has also expanded into developing humanoid robots."
+  }
+ ],
  "v": 1,
- "at": "2027-01-01T15:15:10+00:00",
+ "at": "2027-01-02T01:43:26+00:00",
  "q": "Shanghai Fourier Intelligence Builds Lineup of Helper Robots",
- "errors": []
+ "errors": [],
+ "brief": {
+  "background": "شرکت فورتی‌ای (Fourier) یک شرکت رباتیک چینی مستقر در شانگهای است که ابتدا بر روی ربات‌های توانبخشی تمرکز داشت و اکنون به توسعه ربات‌های انسان‌نما گسترش یافته است.",
+  "questions": [
+   {
+    "q": "این ربات جیبی چه قابلیت‌های هوش مصنوعی خاصی دارد؟",
+    "search": "Fourier pocket robot AI features"
+   },
+   {
+    "q": "قیمت و زمان عرضه این ربات‌های جدید چقدر است؟",
+    "search": "Fourier Intelligence new robots price release date"
+   },
+   {
+    "q": "آیا این ربات‌ها برای استفاده خانگی طراحی شده‌اند؟",
+    "search": "Fourier humanoid robots home use"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "42f5b398702f"
+ }
 }

@@ -1,0 +1,43 @@
+{
+ "coverage": [
+  {
+   "title": "Iran internet connectivity falls to 8% as strikes resume",
+   "site": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZV9EWXo3QUE2ZW9FNzhCMlI2R1BJekZTWWpLaklFczBxTHhOXzZoak9JWThhb3ExbG5SN0JCNGlWbm5XTlZoS2E5QmhWNUxERktUVEllZVBfSFhMVk52QXBOOWVWY0RSRXZuZWQ1a0F3Tnctc2JHc3htNEJEcUZFT0hHWGd3Z0w3UnZuNV9xTVVLVGpJRWc?oc=5",
+   "date": "2027-01-02T00:36:00+00:00"
+  }
+ ],
+ "discuss": [],
+ "papers": [],
+ "repos": [],
+ "models": [],
+ "wiki": [
+  {
+   "name": "نت‌بلاکس",
+   "lang": "fa",
+   "title": "نت‌بلاکس",
+   "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%AA%E2%80%8C%D8%A8%D9%84%D8%A7%DA%A9%D8%B3",
+   "text": "نت‌بلاکس (به انگلیسی: NetBlocks) یک سازمان مردم‌نهاد است که امنیت سایبری و حکومتی اینترنت را رصد می‌کند. این سازمان در سال ۲۰۱۷ و با ایدهٔ رصد آزادی اینترنت تأسیس شد و پایگاه آن در شهر لندن است."
+  }
+ ],
+ "v": 1,
+ "at": "2027-01-02T01:42:42+00:00",
+ "q": "Confirmed: Live metrics show Iran is in the midst of a near-total internet blackout",
+ "errors": [],
+ "brief": {
+  "background": "نت‌بلاکس یک سازمان مردم‌نهاد بریتانیایی است که در سال ۲۰۱۷ با هدف رصد آزادی اینترنت تأسیس شد و بر امنیت سایبری و حکومتی اینترنت نظارت دارد.",
+  "questions": [
+   {
+    "q": "آیا این قطعی اینترنت ناشی از حملات سایبری یا اقدامات فیزیکی بوده است؟",
+    "search": "Iran internet blackout January 2027 cause"
+   },
+   {
+    "q": "آیا این قطعیت را سایر ناظران مستقل اینترنت نیز تایید کرده‌اند؟",
+    "search": "NetBlocks Iran blackout independent verification"
+   }
+  ],
+  "model": "qwen3.5-9b-q4_k_m",
+  "v": 1,
+  "src": "9f6cd8b829fb"
+ }
+}

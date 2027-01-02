@@ -25,16 +25,16 @@
    "date": "2026-12-30T18:14:04+00:00"
   },
   {
-   "title": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
-   "site": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEFoV3VsWTRNRmpjeXUzVEpQRHBkZjhoT2EzYm9HQU1pdVJoc1hDcEhTVTdiVlo5YVBSaUc5emhDQnNsT19vVWVxNFZOdlEwRjhPaEdGU0ZVR2ZObVloWklmVjRxRkdKMF9xajRMeDZPdXA0NlVpRjVvazM4bXRNdkgzNFR2dw?oc=5",
-   "date": "2026-12-30T19:04:00+00:00"
-  },
-  {
    "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
    "site": "Electrek",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
    "date": "2026-12-30T16:08:00+00:00"
+  },
+  {
+   "title": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
+   "site": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEFoV3VsWTRNRmpjeXUzVEpQRHBkZjhoT2EzYm9HQU1pdVJoc1hDcEhTVTdiVlo5YVBSaUc5emhDQnNsT19vVWVxNFZOdlEwRjhPaEdGU0ZVR2ZObVloWklmVjRxRkdKMF9xajRMeDZPdXA0NlVpRjVvazM4bXRNdkgzNFR2dw?oc=5",
+   "date": "2026-12-30T19:04:00+00:00"
   }
  ],
  "discuss": [],
@@ -45,7 +45,7 @@
    "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
    "downloads": 1211645,
-   "likes": 586,
+   "likes": 587,
    "task": "image-text-to-text"
   }
  ],
@@ -73,7 +73,7 @@
   }
  ],
  "v": 1,
- "at": "2027-01-01T12:58:04+00:00",
+ "at": "2027-01-02T01:44:23+00:00",
  "q": "SpaceX engineers used Anthropic Claude to train Grok for over a year",
  "errors": [],
  "brief": {
